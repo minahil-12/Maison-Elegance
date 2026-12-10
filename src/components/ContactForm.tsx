@@ -1,0 +1,161 @@
+"use client";
+
+import { useState } from "react";
+
+export function ContactForm({ contactEmail }: { contactEmail: string }) {
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [subject, setSubject] = useState("");
+  const [message, setMessage] = useState("");
+  const [honeypot, setHoneypot] = useState("");
+  const [loadedAt] = useState(() => Date.now());
+  const [status, setStatus] = useState<{
+    type: "idle" | "loading" | "success" | "error";
+    text: string;
+  }>({ type: "idle", text: "" });
+
+  async function onSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    setStatus({ type: "loading", text: "" });
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name,
+          email,
+          subject,
+          message,
+          website: honeypot,
+          loadedAt,
+        }),
+      });
+      const data = (await res.json()) as { ok: boolean; message: string };
+      if (res.ok && data.ok) {
+        setName("");
+        setEmail("");
+        setSubject("");
+        setMessage("");
+        setStatus({ type: "success", text: data.message });
+      } else {
+        setStatus({
+          type: "error",
+          text: data.message || "Unable to send your message.",
+        });
+      }
+    } catch {
+      setStatus({
+        type: "error",
+        text: `A network error occurred. You may also write directly to ${contactEmail}.`,
+      });
+    }
+  }
+
+  return (
+    <form onSubmit={onSubmit} className="space-y-5">
+      {/* Honeypot anti-spam */}
+      <input
+        type="text"
+        name="website"
+        tabIndex={-1}
+        autoComplete="off"
+        value={honeypot}
+        onChange={(e) => setHoneypot(e.target.value)}
+        className="hidden"
+        aria-hidden="true"
+      />
+
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+        <div>
+          <label
+            htmlFor="contact-name"
+            className="editorial-label block text-[#947B69]"
+          >
+            Your Name
+          </label>
+          <input
+            id="contact-name"
+            type="text"
+            required
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            className="mt-2 w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3 text-sm text-[#242220] focus:border-[#C2A77D] focus:outline-none"
+          />
+        </div>
+        <div>
+          <label
+            htmlFor="contact-email"
+            className="editorial-label block text-[#947B69]"
+          >
+            Email Address
+          </label>
+          <input
+            id="contact-email"
+            type="email"
+            required
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            className="mt-2 w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3 text-sm text-[#242220] focus:border-[#C2A77D] focus:outline-none"
+          />
+        </div>
+      </div>
+
+      <div>
+        <label
+          htmlFor="contact-subject"
+          className="editorial-label block text-[#947B69]"
+        >
+          Subject
+        </label>
+        <input
+          id="contact-subject"
+          type="text"
+          required
+          value={subject}
+          onChange={(e) => setSubject(e.target.value)}
+          placeholder="Editorial inquiry, press, or partnership"
+          className="mt-2 w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3 text-sm text-[#242220] placeholder:text-[#947B69]/60 focus:border-[#C2A77D] focus:outline-none"
+        />
+      </div>
+
+      <div>
+        <label
+          htmlFor="contact-message"
+          className="editorial-label block text-[#947B69]"
+        >
+          Message
+        </label>
+        <textarea
+          id="contact-message"
+          rows={6}
+          required
+          value={message}
+          onChange={(e) => setMessage(e.target.value)}
+          className="mt-2 w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3 text-sm text-[#242220] focus:border-[#C2A77D] focus:outline-none"
+        />
+      </div>
+
+      <button
+        type="submit"
+        disabled={status.type === "loading"}
+        className="border border-[#49392E] bg-[#49392E] px-8 py-3.5 text-[11px] font-medium tracking-[0.18em] text-[#F8F5EE] uppercase transition-colors hover:bg-[#242220] disabled:opacity-60"
+      >
+        {status.type === "loading" ? "Sending..." : "Send Inquiry"}
+      </button>
+
+      {status.text && (
+        <p
+          role="status"
+          className={`border px-4 py-3 text-xs leading-relaxed ${
+            status.type === "success"
+              ? "border-[#C2A77D] bg-[#EDE5D8] text-[#242220]"
+              : "border-[#947B69] bg-[#FFFFFF] text-[#49392E]"
+          }`}
+        >
+          {status.text}
+        </p>
+      )}
+    </form>
+  );
+}

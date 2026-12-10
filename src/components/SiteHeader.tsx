@@ -1,0 +1,456 @@
+"use client";
+
+import { useState, useEffect, useRef } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { ChevronDown, Menu, Search, X } from "lucide-react";
+import { BrandLogo } from "./BrandLogo";
+import { PinterestIcon } from "./PinterestIcon";
+import { trackEvent } from "@/lib/analytics";
+import type { SiteSettings } from "@/lib/cms/types";
+
+interface SiteHeaderProps {
+  settings: SiteSettings;
+}
+
+const ROOM_LINKS = [
+  { label: "Living Rooms", href: "/categories/luxury-living-rooms" },
+  { label: "Bedrooms", href: "/categories/elegant-bedrooms" },
+  { label: "Dining Rooms", href: "/categories/luxury-dining-rooms" },
+  { label: "Kitchens", href: "/categories/modern-luxury-kitchens" },
+  { label: "Bathrooms", href: "/categories/luxury-bathrooms" },
+  { label: "Home Offices", href: "/categories/elegant-home-offices" },
+  { label: "Dressing Rooms", href: "/categories/luxury-dressing-rooms" },
+];
+
+const STYLING_LINKS = [
+  { label: "Home Styling", href: "/categories/interior-styling-tips" },
+  { label: "Quiet Luxury", href: "/categories/quiet-luxury-interiors" },
+  { label: "Neutral Decor", href: "/categories/neutral-home-decor" },
+  { label: "Coffee Table Styling", href: "/categories/coffee-table-styling" },
+  { label: "Furniture & Objects", href: "/categories/luxury-furniture-and-accessories" },
+  { label: "Seasonal Decor", href: "/categories/seasonal-home-decor" },
+];
+
+export function SiteHeader({ settings }: SiteHeaderProps) {
+  const router = useRouter();
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [openDropdown, setOpenDropdown] = useState<"rooms" | "styling" | null>(
+    null
+  );
+  const [query, setQuery] = useState("");
+  const searchInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (searchOpen) {
+      searchInputRef.current?.focus();
+    }
+  }, [searchOpen]);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setSearchOpen(false);
+        setMobileOpen(false);
+        setOpenDropdown(null);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
+
+  function handleSearchSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    const trimmed = query.trim();
+    if (!trimmed) return;
+    trackEvent("site_search", { query: trimmed });
+    setSearchOpen(false);
+    setMobileOpen(false);
+    router.push(`/search?q=${encodeURIComponent(trimmed)}`);
+  }
+
+  return (
+    <header className="sticky top-0 z-40 border-b border-[#D2C0A8]/70 bg-[#F8F5EE]/96 backdrop-blur-xs">
+      {/* Section 1: Thin Champagne / Ivory Announcement Bar */}
+      <div className="border-b border-[#D2C0A8]/50 bg-[#EDE5D8]">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6 lg:px-8">
+          <span className="hidden text-[10px] tracking-[0.2em] text-[#947B69] uppercase sm:inline">
+            Editorial Interior Magazine
+          </span>
+          <p className="mx-auto text-center text-[11px] tracking-[0.22em] text-[#49392E] uppercase sm:mx-0">
+            {settings.announcementText}
+          </p>
+          <a
+            href={settings.pinterestProfileUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() =>
+              trackEvent("pinterest_profile_click", { location: "announcement_bar" })
+            }
+            className="hidden items-center gap-1.5 text-[10px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#947B69] sm:inline-flex"
+          >
+            <PinterestIcon className="h-3.5 w-3.5 text-[#C2A77D]" />
+            <span>Follow on Pinterest</span>
+          </a>
+        </div>
+      </div>
+
+      {/* Section 2: Editorial Masthead & Navigation */}
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="flex min-h-20 items-center justify-between gap-4 py-2.5 lg:min-h-24">
+          {/* Left: Mobile menu toggle or Desktop compact monogram */}
+          <div className="flex items-center gap-3 lg:w-40">
+            <button
+              type="button"
+              onClick={() => setMobileOpen(true)}
+              aria-label="Open navigation menu"
+              className="inline-flex h-10 w-10 items-center justify-center text-[#49392E] transition-colors hover:text-[#242220] lg:hidden"
+            >
+              <Menu className="h-5 w-5" strokeWidth={1.5} />
+            </button>
+            <div className="hidden lg:block">
+              <BrandLogo
+                monogramUrl={settings.monogramUrl}
+                variant="monogram"
+              />
+            </div>
+          </div>
+
+          {/* Center: Maison Élégance Masthead */}
+          <div className="flex justify-center">
+            <BrandLogo
+              logoUrl={settings.logoUrl}
+              variant="masthead"
+              showTagline
+            />
+          </div>
+
+          {/* Right: Search & Pinterest access */}
+          <div className="flex items-center justify-end gap-2 sm:gap-3 lg:w-40">
+            <button
+              type="button"
+              onClick={() => setSearchOpen((prev) => !prev)}
+              aria-label="Search articles and rooms"
+              aria-expanded={searchOpen}
+              className="inline-flex h-10 w-10 items-center justify-center text-[#49392E] transition-colors hover:text-[#242220]"
+            >
+              {searchOpen ? (
+                <X className="h-4.5 w-4.5" strokeWidth={1.5} />
+              ) : (
+                <Search className="h-4.5 w-4.5" strokeWidth={1.5} />
+              )}
+            </button>
+            <a
+              href={settings.pinterestProfileUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Maison Élégance on Pinterest"
+              onClick={() =>
+                trackEvent("pinterest_profile_click", { location: "header" })
+              }
+              className="inline-flex h-10 w-10 items-center justify-center text-[#49392E] transition-colors hover:text-[#C2A77D]"
+            >
+              <PinterestIcon className="h-4.5 w-4.5" />
+            </a>
+          </div>
+        </div>
+
+        {/* Desktop Secondary Navigation Row */}
+        <nav
+          aria-label="Primary navigation"
+          className="hidden border-t border-[#D2C0A8]/50 py-3 lg:flex lg:items-center lg:justify-center lg:gap-7"
+        >
+          <Link
+            href="/"
+            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+          >
+            Home
+          </Link>
+          <Link
+            href="/categories/luxury-living-rooms"
+            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+          >
+            Living Rooms
+          </Link>
+          <Link
+            href="/categories/elegant-bedrooms"
+            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+          >
+            Bedrooms
+          </Link>
+          <Link
+            href="/categories/luxury-dining-rooms"
+            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+          >
+            Dining Rooms
+          </Link>
+
+          {/* Rooms Dropdown (Kitchens, Bathrooms, Home Offices, Dressing Rooms) */}
+          <div
+            className="relative"
+            onMouseEnter={() => setOpenDropdown("rooms")}
+            onMouseLeave={() => setOpenDropdown(null)}
+          >
+            <button
+              type="button"
+              onClick={() =>
+                setOpenDropdown(openDropdown === "rooms" ? null : "rooms")
+              }
+              aria-expanded={openDropdown === "rooms"}
+              className="inline-flex items-center gap-1 text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+            >
+              <span>Rooms</span>
+              <ChevronDown className="h-3 w-3" />
+            </button>
+            {openDropdown === "rooms" && (
+              <div className="absolute top-full left-0 z-50 w-56 pt-3">
+                <div className="border border-[#D2C0A8] bg-[#F8F5EE] py-2 shadow-sm">
+                  {ROOM_LINKS.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      onClick={() => setOpenDropdown(null)}
+                      className="block px-5 py-2 text-xs tracking-[0.12em] text-[#49392E] transition-colors hover:bg-[#EDE5D8] hover:text-[#242220]"
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+
+          {/* Home Styling Dropdown */}
+          <div
+            className="relative"
+            onMouseEnter={() => setOpenDropdown("styling")}
+            onMouseLeave={() => setOpenDropdown(null)}
+          >
+            <button
+              type="button"
+              onClick={() =>
+                setOpenDropdown(openDropdown === "styling" ? null : "styling")
+              }
+              aria-expanded={openDropdown === "styling"}
+              className="inline-flex items-center gap-1 text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+            >
+              <span>Home Styling</span>
+              <ChevronDown className="h-3 w-3" />
+            </button>
+            {openDropdown === "styling" && (
+              <div className="absolute top-full left-0 z-50 w-60 pt-3">
+                <div className="border border-[#D2C0A8] bg-[#F8F5EE] py-2 shadow-sm">
+                  {STYLING_LINKS.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      onClick={() => setOpenDropdown(null)}
+                      className="block px-5 py-2 text-xs tracking-[0.12em] text-[#49392E] transition-colors hover:bg-[#EDE5D8] hover:text-[#242220]"
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+
+          <Link
+            href="/categories/interior-colour-palettes"
+            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+          >
+            Colour Palettes
+          </Link>
+          <Link
+            href="/categories/luxury-on-a-budget"
+            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+          >
+            Luxury on a Budget
+          </Link>
+          <Link
+            href="/categories/outdoor-living"
+            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+          >
+            Outdoor Living
+          </Link>
+          <Link
+            href="/categories/seasonal-home-decor"
+            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+          >
+            Seasonal Decor
+          </Link>
+        </nav>
+      </div>
+
+      {/* Expandable Search Bar */}
+      {searchOpen && (
+        <div className="border-t border-[#D2C0A8]/60 bg-[#EDE5D8]/80 px-4 py-5 sm:px-6">
+          <form
+            onSubmit={handleSearchSubmit}
+            className="mx-auto flex max-w-2xl items-center gap-3 border-b border-[#49392E]/40 pb-2"
+          >
+            <Search className="h-4 w-4 text-[#947B69]" />
+            <input
+              ref={searchInputRef}
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search dining rooms, quiet luxury, colour palettes..."
+              aria-label="Search Maison Élégance"
+              className="w-full bg-transparent text-sm text-[#242220] placeholder:text-[#947B69] focus:outline-none"
+            />
+            <button
+              type="submit"
+              className="border border-[#49392E] bg-[#49392E] px-4 py-1.5 text-[11px] tracking-[0.16em] text-[#F8F5EE] uppercase transition-colors hover:bg-[#242220]"
+            >
+              Search
+            </button>
+          </form>
+        </div>
+      )}
+
+      {/* Mobile Navigation Drawer */}
+      {mobileOpen && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Mobile Navigation"
+          className="fixed inset-0 z-50 flex lg:hidden"
+        >
+          <div
+            className="fixed inset-0 bg-[#242220]/45"
+            onClick={() => setMobileOpen(false)}
+          />
+          <div className="relative z-10 flex h-full w-80 max-w-[85vw] flex-col overflow-y-auto border-r border-[#D2C0A8] bg-[#F8F5EE] p-6">
+            <div className="flex items-center justify-between border-b border-[#D2C0A8]/60 pb-4">
+              <BrandLogo
+                logoUrl={settings.logoUrl}
+                variant="compact"
+                href="/"
+              />
+              <button
+                type="button"
+                onClick={() => setMobileOpen(false)}
+                aria-label="Close navigation menu"
+                className="p-2 text-[#49392E]"
+              >
+                <X className="h-5 w-5" />
+              </button>
+            </div>
+
+            <form
+              onSubmit={handleSearchSubmit}
+              className="mt-5 flex items-center gap-2 border border-[#D2C0A8] bg-[#FFFFFF] px-3 py-2"
+            >
+              <Search className="h-4 w-4 text-[#947B69]" />
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Search interiors..."
+                className="w-full bg-transparent text-sm text-[#242220] placeholder:text-[#947B69] focus:outline-none"
+              />
+            </form>
+
+            <div className="mt-6 space-y-6">
+              <div>
+                <p className="editorial-label mb-2 text-[#947B69]">Explore</p>
+                <div className="space-y-1">
+                  <Link
+                    href="/"
+                    onClick={() => setMobileOpen(false)}
+                    className="block py-2 text-sm text-[#242220]"
+                  >
+                    Home
+                  </Link>
+                  <Link
+                    href="/categories/interior-colour-palettes"
+                    onClick={() => setMobileOpen(false)}
+                    className="block py-2 text-sm text-[#242220]"
+                  >
+                    Colour Palettes
+                  </Link>
+                  <Link
+                    href="/categories/luxury-on-a-budget"
+                    onClick={() => setMobileOpen(false)}
+                    className="block py-2 text-sm text-[#242220]"
+                  >
+                    Luxury on a Budget
+                  </Link>
+                  <Link
+                    href="/categories/outdoor-living"
+                    onClick={() => setMobileOpen(false)}
+                    className="block py-2 text-sm text-[#242220]"
+                  >
+                    Outdoor Living
+                  </Link>
+                  <Link
+                    href="/categories/seasonal-home-decor"
+                    onClick={() => setMobileOpen(false)}
+                    className="block py-2 text-sm text-[#242220]"
+                  >
+                    Seasonal Decor
+                  </Link>
+                </div>
+              </div>
+
+              <div className="border-t border-[#D2C0A8]/60 pt-4">
+                <p className="editorial-label mb-2 text-[#947B69]">
+                  By Room
+                </p>
+                <div className="space-y-1">
+                  {ROOM_LINKS.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      onClick={() => setMobileOpen(false)}
+                      className="block py-1.5 text-sm text-[#49392E]"
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              <div className="border-t border-[#D2C0A8]/60 pt-4">
+                <p className="editorial-label mb-2 text-[#947B69]">
+                  Home Styling
+                </p>
+                <div className="space-y-1">
+                  {STYLING_LINKS.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      onClick={() => setMobileOpen(false)}
+                      className="block py-1.5 text-sm text-[#49392E]"
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              <div className="border-t border-[#D2C0A8]/60 pt-4">
+                <a
+                  href={settings.pinterestProfileUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() =>
+                    trackEvent("pinterest_profile_click", {
+                      location: "mobile_menu",
+                    })
+                  }
+                  className="inline-flex w-full items-center justify-center gap-2 border border-[#49392E] bg-[#49392E] px-4 py-3 text-xs tracking-[0.16em] text-[#F8F5EE] uppercase"
+                >
+                  <PinterestIcon className="h-4 w-4 text-[#C2A77D]" />
+                  <span>Follow on Pinterest</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+    </header>
+  );
+}

@@ -1,0 +1,572 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ChevronRight, ExternalLink } from "lucide-react";
+import { getArticleBySlug, getPublishedArticles, readCMSDatabase } from "@/lib/cms/store";
+import { isAdminAuthenticated } from "@/lib/cms/auth";
+import { EditorialImage } from "@/components/EditorialImage";
+import { ShareControls } from "@/components/ShareControls";
+import { NewsletterSection } from "@/components/NewsletterSection";
+import { AdSlot } from "@/components/AdSlot";
+import { PinterestIcon } from "@/components/PinterestIcon";
+import { ViewTracker } from "@/components/ViewTracker";
+import { buildArticleJsonLd, buildBreadcrumbJsonLd } from "@/lib/seo";
+import { buildAbsoluteUrl } from "@/lib/pinterest";
+
+export const dynamic = "force-dynamic";
+
+interface ArticlePageProps {
+  params: Promise<{ slug: string }>;
+  searchParams: Promise<{ preview?: string }>;
+}
+
+export async function generateMetadata({
+  params,
+  searchParams,
+}: ArticlePageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const { preview } = await searchParams;
+  const isPreview = preview === "1" && (await isAdminAuthenticated());
+
+  const db = readCMSDatabase();
+  const article = getArticleBySlug(slug, isPreview, db);
+  if (!article) return {};
+
+  const author = db.authors.find((a) => a.id === article.authorId);
+  const canonical =
+    article.seo.canonicalUrl || buildAbsoluteUrl(`/articles/${article.slug}`);
+  const ogImage = article.seo.ogImage || article.heroImage;
+
+  return {
+    title: article.seo.metaTitle || article.title,
+    description: article.seo.metaDescription || article.excerpt,
+    alternates: { canonical },
+    robots:
+      isPreview || article.seo.noIndex || article.status !== "published"
+        ? { index: false, follow: false }
+        : { index: true, follow: true },
+    openGraph: {
+      type: "article",
+      title: article.seo.metaTitle || article.title,
+      description: article.seo.metaDescription || article.excerpt,
+      url: canonical,
+      publishedTime: article.publishedAt,
+      modifiedTime: article.updatedAt,
+      authors: [author?.name || db.siteSettings.brandName],
+      section: article.categoryName,
+      tags: [article.seo.focusKeyword, ...article.seo.secondaryKeywords],
+      ...(ogImage
+        ? {
+            images: [
+              {
+                url: ogImage,
+                width: 832,
+                height: 1248,
+                alt: article.heroImageAlt,
+              },
+            ],
+          }
+        : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: article.seo.metaTitle || article.title,
+      description: article.seo.metaDescription || article.excerpt,
+      ...(ogImage ? { images: [ogImage] } : {}),
+    },
+  };
+}
+
+export default async function ArticlePage({
+  params,
+  searchParams,
+}: ArticlePageProps) {
+  const { slug } = await params;
+  const { preview } = await searchParams;
+  const isPreview = preview === "1" && (await isAdminAuthenticated());
+
+  const db = readCMSDatabase();
+  const article = getArticleBySlug(slug, isPreview, db);
+
+  if (!article) {
+    notFound();
+  }
+
+  const author = db.authors.find((a) => a.id === article.authorId);
+  const publishedList = getPublishedArticles(db);
+  const relatedArticles = publishedList
+    .filter(
+      (a) =>
+        a.slug !== article.slug &&
+        (article.relatedArticleSlugs.includes(a.slug) ||
+          a.categorySlug === article.categorySlug)
+    )
+    .slice(0, 3);
+
+  const affiliates = db.affiliates.filter(
+    (aff) => aff.enabled && article.affiliateIds.includes(aff.id)
+  );
+
+  const articleJsonLd = buildArticleJsonLd(article, author, db.siteSettings);
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: article.categoryName, path: `/categories/${article.categorySlug}` },
+    { name: article.title, path: `/articles/${article.slug}` },
+  ]);
+
+  const pubDate = new Date(article.publishedAt).toLocaleDateString("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+  });
+  const modDate = new Date(article.updatedAt).toLocaleDateString("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+  });
+
+  return (
+    <div className="bg-[#F8F5EE]">
+      <ViewTracker
+        event="article_view"
+        payload={{ slug: article.slug, category: article.categorySlug }}
+      />
+
+      {isPreview && article.status !== "published" && (
+        <div className="border-b border-[#C2A77D] bg-[#49392E] px-4 py-2.5 text-center text-xs tracking-[0.14em] text-[#F8F5EE] uppercase">
+          Editorial Preview Mode ({article.status}) — Not publicly indexed
+        </div>
+      )}
+
+      {/* Article Header */}
+      <article>
+        <header className="border-b border-[#D2C0A8]/70 bg-[#F8F5EE] pt-10 pb-12 sm:pt-14">
+          <div className="mx-auto max-w-4xl px-4 sm:px-6">
+            <nav
+              aria-label="Breadcrumb"
+              className="mb-8 flex flex-wrap items-center gap-2 text-xs text-[#947B69]"
+            >
+              <Link href="/" className="hover:text-[#49392E]">
+                Home
+              </Link>
+              <ChevronRight className="h-3.5 w-3.5" />
+              <Link
+                href={`/categories/${article.categorySlug}`}
+                className="hover:text-[#49392E]"
+              >
+                {article.categoryName}
+              </Link>
+              <ChevronRight className="h-3.5 w-3.5" />
+              <span className="truncate text-[#49392E]" aria-current="page">
+                {article.title}
+              </span>
+            </nav>
+
+            <Link
+              href={`/categories/${article.categorySlug}`}
+              className="editorial-label text-[#947B69] hover:text-[#49392E]"
+            >
+              {article.categoryName}
+            </Link>
+
+            <h1 className="mt-3 font-headline text-3xl leading-[1.12] text-[#242220] sm:text-5xl">
+              {article.title}
+            </h1>
+
+            {article.subtitle && (
+              <p className="mt-4 font-editorial text-xl leading-relaxed text-[#49392E]/90 italic sm:text-2xl">
+                {article.subtitle}
+              </p>
+            )}
+
+            <div className="mt-8 flex flex-col justify-between gap-4 border-y border-[#D2C0A8]/70 py-4 text-xs text-[#947B69] sm:flex-row sm:items-center">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+                <span className="font-medium text-[#49392E]">
+                  By {author?.name || db.siteSettings.brandName}
+                </span>
+                <span>·</span>
+                <span>
+                  Published <time dateTime={article.publishedAt}>{pubDate}</time>
+                </span>
+                {article.updatedAt !== article.publishedAt && (
+                  <>
+                    <span>·</span>
+                    <span>
+                      Updated <time dateTime={article.updatedAt}>{modDate}</time>
+                    </span>
+                  </>
+                )}
+                <span>·</span>
+                <span>{article.readingTimeMinutes} min read</span>
+              </div>
+
+              <ShareControls
+                title={article.title}
+                slug={article.slug}
+                imageUrl={article.heroImage}
+                description={article.pinterest.pinDescription}
+                utmCampaign={article.pinterest.utmCampaign}
+              />
+            </div>
+          </div>
+
+          {/* Hero Photography */}
+          <div className="mx-auto mt-10 max-w-3xl px-4 sm:px-6">
+            <EditorialImage
+              imageUrl={article.heroImage}
+              alt={article.heroImageAlt}
+              caption={article.heroImageCaption}
+              sourceType={article.heroImageSourceType}
+              destinationPath={`/articles/${article.slug}`}
+              pinterestDescription={article.pinterest.pinDescription}
+              utmCampaign={article.pinterest.utmCampaign}
+              utmContent={article.pinterest.utmContent}
+              aspectClass="aspect-[2/3]"
+              priority
+              showCaption
+              sizes="(max-width: 768px) 100vw, 760px"
+              plateTitle={article.title}
+              plateSubtitle={article.excerpt}
+            />
+          </div>
+        </header>
+
+        {/* Main Reading Layout with Sticky Table of Contents */}
+        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+            {/* Sticky Left TOC on Desktop */}
+            <aside className="hidden lg:col-span-3 lg:block">
+              <div className="sticky top-32 border-l border-[#C2A77D]/60 pl-5">
+                <p className="editorial-label text-[#947B69]">In This Guide</p>
+                <nav aria-label="Table of contents" className="mt-4">
+                  <ol className="space-y-2.5 text-xs leading-relaxed text-[#49392E]/85">
+                    {article.sections.map((sec) => (
+                      <li key={sec.id}>
+                        <a
+                          href={`#${sec.id}`}
+                          className="block transition-colors hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                        >
+                          {sec.heading}
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                </nav>
+
+                <AdSlot
+                  slot="desktopSidebar"
+                  settings={db.siteSettings}
+                  className="mt-10"
+                />
+              </div>
+            </aside>
+
+            {/* Primary Reading Column (~780px width) */}
+            <div className="mx-auto w-full max-w-[780px] lg:col-span-9">
+              {/* Mobile Table of Contents */}
+              {article.sections.length > 2 && (
+                <details className="mb-10 border border-[#D2C0A8] bg-[#EDE5D8]/55 p-5 lg:hidden">
+                  <summary className="cursor-pointer editorial-label text-[#49392E]">
+                    Table of Contents ({article.sections.length} Sections)
+                  </summary>
+                  <ol className="mt-4 space-y-2 text-sm text-[#49392E]">
+                    {article.sections.map((sec) => (
+                      <li key={sec.id}>
+                        <a
+                          href={`#${sec.id}`}
+                          className="hover:underline decoration-[#C2A77D]"
+                        >
+                          {sec.heading}
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                </details>
+              )}
+
+              {/* Article Introduction */}
+              <div className="space-y-5 text-base leading-[1.85] text-[#242220]/90 sm:text-[17px]">
+                {article.intro.map((para, idx) => (
+                  <p key={idx}>{para}</p>
+                ))}
+              </div>
+
+              <AdSlot
+                slot="belowArticleIntro"
+                settings={db.siteSettings}
+              />
+
+              {/* Structured Editorial Sections */}
+              <div className="mt-12 space-y-16">
+                {article.sections.map((section, idx) => (
+                  <section
+                    key={section.id}
+                    id={section.id}
+                    className="scroll-mt-32 border-t border-[#D2C0A8]/60 pt-10"
+                  >
+                    <h2 className="font-headline text-2xl leading-snug text-[#242220] sm:text-3xl">
+                      {section.heading}
+                    </h2>
+
+                    {section.subheading && (
+                      <h3 className="mt-2 font-editorial text-xl text-[#947B69] italic">
+                        {section.subheading}
+                      </h3>
+                    )}
+
+                    {(section.imageUrl || section.imageSourceType === "owner_supplied") && (
+                      <div className="my-8">
+                        <EditorialImage
+                          imageUrl={section.imageUrl}
+                          alt={section.imageAlt || section.heading}
+                          caption={section.imageCaption}
+                          sourceType={section.imageSourceType || "conceptual_ai"}
+                          destinationPath={`/articles/${article.slug}#${section.id}`}
+                          pinterestDescription={
+                            section.pinterestCaption ||
+                            `${section.heading} — ${article.title}`
+                          }
+                          utmCampaign={article.pinterest.utmCampaign}
+                          utmContent={section.utmContent || section.id}
+                          aspectClass="aspect-[2/3]"
+                          showCaption
+                          sizes="(max-width: 768px) 100vw, 720px"
+                          plateTitle={section.heading}
+                          plateSubtitle={section.subheading}
+                        />
+                      </div>
+                    )}
+
+                    <div className="mt-5 space-y-4 text-base leading-[1.85] text-[#242220]/90 sm:text-[17px]">
+                      {section.body.map((p, pIdx) => (
+                        <p key={pIdx}>{p}</p>
+                      ))}
+                    </div>
+
+                    {/* Structured Design Specification Card when present */}
+                    {(section.colourPaletteDetails ||
+                      section.furnitureAndMaterials ||
+                      section.lightingRecommendations ||
+                      section.practicalAdvice) && (
+                      <div className="mt-8 grid grid-cols-1 gap-4 border border-[#D2C0A8] bg-[#EDE5D8]/45 p-6 sm:grid-cols-2">
+                        {section.colourPaletteDetails && (
+                          <div>
+                            <p className="editorial-label text-[#947B69]">
+                              Colour Palette
+                            </p>
+                            <p className="mt-1.5 text-sm leading-relaxed text-[#49392E]">
+                              {section.colourPaletteDetails}
+                            </p>
+                          </div>
+                        )}
+                        {section.furnitureAndMaterials && (
+                          <div>
+                            <p className="editorial-label text-[#947B69]">
+                              Furniture & Materials
+                            </p>
+                            <p className="mt-1.5 text-sm leading-relaxed text-[#49392E]">
+                              {section.furnitureAndMaterials}
+                            </p>
+                          </div>
+                        )}
+                        {section.lightingRecommendations && (
+                          <div>
+                            <p className="editorial-label text-[#947B69]">
+                              Lighting Notes
+                            </p>
+                            <p className="mt-1.5 text-sm leading-relaxed text-[#49392E]">
+                              {section.lightingRecommendations}
+                            </p>
+                          </div>
+                        )}
+                        {section.practicalAdvice && (
+                          <div>
+                            <p className="editorial-label text-[#947B69]">
+                              Stylist Advice
+                            </p>
+                            <p className="mt-1.5 text-sm leading-relaxed text-[#49392E]">
+                              {section.practicalAdvice}
+                            </p>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {idx === 2 && (
+                      <AdSlot
+                        slot="betweenArticleSections"
+                        settings={db.siteSettings}
+                      />
+                    )}
+                  </section>
+                ))}
+              </div>
+
+              {article.closingNote && (
+                <div className="mt-14 border-l-2 border-[#C2A77D] bg-[#EDE5D8]/50 p-6">
+                  <p className="editorial-label text-[#947B69]">
+                    Editorial Takeaway
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#242220] sm:text-base">
+                    {article.closingNote}
+                  </p>
+                </div>
+              )}
+
+              {/* Clearly Labelled Affiliate Recommendations (when configured & enabled) */}
+              {affiliates.length > 0 && (
+                <aside className="mt-14 border border-[#D2C0A8] bg-[#FFFFFF] p-6 sm:p-8">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D2C0A8]/60 pb-4">
+                    <div>
+                      <p className="editorial-label text-[#947B69]">
+                        Curated Sourcing
+                      </p>
+                      <h2 className="mt-1 font-headline text-2xl text-[#242220]">
+                        Pieces to Recreate This Look
+                      </h2>
+                    </div>
+                    <Link
+                      href="/affiliate-disclosure"
+                      className="text-[11px] text-[#947B69] underline underline-offset-4 hover:text-[#49392E]"
+                    >
+                      Affiliate Disclosure
+                    </Link>
+                  </div>
+                  <p className="mt-3 text-xs text-[#947B69]">
+                    Editorial note: Maison Élégance may earn a small commission
+                    from qualifying links below at no additional cost to you.
+                  </p>
+                  <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">
+                    {affiliates.map((item) => (
+                      <div
+                        key={item.id}
+                        className="flex flex-col justify-between border border-[#D2C0A8]/70 p-4"
+                      >
+                        <div>
+                          <p className="editorial-label text-[#947B69]">
+                            {item.retailer}
+                          </p>
+                          <h3 className="mt-1 font-headline text-lg text-[#242220]">
+                            {item.title}
+                          </h3>
+                          <p className="mt-2 text-xs leading-relaxed text-[#49392E]/85">
+                            {item.description}
+                          </p>
+                        </div>
+                        <a
+                          href={item.affiliateUrl}
+                          target="_blank"
+                          rel={item.relAttribute || "sponsored noopener noreferrer"}
+                          className="mt-4 inline-flex items-center gap-1.5 text-[11px] font-medium tracking-[0.14em] text-[#49392E] uppercase underline decoration-[#C2A77D] underline-offset-6 hover:text-[#242220]"
+                        >
+                          <span>View at {item.retailer}</span>
+                          <ExternalLink className="h-3 w-3" />
+                        </a>
+                      </div>
+                    ))}
+                  </div>
+                </aside>
+              )}
+
+              <AdSlot
+                slot="afterArticleContent"
+                settings={db.siteSettings}
+              />
+
+              {/* Pinterest Invitation Box */}
+              <div className="mt-14 border border-[#C2A77D]/70 bg-[#EDE5D8]/60 p-8 text-center">
+                <p className="editorial-label text-[#947B69]">
+                  Save & Collect Inspiration
+                </p>
+                <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
+                  Explore More Interiors on Pinterest
+                </h2>
+                <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-[#49392E]/85">
+                  Save your favourite rooms from this article to your Pinterest
+                  boards and follow {db.siteSettings.pinterestHandle} for daily
+                  architectural moodboards.
+                </p>
+                <div className="mt-6 flex flex-wrap justify-center gap-4">
+                  <a
+                    href={db.siteSettings.pinterestProfileUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 border border-[#49392E] bg-[#49392E] px-6 py-3 text-[11px] tracking-[0.16em] text-[#F8F5EE] uppercase hover:bg-[#242220]"
+                  >
+                    <PinterestIcon className="h-3.5 w-3.5 text-[#C2A77D]" />
+                    <span>Follow Maison Élégance on Pinterest</span>
+                  </a>
+                </div>
+              </div>
+
+              {/* Author Box */}
+              {author && (
+                <div className="mt-10 border-t border-[#D2C0A8] pt-8">
+                  <p className="editorial-label text-[#947B69]">{author.role}</p>
+                  <h3 className="mt-1 font-headline text-xl text-[#242220]">
+                    {author.name}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#49392E]/85">
+                    {author.bio}
+                  </p>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </article>
+
+      {/* Related Articles */}
+      {relatedArticles.length > 0 && (
+        <section className="border-t border-[#D2C0A8] bg-[#EDE5D8]/45 py-16">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <p className="editorial-label text-[#947B69]">Further Reading</p>
+            <h2 className="mt-2 font-headline text-3xl text-[#242220]">
+              Related Articles
+            </h2>
+            <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
+              {relatedArticles.map((rel) => (
+                <article key={rel.id}>
+                  <Link href={`/articles/${rel.slug}`} className="block">
+                    <EditorialImage
+                      imageUrl={rel.heroImage}
+                      alt={rel.heroImageAlt}
+                      sourceType={rel.heroImageSourceType}
+                      destinationPath={`/articles/${rel.slug}`}
+                      pinterestDescription={rel.pinterest.pinDescription}
+                      utmCampaign="related_articles"
+                      utmContent={rel.slug}
+                      aspectClass="aspect-[2/3]"
+                    />
+                  </Link>
+                  <p className="mt-4 editorial-label text-[#947B69]">
+                    {rel.categoryName}
+                  </p>
+                  <h3 className="mt-1.5 font-headline text-xl text-[#242220]">
+                    <Link
+                      href={`/articles/${rel.slug}`}
+                      className="hover:text-[#947B69]"
+                    >
+                      {rel.title}
+                    </Link>
+                  </h3>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <NewsletterSection settings={db.siteSettings} />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+    </div>
+  );
+}

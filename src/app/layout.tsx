@@ -1,0 +1,137 @@
+import type { Metadata, Viewport } from "next";
+import { Cormorant_Garamond, DM_Sans, Playfair_Display } from "next/font/google";
+import "./globals.css";
+import { readCMSDatabase } from "@/lib/cms/store";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
+import { CookieConsentBanner } from "@/components/CookieConsentBanner";
+import { AnalyticsScripts } from "@/components/AnalyticsScripts";
+import { buildOrganizationJsonLd, buildWebSiteJsonLd } from "@/lib/seo";
+import { SITE_BASE_URL } from "@/lib/pinterest";
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
+  display: "swap",
+});
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-playfair",
+  display: "swap",
+});
+
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-dm-sans",
+  display: "swap",
+});
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#F8F5EE",
+};
+
+export async function generateMetadata(): Promise<Metadata> {
+  const { siteSettings } = readCMSDatabase();
+
+  const otherMeta: Record<string, string> = {};
+  if (siteSettings.pinterestDomainVerification) {
+    otherMeta["p:domain_verify"] = siteSettings.pinterestDomainVerification;
+  }
+
+  return {
+    metadataBase: new URL(SITE_BASE_URL),
+    title: {
+      default: `${siteSettings.brandName} | ${siteSettings.tagline}`,
+      template: `%s | ${siteSettings.brandName}`,
+    },
+    description: siteSettings.description,
+    openGraph: {
+      type: "website",
+      locale: "en_US",
+      url: SITE_BASE_URL,
+      siteName: siteSettings.brandName,
+      title: `${siteSettings.brandName} — ${siteSettings.tagline}`,
+      description: siteSettings.description,
+      images: [
+        {
+          url: "/images/editorial/hero-luxury-mansion-salon.jpg",
+          width: 1344,
+          height: 756,
+          alt: "Maison Élégance sunlit luxury salon interior",
+        },
+        {
+          url: "/images/brand/maison-elegance-logo.jpg",
+          width: 1024,
+          height: 1024,
+          alt: "Maison Élégance Official Logo",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${siteSettings.brandName} — ${siteSettings.tagline}`,
+      description: siteSettings.description,
+      images: [
+        "/images/editorial/hero-luxury-mansion-salon.jpg",
+        "/images/brand/maison-elegance-logo.jpg",
+      ],
+    },
+    verification: {
+      google: siteSettings.googleSiteVerification || undefined,
+    },
+    other: otherMeta,
+  };
+}
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  const { siteSettings } = readCMSDatabase();
+  const orgJsonLd = buildOrganizationJsonLd(siteSettings);
+  const webSiteJsonLd = buildWebSiteJsonLd(siteSettings);
+
+  return (
+    <html
+      lang="en"
+      className={`${cormorant.variable} ${playfair.variable} ${dmSans.variable}`}
+    >
+      <body className="flex min-h-screen flex-col bg-[#F8F5EE] text-[#49392E] antialiased">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-[#49392E] focus:px-4 focus:py-2 focus:text-xs focus:text-[#F8F5EE]"
+        >
+          Skip to content
+        </a>
+
+        <SiteHeader settings={siteSettings} />
+
+        <main id="main-content" className="flex-1">
+          {children}
+        </main>
+
+        <SiteFooter settings={siteSettings} />
+        <CookieConsentBanner />
+        <AnalyticsScripts settings={siteSettings} />
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }}
+        />
+      </body>
+    </html>
+  );
+}
