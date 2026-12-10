@@ -163,29 +163,29 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
         {/* Desktop Secondary Navigation Row — Single-Line Balanced Links */}
         <nav
           aria-label="Primary navigation"
-          className="hidden border-t border-[#D2C0A8]/50 py-3 lg:flex lg:flex-wrap lg:items-center lg:justify-center lg:gap-x-5 lg:gap-y-2 xl:gap-x-7"
+          className="hidden border-t border-[#D2C0A8]/50 py-3 lg:flex lg:items-center lg:justify-center lg:gap-x-3.5 xl:gap-x-6"
         >
           <Link
             href="/"
-            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
+            className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Home
           </Link>
           <Link
             href="/categories/luxury-living-rooms"
-            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
+            className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Living Rooms
           </Link>
           <Link
             href="/categories/elegant-bedrooms"
-            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
+            className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Bedrooms
           </Link>
           <Link
             href="/categories/luxury-dining-rooms"
-            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
+            className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Dining Rooms
           </Link>
@@ -202,7 +202,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                 setOpenDropdown(openDropdown === "rooms" ? null : "rooms")
               }
               aria-expanded={openDropdown === "rooms"}
-              className="inline-flex items-center gap-1 whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
+              className="inline-flex items-center gap-1 whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
             >
               <span>Rooms</span>
               <ChevronDown className="h-3 w-3" />
@@ -237,7 +237,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                 setOpenDropdown(openDropdown === "styling" ? null : "styling")
               }
               aria-expanded={openDropdown === "styling"}
-              className="inline-flex items-center gap-1 whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
+              className="inline-flex items-center gap-1 whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
             >
               <span>Home Styling</span>
               <ChevronDown className="h-3 w-3" />
@@ -262,25 +262,25 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
 
           <Link
             href="/categories/interior-colour-palettes"
-            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
+            className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Colour Palettes
           </Link>
           <Link
             href="/categories/luxury-on-a-budget"
-            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
+            className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Luxury on a Budget
           </Link>
           <Link
             href="/categories/outdoor-living"
-            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
+            className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Outdoor Living
           </Link>
           <Link
             href="/categories/seasonal-home-decor"
-            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
+            className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Seasonal Decor
           </Link>

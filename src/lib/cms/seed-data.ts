@@ -23,8 +23,8 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
       betweenHomepageSections: false,
     },
     contactEmail: "editorial@maisonelegance.com",
-    logoUrl: "/images/brand/maison-elegance-lockup.png",
-    monogramUrl: "/images/brand/me-monogram.png",
+    logoUrl: "/images/brand/maison-elegance-masthead-transparent.png",
+    monogramUrl: "/images/brand/me-monogram-transparent.png",
     newsletterHeadline: "A Little Elegance in Your Inbox",
     newsletterDescription:
       "Receive thoughtfully curated interior inspiration, decorating ideas and timeless styling advice.",

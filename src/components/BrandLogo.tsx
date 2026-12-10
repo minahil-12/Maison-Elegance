@@ -26,6 +26,7 @@ export function BrandLogo({
           alt="Maison Élégance ME Monogram"
           width={48}
           height={48}
+          unoptimized
           className="h-11 w-11 object-contain"
         />
       ) : (
@@ -42,6 +43,7 @@ export function BrandLogo({
         alt="Maison Élégance — Interiors, Style, Inspiration"
         width={240}
         height={136}
+        unoptimized
         className={
           variant === "compact"
             ? "h-12 w-auto object-contain"
