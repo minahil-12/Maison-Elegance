@@ -108,7 +108,7 @@ export default function HomePage() {
             className="absolute inset-0 bg-gradient-to-t from-[#242220]/80 via-[#242220]/25 to-transparent lg:bg-gradient-to-r lg:from-[#242220]/75 lg:via-[#242220]/25 lg:to-transparent"
           />
 
-          <div className="relative z-10 mx-auto flex min-h-[540px] max-w-7xl items-end px-4 pb-12 pt-24 sm:min-h-[640px] sm:px-6 sm:pb-16 lg:min-h-[720px] lg:items-center lg:px-8 lg:py-20">
+          <div className="relative z-10 mx-auto flex min-h-[540px] max-w-7xl items-end px-4 pb-12 pt-28 sm:min-h-[620px] sm:px-6 sm:pb-16 lg:min-h-[680px] lg:items-end lg:px-8 lg:pb-20">
             <div className="max-w-xl border-l border-[#C2A77D]/70 pl-5 sm:pl-8">
               <p className="editorial-label text-[#EDE5D8]">
                 Maison Élégance · Issue 01

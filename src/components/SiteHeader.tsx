@@ -71,36 +71,40 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
   }
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#D2C0A8]/70 bg-[#F8F5EE]/96 backdrop-blur-xs">
+    <header className="sticky top-0 z-40 border-b border-[#D2C0A8]/70 bg-[#F8F5EE]/97 backdrop-blur-xs">
       {/* Section 1: Thin Champagne / Ivory Announcement Bar */}
       <div className="border-b border-[#D2C0A8]/50 bg-[#EDE5D8]">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6 lg:px-8">
-          <span className="hidden text-[10px] tracking-[0.2em] text-[#947B69] uppercase sm:inline">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center px-4 py-2 sm:grid-cols-3 sm:px-6 lg:px-8">
+          <span className="hidden text-[10px] tracking-[0.2em] text-[#947B69] uppercase sm:block">
             Editorial Interior Magazine
           </span>
-          <p className="mx-auto text-center text-[11px] tracking-[0.22em] text-[#49392E] uppercase sm:mx-0">
+          <p className="text-center text-[11px] tracking-[0.22em] text-[#49392E] uppercase">
             {settings.announcementText}
           </p>
-          <a
-            href={settings.pinterestProfileUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() =>
-              trackEvent("pinterest_profile_click", { location: "announcement_bar" })
-            }
-            className="hidden items-center gap-1.5 text-[10px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#947B69] sm:inline-flex"
-          >
-            <PinterestIcon className="h-3.5 w-3.5 text-[#C2A77D]" />
-            <span>Follow on Pinterest</span>
-          </a>
+          <div className="hidden justify-end sm:flex">
+            <a
+              href={settings.pinterestProfileUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() =>
+                trackEvent("pinterest_profile_click", {
+                  location: "announcement_bar",
+                })
+              }
+              className="inline-flex items-center gap-1.5 text-[10px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#947B69]"
+            >
+              <PinterestIcon className="h-3.5 w-3.5 text-[#C2A77D]" />
+              <span>Follow on Pinterest</span>
+            </a>
+          </div>
         </div>
       </div>
 
       {/* Section 2: Editorial Masthead & Navigation */}
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex min-h-20 items-center justify-between gap-4 py-2.5 lg:min-h-24">
-          {/* Left: Mobile menu toggle or Desktop compact monogram */}
-          <div className="flex items-center gap-3 lg:w-40">
+        <div className="grid grid-cols-3 items-center py-3">
+          {/* Left: Mobile menu button on small screens, discreet editorial issue label on desktop */}
+          <div className="flex items-center justify-start">
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
@@ -109,15 +113,15 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
             >
               <Menu className="h-5 w-5" strokeWidth={1.5} />
             </button>
-            <div className="hidden lg:block">
-              <BrandLogo
-                monogramUrl={settings.monogramUrl}
-                variant="monogram"
-              />
-            </div>
+            <Link
+              href="/about"
+              className="hidden text-[10px] tracking-[0.2em] text-[#947B69] uppercase transition-colors hover:text-[#49392E] lg:inline-block"
+            >
+              The Art of Living Well
+            </Link>
           </div>
 
-          {/* Center: Maison Élégance Masthead */}
+          {/* Center: Supplied Maison Élégance Transparent Masthead */}
           <div className="flex justify-center">
             <BrandLogo
               logoUrl={settings.logoUrl}
@@ -127,7 +131,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
           </div>
 
           {/* Right: Search & Pinterest access */}
-          <div className="flex items-center justify-end gap-2 sm:gap-3 lg:w-40">
+          <div className="flex items-center justify-end gap-2 sm:gap-3">
             <button
               type="button"
               onClick={() => setSearchOpen((prev) => !prev)}
@@ -156,32 +160,32 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
           </div>
         </div>
 
-        {/* Desktop Secondary Navigation Row */}
+        {/* Desktop Secondary Navigation Row — Single-Line Balanced Links */}
         <nav
           aria-label="Primary navigation"
-          className="hidden border-t border-[#D2C0A8]/50 py-3 lg:flex lg:items-center lg:justify-center lg:gap-7"
+          className="hidden border-t border-[#D2C0A8]/50 py-3 lg:flex lg:flex-wrap lg:items-center lg:justify-center lg:gap-x-5 lg:gap-y-2 xl:gap-x-7"
         >
           <Link
             href="/"
-            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
           >
             Home
           </Link>
           <Link
             href="/categories/luxury-living-rooms"
-            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
           >
             Living Rooms
           </Link>
           <Link
             href="/categories/elegant-bedrooms"
-            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
           >
             Bedrooms
           </Link>
           <Link
             href="/categories/luxury-dining-rooms"
-            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
           >
             Dining Rooms
           </Link>
@@ -198,7 +202,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                 setOpenDropdown(openDropdown === "rooms" ? null : "rooms")
               }
               aria-expanded={openDropdown === "rooms"}
-              className="inline-flex items-center gap-1 text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+              className="inline-flex items-center gap-1 whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
             >
               <span>Rooms</span>
               <ChevronDown className="h-3 w-3" />
@@ -233,7 +237,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                 setOpenDropdown(openDropdown === "styling" ? null : "styling")
               }
               aria-expanded={openDropdown === "styling"}
-              className="inline-flex items-center gap-1 text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+              className="inline-flex items-center gap-1 whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
             >
               <span>Home Styling</span>
               <ChevronDown className="h-3 w-3" />
@@ -258,25 +262,25 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
 
           <Link
             href="/categories/interior-colour-palettes"
-            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
           >
             Colour Palettes
           </Link>
           <Link
             href="/categories/luxury-on-a-budget"
-            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
           >
             Luxury on a Budget
           </Link>
           <Link
             href="/categories/outdoor-living"
-            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
           >
             Outdoor Living
           </Link>
           <Link
             href="/categories/seasonal-home-decor"
-            className="text-[11px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D]"
+            className="whitespace-nowrap text-[10.5px] tracking-[0.15em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.18em]"
           >
             Seasonal Decor
           </Link>

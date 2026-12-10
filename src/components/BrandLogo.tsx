@@ -21,15 +21,13 @@ export function BrandLogo({
   const content =
     variant === "monogram" ? (
       monogramUrl ? (
-        <span className="inline-flex h-11 w-11 items-center justify-center overflow-hidden border border-[#C2A77D]/70 bg-[#000000] p-1 shadow-xs">
-          <Image
-            src={monogramUrl}
-            alt="Maison Élégance ME Monogram"
-            width={44}
-            height={44}
-            className="h-full w-full object-contain"
-          />
-        </span>
+        <Image
+          src={monogramUrl}
+          alt="Maison Élégance ME Monogram"
+          width={48}
+          height={48}
+          className="h-11 w-11 object-contain"
+        />
       ) : (
         <span
           aria-label="Maison Élégance Monogram"
@@ -39,26 +37,18 @@ export function BrandLogo({
         </span>
       )
     ) : logoUrl ? (
-      <span
-        className={`inline-flex items-center justify-center overflow-hidden border border-[#C2A77D]/65 bg-[#000000] shadow-xs ${
+      <Image
+        src={logoUrl}
+        alt="Maison Élégance — Interiors, Style, Inspiration"
+        width={240}
+        height={136}
+        className={
           variant === "compact"
-            ? "px-2.5 py-1.5"
-            : "px-3.5 py-2"
-        }`}
-      >
-        <Image
-          src={logoUrl}
-          alt="Maison Élégance — Interiors, Style, Inspiration"
-          width={200}
-          height={115}
-          className={
-            variant === "compact"
-              ? "h-9 w-auto object-contain"
-              : "h-12 w-auto object-contain sm:h-14"
-          }
-          priority={variant === "masthead"}
-        />
-      </span>
+            ? "h-12 w-auto object-contain"
+            : "h-16 w-auto object-contain sm:h-20"
+        }
+        priority={variant === "masthead"}
+      />
     ) : (
       <span className="inline-flex flex-col items-center text-center">
         <span
