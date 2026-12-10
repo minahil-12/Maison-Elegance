@@ -222,6 +222,123 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
       targetBoard: "Glamorous Dining Rooms",
       createdAt: "2026-12-01T10:00:00Z",
     },
+    {
+      id: "img-bath-01",
+      url: "/images/editorial/bathrooms/backlit-honey-onyx-freestanding-tub-bathroom.jpg",
+      alt: "Luxury bathroom with backlit bookmatched golden honey onyx feature wall, sculptural oval soaking tub, grey-veined marble floor, and fluted glass shower",
+      caption: "Backlit bookmatched honey onyx statement wall behind an oval freestanding soaking tub.",
+      width: 812,
+      height: 1024,
+      aspectRatio: "4:5",
+      sourceType: "owner_supplied",
+      attributionNote: "Maison Élégance Curated Archive",
+      targetBoard: "Luxury Bathroom Inspiration",
+      createdAt: "2026-12-10T10:00:00Z",
+    },
+    {
+      id: "img-bath-02",
+      url: "/images/editorial/bathrooms/calacatta-marble-brass-chandelier-luxury-bathroom.jpg",
+      alt: "Sunlit Calacatta marble primary bathroom with arched garden window, champagne drapery, fluted crystal-and-brass chandelier, and floating double vanity",
+      caption: "Neoclassical Calacatta marble primary bath with arched steel window and brass chandelier.",
+      width: 682,
+      height: 1024,
+      aspectRatio: "2:3",
+      sourceType: "owner_supplied",
+      attributionNote: "Maison Élégance Curated Archive",
+      targetBoard: "Luxury Bathroom Inspiration",
+      createdAt: "2026-12-10T10:05:00Z",
+    },
+    {
+      id: "img-bath-03",
+      url: "/images/editorial/bathrooms/bookmatched-cream-marble-walnut-spa-bathroom.jpg",
+      alt: "Bookmatched cream marble spa bathroom with cove-lit tray ceiling, crystal drum chandelier, floating walnut vanity, and dual brass rainfall shower",
+      caption: "Chevron-bookmatched warm cream marble and walnut vanity illuminated by indirect cove lighting.",
+      width: 682,
+      height: 1024,
+      aspectRatio: "2:3",
+      sourceType: "owner_supplied",
+      attributionNote: "Maison Élégance Curated Archive",
+      targetBoard: "Spa Bathroom Ideas",
+      createdAt: "2026-12-10T10:10:00Z",
+    },
+    {
+      id: "img-bath-04",
+      url: "/images/editorial/bathrooms/espresso-emperador-marble-moody-spa-bathroom.jpg",
+      alt: "Moody espresso Emperador dark marble spa bathroom with glowing bookmatched stone wall, crisp white oval soaking tub, and bronze rainfall shower",
+      caption: "Dramatic Emperador dark marble sanctuary softened by warm architectural perimeter glow.",
+      width: 682,
+      height: 1024,
+      aspectRatio: "2:3",
+      sourceType: "owner_supplied",
+      attributionNote: "Maison Élégance Curated Archive",
+      targetBoard: "Luxury Bathroom Inspiration",
+      createdAt: "2026-12-10T10:15:00Z",
+    },
+    {
+      id: "img-bath-05",
+      url: "/images/editorial/bathrooms/mediterranean-travertine-arch-organic-spa-bathroom.jpg",
+      alt: "Mediterranean spa bathroom with sunlit plaster and travertine arch niche, sculpted stone vessel sink, organic curved backlit mirror, and olive branches",
+      caption: "Mediterranean arched travertine spa with carved stone basin and organic plasterwork.",
+      width: 682,
+      height: 1024,
+      aspectRatio: "2:3",
+      sourceType: "owner_supplied",
+      attributionNote: "Maison Élégance Curated Archive",
+      targetBoard: "Spa Bathroom Ideas",
+      createdAt: "2026-12-10T10:20:00Z",
+    },
+    {
+      id: "img-bath-06",
+      url: "/images/editorial/bathrooms/zen-timber-carved-stone-courtyard-onsen-bathroom.jpg",
+      alt: "Japanese onsen-inspired luxury bathroom with slatted teak ceiling, carved monolithic stone soaking tub, and floor-to-ceiling mossy garden view",
+      caption: "Onsen-inspired timber and monolithic carved stone bath opening onto a tranquil courtyard garden.",
+      width: 682,
+      height: 1024,
+      aspectRatio: "2:3",
+      sourceType: "owner_supplied",
+      attributionNote: "Maison Élégance Curated Archive",
+      targetBoard: "Spa Bathroom Ideas",
+      createdAt: "2026-12-10T10:25:00Z",
+    },
+    {
+      id: "img-bath-07",
+      url: "/images/editorial/bathrooms/sunlit-travertine-sheer-linen-luxury-bathroom.jpg",
+      alt: "Sunlit cream travertine bathroom with floor-to-ceiling sheer linen drapery, sculpted stone tub, travertine side table, and dual vessel basins",
+      caption: "Sun-washed cream travertine suite softened by sheer Belgian linen drapery and oak millwork.",
+      width: 682,
+      height: 1024,
+      aspectRatio: "2:3",
+      sourceType: "owner_supplied",
+      attributionNote: "Maison Élégance Curated Archive",
+      targetBoard: "Quiet Luxury Bathrooms",
+      createdAt: "2026-12-10T10:30:00Z",
+    },
+    {
+      id: "img-bath-08",
+      url: "/images/editorial/bathrooms/travertine-arched-niche-botanical-spa-bathroom.jpg",
+      alt: "Warm travertine bathroom with illuminated arched alcove behind freestanding tub, circular backlit mirror, trailing greenery, and walnut vanity shelf",
+      caption: "Illuminated travertine arch alcove paired with trailing foliage and floating walnut storage.",
+      width: 682,
+      height: 1024,
+      aspectRatio: "2:3",
+      sourceType: "owner_supplied",
+      attributionNote: "Maison Élégance Curated Archive",
+      targetBoard: "Spa Bathroom Ideas",
+      createdAt: "2026-12-10T10:35:00Z",
+    },
+    {
+      id: "img-bath-09",
+      url: "/images/editorial/bathrooms/obsidian-black-marble-gold-veined-spa-bathroom.jpg",
+      alt: "Obsidian black marble spa bathroom with gold veining, backlit double archways, carved black stone soaking tub, and brushed gold rainfall shower",
+      caption: "Nocturnal obsidian marble spa with amber-lit archways and carved black stone soaking tub.",
+      width: 682,
+      height: 1024,
+      aspectRatio: "2:3",
+      sourceType: "owner_supplied",
+      attributionNote: "Maison Élégance Curated Archive",
+      targetBoard: "Luxury Bathroom Inspiration",
+      createdAt: "2026-12-10T10:40:00Z",
+    },
   ],
   categories: [
     {
@@ -1025,6 +1142,312 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
     // =========================================================================
     // PUBLISHED FLAGSHIP LAUNCH ARTICLES (Prioritising Dining & Core Rooms)
     // =========================================================================
+    {
+      id: "art-21",
+      slug: "luxury-bathroom-ideas-and-elegant-spa-interiors",
+      title: "Luxury Bathroom Ideas & Elegant Spa Interiors: 9 Architectural Sanctuaries",
+      subtitle:
+        "From sunlit Calacatta marble suites and arched travertine alcoves to nocturnal Nero Marquina sanctuaries.",
+      excerpt:
+        "Explore nine distinct luxury spa bathroom designs showcasing bookmatched stone slabs, sculptural soaking tubs, and indirect architectural lighting.",
+      categorySlug: "luxury-bathrooms",
+      categoryName: "Luxury Bathroom Inspiration",
+      authorId: "editorial-team",
+      status: "published",
+      featured: true,
+      isMaisonEdit: true,
+      heroImage: "/images/editorial/bathrooms/calacatta-marble-brass-chandelier-luxury-bathroom.jpg",
+      heroImageAlt:
+        "Sunlit Calacatta marble luxury bathroom with arched garden window, champagne drapery, fluted crystal-and-brass chandelier, and floating double vanity",
+      heroImageCaption:
+        "Sunlit Calacatta marble primary bath balancing classical arched windows with brushed brass and indirect cove lighting.",
+      heroImageSourceType: "owner_supplied",
+      readingTimeMinutes: 10,
+      publishedAt: "2026-12-10T10:00:00Z",
+      updatedAt: "2026-12-10T10:00:00Z",
+      intro: [
+        "The finest contemporary primary bathrooms no longer read as purely utilitarian wet rooms—they are conceived as private wellness sanctuaries where architectural stone, warm indirect light, and unhurried proportion invite daily restoration.",
+        "Whether you gravitate toward luminous Calacatta marble softened by champagne silk drapery, Mediterranean plaster arches in warm travertine, or dramatic obsidian stone lit like an evening atelier, the nine interiors below illustrate how material restraint and layered illumination define timeless bath design.",
+      ],
+      sections: [
+        {
+          id: "bath-calacatta-chandelier",
+          heading: "1. Sunlit Calacatta Marble & Champagne Brass Grandeur",
+          subheading: "Classical arched glazing softened by tailored drapery and fluted crystal illumination",
+          body: [
+            "Natural daylight transforms veined Calacatta marble from cool stone into a warm, luminous envelope. Framing a tall arched steel-grid garden window with floor-to-ceiling champagne linen-silk drapery bridges residential softness with bespoke spa architecture.",
+            "By floating the double marble vanity above a recessed toe-kick strip light, generous stone surfaces appear weightless—leaving room beneath for plush folded bath linens and an heirloom wool-blend runner.",
+          ],
+          imageUrl: "/images/editorial/bathrooms/calacatta-marble-brass-chandelier-luxury-bathroom.jpg",
+          imageAlt:
+            "Sunlit Calacatta marble luxury bathroom with arched window, champagne drapery, crystal chandelier, and brass shower frame",
+          imageCaption:
+            "Calacatta Gold marble slabs, brushed brass shower framing, and a coffered cove ceiling with fluted glass chandelier.",
+          imageSourceType: "owner_supplied",
+          colourPaletteDetails:
+            "Calacatta Ivory (#F7F4EE), Champagne Brass (#C2A77D), Warm Silk Taupe (#CFC2B0), and Deep Bronze Mullions (#3B332C).",
+          furnitureAndMaterials:
+            "Large-format polished Calacatta Gold marble slabs, custom floating mitred-edge double vanity, arched brass-framed mirrors, and brass-framed frameless glass rain shower.",
+          lightingRecommendations:
+            "Suspend a fluted glass-and-brass drum chandelier inside a damp-rated recessed cove ceiling, layered with linear vanity sconces and concealed under-vanity LED strips at 2700K.",
+          practicalAdvice:
+            "Always specify damp-rated architectural fixtures and pair polished stone floors with a low-pile woven runner for warmth and secure footing.",
+          pinterestCaption:
+            "Sunlit Calacatta marble luxury bathroom with arched window, brass chandelier, and freestanding soaking tub — Maison Élégance.",
+          utmContent: "bath_calacatta_chandelier",
+        },
+        {
+          id: "bath-bookmatched-cream-walnut",
+          heading: "2. Bookmatched Cream Marble & Warm Walnut Serenity",
+          subheading: "Symmetrical chevron stone veining balanced by rich dark timber joinery",
+          body: [
+            "Bookmatching two mirror-image slabs of warm cream marble creates an organic V-shaped architectural focal point directly behind the freestanding soaking tub—turning geological veining into gallery-grade wall art.",
+            "Introducing dark walnut drawers beneath a thick cream stone countertop grounds the room's glow, adding warmth and tactile contrast against polished glass shower partitions.",
+          ],
+          imageUrl: "/images/editorial/bathrooms/bookmatched-cream-marble-walnut-spa-bathroom.jpg",
+          imageAlt:
+            "Bookmatched cream marble spa bathroom with floating walnut vanity, cove-lit tray ceiling, and dual rainfall shower",
+          imageCaption:
+            "Mirror-matched cream marble feature wall flanked by indirect perimeter lighting and walnut vanity millwork.",
+          imageSourceType: "owner_supplied",
+          colourPaletteDetails:
+            "Warm Cream Marble (#EDE3D4), Espresso Walnut (#493528), Champagne Gold (#C2A77D), and Alabaster White (#FAF8F3).",
+          furnitureAndMaterials:
+            "Chevron-bookmatched Breccia or Crema Marfil marble feature slabs, quarter-sawn walnut floating vanity with open towel ledge, and honed marble shower bench.",
+          lightingRecommendations:
+            "Wash the bookmatched slab with vertical perimeter cove lighting so the stone veining glows softly even when the central chandelier is dimmed.",
+          practicalAdvice:
+            "Include an open timber lower shelf beneath a floating vanity to keep crisp rolled bath sheets within arm's reach of the tub.",
+          pinterestCaption:
+            "Bookmatched cream marble and walnut luxury spa bathroom with indirect cove lighting — Maison Élégance.",
+          utmContent: "bath_bookmatched_cream_walnut",
+        },
+        {
+          id: "bath-mediterranean-travertine-arch",
+          heading: "3. Mediterranean Travertine Arch & Organic Stone Sanctuary",
+          subheading: "Curved limewash plasterwork, sculpted stone basins, and olive botanicals",
+          body: [
+            "Inspired by Mediterranean bathhouses, soft curved architecture immediately eases the eye. A recessed travertine arch behind the soaking bath feels ancient yet effortlessly contemporary, especially when outlined in warm concealed cove light.",
+            "Rather than sharp rectangular fixtures, every surface embraces organic curvature: a pebble-shaped backlit mirror, a hand-carved rough-hewn travertine vessel basin, and a sweeping curved glass shower enclosure.",
+          ],
+          imageUrl: "/images/editorial/bathrooms/mediterranean-travertine-arch-organic-spa-bathroom.jpg",
+          imageAlt:
+            "Mediterranean spa bathroom with arched travertine alcove, sculpted stone vessel sink, organic mirror, and olive foliage",
+          imageCaption:
+            "Sun-warmed Mediterranean travertine arch paired with carved stone basin and curved glass shower.",
+          imageSourceType: "owner_supplied",
+          colourPaletteDetails:
+            "Roman Travertine (#D9C9B4), Warm Limewash (#E8DEC8), Aged Brass (#B69767), and Olive Foliage (#5E6648).",
+          furnitureAndMaterials:
+            "Honed porous travertine slabs, micro-cement or limewash ceiling, sculpted natural stone basin over curved walnut shelf, and woven jute bath runner.",
+          lightingRecommendations:
+            "Backlight an asymmetrical organic mirror and tuck continuous 2400K–2700K LED channels along the inner rim of the arch niche.",
+          practicalAdvice:
+            "Style travertine ledges sparingly with amber apothecary bottles, beeswax pillar candles, and live olive branches in stoneware vessels.",
+          pinterestCaption:
+            "Mediterranean travertine arched spa bathroom with carved stone vessel sink — Maison Élégance.",
+          utmContent: "bath_mediterranean_arch",
+        },
+        {
+          id: "bath-zen-courtyard-onsen",
+          heading: "4. Onsen-Inspired Timber & Carved Stone Courtyard Bath",
+          subheading: "Slatted cedar ceilings, monolithic carved stone, and private garden views",
+          body: [
+            "True spa calm flourishes when architecture dissolves the boundary between bath and landscape. Floor-to-ceiling glazing overlooking a sheltered moss garden anchors a hand-carved monolithic stone soaking tub as a meditative retreat.",
+            "Overhead slatted timber baffles soften room acoustics while vertical wood lattice screens separate the water closet discreetly without blocking warm natural light.",
+          ],
+          imageUrl: "/images/editorial/bathrooms/zen-timber-carved-stone-courtyard-onsen-bathroom.jpg",
+          imageAlt:
+            "Japanese onsen-inspired luxury bathroom with slatted timber ceiling, carved stone tub, and garden view",
+          imageCaption:
+            "Slatted cedar ceiling and monolithic carved stone soaking bath opening onto a tranquil green garden.",
+          imageSourceType: "owner_supplied",
+          colourPaletteDetails:
+            "Warm Cedar Teak (#8C6343), Honed Sand Stone (#C8B79E), Forest Moss (#4B5A40), and Charcoal Bronze (#3A3530).",
+          furnitureAndMaterials:
+            "Kiln-dried cedar or teak ceiling battens, hand-chiselled monolithic limestone soaking tub, solid timber stump side stool, and slatted wood privacy screen.",
+          lightingRecommendations:
+            "Conceal warm linear illumination above the timber ceiling slats and inside recessed stone shower niches to echo dappled garden light after dusk.",
+          practicalAdvice:
+            "Treat bathroom timber ceilings with marine-grade breathable matte oil to protect wood grain gracefully against steam humidity.",
+          pinterestCaption:
+            "Japanese onsen-inspired luxury bathroom with carved stone tub and slatted wood ceiling — Maison Élégance.",
+          utmContent: "bath_zen_onsen",
+        },
+        {
+          id: "bath-sunlit-travertine-linen",
+          heading: "5. Sunlit Cream Travertine & Sheer Linen Quiet Luxury",
+          subheading: "Tailored pale oak joinery, twin stone basins, and airy window drapery",
+          body: [
+            "Quiet luxury in the bathroom relies on luminous simplicity. Here, floor-to-ceiling sheer Belgian linen curtains filter harsh afternoon sun into a soft architectural glow across honed cream travertine slabs.",
+            "A sculpted travertine soaking tub paired with a matching cylindrical stone plinth table creates an effortless hotel-suite silhouette without superfluous decor.",
+          ],
+          imageUrl: "/images/editorial/bathrooms/sunlit-travertine-sheer-linen-luxury-bathroom.jpg",
+          imageAlt:
+            "Sunlit cream travertine bathroom with sheer ivory linen curtains, sculpted tub, and twin stone vessel sinks",
+          imageCaption:
+            "Sheer floor-to-ceiling linen drapery, honed cream travertine, and white oak floating cabinetry.",
+          imageSourceType: "owner_supplied",
+          colourPaletteDetails:
+            "Ivory Linen (#F5F0E6), Cream Travertine (#DFD1BE), Pale White Oak (#B99B79), and Brushed Gold (#C2A77D).",
+          furnitureAndMaterials:
+            "Honed cream travertine tiles and plinth side table, twin sculpted oval stone vessel sinks, quarter-sawn white oak vanity, and double-showerhead glass wet zone.",
+          lightingRecommendations:
+            "Layer understated recessed ceiling pin-spots with warm perimeter wall grazing behind tall frameless mirrors.",
+          practicalAdvice:
+            "Choose moisture-resistant sheer polyester-linen blends for bathroom drapery and mount tracks recessed into the ceiling pocket for tailored hotel polish.",
+          pinterestCaption:
+            "Quiet luxury cream travertine bathroom with sheer linen drapery and stone vessel sinks — Maison Élégance.",
+          utmContent: "bath_sunlit_travertine_linen",
+        },
+        {
+          id: "bath-travertine-arch-botanical",
+          heading: "6. Illuminated Travertine Alcove & Botanical Retreat",
+          subheading: "Intimate warm stone textures layered with trailing greenery and walnut",
+          body: [
+            "Even a compact primary bath footprint gains monumental poise when anchored by a single glowing arched niche. Framing the oval tub within an illuminated stone recess creates instant depth and architectural focus.",
+            "Trailing pothos and olive stems bring living softness against crisp honed stone, while a floating walnut lower shelf keeps thick ivory towels neatly displayed.",
+          ],
+          imageUrl: "/images/editorial/bathrooms/travertine-arched-niche-botanical-spa-bathroom.jpg",
+          imageAlt:
+            "Warm travertine spa bathroom with backlit arched tub niche, circular mirror, and trailing green plants",
+          imageCaption:
+            "Backlit arched travertine niche and trailing greenery framing a freestanding white soaking bath.",
+          imageSourceType: "owner_supplied",
+          colourPaletteDetails:
+            "Honed Travertine (#D6C2AA), Warm Walnut (#5B412F), Matte White Porcelain (#F9F7F3), and Botanical Green (#4B5E3C).",
+          furnitureAndMaterials:
+            "Linear vein-cut travertine wall cladding, integrated floating stone basin slab with walnut open shelf, round halo-lit mirror, and brushed brass wall-mount tap.",
+          lightingRecommendations:
+            "Pair a halo-backlit round mirror with matching warm LED tracing inside the arched bath alcove and recessed shower shelves.",
+          practicalAdvice:
+            "Position trailing humidity-loving plants on elevated ledges away from direct steam jets so foliage thrives naturally in bathroom warmth.",
+          pinterestCaption:
+            "Warm travertine arched niche luxury bathroom with backlit mirror and greenery — Maison Élégance.",
+          utmContent: "bath_travertine_botanical",
+        },
+        {
+          id: "bath-honey-onyx-backlit",
+          heading: "7. Backlit Golden Honey Onyx Statement Sanctuary",
+          subheading: "Translucent amber stone slab paired with cool grey-veined marble floors",
+          body: [
+            "Few materials deliver theatrical spa radiance quite like backlit natural onyx. Installed as a full-height bookmatched panel behind a minimalist oval tub, golden amber veining glows like captured sunlight.",
+            "Cool Carrara-toned grey marble flooring and frosted architectural glass partitions keep the golden onyx crisp, contemporary, and balanced.",
+          ],
+          imageUrl: "/images/editorial/bathrooms/backlit-honey-onyx-freestanding-tub-bathroom.jpg",
+          imageAlt:
+            "Modern luxury bathroom with backlit golden honey onyx slab wall behind white oval soaking tub",
+          imageCaption:
+            "Translucent backlit honey onyx feature wall balanced by grey-veined marble floors and frosted glass.",
+          imageSourceType: "owner_supplied",
+          colourPaletteDetails:
+            "Golden Honey Onyx (#C69749), Cool Marble White (#ECEEEE), Frosted Glass Grey (#C5C4C0), and Brushed Chrome (#B2B6BA).",
+          furnitureAndMaterials:
+            "Backlit bookmatched honey onyx slab with accessible LED diffuser panel behind, matte solid-surface oval tub, and fluted glass walk-in shower enclosure.",
+          lightingRecommendations:
+            "Install a dimmable high-CRI LED light sheet behind translucent onyx so brightness transitions cleanly from crisp morning daylight to soft evening amber.",
+          practicalAdvice:
+            "Keep surrounding fixtures clean-lined and neutral when featuring luminous onyx so the natural mineral pattern remains the undisputed focal point.",
+          pinterestCaption:
+            "Backlit golden honey onyx feature wall luxury bathroom with oval soaking tub — Maison Élégance.",
+          utmContent: "bath_honey_onyx",
+        },
+        {
+          id: "bath-espresso-emperador",
+          heading: "8. Moody Espresso & Dark Emperador Marble Spa",
+          subheading: "Dramatic chocolate-veined stone walls contrasted by sculptural white porcelain",
+          body: [
+            "Dark-toned bathrooms offer unmatched evening cocooning when executed with warm mineral veining rather than flat black surfaces. Rich Emperador brown marble laced with caramel and ivory veins wraps the space in bespoke lounge sophistication.",
+            "Setting a pure matte white freestanding tub against the glowing bookmatched dark marble wall creates crisp architectural contrast.",
+          ],
+          imageUrl: "/images/editorial/bathrooms/espresso-emperador-marble-moody-spa-bathroom.jpg",
+          imageAlt:
+            "Moody espresso Emperador dark marble luxury bathroom with white oval soaking tub and warm cove lights",
+          imageCaption:
+            "Bookmatched Dark Emperador marble, matte white soaking bath, and warm amber grazing light.",
+          imageSourceType: "owner_supplied",
+          colourPaletteDetails:
+            "Dark Emperador (#3A2E28), Caramel Vein (#9A7B5C), Matte White (#F8F6F2), and Aged Bronze (#6B523E).",
+          furnitureAndMaterials:
+            "Bookmatched Dark Emperador marble slabs, dark walnut floating vanity, matte white solid-surface soaking tub, and bronze rain shower hardware.",
+          lightingRecommendations:
+            "Dark stone absorbs light, making continuous perimeter ceiling coves, illuminated shower niches, and backlit mirrors essential for flattering illumination.",
+          practicalAdvice:
+            "Specify honed or satin-sealed dark marble on bathroom floors to reduce slip risk and soften water spotting.",
+          pinterestCaption:
+            "Moody espresso Emperador marble luxury spa bathroom with white freestanding tub — Maison Élégance.",
+          utmContent: "bath_espresso_emperador",
+        },
+        {
+          id: "bath-obsidian-nero-marquina",
+          heading: "9. Obsidian Black Marble & Amber Arch Nocturne",
+          subheading: "Gold-veined black marble arches, carved obsidian tub, and brushed brass",
+          body: [
+            "For an ultra-editorial private retreat, nocturnal obsidian marble veined with warm bronze-gold creates unforgettable architectural drama. Dual vaulted stone archways framed in concealed amber light recall historic Roman thermal baths reimagined for contemporary living.",
+            "Every detail—from the carved black stone soaking tub and monolithic vanity slab to the brushed gold rainfall shower—speaks with cohesive quiet power.",
+          ],
+          imageUrl: "/images/editorial/bathrooms/obsidian-black-marble-gold-veined-spa-bathroom.jpg",
+          imageAlt:
+            "Obsidian black and gold veined marble spa bathroom with backlit archways and carved black soaking tub",
+          imageCaption:
+            "Nocturnal black-and-gold marble sanctuary featuring vaulted backlit arches and a carved stone bath.",
+          imageSourceType: "owner_supplied",
+          colourPaletteDetails:
+            "Obsidian Charcoal (#1E1C1A), Amber Gold Vein (#C69958), Warm Espresso Walnut (#4A382B), and Brushed Brass (#B89457).",
+          furnitureAndMaterials:
+            "Black marble with warm gold veining, carved monolithic black stone tub, curved glass shower enclosure, and brushed champagne-brass fixtures.",
+          lightingRecommendations:
+            "Rely exclusively on warm 2400K–2700K indirect grazing along arches, mirrors, and under-vanity plinths to achieve a candlelit hotel-spa mood.",
+          practicalAdvice:
+            "Introduce living olive foliage and warm walnut accents beneath dark stone counters to keep monochrome black marble inviting rather than austere.",
+          pinterestCaption:
+            "Obsidian black and gold veined marble luxury spa bathroom with backlit arches — Maison Élégance.",
+          utmContent: "bath_obsidian_marquina",
+        },
+      ],
+      closingNote:
+        "Creating a true spa sanctuary begins with choosing one hero architectural surface—whether honed travertine, backlit onyx, or bookmatched marble—and layering warm 2700K indirect illumination so every surface glows calmly from morning through night.",
+      relatedArticleSlugs: [
+        "12-luxury-bathroom-ideas-private-spa",
+        "12-luxury-bedroom-ideas-five-star-hotel",
+        "8-luxury-walk-in-closet-ideas",
+      ],
+      affiliateIds: [],
+      seo: {
+        metaTitle:
+          "Luxury Bathroom Ideas & Elegant Spa Interiors: 9 Architectural Sanctuaries | Maison Élégance",
+        metaDescription:
+          "Discover 9 luxury bathroom ideas and elegant spa interiors featuring Calacatta marble, travertine arches, backlit onyx, onsen stone tubs, and moody dark marble.",
+        focusKeyword: "luxury bathroom ideas",
+        secondaryKeywords: [
+          "elegant spa interiors",
+          "luxury spa bathroom",
+          "travertine bathroom",
+          "freestanding tub bathroom",
+        ],
+      },
+      pinterest: {
+        pinTitle: "Luxury Bathroom Ideas & Elegant Spa Interiors: 9 Architectural Sanctuaries",
+        pinDescription:
+          "From sunlit Calacatta marble and arched travertine spas to backlit onyx and obsidian stone baths—explore 9 luxury bathroom designs by Maison Élégance.",
+        altText:
+          "Sunlit Calacatta marble luxury bathroom with arched window and crystal brass chandelier",
+        targetBoard: "Luxury Bathroom Inspiration",
+        keywords: [
+          "luxury bathroom ideas",
+          "spa bathroom design",
+          "marble bathroom",
+          "travertine bathroom",
+        ],
+        imageUrl:
+          "/images/editorial/bathrooms/calacatta-marble-brass-chandelier-luxury-bathroom.jpg",
+        destinationPath:
+          "/articles/luxury-bathroom-ideas-and-elegant-spa-interiors",
+        utmCampaign: "luxury_bathrooms",
+        utmContent: "flagship_9_bathrooms",
+        status: "ready",
+      },
+    },
     {
       id: "art-01",
       slug: "10-breathtaking-luxury-dining-room-ideas",
