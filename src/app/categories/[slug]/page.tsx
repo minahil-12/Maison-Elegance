@@ -12,7 +12,7 @@ import { NewsletterSection } from "@/components/NewsletterSection";
 import { InteractiveColourPalettes } from "@/components/InteractiveColourPalettes";
 import { PinterestIcon } from "@/components/PinterestIcon";
 import { ViewTracker } from "@/components/ViewTracker";
-import { buildBreadcrumbJsonLd } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, stripBrandSuffix } from "@/lib/seo";
 import { buildAbsoluteUrl } from "@/lib/pinterest";
 
 export const dynamic = "force-dynamic";
@@ -34,7 +34,9 @@ export async function generateMetadata({
   const canonical = buildAbsoluteUrl(`/categories/${category.slug}`);
 
   return {
-    title: category.seoTitle,
+    // CMS seoTitle already ends with "| Maison Élégance"; strip it so
+    // the layout template does not duplicate it in <title>.
+    title: stripBrandSuffix(category.seoTitle),
     description: category.metaDescription,
     alternates: { canonical },
     robots: shouldIndex
@@ -49,14 +51,19 @@ export async function generateMetadata({
         ? {
             images: [
               {
+                // No width/height: hero dimensions vary by category.
                 url: category.heroImage,
-                width: 832,
-                height: 1248,
                 alt: category.heroImageAlt,
               },
             ],
           }
         : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: category.seoTitle,
+      description: category.metaDescription,
+      ...(category.heroImage ? { images: [category.heroImage] } : {}),
     },
   };
 }

@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { readCMSDatabase } from "@/lib/cms/store";
-import { buildAbsoluteUrl } from "@/lib/pinterest";
+import { buildStaticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildStaticPageMetadata({
   title: "Privacy Policy",
-  description:
-    "Privacy Policy for Maison Élégance detailing newsletter subscriptions, contact forms, analytics, cookies, and future advertising disclosures.",
-  alternates: { canonical: buildAbsoluteUrl("/privacy-policy") },
-};
+  description: "Privacy Policy for Maison Élégance detailing newsletter subscriptions, contact forms, analytics, cookies, and future advertising disclosures.",
+  path: "/privacy-policy",
+});
 
 export default function PrivacyPolicyPage() {
   const { siteSettings } = readCMSDatabase();

@@ -10,7 +10,11 @@ import { NewsletterSection } from "@/components/NewsletterSection";
 import { AdSlot } from "@/components/AdSlot";
 import { PinterestIcon } from "@/components/PinterestIcon";
 import { ViewTracker } from "@/components/ViewTracker";
-import { buildArticleJsonLd, buildBreadcrumbJsonLd } from "@/lib/seo";
+import {
+  buildArticleJsonLd,
+  buildBreadcrumbJsonLd,
+  stripBrandSuffix,
+} from "@/lib/seo";
 import { buildAbsoluteUrl } from "@/lib/pinterest";
 
 export const dynamic = "force-dynamic";
@@ -38,7 +42,9 @@ export async function generateMetadata({
   const ogImage = article.seo.ogImage || article.heroImage;
 
   return {
-    title: article.seo.metaTitle || article.title,
+    // CMS metaTitle already ends with "| Maison Élégance"; the layout
+    // template adds it again. Strip it here so <title> has it once.
+    title: stripBrandSuffix(article.seo.metaTitle || article.title),
     description: article.seo.metaDescription || article.excerpt,
     alternates: { canonical },
     robots:
@@ -59,9 +65,9 @@ export async function generateMetadata({
         ? {
             images: [
               {
+                // No width/height: heroes vary (682x1024, 832x1248,
+                // 1344x756). Hardcoding 832x1248 was wrong for some.
                 url: ogImage,
-                width: 832,
-                height: 1248,
                 alt: article.heroImageAlt,
               },
             ],

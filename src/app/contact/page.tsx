@@ -1,16 +1,15 @@
 import type { Metadata } from "next";
 import { readCMSDatabase } from "@/lib/cms/store";
 import { ContactForm } from "@/components/ContactForm";
-import { buildAbsoluteUrl } from "@/lib/pinterest";
+import { buildStaticPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildStaticPageMetadata({
   title: "Contact",
-  description:
-    "Contact the Maison Élégance editorial desk for press inquiries, partnerships, and reader correspondence.",
-  alternates: { canonical: buildAbsoluteUrl("/contact") },
-};
+  description: "Contact the Maison Élégance editorial desk for press inquiries, partnerships, and reader correspondence.",
+  path: "/contact",
+});
 
 export default function ContactPage() {
   const { siteSettings } = readCMSDatabase();

@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { readCMSDatabase } from "@/lib/cms/store";
-import { buildAbsoluteUrl } from "@/lib/pinterest";
+import { buildStaticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildStaticPageMetadata({
   title: "Cookie Policy",
-  description:
-    "Cookie Policy explaining essential storage, consent preferences, optional analytics, and future advertising cookies on Maison Élégance.",
-  alternates: { canonical: buildAbsoluteUrl("/cookie-policy") },
-};
+  description: "Cookie Policy explaining essential storage, consent preferences, optional analytics, and future advertising cookies on Maison Élégance.",
+  path: "/cookie-policy",
+});
 
 export default function CookiePolicyPage() {
   const { siteSettings } = readCMSDatabase();

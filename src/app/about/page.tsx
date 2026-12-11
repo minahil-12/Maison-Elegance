@@ -3,14 +3,13 @@ import Link from "next/link";
 import { readCMSDatabase } from "@/lib/cms/store";
 import { EditorialImage } from "@/components/EditorialImage";
 import { PinterestIcon } from "@/components/PinterestIcon";
-import { buildAbsoluteUrl } from "@/lib/pinterest";
+import { buildStaticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildStaticPageMetadata({
   title: "About Us",
-  description:
-    "Maison Élégance is an independent interior design inspiration and home decor publication dedicated to timeless interiors and attainable elegance.",
-  alternates: { canonical: buildAbsoluteUrl("/about") },
-};
+  description: "Maison Élégance is an independent interior design inspiration and home decor publication dedicated to timeless interiors and attainable elegance.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   const { siteSettings } = readCMSDatabase();

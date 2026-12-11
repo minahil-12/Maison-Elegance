@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { readCMSDatabase } from "@/lib/cms/store";
-import { buildAbsoluteUrl } from "@/lib/pinterest";
+import { buildStaticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildStaticPageMetadata({
   title: "Affiliate Disclosure",
-  description:
-    "Affiliate Disclosure explaining how Maison Élégance labels affiliate recommendations and maintains editorial independence.",
-  alternates: { canonical: buildAbsoluteUrl("/affiliate-disclosure") },
-};
+  description: "Affiliate Disclosure explaining how Maison Élégance labels affiliate recommendations and maintains editorial independence.",
+  path: "/affiliate-disclosure",
+});
 
 export default function AffiliateDisclosurePage() {
   const { siteSettings } = readCMSDatabase();
