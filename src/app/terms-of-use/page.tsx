@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { readCMSDatabase } from "@/lib/cms/store";
-import { buildAbsoluteUrl } from "@/lib/pinterest";
+import { buildStaticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildStaticPageMetadata({
   title: "Terms of Use",
-  description:
-    "Terms of Use governing editorial content, intellectual property, and reader conduct on Maison Élégance.",
-  alternates: { canonical: buildAbsoluteUrl("/terms-of-use") },
-};
+  description: "Terms of Use governing editorial content, intellectual property, and reader conduct on Maison Élégance.",
+  path: "/terms-of-use",
+});
 
 export default function TermsOfUsePage() {
   const { siteSettings } = readCMSDatabase();

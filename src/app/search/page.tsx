@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Search } from "lucide-react";
 import { readCMSDatabase, searchPublishedContent } from "@/lib/cms/store";
 import { EditorialImage } from "@/components/EditorialImage";
+import { buildAbsoluteUrl } from "@/lib/pinterest";
 
 export const dynamic = "force-dynamic";
 
@@ -10,6 +11,20 @@ export const metadata: Metadata = {
   title: "Search Archive",
   description:
     "Search luxury interior design articles, dining room styles, room categories, and colour palettes on Maison Élégance.",
+  alternates: { canonical: buildAbsoluteUrl("/search") },
+  openGraph: {
+    type: "website",
+    url: buildAbsoluteUrl("/search"),
+    title: "Search Archive | Maison Élégance",
+    description:
+      "Search luxury interior design articles, dining room styles, room categories, and colour palettes on Maison Élégance.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Search Archive | Maison Élégance",
+    description:
+      "Search luxury interior design articles, dining room styles, room categories, and colour palettes on Maison Élégance.",
+  },
   robots: { index: false, follow: true },
 };
 

@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { readCMSDatabase } from "@/lib/cms/store";
-import { buildAbsoluteUrl } from "@/lib/pinterest";
+import { buildStaticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildStaticPageMetadata({
   title: "Editorial Policy",
-  description:
-    "Editorial Policy detailing how Maison Élégance researches, writes, illustrates, and reviews interior design articles.",
-  alternates: { canonical: buildAbsoluteUrl("/editorial-policy") },
-};
+  description: "Editorial Policy detailing how Maison Élégance researches, writes, illustrates, and reviews interior design articles.",
+  path: "/editorial-policy",
+});
 
 export default function EditorialPolicyPage() {
   const { siteSettings } = readCMSDatabase();

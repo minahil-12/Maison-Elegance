@@ -20,6 +20,28 @@ export const metadata: Metadata = {
   alternates: {
     canonical: SITE_BASE_URL,
   },
+  openGraph: {
+    type: "website",
+    url: SITE_BASE_URL,
+    title: "Maison Élégance | The Art of Living Well",
+    description:
+      "Discover timeless luxury interiors, elegant home decor, quiet luxury living rooms, dining room design, and attainable decorating inspiration.",
+    images: [
+      {
+        url: "/images/editorial/hero-luxury-mansion-salon.jpg",
+        width: 1344,
+        height: 756,
+        alt: "Maison Élégance sunlit luxury salon interior",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Maison Élégance | The Art of Living Well",
+    description:
+      "Discover timeless luxury interiors, elegant home decor, quiet luxury living rooms, dining room design, and attainable decorating inspiration.",
+    images: ["/images/editorial/hero-luxury-mansion-salon.jpg"],
+  },
 };
 
 const LUXURY_FOR_LESS_TOPICS = [

@@ -1,5 +1,58 @@
+import type { Metadata } from "next";
 import type { Article, Author, SiteSettings } from "./cms/types";
 import { buildAbsoluteUrl, SITE_BASE_URL } from "./pinterest";
+
+/**
+ * Strip a trailing " | Maison Élégance" brand suffix.
+ * CMS meta titles already carry the suffix, and the root layout title
+ * template (`%s | Maison Élégance`) appends it again, producing
+ * "… | Maison Élégance | Maison Élégance" in live <title> tags.
+ * Use this in generateMetadata() before returning a CMS title.
+ */
+export function stripBrandSuffix(title: string): string {
+  return title.replace(/\s*[|\-]\s*Maison Élégance\s*$/u, "").trim();
+}
+
+/**
+ * Metadata for a static page (about, contact, policy pages, …).
+ * OpenSEO audit finding: these pages set title/description/canonical
+ * but no openGraph/twitter, so they inherited the homepage OG card
+ * (og:url = homepage). This gives each page its own OG/Twitter card
+ * with the correct per-page URL.
+ */
+export function buildStaticPageMetadata({
+  title,
+  description,
+  path,
+  image,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  image?: string;
+}): Metadata {
+  const canonical = buildAbsoluteUrl(path);
+  const fullTitle = `${title} | Maison Élégance`;
+  const ogImage = image || "/images/editorial/hero-luxury-mansion-salon.jpg";
+  return {
+    title,
+    description,
+    alternates: { canonical },
+    openGraph: {
+      type: "website",
+      url: canonical,
+      title: fullTitle,
+      description,
+      images: [{ url: ogImage, alt: fullTitle }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: fullTitle,
+      description,
+      images: [ogImage],
+    },
+  };
+}
 
 export function buildOrganizationJsonLd(settings: SiteSettings) {
   return {
@@ -28,7 +81,11 @@ export function buildWebSiteJsonLd(settings: SiteSettings) {
     potentialAction: {
       "@type": "SearchAction",
       target: `${SITE_BASE_URL}/search?q={search_term_string}`,
-      "query-input": "required name=search_term_string",
+      "query-input": {
+        "@type": "PropertyValueSpecification",
+        valueRequired: true,
+        valueName: "search_term_string",
+      },
     },
   };
 }
@@ -60,7 +117,7 @@ export function buildArticleJsonLd(
 
   return {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": canonical,
@@ -84,6 +141,10 @@ export function buildArticleJsonLd(
       "@type": "Organization",
       name: settings.brandName,
       url: SITE_BASE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: buildAbsoluteUrl("/images/brand/maison-elegance-logo.jpg"),
+      },
     },
   };
 }
