@@ -2161,6 +2161,70 @@
           "body": [
             "Pocket-door pantry stations keep espresso machines and small appliances out of sight so the main kitchen preserves serene gallery lines."
           ]
+        },
+        {
+          "id": "kit-03",
+          "heading": "3. Warm Wood and Brass Accents",
+          "body": [
+            "Warm walnut, unlacquered brass, and soft stone make a modern luxury kitchen feel calm rather than cold. Keep the timber to one species and one finish so the grain reads as a single quiet surface, then let the brass age naturally instead of lacquering it bright.",
+            "Because brass warms as it patinas, choose it for the pieces you touch every day — taps, cabinet pulls, and pendant fittings — and keep worktops pale so the metal stays the warmest note in the room."
+          ]
+        },
+        {
+          "id": "kit-04",
+          "heading": "4. Moody Dark Cabinetry with Brass Details",
+          "body": [
+            "Moody dark cabinetry gives a high-end kitchen its drama without loud ornament. Matte painted panels absorb glare, so brushed brass trim and glossy marble veining catch the light like jewellery against them.",
+            "Dark walls recede visually, so this approach works best in rooms with generous ceiling height or tall glazed doors. Balance it with a pale stone worktop and warm 2700K lighting, or the room will read flat after dark."
+          ]
+        },
+        {
+          "id": "kit-05",
+          "heading": "5. Double-Island Layouts for Entertaining",
+          "body": [
+            "Two islands divide a kitchen into cooking and gathering without a wall between them. Keep one island for prep — sink, hob, and hardworking stone — and reserve the second for seating, serving, and conversation.",
+            "Leave at least 42 inches of circulation between the islands and around their ends, and repeat one material across both so the pair reads as a single composition rather than two competing pieces of furniture."
+          ]
+        },
+        {
+          "id": "kit-06",
+          "heading": "6. Statement Pendant Lighting over the Island",
+          "body": [
+            "Sculptural pendant lighting turns a modern luxury kitchen into a showpiece after dark. Hang pendants low enough to pool light on the island surface — roughly 30 to 36 inches above the worktop — and keep their scale generous rather than scattering many small fittings.",
+            "Choose one sculptural form and repeat it two or three times in a row; mixed pendant styles fight the island's clean line. Dim them separately from the ceiling lights so the kitchen can shift from cooking to evening entertaining."
+          ]
+        },
+        {
+          "id": "kit-07",
+          "heading": "7. A Butler's Pantry That Keeps the Main Kitchen Serene",
+          "body": [
+            "A butler's pantry is the room behind the room: a dedicated prep and storage space with its own sink, worktop, and open shelving, so the main kitchen never has to display small appliances, coffee equipment, or serving pieces.",
+            "Unlike the concealed scullery in section 2, which hides clutter behind pocket doors inside the kitchen itself, a butler's pantry is a separate space — plan it with the same cabinetry and stone as the main kitchen so the two rooms feel continuous when the door stands open."
+          ]
+        },
+        {
+          "id": "kit-08",
+          "heading": "8. Architectural Range Hoods as the Room's Anchor",
+          "body": [
+            "An architectural range hood anchors a modern luxury kitchen the way a fireplace anchors a living room. Build it in plaster, stone, or panelled timber rather than stainless steel, and size it slightly wider than the hob beneath it so it reads as architecture, not appliance.",
+            "Keep the hood's silhouette simple — a clean taper or a soft curve — and let one material decision carry it. A stone hood over a stone island is enough statement; adding brass trim on top of both will crowd the wall."
+          ]
+        },
+        {
+          "id": "kit-09",
+          "heading": "9. Bright, Airy Kitchens with Brass Accents",
+          "body": [
+            "Bright and airy does not have to mean stark. Pale stone counters, white or ivory cabinetry, and generous daylight give a luxury kitchen its lift, while unlacquered brass accents keep it from feeling clinical.",
+            "Layer warmth back in through timber — open oak shelves, a walnut stool, a pale wood floor — so the brightness has somewhere soft to land. Keep upper cabinetry minimal or glazed, and let the windows, not the cupboards, set the room's rhythm."
+          ]
+        },
+        {
+          "id": "kit-10",
+          "heading": "10. Quiet Quartz Waterfall Islands",
+          "body": [
+            "For kitchens where marble's veining would be too loud, a honed quartz waterfall island offers the same sculptural line in a calmer register. Choose a pale, low-contrast slab and let the island's monolithic form, not its pattern, do the work.",
+            "Quartz suits the hardest-working kitchens: it resists staining and needs no sealing, so it holds its quiet finish through daily cooking. Pair it with flat-front cabinetry and a single brass detail, and the island reads as calm architecture rather than decoration."
+          ]
         }
       ],
       "relatedArticleSlugs": [
@@ -2191,7 +2255,8 @@
         "utmCampaign": "kitchens",
         "utmContent": "modern_kitchens_10",
         "status": "ready"
-      }
+      },
+      "closingNote": "Lasting kitchen luxury begins with circulation space, honest stone, and warm layered lighting: leave generous clearance around every island, choose one stone and let it lead, and light the worktop, the room, and the evening separately."
     },
     {
       "id": "art-09",
