@@ -1,8 +1,12 @@
 import type { Article } from "./cms/types";
 
+// TEMPORARY (11 Dec 2026): canonical domain is the live Vercel URL until
+// maisonelegance.com is purchased and connected in Vercel. When that
+// happens, set NEXT_PUBLIC_SITE_URL=https://maisonelegance.com in Vercel
+// and restore the default below to "https://maisonelegance.com".
 export const SITE_BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://maisonelegance.com";
+  "https://maison-elegance-theta.vercel.app";
 
 export function buildAbsoluteUrl(pathOrUrl: string): string {
   if (!pathOrUrl) return SITE_BASE_URL;
