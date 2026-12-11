@@ -12,6 +12,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const db = readCMSDatabase();
   const publishedArticles = getPublishedArticles(db);
 
+  // Use the most recent published article as the last-modified date for
+  // static and category pages. Previously this was `new Date()`, which
+  // made every page look newly changed on every crawl.
+  const latestPublishedAt =
+    publishedArticles.length > 0
+      ? new Date(
+          Math.max(
+            ...publishedArticles.map((art) =>
+              new Date(art.updatedAt || art.publishedAt).getTime()
+            )
+          )
+        )
+      : new Date("2026-12-10T10:00:00.000Z");
+
   const staticRoutes = [
     "",
     "/about",
@@ -23,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/affiliate-disclosure",
   ].map((path) => ({
     url: buildAbsoluteUrl(path || "/"),
-    lastModified: new Date(),
+    lastModified: latestPublishedAt,
     changeFrequency: "monthly" as const,
     priority: path === "" ? 1 : 0.5,
   }));
@@ -36,7 +50,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     )
     .map((cat) => ({
       url: buildAbsoluteUrl(`/categories/${cat.slug}`),
-      lastModified: new Date(),
+      // Category pages change when an article in them is published/updated.
+      lastModified: latestPublishedAt,
       changeFrequency: "weekly" as const,
       priority: 0.8,
     }));
