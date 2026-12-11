@@ -398,7 +398,7 @@
         "minimalist-luxury-interiors",
         "interior-colour-palettes"
       ],
-      "indexable": false
+      "indexable": true
     },
     {
       "slug": "luxury-bathrooms",
