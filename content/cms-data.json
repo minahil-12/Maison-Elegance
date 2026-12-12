@@ -2266,14 +2266,14 @@
       "categorySlug": "neutral-home-decor",
       "categoryName": "Neutral Home Decor",
       "authorId": "editorial-team",
-      "status": "draft",
+      "status": "published",
       "featured": false,
       "heroImage": "/images/editorial/quiet-luxury-neutral-living-room.jpg",
       "heroImageAlt": "Cream and beige neutral living room",
       "heroImageSourceType": "conceptual_ai",
       "readingTimeMinutes": 7,
       "publishedAt": "2026-12-12T09:00:00Z",
-      "updatedAt": "2026-12-08T09:00:00Z",
+      "updatedAt": "2026-12-12T09:00:00Z",
       "intro": [
         "A cream and beige living room succeeds through tactile contrast—pairing nubby wool rugs against smooth limestone, pleated linen drapery, and oiled walnut side tables."
       ],
@@ -2284,6 +2284,94 @@
           "body": [
             "Without colour contrast, texture carries the visual architecture. Pair matte limewash, woven bouclé, veined travertine, and brushed brass."
           ]
+        },
+        {
+          "id": "cb-limewash",
+          "heading": "2. Limewash Walls in Warm Ivory, Not Bright White",
+          "body": [
+            "Bright white paint turns blue in north-facing light and makes beige upholstery look dingy by comparison. A warm ivory limewash, applied in soft overlapping strokes, gives walls a chalky movement that flatters cream linen and pale oak alike.",
+            "Keep the ceiling a half-shade lighter than the walls so the room still feels tall, and carry the same ivory onto skirting and door frames. The result reads as one continuous, sun-warmed envelope rather than a collection of painted boxes."
+          ]
+        },
+        {
+          "id": "cb-boucle",
+          "heading": "3. Anchor the Seating with Ivory Bouclé",
+          "body": [
+            "A low, deep sofa in ivory bouclé is the tactile centre of a cream and beige living room. The looped wool catches light across thousands of tiny shadows, so a single pale fabric never looks flat, even on a grey afternoon.",
+            "Balance its softness with one firmer piece — a cognac leather club chair or a cane-backed accent chair — so the seating group has contrast. Repeat bouclé in a single cushion or ottoman, not everywhere, to keep it special."
+          ]
+        },
+        {
+          "id": "cb-travertine",
+          "heading": "4. Travertine and Limestone for Cool Contrast",
+          "body": [
+            "Stone is the cool note that stops warm neutrals from turning saccharine. A honed travertine coffee table, with its pits left unfilled, sits beautifully against oatmeal wool and gives the eye a mineral texture to rest on.",
+            "Use limestone or travertine again in a lamp base, a shallow bowl, or a fireplace surround. Two or three stone moments, spaced around the room, tie the palette together without the cost of a full stone feature wall."
+          ]
+        },
+        {
+          "id": "cb-oak-walnut",
+          "heading": "5. Layer Pale Oak with One Darker Wood",
+          "body": [
+            "All-pale wood can wash a neutral room out. Start with warm white oak for flooring, shelving, and the main side tables, then introduce oiled walnut in one or two pieces — a drinks cabinet, a picture frame, a tray — for depth.",
+            "The darker wood works like punctuation: it tells the eye where to land. Keep metal finishes in the same warm family, brushed brass or antique bronze, so the wood tones feel intentional rather than accidental."
+          ]
+        },
+        {
+          "id": "cb-linen-drapery",
+          "heading": "6. Pleated Belgian Linen Drapery, Hung High",
+          "body": [
+            "Floor-length Belgian linen in a natural oatmeal shade softens hard window lines and filters daylight into the diffuse glow cream rooms are made for. Hang the rod close to the ceiling and let the hems just kiss the floor.",
+            "Choose a double pleat or a soft wave heading for tailored folds, and line the curtains in cotton rather than blackout fabric unless the room doubles as a bedroom. The slight translucency is part of the effect."
+          ]
+        },
+        {
+          "id": "cb-rug",
+          "heading": "7. A Nubby Wool Rug a Shade Deeper Than the Sofa",
+          "body": [
+            "Ground the seating with a hand-loomed wool rug in undyed beige, one tone deeper than the sofa so the furniture reads clearly against it. A subtle border or a faint Berber-style line adds pattern without introducing a new colour.",
+            "Size matters more than pattern here: the front legs of every seat should sit on the rug. An undersized rug makes a calm room feel unsettled, while a generous one quietly organises the whole layout."
+          ]
+        },
+        {
+          "id": "cb-lighting",
+          "heading": "8. Layered Lighting in Brass and Alabaster",
+          "body": [
+            "Cream rooms live or die by their evening light. Combine a sculptural ceiling pendant with shaded table lamps and one floor lamp by the reading chair, all on warm 2700K bulbs, so pools of light replace a single flat wash.",
+            "Alabaster and opal glass shades diffuse beautifully against beige walls, while brushed brass stems echo the room's other metals. Put every circuit on a dimmer — neutrals look richest at half brightness."
+          ]
+        },
+        {
+          "id": "cb-cushions",
+          "heading": "9. Cushions in a Gradient, Not a Matching Set",
+          "body": [
+            "Instead of identical cushions, build a gradient from ivory through oatmeal to warm taupe, mixing linen, wool, and one silk or velvet for sheen. Odd numbers and varied sizes — 50cm squares behind smaller lumbars — keep it relaxed.",
+            "A single cushion in a muted clay or soft olive can act as the room's quiet accent if you want one. Keep it desaturated; in a cream and beige scheme, even a whisper of colour carries a long way."
+          ]
+        },
+        {
+          "id": "cb-art",
+          "heading": "10. Large-Scale Art in Earth Pigments",
+          "body": [
+            "One oversized abstract in sand, umber, and chalk tones does more for a neutral living room than a gallery wall of small prints. Scale is the luxury signal: art that spans two-thirds of the sofa width feels collected, not decorated.",
+            "Frame it in pale oak with a wide off-white mount, or leave a canvas unframed for a softer edge. Hang it low, centre around 145cm, so it belongs to the seating rather than floating above it."
+          ]
+        },
+        {
+          "id": "cb-shelving",
+          "heading": "11. Styled Shelving with Books, Ceramics, and Negative Space",
+          "body": [
+            "Open shelves in warm oak give a beige room its personal layer. Group cream-spined books horizontally, stand a few vertically, and intersperse handmade ceramics in matte glazes — then leave at least a third of each shelf empty.",
+            "Negative space is what separates styling from storage. A single sculptural branch in a stoneware vase, repeated in miniature across the room, adds the organic line that rectilinear furniture needs."
+          ]
+        },
+        {
+          "id": "cb-greenery",
+          "heading": "12. One Architectural Plant, Chosen for Silhouette",
+          "body": [
+            "Greenery is the living contrast a cream palette asks for, but choose for shape over lushness: an olive tree, a sculptural ficus, or dried pampas and bunny tails in a tall ceramic vessel all suit the quiet mood.",
+            "Place the plant where it breaks a corner or softens the edge of the shelving, in a pot of terracotta, stone, or woven seagrass. One strong silhouette beats several small pots scattered around the room."
+          ]
         }
       ],
       "relatedArticleSlugs": [
@@ -2292,7 +2380,7 @@
       "affiliateIds": [],
       "seo": {
         "metaTitle": "12 Cream and Beige Living Room Ideas | Maison Élégance",
-        "metaDescription": "Warm, textured cream and beige living room ideas layered with bouclé, Belgian linen, and natural stone.",
+        "metaDescription": "Warm cream and beige living room ideas layered with ivory bouclé, Belgian linen, travertine, and warm oak for a calm, textured neutral home.",
         "focusKeyword": "cream and beige living room",
         "secondaryKeywords": [
           "neutral living room decor",
@@ -2314,7 +2402,8 @@
         "utmCampaign": "living_rooms",
         "utmContent": "cream_beige_12",
         "status": "ready"
-      }
+      },
+      "closingNote": "A cream and beige living room is never really about the absence of colour — it is about everything colour usually hides: texture, light, proportion, and the quiet confidence of natural materials. Start with one tactile anchor, layer in stone and warm wood, and let the room deepen a shade at a time."
     },
     {
       "id": "art-10",
