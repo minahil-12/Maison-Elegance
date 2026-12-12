@@ -499,7 +499,7 @@
       "name": "Neutral Home Decor",
       "shortLabel": "Neutral Decor",
       "seoTitle": "Neutral Home Decor in Ivory, Cream & Warm Taupe | Maison Élégance",
-      "metaDescription": "Layer warm ivory, cream, bouclé, and oak tones for an inviting neutral home that feels rich rather than flat.",
+      "metaDescription": "Neutral home decor ideas in cream, beige, and warm white — layered textures, natural stone, and calm luxury living rooms and bedrooms.",
       "intro": "Monochrome interiors feel captivating when built from contrasting textures: raw travertine against woven linen, brushed bronze, and oiled oak.",
       "heroImage": "/images/editorial/quiet-luxury-neutral-living-room.jpg",
       "heroImageAlt": "Neutral home decor layered in ivory linen, travertine, and warm oak",
@@ -535,7 +535,7 @@
       "name": "Luxury Furniture and Accessories",
       "shortLabel": "Furniture & Objects",
       "seoTitle": "Luxury Furniture, Lighting & Sculptural Objects | Maison Élégance",
-      "metaDescription": "Guides to choosing heirloom-proportion seating, marble tables, alabaster sconces, and sculptural brass lighting.",
+      "metaDescription": "Luxury furniture and accessories, from sculptural lighting and marble tables to brass decor — the finishing pieces of an elegant home.",
       "intro": "Fewer, better pieces transform a floor plan. Focus investment on architectural lighting, natural stone surfaces, and tailored silhouettes.",
       "heroImage": "/images/editorial/modern-black-gold-luxury-dining-room.jpg",
       "heroImageAlt": "Sculptural brushed gold chandelier over a Nero Marquina black marble dining table",
@@ -607,7 +607,7 @@
       "name": "Minimalist Luxury Interiors",
       "shortLabel": "Minimalist Luxury",
       "seoTitle": "Minimalist Luxury Interiors & Warm Architectural Spaces | Maison Élégance",
-      "metaDescription": "Warm minimalist interiors combining raw limestone, curved bouclé forms, and serene negative space.",
+      "metaDescription": "Minimalist luxury interiors with quiet palettes, architectural lines, and tactile natural materials — calm, refined rooms without clutter.",
       "intro": "Warm minimalism strips away ornament to spotlight silhouette, shadow, and honest organic stone.",
       "heroImage": "/images/editorial/spa-inspired-travertine-bathroom.jpg",
       "heroImageAlt": "Minimalist luxury travertine architectural bathroom",
@@ -1359,7 +1359,7 @@
       ],
       "affiliateIds": [],
       "seo": {
-        "metaTitle": "Luxury Bathroom Ideas & Elegant Spa Interiors: 9 Architectural Sanctuaries | Maison Élégance",
+        "metaTitle": "Luxury Bathroom Ideas & Elegant Spa Interiors | Maison Élégance",
         "metaDescription": "Discover 9 luxury bathroom ideas and elegant spa interiors featuring Calacatta marble, travertine arches, backlit onyx, onsen stone tubs, and moody dark marble.",
         "focusKeyword": "luxury bathroom ideas",
         "secondaryKeywords": [
@@ -1605,7 +1605,7 @@
       ],
       "affiliateIds": [],
       "seo": {
-        "metaTitle": "10 Breathtaking Luxury Dining Room Ideas for an Elegant Mansion | Maison Élégance",
+        "metaTitle": "10 Luxury Dining Room Ideas for an Elegant Mansion | Maison Élégance",
         "metaDescription": "Explore 10 extraordinary luxury dining room styles—from royal gold and cream boiserie to modern black marble, emerald velvet, and contemporary natural stone.",
         "focusKeyword": "luxury dining room ideas",
         "secondaryKeywords": [
@@ -1707,7 +1707,7 @@
       ],
       "affiliateIds": [],
       "seo": {
-        "metaTitle": "15 Quiet Luxury Living Room Ideas for an Elegant Home | Maison Élégance",
+        "metaTitle": "15 Quiet Luxury Living Room Ideas | Maison Élégance",
         "metaDescription": "Explore 15 quiet luxury living room ideas featuring limewash walls, travertine fireplaces, Belgian linen sofas, and timeless neutral layering.",
         "focusKeyword": "quiet luxury living room",
         "secondaryKeywords": [
@@ -1791,7 +1791,7 @@
       ],
       "affiliateIds": [],
       "seo": {
-        "metaTitle": "12 Luxury Bedroom Ideas That Feel Like a Five-Star Hotel | Maison Élégance",
+        "metaTitle": "12 Luxury Bedroom Ideas Like a Five-Star Hotel | Maison Élégance",
         "metaDescription": "Design a five-star hotel inspired bedroom with upholstered bouclé headboards, Belgian linen bedding, brass wall sconces, and serene lighting.",
         "focusKeyword": "luxury bedroom ideas",
         "secondaryKeywords": [
@@ -2097,6 +2097,7 @@
         }
       ],
       "relatedArticleSlugs": [
+        "luxury-bathroom-ideas-and-elegant-spa-interiors",
         "12-luxury-bedroom-ideas-five-star-hotel",
         "8-luxury-walk-in-closet-ideas"
       ],
@@ -2174,11 +2175,12 @@
       ],
       "relatedArticleSlugs": [
         "10-breathtaking-luxury-dining-room-ideas",
-        "15-quiet-luxury-living-room-ideas"
+        "15-quiet-luxury-living-room-ideas",
+        "7-affordable-ways-make-home-look-expensive"
       ],
       "affiliateIds": [],
       "seo": {
-        "metaTitle": "10 Black and Gold Dining Room Ideas for Dramatic Elegance | Maison Élégance",
+        "metaTitle": "10 Black and Gold Dining Room Ideas | Maison Élégance",
         "metaDescription": "Explore 10 black and gold dining room design ideas featuring Nero Marquina marble, matte charcoal boiserie, and brushed brass chandeliers.",
         "focusKeyword": "black and gold dining room",
         "secondaryKeywords": [
@@ -2378,11 +2380,13 @@
         }
       ],
       "relatedArticleSlugs": [
-        "10-breathtaking-luxury-dining-room-ideas"
+        "10-breathtaking-luxury-dining-room-ideas",
+        "12-cream-and-beige-living-room-ideas",
+        "15-quiet-luxury-living-room-ideas"
       ],
       "affiliateIds": [],
       "seo": {
-        "metaTitle": "10 Modern Luxury Kitchen Designs to Inspire Your Dream Home | Maison Élégance",
+        "metaTitle": "10 Modern Luxury Kitchen Designs for Your Dream Home | Maison Élégance",
         "metaDescription": "Explore 10 modern luxury kitchen designs with Calacatta marble islands, fluted walnut cabinetry, and unlacquered brass fixtures.",
         "focusKeyword": "modern luxury kitchen designs",
         "secondaryKeywords": [
@@ -2525,7 +2529,9 @@
         }
       ],
       "relatedArticleSlugs": [
-        "15-quiet-luxury-living-room-ideas"
+        "15-quiet-luxury-living-room-ideas",
+        "10-modern-luxury-kitchen-designs",
+        "7-affordable-ways-make-home-look-expensive"
       ],
       "affiliateIds": [],
       "seo": {
@@ -2584,7 +2590,9 @@
         }
       ],
       "relatedArticleSlugs": [
-        "10-breathtaking-luxury-dining-room-ideas"
+        "10-breathtaking-luxury-dining-room-ideas",
+        "10-black-and-gold-dining-room-ideas",
+        "15-quiet-luxury-living-room-ideas"
       ],
       "affiliateIds": [],
       "seo": {
@@ -2642,12 +2650,14 @@
         }
       ],
       "relatedArticleSlugs": [
-        "15-quiet-luxury-living-room-ideas"
+        "15-quiet-luxury-living-room-ideas",
+        "12-cream-and-beige-living-room-ideas",
+        "7-affordable-ways-make-home-look-expensive"
       ],
       "affiliateIds": [],
       "seo": {
         "metaTitle": "15 Elegant Coffee Table Styling Ideas | Maison Élégance",
-        "metaDescription": "Master the art of coffee table styling with art books, travertine trays, sculptural ceramics, and effortless proportion.",
+        "metaDescription": "Elegant coffee table styling ideas with trays, books, sculptural objects, and fresh flowers — 15 layered looks for a luxury living room.",
         "focusKeyword": "coffee table styling",
         "secondaryKeywords": [
           "coffee table decor",
@@ -2705,7 +2715,7 @@
       "affiliateIds": [],
       "seo": {
         "metaTitle": "10 Timeless Luxury Interior Colour Palettes | Maison Élégance",
-        "metaDescription": "Explore 10 timeless luxury interior colour palettes with HEX codes and material guidance.",
+        "metaDescription": "Timeless luxury interior colour palettes in cream, emerald, mocha, and antique gold — 10 designer schemes for elegant, cohesive rooms.",
         "focusKeyword": "luxury interior colour palettes",
         "secondaryKeywords": [
           "elegant colour palettes",
@@ -2763,7 +2773,7 @@
       "affiliateIds": [],
       "seo": {
         "metaTitle": "12 Beautiful Marble Dining Table Ideas | Maison Élégance",
-        "metaDescription": "Explore Calacatta, Nero Marquina, and travertine marble dining table designs and chair pairings.",
+        "metaDescription": "Beautiful marble dining table ideas in Calacatta, travertine, and black marble — 12 elegant tablescapes for a luxury dining room.",
         "focusKeyword": "marble dining table ideas",
         "secondaryKeywords": [
           "luxury dining table",
@@ -2822,7 +2832,7 @@
       "affiliateIds": [],
       "seo": {
         "metaTitle": "10 Elegant Dining Room Chandelier Ideas | Maison Élégance",
-        "metaDescription": "Discover crystal, alabaster, and brushed brass dining chandelier designs plus exact hanging height formulas.",
+        "metaDescription": "Elegant dining room chandelier ideas in crystal, brass, and sculptural glass — 10 statement lights that anchor a luxury table.",
         "focusKeyword": "luxury dining room chandelier",
         "secondaryKeywords": [
           "dining room lighting",
@@ -2880,7 +2890,7 @@
       "affiliateIds": [],
       "seo": {
         "metaTitle": "10 Beautiful Parisian Interior Design Ideas | Maison Élégance",
-        "metaDescription": "Bring Haussmannian grace home with chevron oak floors, marble fireplace mantels, and effortless Parisian styling.",
+        "metaDescription": "Beautiful Parisian interior design ideas with herringbone floors, mouldings, marble fireplaces, and gilded mirrors — timeless French elegance.",
         "focusKeyword": "parisian interior design",
         "secondaryKeywords": [
           "french boiserie",
@@ -2938,7 +2948,7 @@
       "affiliateIds": [],
       "seo": {
         "metaTitle": "12 Elegant Small Apartment Decorating Ideas | Maison Élégance",
-        "metaDescription": "Sophisticated decorating strategies for small apartments—monochromatic paint, leggy seating, and vertical storage.",
+        "metaDescription": "Elegant small apartment decorating ideas that maximise light, storage, and luxury — 12 designer tricks for compact, beautiful homes.",
         "focusKeyword": "small apartment decorating ideas",
         "secondaryKeywords": [
           "luxury small apartment",
@@ -2996,7 +3006,7 @@
       "affiliateIds": [],
       "seo": {
         "metaTitle": "10 Mocha Brown Interior Design Ideas | Maison Élégance",
-        "metaDescription": "Warm mocha, chocolate, and espresso interior design ideas paired with bronze, marble, and cream linen.",
+        "metaDescription": "Mocha brown interior design ideas layered with cream, brass, and walnut — 10 warm, sophisticated rooms in the colour of the moment.",
         "focusKeyword": "mocha brown interior design",
         "secondaryKeywords": [
           "chocolate brown dining room",
@@ -3055,7 +3065,7 @@
       "affiliateIds": [],
       "seo": {
         "metaTitle": "7 Common Decorating Mistakes and How to Fix Them | Maison Élégance",
-        "metaDescription": "Correct common interior styling mistakes—rug sizing, curtain height, art placement, and lighting temperature.",
+        "metaDescription": "7 common decorating mistakes that make rooms look cheap — and the designer fixes for lighting, scale, curtains, rugs, and art placement.",
         "focusKeyword": "interior decorating mistakes",
         "secondaryKeywords": [
           "how to fix decorating mistakes",
@@ -3113,7 +3123,7 @@
       "affiliateIds": [],
       "seo": {
         "metaTitle": "10 Luxury Outdoor Living and Patio Ideas | Maison Élégance",
-        "metaDescription": "Elevate terraces and gardens with Mediterranean limestone paving, teak lounge furniture, and olive trees.",
+        "metaDescription": "Luxury outdoor living and patio ideas with stone fireplaces, linen cabanas, and garden lighting — 10 elegant spaces for alfresco evenings.",
         "focusKeyword": "luxury outdoor living",
         "secondaryKeywords": [
           "mediterranean patio ideas",
@@ -3172,7 +3182,7 @@
       "affiliateIds": [],
       "seo": {
         "metaTitle": "15 Luxury Mansion Interior Design Ideas | Maison Élégance",
-        "metaDescription": "Explore grand residential architecture—limestone foyers, double-height salons, bespoke libraries, and cohesive mansion interiors.",
+        "metaDescription": "Luxury mansion interior design ideas from grand entryways to private spas — 15 architectural rooms that define elegant, large-scale living.",
         "focusKeyword": "luxury mansion interior design",
         "secondaryKeywords": [
           "modern luxury homes",
