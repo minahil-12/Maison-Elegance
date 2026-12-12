@@ -1922,7 +1922,7 @@
       "heroImageSourceType": "conceptual_ai",
       "readingTimeMinutes": 7,
       "publishedAt": "2026-11-16T09:00:00Z",
-      "updatedAt": "2026-12-03T09:00:00Z",
+      "updatedAt": "2026-12-12T09:00:00Z",
       "intro": [
         "The finest luxury bathrooms trade busy mosaic tilework for quiet architectural serenity: large-format honed travertine, tactile linen window shades, and indirect perimeter light."
       ],
@@ -1931,20 +1931,169 @@
           "id": "bath-travertine",
           "heading": "1. Clad Walls in Large-Format Honed Travertine",
           "body": [
-            "Minimal grout lines allow the natural horizontal banding of Roman travertine to calm the eye, wrapping the room in warm sand and ivory mineral tone."
+            "Minimal grout lines allow the natural horizontal banding of Roman travertine to calm the eye, wrapping the room in warm sand and ivory mineral tone. Honed, not polished, is the spa finish: it absorbs light softly and never looks wet or cold underfoot.",
+            "Run the same stone across floor and walls so the room reads as one carved volume, and bookmatch the slabs behind the tub where the veining becomes the artwork. A single material, used generously, is what separates a sanctuary from a showroom."
           ],
-          "imageUrl": "/images/editorial/spa-inspired-travertine-bathroom.jpg",
-          "imageAlt": "Honed travertine luxury spa bathroom with freestanding soaking tub",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205373221908774912/original",
+          "imageAlt": "Honed travertine bathroom walls with horizontal banding, freestanding limestone tub, warm sand tones",
+          "imageCaption": "Clad Walls in Large-Format Honed Travertine",
           "imageSourceType": "conceptual_ai",
-          "pinterestCaption": "Spa-inspired honed travertine luxury bathroom with freestanding soaking tub — Maison Élégance.",
-          "utmContent": "spa_travertine_bath"
+          "pinterestCaption": "Clad Walls in Large-Format Honed Travertine — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-1"
         },
         {
           "id": "bath-lighting",
           "heading": "2. Conceal Warm LED Cove Lighting Behind Stone Niches",
           "body": [
-            "Glare-free indirect illumination tucked beneath floating vanities and ceiling coves softens the room for late-evening soaking."
-          ]
+            "Glare-free indirect illumination tucked beneath floating vanities and ceiling coves softens the room for late-evening soaking. In a private spa bathroom, light should arrive the way it does at dusk — reflected, warm, and never pointed at your eyes.",
+            "Put every circuit on its own dimmer: cove light for bathing, a low night light for midnight visits, and brighter task light at the mirror only when needed. Concealed sources also make stone and steam glow, which is half the atmosphere."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205376504375279616/original",
+          "imageAlt": "Spa bathroom at dusk with concealed cove lighting glowing behind stone niches and floating vanity",
+          "imageCaption": "Conceal Warm LED Cove Lighting Behind Stone Niches",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "Conceal Warm LED Cove Lighting Behind Stone Niches — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-2"
+        },
+        {
+          "id": "bath-tub",
+          "heading": "3. A Freestanding Limestone Soaking Tub as Sculpture",
+          "body": [
+            "The tub is the altar of a private spa bathroom, and carved limestone or solid-surface stone gives it the weight of sculpture. Position it away from the wall, ideally facing a window or a single piece of art, so bathing becomes a ritual with a view.",
+            "Choose a deep, narrow soaking shape over a wide shallow one — it holds heat longer and supports the body properly. A floor-mounted filler in brushed champagne brass, with a hand shower on a discreet hook, completes the composition."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205376716514787328/original",
+          "imageAlt": "Freestanding carved limestone soaking tub before an arched window, champagne brass floor filler",
+          "imageCaption": "A Freestanding Limestone Soaking Tub as Sculpture",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "A Freestanding Limestone Soaking Tub as Sculpture — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-3"
+        },
+        {
+          "id": "bath-steam-shower",
+          "heading": "4. A Steam Shower with a Stone Bench and Rainfall Head",
+          "body": [
+            "A private spa needs both still water and falling water. A steam shower with a built-in stone bench, a large rainfall head, and body jets turns a daily shower into a fifteen-minute wellness ritual, especially in winter.",
+            "Detail it properly: a sloped ceiling so condensate runs to the walls, a linear drain, and controls placed outside the steam zone. Bookmatched marble or large-format porcelain with a stone look keeps maintenance sane."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205376829140238336/original",
+          "imageAlt": "Steam shower with stone bench, rainfall shower head, bookmatched cream marble walls, soft steam",
+          "imageCaption": "A Steam Shower with a Stone Bench and Rainfall Head",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "A Steam Shower with a Stone Bench and Rainfall Head — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-4"
+        },
+        {
+          "id": "bath-vanity",
+          "heading": "5. Floating Walnut Vanity with Integrated Stone Basins",
+          "body": [
+            "A floating vanity in oiled walnut warms all that stone and makes the floor plane run uninterrupted beneath it, which visually doubles a small bathroom. Integrated basins carved from the same travertine as the walls keep the palette to two materials.",
+            "Hide the plumbing, add soft-close drawers with internal organisers, and light the underside with the same concealed LED as the coves. At night the vanity appears to hover — a small, daily piece of theatre."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205376913575772160/original",
+          "imageAlt": "Floating walnut bathroom vanity with integrated travertine basins and warm under-lighting",
+          "imageCaption": "Floating Walnut Vanity with Integrated Stone Basins",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "Floating Walnut Vanity with Integrated Stone Basins — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-5"
+        },
+        {
+          "id": "bath-brass",
+          "heading": "6. Brushed Champagne Brass, Allowed to Patina",
+          "body": [
+            "Chrome is too blue and polished gold too loud for a spa bathroom. Brushed champagne brass sits between them: warm, muted, and forgiving of water spots. Unlacquered versions deepen with touch, so handles and taps record years of use beautifully.",
+            "Repeat the finish everywhere — taps, shower fittings, towel rails, mirror frame, even the drain cover. One metal, consistently aged, is what makes a bathroom feel designed rather than assembled from a catalogue."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205376976666492928/original",
+          "imageAlt": "Brushed champagne brass bathroom taps and towel rail against honed travertine, soft daylight",
+          "imageCaption": "Brushed Champagne Brass, Allowed to Patina",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "Brushed Champagne Brass, Allowed to Patina — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-6"
+        },
+        {
+          "id": "bath-window",
+          "heading": "7. Linen Shades and Privacy Without Darkness",
+          "body": [
+            "Spa bathrooms need daylight without exposure. Linen Roman shades or sheer café curtains filter glare, soften hard stone edges, and move gently in steam-warmed air — a tactile counterpoint to all the mineral surfaces.",
+            "Where privacy allows, a frosted or fluted glass panel gives the same diffusion permanently. Fluted glass is particularly kind: it blurs outlines, catches cove light in vertical lines, and never needs laundering."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205377082170015744/original",
+          "imageAlt": "Spa bathroom window with pleated linen Roman shade filtering soft daylight over a stone tub",
+          "imageCaption": "Linen Shades and Privacy Without Darkness",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "Linen Shades and Privacy Without Darkness — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-7"
+        },
+        {
+          "id": "bath-niches",
+          "heading": "8. Carved Niches Instead of Shelves and Caddies",
+          "body": [
+            "Nothing breaks spa calm like plastic bottles on a wire caddy. Carved stone niches in the shower and beside the tub hold oils, salts, and a candle at exactly the right height, and disappear into the architecture when empty.",
+            "Light each niche from above with a concealed LED strip and slope its base a degree or two so water never pools. Decant products into amber glass or stone dispensers and the niche becomes a still life."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205377156832821248/original",
+          "imageAlt": "Carved stone shower niche with amber glass bottles, candle, and concealed warm lighting",
+          "imageCaption": "Carved Niches Instead of Shelves and Caddies",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "Carved Niches Instead of Shelves and Caddies — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-8"
+        },
+        {
+          "id": "bath-floor-heating",
+          "heading": "9. Heated Stone Floors and a Towel Warmer That Works",
+          "body": [
+            "Luxury you feel beats luxury you see. Radiant floor heating under travertine means bare feet meet warm stone on a January morning, and it dries the room gently between uses, keeping grout and sealant healthier for longer.",
+            "Pair it with a proper heated towel rail in the same champagne brass, sized for two bath sheets. Warm towels after a soak are a small detail guests remember out of all proportion to their cost."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205377303939645440/original",
+          "imageAlt": "Warm travertine bathroom floor with folded cream towels on a brushed brass heated rail",
+          "imageCaption": "Heated Stone Floors and a Towel Warmer That Works",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "Heated Stone Floors and a Towel Warmer That Works — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-9"
+        },
+        {
+          "id": "bath-plants",
+          "heading": "10. One Sculptural Plant, Chosen for Humidity",
+          "body": [
+            "Living green is the spa bathroom's finishing layer, but choose for silhouette and steam tolerance: an olive tree in a stone pot, a sculptural fern, or eucalyptus stems in a tall vase beside the tub.",
+            "One strong plant beats several small ones. Place it where it softens a corner or frames the window, and let its shadow play across the stone in morning light — that moving shadow is free, daily-changing art."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205377480658255872/original",
+          "imageAlt": "Olive tree in a stone pot beside a freestanding tub in a travertine spa bathroom",
+          "imageCaption": "One Sculptural Plant, Chosen for Humidity",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "One Sculptural Plant, Chosen for Humidity — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-10"
+        },
+        {
+          "id": "bath-textiles",
+          "heading": "11. Hotel Textiles: Heavy Towels, a Wool Bath Mat, Robes on Hooks",
+          "body": [
+            "Textiles are where a private spa is felt. Heavy, long-staple cotton towels in ivory, a flat-weave wool bath mat instead of a soggy cotton one, and waffle robes on brass hooks turn bathing into a hotel ritual at home.",
+            "Keep the palette to ivory and warm white so the stone stays the colour story. Wash towels without fabric softener — it coats the fibres and kills absorbency, the one quality that actually matters."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205377577299214336/original",
+          "imageAlt": "Ivory waffle robes on brass hooks and heavy cream towels in a serene spa bathroom",
+          "imageCaption": "Hotel Textiles: Heavy Towels, a Wool Bath Mat, Robes on Hooks",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "Hotel Textiles: Heavy Towels, a Wool Bath Mat, Robes on Hooks — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-11"
+        },
+        {
+          "id": "bath-scent-sound",
+          "heading": "12. Scent, Sound, and the Last Five Percent",
+          "body": [
+            "The final layer costs the least and changes the most: a consistent scent — sandalwood, neroli, or eucalyptus — from a reed diffuser or a candle lit only for bathing, so the room itself becomes the signal to slow down.",
+            "Add discreet sound, whether a waterproof speaker hidden in the vanity or simply a door that closes with a soft, solid thunk. A private spa is a sequence of small signals; scent and silence are the ones that tell your nervous system it has arrived."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205377650754060288/original",
+          "imageAlt": "Lit candle, sandalwood diffuser and bath salts on a travertine ledge beside a soaking tub",
+          "imageCaption": "Scent, Sound, and the Last Five Percent",
+          "imageSourceType": "conceptual_ai",
+          "pinterestCaption": "Scent, Sound, and the Last Five Percent — 12 Luxury Bathroom Ideas for a Private Spa, Maison Élégance",
+          "utmContent": "spa_bathroom_12_section-12"
         }
       ],
       "relatedArticleSlugs": [
@@ -1977,7 +2126,8 @@
         "utmCampaign": "bathrooms",
         "utmContent": "spa_bathroom_12",
         "status": "ready"
-      }
+      },
+      "closingNote": "A private spa bathroom is not built from fixtures but from restraint: one stone, one metal, concealed light, and water presented two ways — still for soaking, falling for steam. Get those four decisions right and the room will calm you before you even run the bath."
     },
     {
       "id": "art-06",
