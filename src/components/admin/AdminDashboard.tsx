@@ -752,6 +752,25 @@ export function AdminDashboard({
 
             <div>
               <label className="editorial-label block text-[#947B69]">
+                Designer&apos;s Pro Tips Subtitle (optional, defaults to
+                &ldquo;Styling Secrets From the Studio&rdquo;)
+              </label>
+              <input
+                type="text"
+                value={editingArticle.designerTipsSubtitle || ""}
+                onChange={(e) =>
+                  setEditingArticle({
+                    ...editingArticle,
+                    designerTipsSubtitle: e.target.value,
+                  })
+                }
+                placeholder="Styling Secrets From the Studio"
+                className="mt-1.5 w-full border border-[#D2C0A8] bg-[#F8F5EE] p-3 text-sm"
+              />
+            </div>
+
+            <div>
+              <label className="editorial-label block text-[#947B69]">
                 Designer&apos;s Pro Tips (one tip per line, optional)
               </label>
               <textarea

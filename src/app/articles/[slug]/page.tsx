@@ -455,7 +455,8 @@ export default async function ArticlePage({
                             Designer&rsquo;s Pro Tips
                           </p>
                           <h2 className="mt-2 font-headline text-2xl sm:text-3xl">
-                            Styling Secrets From the Dressing Room
+                            {article.designerTipsSubtitle ||
+                              "Styling Secrets From the Studio"}
                           </h2>
                           <ol className="mt-6 space-y-5">
                             {article.designerTips.map((tip, tipIdx) => (
