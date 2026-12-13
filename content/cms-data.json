@@ -2217,40 +2217,184 @@
       "authorId": "editorial-team",
       "status": "published",
       "featured": false,
-      "heroImage": "/images/editorial/luxury-walk-in-dressing-room.jpg",
-      "heroImageAlt": "Luxury walk-in dressing room with fluted glass wardrobes and Calacatta marble centre island",
-      "heroImageCaption": "Conceptual interior inspiration: warm oak cabinetry, fluted glass vitrines, and Calacatta marble dressing island.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/205668893564338176/original",
+      "heroImageAlt": "Luxury walk-in closet and dressing room with warm oak fluted glass wardrobes, Calacatta marble centre island and ivory boucle bench",
+      "heroImageCaption": "Warm oak, fluted glass and a Calacatta island — a dressing room composed like a boutique.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 6,
+      "readingTimeMinutes": 7,
       "publishedAt": "2026-11-08T09:00:00Z",
-      "updatedAt": "2026-12-01T09:00:00Z",
+      "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
-        "Inspired by couture ateliers, a well-designed dressing room pairs generous concealed hanging storage with curated glass display vitrines and a natural stone centre island."
+        "The best dressing rooms borrow their logic from couture ateliers and hotel suites rather than from storage catalogues. Clothes are not merely put away; they are composed — hanging in calm, colour-graded runs, folded behind fluted glass, laid out on stone before an evening begins. Done well, a walk-in closet slows the first ten minutes of the day and makes getting dressed feel like a small, private ceremony.",
+        "That effect does not depend on square footage alone. It depends on proportion, light and restraint: warm oak millwork instead of white laminate, a marble island that earns its footprint, lighting that flatters skin and fabric alike, and enough concealed storage that the beautiful things can be seen while the working clutter cannot. These eight ideas build that room layer by layer."
+      ],
+      "keyTakeaways": [
+        "Use fluted glass vitrines in warm oak to display handbags and cashmere while keeping dust and visual clutter at bay.",
+        "A marble-topped centre island with shallow, velvet-lined drawers is the working heart of the room — allow at least 90cm of clearance around it.",
+        "Plan hanging by garment length: double rails for shirts and trousers, a full-height bay for dresses and coats, shelves 35–40cm deep for folds.",
+        "Light like a boutique, not a storeroom — 2700–3000K, high-CRI sources, with vertical LED strips inside cabinets rather than a single ceiling downlight.",
+        "Give shoes angled, lit shelving and keep everyday pairs at eye level; boxed and seasonal shoes belong behind closed doors.",
+        "Conceal laundry, luggage and out-of-season storage behind full-height oak doors so the visible room stays calm and curated."
       ],
       "sections": [
         {
           "id": "closet-vitrines",
           "heading": "1. Frame Accessories Behind Fluted Glass and Warm Oak",
+          "subheading": "Display, softened by reeded glass",
           "body": [
-            "Fluted or reeded glass doors keep handbags and folded cashmere dust-free while softening visual clutter behind warm vertical refraction."
+            "Fluted — or reeded — glass is the dressing room's most forgiving material. Its fine vertical ribs blur the contents of a cabinet into soft bands of colour, so handbags, folded cashmere and hat boxes read as a composed still life rather than an inventory. Behind it, dust stays off silk and suede, and the room keeps the quiet, gallery-like order that open shelving rarely sustains past the first week.",
+            "Frame the glass in warm white oak rather than black metal if the room is meant to feel serene. Oak's honeyed grain pairs naturally with cream walls, Calacatta marble and brushed brass, and it photographs with the warmth Pinterest readers save. Keep the vitrines to one or two bays — accessories and knitwear earn display; everything else is calmer behind solid doors."
           ],
-          "imageUrl": "/images/editorial/luxury-walk-in-dressing-room.jpg",
-          "imageAlt": "Walk-in dressing room with fluted glass vitrines",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205668954742456320/original",
+          "imageAlt": "Luxury walk-in closet with fluted glass vitrines in warm oak frames displaying handbags and folded cream cashmere",
+          "imageCaption": "Fluted glass vitrines in warm oak — display softened into still life.",
           "imageSourceType": "conceptual_ai",
-          "pinterestCaption": "Luxury walk-in dressing room with fluted glass vitrines and Calacatta island — Maison Élégance.",
-          "utmContent": "walk_in_closet_vitrines"
+          "colourPaletteDetails": "Warm white oak, ivory, cream cashmere tones, brushed brass.",
+          "furnitureAndMaterials": "Reeded glass doors, oak-veneered cabinetry, integrated shelf lighting.",
+          "lightingRecommendations": "Low-glare LED strips at the front edge of each shelf, 2700K.",
+          "practicalAdvice": "Reserve glass bays for bags and knitwear; keep shoes and laundry behind solid doors.",
+          "pinterestCaption": "Fluted glass vitrines and warm oak in a luxury walk-in closet — Maison Élégance.",
+          "utmContent": "walk_in_closet_8_section-1"
         },
         {
           "id": "closet-island",
           "heading": "2. Incorporate a Marble-Topped Jewellery Island",
+          "subheading": "The working heart of the room",
           "body": [
-            "Velvet-lined shallow top drawers beneath a honed Calacatta marble counter keep watches, scarves, and fine jewellery organised at waist height."
-          ]
+            "A centre island transforms a closet from a corridor of cupboards into a room. Topped in honed Calacatta marble — its grey-gold veining echoing the brass hardware around it — the island becomes the surface where outfits are laid out, suitcases are packed and jewellery is chosen. Honed, not polished, is the right finish: it resists the glare of overhead light and feels cool and matte under the hand, like stone in a good hotel bathroom.",
+            "Beneath the stone, specify shallow drawers, 8–12cm deep, lined in velvet or suede cloth with divided trays for watches, rings and sunglasses. Deeper drawers below take folded knitwear and scarves. Size matters more than ornament: allow at least 90cm of clear floor on every side of the island, and keep its height near 90cm so it works as a standing dressing table rather than a low bench."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205669010329567232/original",
+          "imageAlt": "Calacatta marble-topped jewellery island with velvet-lined drawers in a luxury dressing room with warm oak cabinetry",
+          "imageCaption": "A honed Calacatta island — outfit-planning surface above, jewellery drawers below.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Calacatta white with grey-gold veining, warm oak, ivory rug.",
+          "furnitureAndMaterials": "Honed marble top, velvet-lined divided drawers, brushed brass pulls.",
+          "lightingRecommendations": "A small chandelier or pendants centred over the island at 210cm minimum clearance.",
+          "practicalAdvice": "Keep 90cm clearance on all sides; shallow top drawers for jewellery, deep drawers below.",
+          "pinterestCaption": "Marble-topped jewellery island in a luxury walk-in closet — Maison Élégance.",
+          "utmContent": "walk_in_closet_8_section-2"
+        },
+        {
+          "id": "closet-hanging",
+          "heading": "3. Plan Hanging by Length, Not by Category Alone",
+          "subheading": "Double rails, one full-height bay",
+          "body": [
+            "Most wardrobes waste their best volume. A single rail at head height leaves a metre of dead air beneath shirts, while dresses pool on the floor of a bay that is too short. The couture solution is to plan by garment length: double hanging — two rails, roughly 100cm and 200cm from the floor — for shirts, jackets and folded trousers, and one full-height bay of 170–180cm clear drop for gowns, long coats and abayas.",
+            "Depth is the other quiet dimension. Hanging needs 60cm from wall to door face so shoulders are not crushed; folded shelves work best at 35–40cm, deep enough for a cashmere stack, shallow enough that nothing disappears behind it. Use matching slim wooden hangers throughout — a run of identical hangers, spaced a finger's width apart, is the single cheapest way to make a wardrobe look bespoke."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205669083188822016/original",
+          "imageAlt": "Organised luxury wardrobe with double hanging rails of neutral tailored clothing and a full-height dress bay in warm oak",
+          "imageCaption": "Double rails for tailoring, one full-height bay for dresses and coats.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Cream, camel, charcoal and ivory clothing against warm oak.",
+          "furnitureAndMaterials": "Brass hanging rails, slim wooden hangers, oak shelving 35–40cm deep.",
+          "lightingRecommendations": "Vertical LED strips inside each bay so dark fabrics stay distinguishable.",
+          "practicalAdvice": "60cm hanging depth; double rails at ~100cm and ~200cm; one 170–180cm long-hang bay.",
+          "pinterestCaption": "Double hanging rails and organised neutral clothing in a luxury walk-in closet — Maison Élégance.",
+          "utmContent": "walk_in_closet_8_section-3"
+        },
+        {
+          "id": "closet-lighting",
+          "heading": "4. Light the Wardrobe Like a Boutique",
+          "subheading": "2700–3000K, high CRI, layered",
+          "body": [
+            "Nothing flattens a dressing room faster than a single cool-white ceiling downlight. It turns cream silk grey, makes navy and black indistinguishable, and casts the harsh shadows of a stockroom. Boutiques light differently: warm, layered and close to the clothes. Aim for 2700–3000K colour temperature with a colour-rendering index of 90 or above, so the difference between ivory, ecru and white survives.",
+            "Build three layers. Vertical LED strips recessed into the front uprights of each cabinet wash hanging clothes evenly without glare. A decorative chandelier or pair of pendants over the island gives the room its jewellery. Finally, mirror lighting — sconces at face height either side of the glass, not a downlight above it — is what makes morning make-up honest. Put each layer on its own dimmer; dressing at dawn and dressing for dinner are different rooms."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205669151732137984/original",
+          "imageAlt": "Luxury dressing room wardrobe with integrated vertical LED lighting inside warm oak and glass-front cabinets in the evening",
+          "imageCaption": "Vertical LED strips inside the cabinets — boutique light, close to the clothes.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm amber light against oak, ivory and brass.",
+          "furnitureAndMaterials": "Recessed aluminium LED profiles, brass sconces, fabric-shaded pendants.",
+          "lightingRecommendations": "2700–3000K, CRI 90+; separate dimmers for cabinets, island and mirror.",
+          "practicalAdvice": "Sconces at face height beside the mirror — never a lone downlight above it.",
+          "pinterestCaption": "Boutique LED wardrobe lighting in a warm oak luxury dressing room — Maison Élégance.",
+          "utmContent": "walk_in_closet_8_section-4"
+        },
+        {
+          "id": "closet-shoes",
+          "heading": "5. Give Shoes a Gallery Wall",
+          "subheading": "Angled shelves, eye-level favourites",
+          "body": [
+            "Shoes are sculpture with a practical problem: they multiply. The elegant answer is a dedicated gallery wall of angled shelves — tilted about 15 degrees with a slim brass retaining rail — where heels, loafers and sandals sit in colour-graded rows like objects in a vitrine. Angling shows the shoe's profile, uses less depth than flat shelving, and keeps pairs from drifting into a heap.",
+            "Be honest about frequency. The twelve pairs worn weekly belong at eye level, lit and open; occasion shoes can sit higher, and boxed, out-of-season pairs belong behind closed doors at the base of the unit. Allow roughly 20cm of shelf height for heels and 15cm for flats, and line the shelves in a pale, wipeable finish — dust shows first where shoes live."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205669212750872576/original",
+          "imageAlt": "Elegant shoe gallery wall with angled warm oak shelves displaying neutral heels and loafers with LED lighting in a walk-in closet",
+          "imageCaption": "Angled, lit shelving turns a shoe collection into a gallery wall.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Neutral leather tones — nude, tan, black, ivory — on warm oak.",
+          "furnitureAndMaterials": "Angled oak shelves, slim brass retaining rails, pale wipeable shelf lining.",
+          "lightingRecommendations": "LED strip under each shelf front, warm 2700K.",
+          "practicalAdvice": "15° shelf tilt; ~20cm height for heels, ~15cm for flats; favourites at eye level.",
+          "pinterestCaption": "Shoe gallery wall with angled oak shelves in a luxury walk-in closet — Maison Élégance.",
+          "utmContent": "walk_in_closet_8_section-5"
+        },
+        {
+          "id": "closet-vanity",
+          "heading": "6. Build a Dressing Moment: Mirror, Seat, Vanity",
+          "subheading": "Somewhere to sit, somewhere to check",
+          "body": [
+            "Every memorable dressing room has a pause point — a place to sit to fasten a shoe, set down a bag, or check a hem. An arched, full-length mirror in a brushed brass frame does double duty, bouncing window light deep into the room and giving the architecture a soft, almost Parisian curve against all that rectilinear millwork. Lean it or fix it flush; either way, keep at least 120cm of clear floor in front of it.",
+            "Pair the mirror with a low bouclé ottoman or a slipper chair in ivory wool, and, if space allows, a narrow marble-topped vanity for perfume, brushes and the day's jewellery. These are the pieces that stop the room reading as storage. They are also the pieces that make it photograph like a hotel suite — which, for a room this private, is precisely the pleasure."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205669271102029824/original",
+          "imageAlt": "Dressing room vanity with arched brass-framed mirror, ivory boucle ottoman and marble-topped table with perfume bottles",
+          "imageCaption": "An arched mirror, bouclé seat and marble vanity — the room's pause point.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory bouclé, brushed brass, Calacatta marble, warm oak.",
+          "furnitureAndMaterials": "Arched brass-framed mirror, bouclé ottoman, marble vanity top.",
+          "lightingRecommendations": "Sconces either side of the mirror at face height, on a dimmer.",
+          "practicalAdvice": "Keep 120cm clear in front of the full-length mirror for a true head-to-toe check.",
+          "pinterestCaption": "Arched mirror and boucle ottoman vanity moment in a luxury dressing room — Maison Élégance.",
+          "utmContent": "walk_in_closet_8_section-6"
+        },
+        {
+          "id": "closet-concealed",
+          "heading": "7. Conceal the Working Storage",
+          "subheading": "Calm outside, capacious inside",
+          "body": [
+            "The serenity of a great dressing room is edited, not accidental. Laundry hampers, suitcases, spare bedding, out-of-season coats and the vacuum-sealed evidence of winter all need a home — and that home should be behind full-height oak doors that read as panelling. A wall of calm, handle-light cabinetry is what allows the vitrines and island to shine; without it, display curdles into clutter.",
+            "Inside those doors, be ruthlessly practical. Pull-out hampers sorted by wash, a tall bay for luggage with a shelf above for travel accessories, adjustable shelving for storage boxes in a single matching finish. If the room is small, steal the idea at a reduced scale: one closed tower for the working storage, open or glazed bays only for the pieces that deserve an audience."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205669333261615104/original",
+          "imageAlt": "Wall of closed warm oak wardrobe doors with slim brass handles and one open section of folded linens in a minimalist luxury dressing room",
+          "imageCaption": "Full-height oak doors conceal laundry, luggage and seasonal storage.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm oak panelling, ivory walls and rug, slim brass handles.",
+          "furnitureAndMaterials": "Full-height oak doors, pull-out laundry hampers, matching storage boxes.",
+          "lightingRecommendations": "Door-activated LED inside deep bays so nothing is lost at the back.",
+          "practicalAdvice": "One tall bay for luggage; hampers sorted by wash; adjustable shelves for boxes.",
+          "pinterestCaption": "Concealed storage behind warm oak doors in a calm luxury walk-in closet — Maison Élégance.",
+          "utmContent": "walk_in_closet_8_section-7"
+        },
+        {
+          "id": "closet-finishing",
+          "heading": "8. Finish with Hardware, Textiles and Art",
+          "subheading": "The details that make it a room",
+          "body": [
+            "Millwork sets the architecture; finishing touches set the mood. Brushed brass handles — long, slim and consistent across every door and drawer — tie oak, marble and glass into one palette. A wool rug in ivory or a soft geometric weave warms the floor under bare feet and absorbs the acoustic hardness of all that joinery; size it to sit under the island with a border of floor showing, like a rug under a dining table.",
+            "Finally, treat one wall as you would in any sitting room: a framed abstract or fashion photograph, a ceramic vessel with dried stems on the island, a tray for the watch and ring that come off every night. Scent belongs here too — cedar blocks in drawers, a linen spray rather than a heavy diffuser. These small, deliberate layers are what guests remember, and what make the room feel collected rather than installed."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205669507199401984/original",
+          "imageAlt": "Luxury closet finishing details with brushed brass handles on warm oak doors, ivory wool rug, framed abstract art and marble side table",
+          "imageCaption": "Brass hardware, a wool rug and art — the layers that make it a room.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Brushed brass, ivory wool, warm oak, cream walls.",
+          "furnitureAndMaterials": "Slim brass handles, wool rug, framed art, ceramic vessel, marble side table.",
+          "lightingRecommendations": "A picture light over artwork if the wall is away from the window.",
+          "practicalAdvice": "One hardware finish throughout; rug sized under the island with a floor border.",
+          "pinterestCaption": "Brushed brass hardware and ivory rug finishing touches in a luxury dressing room — Maison Élégance.",
+          "utmContent": "walk_in_closet_8_section-8"
         }
       ],
+      "closingNote": "A luxury walk-in closet is not really about storage at all. It is about beginning and ending the day in a room that feels composed — oak and fluted glass, stone under the hand, light that flatters, and everything working hidden behind calm doors. Build the architecture first, edit what is on show, and the ritual takes care of itself.",
       "relatedArticleSlugs": [
         "12-luxury-bedroom-ideas-five-star-hotel",
-        "12-luxury-bathroom-ideas-private-spa"
+        "12-luxury-bathroom-ideas-private-spa",
+        "15-quiet-luxury-living-room-ideas"
       ],
       "affiliateIds": [],
       "seo": {
