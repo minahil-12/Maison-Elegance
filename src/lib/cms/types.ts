@@ -65,6 +65,25 @@ export interface AffiliateRecommendation {
   enabled: boolean;
 }
 
+export interface PalettePairing {
+  name: string;
+  palette: string;
+  materials: string;
+  note: string;
+  swatches?: string[];
+}
+
+export interface BudgetVsLuxuryRow {
+  element: string;
+  budget: string;
+  luxury: string;
+}
+
+export interface ArticleFaq {
+  question: string;
+  answer: string;
+}
+
 export interface Article {
   id: string;
   slug: string;
@@ -89,6 +108,10 @@ export interface Article {
   scheduledFor?: string;
   intro: string[];
   keyTakeaways?: string[];
+  designerTips?: string[];
+  palettePairings?: PalettePairing[];
+  budgetVsLuxury?: BudgetVsLuxuryRow[];
+  faq?: ArticleFaq[];
   sections: ArticleSection[];
   closingNote?: string;
   relatedArticleSlugs: string[];
