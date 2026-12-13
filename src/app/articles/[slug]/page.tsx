@@ -297,6 +297,29 @@ export default async function ArticlePage({
                 ))}
               </div>
 
+              {article.keyTakeaways && article.keyTakeaways.length > 0 && (
+                <aside
+                  aria-label="Key points"
+                  className="mt-10 border border-[#D2C0A8] bg-[#EDE5D8]/50 p-6 sm:p-7"
+                >
+                  <p className="editorial-label text-[#947B69]">Key Points</p>
+                  <ul className="mt-4 space-y-2.5">
+                    {article.keyTakeaways.map((point, idx) => (
+                      <li
+                        key={idx}
+                        className="flex gap-3 text-sm leading-relaxed text-[#242220] sm:text-base"
+                      >
+                        <span
+                          aria-hidden="true"
+                          className="mt-[0.55em] h-1.5 w-1.5 shrink-0 rotate-45 bg-[#C2A77D]"
+                        />
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </aside>
+              )}
+
               <AdSlot
                 slot="belowArticleIntro"
                 settings={db.siteSettings}
