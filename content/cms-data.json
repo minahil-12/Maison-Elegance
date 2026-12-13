@@ -1645,65 +1645,309 @@
       "status": "published",
       "featured": true,
       "isMaisonEdit": true,
-      "heroImage": "/images/editorial/quiet-luxury-neutral-living-room.jpg",
-      "heroImageAlt": "Quiet luxury neutral living room with ivory limewash walls, tailored linen sofa, and travertine plinth fireplace",
-      "heroImageCaption": "Conceptual interior inspiration: quiet luxury living room anchored by a travertine fireplace and aged brass lighting.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/205709541969494016/original",
+      "heroImageAlt": "Quiet luxury living room with limewash plaster walls, monolithic travertine fireplace, tailored Belgian linen sofa, sculptural bouclé chairs, large wool rug and alabaster lighting",
+      "heroImageCaption": "Limewash, travertine and tailored linen — restraint composed in warm neutrals.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 8,
+      "readingTimeMinutes": 15,
       "publishedAt": "2026-11-28T09:00:00Z",
-      "updatedAt": "2026-12-06T12:00:00Z",
+      "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
-        "Quiet luxury in a living room is defined less by conspicuous ornament than by material integrity. When a room relies on warm plaster, honed stone, and deeply proportioned upholstery, every detail feels considered.",
-        "Below are the foundational principles and fifteen architectural ideas that shape an effortlessly refined neutral living space."
+        "Quiet luxury is often mistaken for beige minimalism, yet its real subject is proportion. In the living rooms of Axel Vervoordt, Vincent Van Duysen and Rose Uniacke, nothing competes for attention because everything has been considered: walls finished in limewash plaster rather than flat paint, a fireplace cut from a single mass of travertine, seating upholstered in Belgian linen with the discipline of tailoring. Colour stays tonal, materials carry the ornament, and empty space is treated as a finish in its own right.",
+        "The fifteen ideas that follow translate that architecture-led approach into decisions you can specify, measure and brief. Some are structural — panelling, joinery, a stone hearth — while others cost little more than restraint: one oversized artwork, a branch in a stone vessel, a shelf left deliberately half-empty. Taken together they build a room that photographs softly, ages gracefully and feels expensive in the hand and underfoot, long after louder trends have dated."
       ],
       "sections": [
         {
-          "id": "ql-plaster-walls",
-          "heading": "1. Replace Flat Paint with Limewash or Venetian Plaster",
           "body": [
-            "Flat latex paint absorbs light uniformly, often leaving large neutral rooms feeling sterile. Mineral limewash or soft matte plaster introduces subtle tonal clouding that responds gracefully as daylight shifts from morning to dusk.",
-            "Choose warm alabaster, bone, or soft oatmeal hues with zero cool blue undertone."
+            "Flat emulsion reflects light evenly and therefore reveals nothing; limewash does the opposite. Its mineral pigment and slaked-lime base dry to a cloudy, suede-like movement that shifts as daylight crosses the wall, giving plain architecture the depth of old European plaster. Brands such as Bauwerk and Portola offer warm off-whites — bone, parchment, soft mushroom — that sit naturally beside travertine and oak. Two cross-hatched coats over the correct mineral primer are essential, and the slight variation between brushstrokes is the point, not a defect to sand away.",
+            "Venetian plaster, or polished marmorino, is the more formal sibling: trowelled in thin layers and burnished until it holds a low, stone-like sheen. Reserve it for a fireplace wall, an alcove or the wall behind shelving, where candlelight can graze the surface. Whichever finish you choose, carry it onto the ceiling or at least the cornice line so the room reads as one enveloping volume. Sample generously on boards first — limewash dries several shades paler than it appears wet, and north light will cool it further."
           ],
-          "imageUrl": "/images/editorial/quiet-luxury-neutral-living-room.jpg",
-          "imageAlt": "Quiet luxury neutral living room with warm limewash walls",
+          "colourPaletteDetails": "Bone and parchment limewash, warm ivory ceiling, travertine and pale oak accents.",
+          "furnitureAndMaterials": "Limewash or marmorino plaster, mineral primer, wide block brush, steel trowel for burnished finishes.",
+          "heading": "1. Replace Flat Paint with Limewash or Venetian Plaster",
+          "id": "ql-plaster-walls",
+          "imageAlt": "Quiet luxury living room wall in warm bone limewash plaster with soft cloudy movement behind a Belgian linen sofa and travertine side table",
+          "imageCaption": "Mineral plaster turns a plain wall into a surface that holds light.",
           "imageSourceType": "conceptual_ai",
-          "practicalAdvice": "Sample large plaster boards on two perpendicular walls before committing, observing them at 9 a.m. and 7 p.m.",
-          "pinterestCaption": "Quiet luxury neutral living room with limewash walls and linen seating — Maison Élégance.",
-          "utmContent": "ql_limewash"
+          "lightingRecommendations": "Graze walls with warm 2700K sconces or picture light so plaster movement reads after dark.",
+          "pinterestCaption": "Limewash plaster walls in warm bone for a quiet luxury living room — Maison Élégance.",
+          "practicalAdvice": "Order 20 percent extra pigment-matched material; limewash cannot be touched up invisibly, so whole walls are recoated.",
+          "subheading": "Mineral finishes that give plain walls depth and shadow",
+          "utmContent": "quiet_luxury_15_section-1",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205709602187116544/original"
         },
         {
-          "id": "ql-stone-hearth",
+          "body": [
+            "A quiet-luxury hearth is less a mantelpiece than a piece of architecture: a monolithic surround in honed travertine, its vein running continuously across lintel and legs, with no applied moulding and no polished shine. Proportions should be assertive — a surround 150 to 180 centimetres wide, opening roughly 90 by 90 centimetres — so the fire becomes the room's gravitational centre. Book-matched slabs, mitred corners and a flush hearth stone extending 40 centimetres into the room keep the composition sculptural rather than decorative.",
+            "Travertine's pitted, honed surface suits this restraint because it absorbs light instead of reflecting it, and its warm ivory-to-honey range bridges plaster, linen and oak without introducing a new colour. Specify unfilled or lightly filled stone for texture, sealed with a breathable impregnator rather than a glossy coating. Inside, a simple blackened-steel firebox or bioethanol insert preserves the clean geometry. Style the mantel, if there is a ledge at all, with a single vessel or nothing — the stone is the ornament."
+          ],
+          "colourPaletteDetails": "Honed ivory travertine, blackened steel, warm plaster, oatmeal linen.",
+          "furnitureAndMaterials": "Book-matched honed travertine slabs, mitred surround, flush hearth stone, blackened-steel insert.",
           "heading": "2. Anchor the Room with a Monolithic Travertine Fireplace",
-          "body": [
-            "A floor-to-ceiling or stepped plinth fireplace carved from honed travertine or limestone acts as the architectural anchor of the salon. Keep the mantel uncluttered—a single antique mirror or sculptural ceramic vessel lets the veining shine."
-          ]
+          "id": "ql-stone-hearth",
+          "imageAlt": "Monolithic honed travertine fireplace with continuous veining and blackened steel firebox anchoring a neutral quiet luxury living room",
+          "imageCaption": "One mass of honed stone, no moulding — the hearth as architecture.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Let firelight do the work; add low alabaster sconces either side at 160cm height.",
+          "pinterestCaption": "Monolithic travertine fireplace for a calm, architectural living room — Maison Élégance.",
+          "practicalAdvice": "Confirm floor loading and flue or insert clearances with a stonemason before slab sizes are finalised.",
+          "subheading": "Honed stone, mitred corners and a fire as focal point",
+          "utmContent": "quiet_luxury_15_section-2",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205709669669273600/original"
         },
         {
-          "id": "ql-seating-scale",
+          "body": [
+            "Seating sets the room's posture. A low, deep sofa in washed Belgian linen — seat height near 42 centimetres, depth 100 centimetres or more — reads relaxed yet tailored when its cushions are feather-wrapped, its seams are piped or French-seamed, and its base sits on a recessed plinth rather than spindly legs. Keep arms slim and squared so the silhouette stays architectural, and choose a warm oatmeal or flax tone with visible weave; the textile, not a pattern, supplies the interest.",
+            "Against that horizontal calm, a pair of sculptural accent chairs provides the counterpoint: curved bouclé barrels, a low slipper chair in ivory wool, or a timber-framed lounge chair with a cane or leather sling. Angle them slightly toward the hearth, leave 60 to 75 centimetres between pieces for circulation, and resist matching sets. The dialogue between a disciplined sofa and two characterful chairs is what stops tonal rooms feeling like showroom suites — form becomes the decoration that colour has declined to provide."
+          ],
+          "colourPaletteDetails": "Flax and oatmeal linen, ivory bouclé, smoked oak, warm taupe wool.",
+          "furnitureAndMaterials": "Belgian linen sofa with feather-wrapped cushions, bouclé accent chairs, recessed plinth bases.",
           "heading": "3. Balance Tailored Linen Sofas with Sculptural Accent Chairs",
-          "body": [
-            "Avoid matching three-piece sofa sets. Pair a deep, bench-cushion Belgian linen sofa with two sculptural walnut-and-shearling or bouclé lounge chairs angled slightly inward to encourage conversation."
-          ]
+          "id": "ql-seating-scale",
+          "imageAlt": "Tailored oatmeal Belgian linen sofa balanced with two sculptural ivory bouclé accent chairs around a travertine coffee table",
+          "imageCaption": "A disciplined linen sofa, two sculptural chairs — form as ornament.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Floor lamp behind one chair for reading; keep pendants high so silhouettes stay uninterrupted.",
+          "pinterestCaption": "Belgian linen sofa with sculptural bouclé chairs, quiet luxury seating — Maison Élégance.",
+          "practicalAdvice": "Tape full-size footprints on the floor before ordering; depth, not width, is what overwhelms smaller rooms.",
+          "subheading": "Low, deep and feather-wrapped, with form doing the talking",
+          "utmContent": "quiet_luxury_15_section-3",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710069772320768/original"
         },
         {
-          "id": "ql-rug-proportion",
+          "body": [
+            "An undersized rug is the fastest way to make considered furniture look temporary. In a quiet-luxury scheme the rug is a floor plane, not an accessory: it should extend at least 20 to 30 centimetres beyond the sofa on each side and carry the front legs — ideally all legs — of every chair. For most living rooms that means 300 by 400 centimetres or larger, custom-cut if necessary. The larger field quiets the room, unifies disparate pieces and leaves a calm border of timber or stone visible around the composition.",
+            "Material matters as much as dimension. Hand-loomed wool, a wool-and-silk blend or a dense undyed flatweave in ivory, sand or pale greige will soften acoustics and reward bare feet, while silk content catches lamplight with a faint lustre that flat synthetics cannot imitate. Choose a low pile around 8 to 12 millimetres so furniture sits level, add a quality underlay, and avoid borders or medallions that reintroduce pattern. A plain, generous, natural-fibre rug is quiet luxury at its most literal: expensive because of scale and substance, not decoration."
+          ],
+          "colourPaletteDetails": "Ivory and sand wool, pale greige silk blend, warm oak floor border.",
+          "furnitureAndMaterials": "Hand-loomed wool or wool-silk rug, low pile, felt-and-rubber underlay, custom edging.",
           "heading": "4. Size Your Wool or Silk Rug Generously",
-          "body": [
-            "Nothing undermines a luxury living room faster than an undersized rug floating in the centre of the floor. Ensure at least the front legs—and ideally all four legs—of every primary seating piece rest comfortably on a hand-knotted wool or wool-silk blend rug."
-          ]
+          "id": "ql-rug-proportion",
+          "imageAlt": "Generously sized ivory wool and silk rug extending beyond a linen sofa and accent chairs in a quiet luxury living room",
+          "imageCaption": "A rug as floor plane — every leg settled, every piece unified.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Raking daylight reveals pile direction; rotate the rug annually for even wear and fading.",
+          "pinterestCaption": "Oversized wool rug proportions for an elegant neutral living room — Maison Élégance.",
+          "practicalAdvice": "Measure the seating group, then add 60cm in each dimension; if between sizes, always go larger.",
+          "subheading": "The rug as a floor plane, not a floating accessory",
+          "utmContent": "quiet_luxury_15_section-4",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710387327270912/original"
         },
         {
-          "id": "ql-aged-metals",
-          "heading": "5. Specify Unlacquered Brass, Aged Bronze, and Alabaster Lighting",
           "body": [
-            "Replace harsh overhead downlights with architectural floor lamps, library picture lights, and translucent alabaster sconces at eye level. Warm 2700K bulbs transform ivory textures into an inviting evening sanctuary."
-          ]
+            "Metals in a quiet room should look lived with, not lacquered for a showroom. Unlacquered brass darkens where hands touch it, aged bronze settles to a deep brown-black, and both develop the patina that signals permanence. Repeat one or two finishes across picture lights, floor-lamp stems, curtain hardware, cabinet pulls and the fire tools, keeping profiles slim and unadorned. The repetition creates a quiet thread through the scheme, while the ageing surface prevents the room from ever looking newly installed.",
+            "For light itself, alabaster is the signature material: carved into pendants, sconces or table-lamp shades, its translucent stone diffuses a candle-like glow that flatters plaster and skin alike. Pair it with linen-shaded lamps and strict 2700K, high-CRI bulbs on dimmers, layered at low, seated and standing heights. Avoid chrome, polished nickel and anything with a mirror shine; in a palette of matte stone and washed linen, a single reflective fitting reads as noise. Warmth, weight and softness are the brief."
+          ],
+          "colourPaletteDetails": "Unlacquered brass, aged bronze, creamy alabaster, warm candlelight amber.",
+          "furnitureAndMaterials": "Solid brass and bronze fittings, carved alabaster pendants and sconces, linen lampshades, dimmers.",
+          "heading": "5. Specify Unlacquered Brass, Aged Bronze, and Alabaster Lighting",
+          "id": "ql-aged-metals",
+          "imageAlt": "Alabaster pendant and aged bronze floor lamp with unlacquered brass picture light in a warm neutral quiet luxury living room",
+          "imageCaption": "Alabaster glow and metals allowed to patina — light with weight.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "2700K high-CRI bulbs throughout, dimmed in layers; alabaster shades soften every source.",
+          "pinterestCaption": "Alabaster lighting with aged bronze and unlacquered brass accents — Maison Élégance.",
+          "practicalAdvice": "Accept fingerprints on unlacquered brass; specify a living finish and brief cleaners never to polish it.",
+          "subheading": "Living finishes and stone-diffused light, layered warmly",
+          "utmContent": "quiet_luxury_15_section-5",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710467178430464/original"
+        },
+        {
+          "body": [
+            "Panelling belongs in quiet luxury only when it is restrained enough to feel architectural rather than applied. Think shallow, large-scale rectangles with a slim 20 to 30 millimetre bead, or flush shadow-gap panels that articulate a long wall without ornament. Align panel widths with doorways, shelving bays and artwork centres so the grid feels inevitable, and keep the dado, if any, low and simple. Painted in the same limewash-look tone as the surrounding wall, the moulding registers as shadow and rhythm rather than decoration.",
+            "In contemporary rooms, floor-to-ceiling timber slats are usually too busy; a better translation is full-height flat panels in smoked oak or plaster with a 10 millimetre reveal between boards. Either approach gives the eye a measured cadence across an otherwise empty wall and provides natural hanging zones for art and sconces. Avoid raised-and-fielded Victorian profiles, ornate cornices and contrasting paint colours — the moment panelling starts performing period charm, the room leaves quiet luxury behind."
+          ],
+          "colourPaletteDetails": "Tone-on-tone warm ivory panelling, plaster walls, smoked oak reveals.",
+          "furnitureAndMaterials": "Slim timber or plaster mouldings, flush wall panels, shadow-gap detailing, matt mineral paint.",
+          "heading": "6. Add Restrained Wall Panelling and Architectural Moulding",
+          "id": "ql-panelling",
+          "imageAlt": "Restrained tone-on-tone wall panelling with slim mouldings and shadow gaps behind a linen sofa in a quiet luxury living room",
+          "imageCaption": "Shallow panels, same colour as the wall — rhythm without ornament.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Wall-washing sconces reveal panel shadows; avoid downlights that flatten the relief.",
+          "pinterestCaption": "Restrained architectural wall panelling in warm ivory, quiet luxury style — Maison Élégance.",
+          "practicalAdvice": "Draw the panel grid to scale first, aligning verticals with doors, art and shelving before cutting timber.",
+          "subheading": "Shallow grids and shadow gaps instead of period ornament",
+          "utmContent": "quiet_luxury_15_section-6",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710542160003072/original"
+        },
+        {
+          "body": [
+            "The palette is a gradient, not a single beige. Layer ivory, oatmeal, mushroom, greige and warm taupe so closely that the differences register as temperature rather than colour, then let texture separate them: rough plaster against smooth travertine, nubby bouclé against washed linen, matte wool against a silk cushion's sheen. Undertone discipline is everything — keep every neutral on the warm, yellow-red side of the spectrum, and test fabrics together in the room's actual daylight before committing.",
+            "Stark, blue-based white is the enemy because it turns cream textiles yellow by comparison and makes natural stone look dirty. Ceilings, woodwork and shelving interiors should be a warm ivory a half-shade lighter than the walls, never brilliant white. If the scheme needs depth, take it from materials rather than hue: smoked oak, aged bronze and a charcoal-brown throw will ground the composition while keeping faith with the tonal idea. One muted olive or clay accent, used once, is plenty."
+          ],
+          "colourPaletteDetails": "Ivory, oatmeal, mushroom, greige and warm taupe, grounded by smoked oak and bronze.",
+          "furnitureAndMaterials": "Warm-undertone paints, undyed natural textiles, honed stone, dark timber accents.",
+          "heading": "7. Build a Tonal Ivory, Oatmeal and Taupe Palette",
+          "id": "ql-tonal-palette",
+          "imageAlt": "Tonal quiet luxury living room layered in ivory oatmeal mushroom and taupe textiles with travertine and smoked oak",
+          "imageCaption": "A gradient of warm neutrals, separated by texture rather than colour.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Warm 2700K light preserves undertones; cool bulbs will grey the entire palette.",
+          "pinterestCaption": "Tonal ivory oatmeal and taupe palette ideas for a quiet luxury home — Maison Élégance.",
+          "practicalAdvice": "Assemble a physical sample board and view it morning and evening; reject anything with a blue or pink cast.",
+          "subheading": "Warm undertones throughout — and no stark white anywhere",
+          "utmContent": "quiet_luxury_15_section-7",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710691359784960/original"
+        },
+        {
+          "body": [
+            "Coffee tables in this idiom are closer to plinths than furniture: a monolithic block of honed travertine, a drum of cast bronze, or a low slab of smoked oak with eased edges, sized generously at 120 to 150 centimetres long and kept low, around 32 to 38 centimetres high, so sightlines across the seating stay open. The mass anchors the rug's centre and gives books, a stone tray and a vessel something substantial to sit upon. Delicate glass tops and hairpin legs belong to a different, chattier style of room.",
+            "Side tables should echo the same material language at smaller scale — a travertine cube, a bronze pedestal, a turned oak drum — placed where a hand naturally falls beside sofa and chairs, roughly level with the seat or arm. One material repeated, in varied silhouettes, reads as a collection rather than a set. Keep surfaces nearly empty: a single art book, a small alabaster lamp, perhaps a ceramic cup. Weight, in every sense, is what these pieces contribute."
+          ],
+          "colourPaletteDetails": "Honed travertine, cast bronze, smoked oak, ivory ceramic.",
+          "furnitureAndMaterials": "Monolithic stone or bronze coffee table, pedestal side tables, stone tray, linen-bound books.",
+          "heading": "8. Choose Monolithic Stone and Bronze Coffee Tables",
+          "id": "ql-stone-tables",
+          "imageAlt": "Monolithic honed travertine coffee table and bronze pedestal side table styled with art books in a quiet luxury living room",
+          "imageCaption": "Plinth-like tables in stone and bronze, surfaces kept nearly empty.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Candlelight or a low alabaster lamp at table height to model the stone surface.",
+          "pinterestCaption": "Travertine coffee table styling for a calm architectural living room — Maison Élégance.",
+          "practicalAdvice": "Check floor loading for solid stone pieces and specify felt pads; travertine marks with acids, so use trays.",
+          "subheading": "Plinth-like pieces that anchor the seating group",
+          "utmContent": "quiet_luxury_15_section-8",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710751925534720/original"
+        },
+        {
+          "body": [
+            "Drapery is where quiet rooms gain their softness and their height. Hang unlined or lightly lined Belgian linen from ceiling to floor on a slim aged-brass or blackened-steel track, recessed into a pelmet or ceiling slot where possible, with panels stacking clear of the glass. A gentle wave or pinch-pleat heading keeps the fall disciplined, and a 1 centimetre break at the floor — kissing, not pooling — preserves the tailored line. Fullness of roughly twice the track width gives the fabric its slow, weighty folds.",
+            "Behind the linen, sheer voile in warm ivory diffuses harsh daylight into the even, photographic glow these interiors depend on, protecting textiles while preserving privacy. Choose sheers without shine or pattern, hemmed with a weighted bottom bar so they hang as a calm plane. In rooms with garden views, dress only the sides and let the architecture frame the green; a single muted natural accent beyond the glass is often the most luxurious colour in the whole scheme."
+          ],
+          "colourPaletteDetails": "Warm ivory linen and voile, aged brass track, garden green beyond the glass.",
+          "furnitureAndMaterials": "Belgian linen panels, sheer voile, recessed ceiling track, weighted hems, pinch-pleat headings.",
+          "heading": "9. Hang Floor-to-Ceiling Linen Drapery and Sheers",
+          "id": "ql-drapery",
+          "imageAlt": "Floor-to-ceiling Belgian linen drapery with sheer voile panels on a recessed track in a quiet luxury living room",
+          "imageCaption": "Ceiling to floor, kissing the boards — drapery as soft architecture.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Sheers diffuse daylight evenly; add a concealed warm LED pelmet wash for evenings.",
+          "pinterestCaption": "Floor-to-ceiling linen curtains and sheers for an elegant neutral living room — Maison Élégance.",
+          "practicalAdvice": "Measure after flooring is laid and allow for linen relaxing 2 to 3 centimetres in its first months.",
+          "subheading": "Ceiling-mounted linen with voile for diffused daylight",
+          "utmContent": "quiet_luxury_15_section-9",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710810066976768/original"
+        },
+        {
+          "body": [
+            "Built-in shelving should look like part of the wall, not furniture pushed against it: full-height joinery in painted timber or smoked oak, with uprights aligned to the panelling grid and shelves 30 to 35 centimetres deep, thick enough — 30 millimetres or more — to span without sagging. Painted in the wall tone, the unit recedes; in oak, it becomes the room's warm timber note. Either way, concealed warm lighting on each shelf, washed down the back panel, turns storage into a softly lit architectural feature after dark.",
+            "Styling is an exercise in subtraction. Fill perhaps half the shelves: linen-bound books laid in short horizontal stacks, a stone vessel, a bronze object, a framed drawing leant rather than hung. Leave entire bays empty so the joinery's proportions can be read, vary heights slowly, and banish small clutter, bright spines and souvenir groupings. The most convincing shelves in quiet-luxury homes look as though objects were removed over years, not arranged in an afternoon — because, ideally, they were."
+          ],
+          "colourPaletteDetails": "Painted ivory or smoked oak joinery, linen book cloth, stone and bronze objects.",
+          "furnitureAndMaterials": "Full-height built-in shelving, thick timber shelves, concealed LED shelf lighting, stone vessels.",
+          "heading": "10. Style Built-In Shelving with Restraint",
+          "id": "ql-shelving",
+          "imageAlt": "Built-in shelving styled with restraint, linen-bound books, stone vessels and empty bays in a quiet luxury living room",
+          "imageCaption": "Half-filled shelves and empty bays — storage composed like architecture.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Concealed 2700K LED strips washing each shelf back panel, dimmed separately.",
+          "pinterestCaption": "Built-in shelving styling with books and stone objects, quiet luxury — Maison Élégance.",
+          "practicalAdvice": "Remove a third of what you first place; photograph the shelves and edit again from the image.",
+          "subheading": "Half-empty bays, linen-bound books and room to breathe",
+          "utmContent": "quiet_luxury_15_section-10",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710880053133312/original"
+        },
+        {
+          "body": [
+            "One oversized artwork, given a whole wall, is the boldest gesture a quiet room allows itself. Scale is non-negotiable: 120 by 160 centimetres or larger above a sofa, a single canvas or work on paper in muted mineral tones — chalk, clay, soft umber, washed black — whose composition rewards the negative space around it. Abstract, landscape-derived or textile art all suit the idiom, provided the palette stays within the room's tonal family and the surface has some material presence, whether impasto, raw canvas or handmade paper.",
+            "Frame it simply in slim oak, blackened steel or a shadow-gap tray, hang the centre near 145 centimetres, and light it with an aged-brass picture light or a ceiling washer. Then stop. No flanking sconces competing at the same height, no console crowded beneath, no second piece apologising on the adjacent wall. The confidence to leave plaster empty around a single serious work is precisely what distinguishes a collected interior from a decorated one — and it costs nothing but nerve."
+          ],
+          "colourPaletteDetails": "Chalk, clay and soft umber artwork, warm plaster wall, slim oak frame, brass picture light.",
+          "furnitureAndMaterials": "Oversized canvas or work on paper, shadow-gap oak frame, aged-brass picture light.",
+          "heading": "11. Hang One Oversized Artwork and Honour the Negative Space",
+          "id": "ql-large-art",
+          "imageAlt": "One oversized muted abstract artwork in a slim oak frame with generous negative space above a linen sofa",
+          "imageCaption": "A single serious work, a whole wall of plaster — confidence as decoration.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Aged-brass picture light or ceiling washer at 2700K, angled to avoid canvas glare.",
+          "pinterestCaption": "Oversized abstract art above a sofa in a quiet luxury living room — Maison Élégance.",
+          "practicalAdvice": "Tape the exact dimensions on the wall for a week; if it feels too large, it is probably right.",
+          "subheading": "Gallery scale, mineral tones and plaster left empty",
+          "utmContent": "quiet_luxury_15_section-11",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710938253295616/original"
+        },
+        {
+          "body": [
+            "Timber supplies the warmth that stone and plaster withhold, and the quiet-luxury choice is always a dark, muted species: smoked oak with its grey-brown depth, American walnut oiled rather than lacquered, or fumed eucalyptus for cabinetry and doors. Use it where the hand and eye land — a low media credenza, shelving uprights, a panelled door, the frame of a lounge chair — and keep grain straight, book-matched and finished in hardwax oil so the surface feels like wood, not plastic.",
+            "Flooring follows the same logic: wide oak boards, 220 millimetres or more, in a smoked or natural oiled finish, laid in long lengths with minimal variation, or large-format limestone where the architecture allows. Avoid orange-toned varnishes, high-gloss lacquer and busy herringbone in small rooms, all of which shout. One timber family repeated calmly through floor, joinery and furniture frames will warm the entire tonal palette without adding a single new colour."
+          ],
+          "colourPaletteDetails": "Smoked oak and oiled walnut, warm ivory plaster, aged bronze hardware.",
+          "furnitureAndMaterials": "Smoked oak joinery, oiled walnut credenza, wide-plank oak flooring, hardwax oil finish.",
+          "heading": "12. Ground the Room with Smoked Oak and Walnut Joinery",
+          "id": "ql-wood-joinery",
+          "imageAlt": "Smoked oak joinery and oiled walnut credenza with wide-plank oak flooring in a quiet luxury living room",
+          "imageCaption": "Dark, oiled timber repeated calmly — warmth without new colour.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Warm light deepens smoked oak; test finish samples under evening lamplight before specifying.",
+          "pinterestCaption": "Smoked oak and walnut joinery ideas for a warm neutral living room — Maison Élégance.",
+          "practicalAdvice": "Specify hardwax oil over lacquer so scratches can be spot-repaired invisibly over the years.",
+          "subheading": "Oiled, straight-grained timber as the room's warm note",
+          "utmContent": "quiet_luxury_15_section-12",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710991843917824/original"
+        },
+        {
+          "body": [
+            "With pattern almost entirely banished, textiles become the room's pattern. Layer them by handle and pile: a cashmere throw folded over the sofa arm, bouclé on the accent chairs, a wool blanket with a hand-loomed stripe so subtle it reads as texture, silk or silk-velvet cushions catching the light beside matte linen ones. Cushions should be feather-filled, generously sized at 55 to 60 centimetres, and limited in number — four on a three-seat sofa is abundance; eight is a bedding department.",
+            "Keep every textile within the tonal gradient and let weave do the distinguishing: slubbed linen against smooth silk, looped bouclé against flat wool, a ribbed knit against brushed cashmere. Natural fibres only — they drape, breathe and age in ways synthetics imitate badly — and wash or dry-clean according to the maker so colours stay true to one another. A room you can judge with your eyes closed, by hand and underfoot, is the truest test of the style."
+          ],
+          "colourPaletteDetails": "Ivory cashmere, oatmeal bouclé, taupe wool, champagne silk, flax linen.",
+          "furnitureAndMaterials": "Cashmere throw, bouclé upholstery, silk-velvet cushions, feather inserts, hand-loomed wool blanket.",
+          "heading": "13. Layer Cashmere, Bouclé, Wool and Silk Textiles",
+          "id": "ql-textiles",
+          "imageAlt": "Layered quiet luxury textiles with cashmere throw, bouclé chair, silk cushions and wool blanket in ivory and oatmeal tones",
+          "imageCaption": "Pattern banished, weave promoted — textiles judged by the hand.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Side light rakes across pile and weave; avoid overhead glare that flattens silk.",
+          "pinterestCaption": "Cashmere bouclé and silk textile layering for a quiet luxury sofa — Maison Élégance.",
+          "practicalAdvice": "Buy cushion inserts 5cm larger than covers and rotate throws seasonally to rest the fibres.",
+          "subheading": "Texture as pattern, natural fibres only",
+          "utmContent": "quiet_luxury_15_section-13",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205711051918934016/original"
+        },
+        {
+          "body": [
+            "Flowers in a quiet room are architectural, not abundant. A single sculptural branch — olive, magnolia, twisted hazel, a stem of dried pampas in winter — rising 80 to 120 centimetres from a heavy stone or ceramic vessel gives the composition height, movement and a living line that no ornament can supply. Place it where its silhouette reads against plaster or glass: on the travertine table, a console, or the floor beside the hearth in an oversized urn.",
+            "Keep the vessel as considered as the stem: honed stone, unglazed ceramic, aged bronze, with a narrow neck that holds branches at a deliberate angle. Muted greens and dried neutrals belong; bright bouquets, mixed arrangements and anything in a shiny vase do not. Change stems with the seasons and accept bare weeks between them. The discipline of one branch, well chosen, says more about a household's confidence than a florist's weekly delivery ever could."
+          ],
+          "colourPaletteDetails": "Olive and magnolia green, dried wheat tones, honed stone and unglazed ceramic vessels.",
+          "furnitureAndMaterials": "Stone or ceramic vessel with narrow neck, sculptural branches, dried grasses, bronze urn.",
+          "heading": "14. Arrange Sculptural Branches in Stone Vessels",
+          "id": "ql-stems",
+          "imageAlt": "Sculptural olive branches in a honed stone vessel on a travertine table in a quiet luxury living room",
+          "imageCaption": "One branch, a heavy vessel, a living line against the plaster.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Backlight stems against sheers by day; candlelight throws branch shadows after dark.",
+          "pinterestCaption": "Sculptural branches in a stone vase, quiet luxury table styling — Maison Élégance.",
+          "practicalAdvice": "Cut stems at an angle, use a flower frog or gravel in the neck to hold the chosen lean.",
+          "subheading": "Height and movement from a single living line",
+          "utmContent": "quiet_luxury_15_section-14",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205711115219369984/original"
+        },
+        {
+          "body": [
+            "The final idea is the one that governs the other fourteen: edit ruthlessly, and treat negative space as a luxury material in its own right. Empty plaster around the artwork, a shelf bay left bare, a coffee table holding one book and one vessel, a corner with nothing in it at all — these absences are what allow plaster, stone, timber and linen to be read properly. A room filled to its edges, however expensive its contents, can never feel calm, and calm is the entire proposition.",
+            "Practise the edit in passes. Remove everything that is merely decorative, live with the spareness for a week, then return only what the room genuinely misses. Keep surfaces two-thirds empty, walls mostly bare, and storage hidden behind the joinery you specified earlier. What remains will be fewer, better things, each earning its place — and the space around them, which costs nothing and cannot be bought later, will quietly become the most luxurious element in the home."
+          ],
+          "colourPaletteDetails": "Warm plaster, empty ivory walls, single stone and linen accents, deep shadow.",
+          "furnitureAndMaterials": "Edited furniture group, hidden joinery storage, one stone vessel, one linen-bound book.",
+          "heading": "15. Edit Ruthlessly — Negative Space Is the Luxury",
+          "id": "ql-negative-space",
+          "imageAlt": "Edited quiet luxury living room with generous negative space, bare plaster walls, linen sofa and a single stone vessel",
+          "imageCaption": "Surfaces two-thirds empty, walls mostly bare — absence, composed.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Pools of warm light with shadow between them; darkness is part of the composition.",
+          "pinterestCaption": "Negative space and ruthless editing in a quiet luxury living room — Maison Élégance.",
+          "practicalAdvice": "Edit in passes a week apart; only return objects the room demonstrably misses.",
+          "subheading": "Fewer, better things — and space around every one",
+          "utmContent": "quiet_luxury_15_section-15",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205711344060596224/original"
         }
       ],
       "relatedArticleSlugs": [
         "10-breathtaking-luxury-dining-room-ideas",
         "7-affordable-ways-make-home-look-expensive",
-        "12-luxury-bedroom-ideas-five-star-hotel"
+        "12-luxury-bedroom-ideas-five-star-hotel",
+        "12-cream-and-beige-living-room-ideas"
       ],
       "affiliateIds": [],
       "seo": {
@@ -1731,7 +1975,16 @@
         "utmCampaign": "living_rooms",
         "utmContent": "quiet_luxury_15",
         "status": "ready"
-      }
+      },
+      "keyTakeaways": [
+        "Start with the architecture: limewash or Venetian plaster, restrained panelling and a monolithic travertine hearth give the room its permanent, gallery-like calm.",
+        "Keep the palette tonal — ivory, oatmeal, mushroom and taupe layered by texture rather than contrast — and avoid stark blue-white paint, which flattens natural materials.",
+        "Scale generously: a rug that holds all seating, floor-to-ceiling linen drapery and one oversized artwork do more for elegance than any number of small accessories.",
+        "Specify materials that patina beautifully — unlacquered brass, aged bronze, smoked oak, walnut, honed stone and alabaster — and let them age rather than polishing them back to new.",
+        "Layer touch through cashmere, bouclé, wool, silk and washed Belgian linen, keeping pattern almost absent so weave and pile become the decoration.",
+        "Edit ruthlessly: styled shelving, sculptural stems and deliberate negative space are what separate a composed quiet-luxury room from a merely neutral one."
+      ],
+      "closingNote": "Quiet luxury is not a shopping list but a discipline: plaster that holds light, stone with real weight, linen that softens with use, and rooms edited until only the essential remains. Build the architecture first, keep the palette tonal, light it warmly and resist the final decorative gesture. What is left will not shout its cost. It will simply feel inevitable — calm, proportioned and made to be lived in for decades."
     },
     {
       "id": "art-03",
