@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronRight, ExternalLink } from "lucide-react";
@@ -119,6 +120,19 @@ export default async function ArticlePage({
     { name: article.categoryName, path: `/categories/${article.categorySlug}` },
     { name: article.title, path: `/articles/${article.slug}` },
   ]);
+
+  const faqJsonLd =
+    article.faq && article.faq.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: article.faq.map((item) => ({
+            "@type": "Question",
+            name: item.question,
+            acceptedAnswer: { "@type": "Answer", text: item.answer },
+          })),
+        }
+      : null;
 
   const pubDate = new Date(article.publishedAt).toLocaleDateString("en-US", {
     month: "long",
@@ -328,6 +342,7 @@ export default async function ArticlePage({
               {/* Structured Editorial Sections */}
               <div className="mt-12 space-y-16">
                 {article.sections.map((section, idx) => (
+                  <Fragment key={section.id}>
                   <section
                     key={section.id}
                     id={section.id}
@@ -428,8 +443,108 @@ export default async function ArticlePage({
                       />
                     )}
                   </section>
+
+                    {article.designerTips &&
+                      article.designerTips.length > 0 &&
+                      idx === Math.min(3, article.sections.length - 1) && (
+                        <aside
+                          aria-label="Designer's pro tips"
+                          className="mt-16 bg-[#49392E] p-6 text-[#F8F5EE] sm:p-8"
+                        >
+                          <p className="editorial-label text-[#C2A77D]">
+                            Designer&rsquo;s Pro Tips
+                          </p>
+                          <h2 className="mt-2 font-headline text-2xl sm:text-3xl">
+                            Styling Secrets From the Dressing Room
+                          </h2>
+                          <ol className="mt-6 space-y-5">
+                            {article.designerTips.map((tip, tipIdx) => (
+                              <li key={tipIdx} className="flex gap-4">
+                                <span className="font-headline text-xl text-[#C2A77D]">
+                                  {String(tipIdx + 1).padStart(2, "0")}
+                                </span>
+                                <p className="text-sm leading-relaxed text-[#F8F5EE]/90 sm:text-base">
+                                  {tip}
+                                </p>
+                              </li>
+                            ))}
+                          </ol>
+                        </aside>
+                      )}
+                  </Fragment>
                 ))}
               </div>
+
+
+              {article.palettePairings && article.palettePairings.length > 0 && (
+                <section aria-label="Colour palette and material pairings" className="mt-16">
+                  <p className="editorial-label text-[#947B69]">Colour &amp; Material</p>
+                  <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
+                    Palette &amp; Material Pairings
+                  </h2>
+                  <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    {article.palettePairings.map((pairing, idx) => (
+                      <div key={idx} className="border border-[#D2C0A8] bg-[#FFFFFF]/60 p-6">
+                        {pairing.swatches && pairing.swatches.length > 0 && (
+                          <div className="mb-4 flex gap-2" aria-hidden="true">
+                            {pairing.swatches.map((hex) => (
+                              <span
+                                key={hex}
+                                className="h-7 w-7 rounded-full border border-[#D2C0A8]"
+                                style={{ backgroundColor: hex }}
+                              />
+                            ))}
+                          </div>
+                        )}
+                        <h3 className="font-headline text-lg text-[#242220]">{pairing.name}</h3>
+                        <p className="mt-2 text-sm leading-relaxed text-[#49392E]">
+                          <span className="font-medium">Palette:</span> {pairing.palette}
+                        </p>
+                        <p className="mt-1.5 text-sm leading-relaxed text-[#49392E]">
+                          <span className="font-medium">Materials:</span> {pairing.materials}
+                        </p>
+                        <p className="mt-2 text-sm leading-relaxed text-[#49392E]/85 italic">
+                          {pairing.note}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              )}
+
+              {article.budgetVsLuxury && article.budgetVsLuxury.length > 0 && (
+                <section aria-label="Budget versus luxury breakdown" className="mt-16">
+                  <p className="editorial-label text-[#947B69]">Spend Where It Shows</p>
+                  <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
+                    Budget vs. Luxury Breakdown
+                  </h2>
+                  <div className="mt-6 border border-[#D2C0A8]">
+                    <div className="hidden grid-cols-12 gap-4 border-b border-[#D2C0A8] bg-[#EDE5D8]/70 px-5 py-3 text-[11px] tracking-[0.14em] text-[#947B69] uppercase sm:grid">
+                      <span className="col-span-3">Element</span>
+                      <span className="col-span-4">Budget Approach</span>
+                      <span className="col-span-5">Luxury Approach</span>
+                    </div>
+                    {article.budgetVsLuxury.map((row, idx) => (
+                      <div
+                        key={idx}
+                        className="grid grid-cols-1 gap-2 border-b border-[#D2C0A8]/60 px-5 py-4 last:border-b-0 sm:grid-cols-12 sm:gap-4"
+                      >
+                        <p className="font-headline text-base text-[#242220] sm:col-span-3">
+                          {row.element}
+                        </p>
+                        <p className="text-sm leading-relaxed text-[#49392E]/85 sm:col-span-4">
+                          <span className="font-medium text-[#947B69] sm:hidden">Budget: </span>
+                          {row.budget}
+                        </p>
+                        <p className="text-sm leading-relaxed text-[#49392E] sm:col-span-5">
+                          <span className="font-medium text-[#947B69] sm:hidden">Luxury: </span>
+                          {row.luxury}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              )}
 
               {article.closingNote && (
                 <div className="mt-14 border-l-2 border-[#C2A77D] bg-[#EDE5D8]/50 p-6">
@@ -440,6 +555,28 @@ export default async function ArticlePage({
                     {article.closingNote}
                   </p>
                 </div>
+              )}
+
+
+              {article.faq && article.faq.length > 0 && (
+                <section aria-label="Frequently asked questions" className="mt-16">
+                  <p className="editorial-label text-[#947B69]">Questions, Answered</p>
+                  <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
+                    Frequently Asked Questions
+                  </h2>
+                  <div className="mt-6 divide-y divide-[#D2C0A8]/70 border-y border-[#D2C0A8]">
+                    {article.faq.map((item, idx) => (
+                      <details key={idx} className="group py-5">
+                        <summary className="cursor-pointer font-headline text-lg text-[#242220] marker:text-[#C2A77D]">
+                          {item.question}
+                        </summary>
+                        <p className="mt-3 text-sm leading-relaxed text-[#49392E]/90 sm:text-base">
+                          {item.answer}
+                        </p>
+                      </details>
+                    ))}
+                  </div>
+                </section>
               )}
 
               {/* Clearly Labelled Affiliate Recommendations (when configured & enabled) */}
@@ -596,6 +733,12 @@ export default async function ArticlePage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
     </div>
   );
 }

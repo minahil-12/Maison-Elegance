@@ -750,6 +750,125 @@ export function AdminDashboard({
               />
             </div>
 
+            <div>
+              <label className="editorial-label block text-[#947B69]">
+                Designer&apos;s Pro Tips (one tip per line, optional)
+              </label>
+              <textarea
+                rows={4}
+                value={(editingArticle.designerTips || []).join("\n")}
+                onChange={(e) =>
+                  setEditingArticle({
+                    ...editingArticle,
+                    designerTips: e.target.value
+                      .split("\n")
+                      .map((s) => s.trim())
+                      .filter(Boolean),
+                  })
+                }
+                className="mt-1.5 w-full border border-[#D2C0A8] bg-[#F8F5EE] p-3 text-sm"
+              />
+            </div>
+
+            <div>
+              <label className="editorial-label block text-[#947B69]">
+                Palette &amp; Material Pairings (one per line: Name | Palette |
+                Materials | Note | #hex,#hex)
+              </label>
+              <textarea
+                rows={4}
+                value={(editingArticle.palettePairings || [])
+                  .map(
+                    (x) =>
+                      `${x.name} | ${x.palette} | ${x.materials} | ${x.note} | ${(x.swatches || []).join(",")}`
+                  )
+                  .join("\n")}
+                onChange={(e) =>
+                  setEditingArticle({
+                    ...editingArticle,
+                    palettePairings: e.target.value
+                      .split("\n")
+                      .map((s) => s.trim())
+                      .filter(Boolean)
+                      .map((line) => {
+                        const [name = "", palette = "", materials = "", note = "", sw = ""] =
+                          line.split("|").map((s) => s.trim());
+                        return {
+                          name,
+                          palette,
+                          materials,
+                          note,
+                          swatches: sw
+                            .split(",")
+                            .map((s) => s.trim())
+                            .filter(Boolean),
+                        };
+                      }),
+                  })
+                }
+                className="mt-1.5 w-full border border-[#D2C0A8] bg-[#F8F5EE] p-3 text-sm"
+              />
+            </div>
+
+            <div>
+              <label className="editorial-label block text-[#947B69]">
+                Budget vs. Luxury (one per line: Element | Budget | Luxury)
+              </label>
+              <textarea
+                rows={4}
+                value={(editingArticle.budgetVsLuxury || [])
+                  .map((x) => `${x.element} | ${x.budget} | ${x.luxury}`)
+                  .join("\n")}
+                onChange={(e) =>
+                  setEditingArticle({
+                    ...editingArticle,
+                    budgetVsLuxury: e.target.value
+                      .split("\n")
+                      .map((s) => s.trim())
+                      .filter(Boolean)
+                      .map((line) => {
+                        const [element = "", budget = "", luxury = ""] = line
+                          .split("|")
+                          .map((s) => s.trim());
+                        return { element, budget, luxury };
+                      }),
+                  })
+                }
+                className="mt-1.5 w-full border border-[#D2C0A8] bg-[#F8F5EE] p-3 text-sm"
+              />
+            </div>
+
+            <div>
+              <label className="editorial-label block text-[#947B69]">
+                FAQ (one per line: Question | Answer)
+              </label>
+              <textarea
+                rows={4}
+                value={(editingArticle.faq || [])
+                  .map((x) => `${x.question} | ${x.answer}`)
+                  .join("\n")}
+                onChange={(e) =>
+                  setEditingArticle({
+                    ...editingArticle,
+                    faq: e.target.value
+                      .split("\n")
+                      .map((s) => s.trim())
+                      .filter(Boolean)
+                      .map((line) => {
+                        const i = line.indexOf("|");
+                        return i === -1
+                          ? { question: line, answer: "" }
+                          : {
+                              question: line.slice(0, i).trim(),
+                              answer: line.slice(i + 1).trim(),
+                            };
+                      }),
+                  })
+                }
+                className="mt-1.5 w-full border border-[#D2C0A8] bg-[#F8F5EE] p-3 text-sm"
+              />
+            </div>
+
             <div className="space-y-4">
               <div className="flex items-center justify-between">
                 <p className="editorial-label text-[#947B69]">
