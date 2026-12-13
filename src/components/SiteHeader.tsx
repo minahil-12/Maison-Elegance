@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { ChevronDown, Menu, Search, X } from "lucide-react";
 import { BrandLogo } from "./BrandLogo";
 import { PinterestIcon } from "./PinterestIcon";
@@ -34,6 +34,7 @@ const STYLING_LINKS = [
 
 export function SiteHeader({ settings }: SiteHeaderProps) {
   const router = useRouter();
+  const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<"rooms" | "styling" | null>(
@@ -41,6 +42,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
   );
   const [query, setQuery] = useState("");
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const mobileCloseRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     if (searchOpen) {
@@ -60,6 +62,27 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
 
+  // Close the mobile menu whenever the route changes.
+  useEffect(() => {
+    setMobileOpen(false);
+  }, [pathname]);
+
+  // Lock background scrolling while the full-screen mobile menu is open,
+  // and move focus to its close button. Restores prior styles on
+  // close/unmount.
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const previousBodyOverflow = document.body.style.overflow;
+    const previousHtmlOverflow = document.documentElement.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.documentElement.style.overflow = "hidden";
+    mobileCloseRef.current?.focus();
+    return () => {
+      document.body.style.overflow = previousBodyOverflow;
+      document.documentElement.style.overflow = previousHtmlOverflow;
+    };
+  }, [mobileOpen]);
+
   function handleSearchSubmit(e: React.FormEvent) {
     e.preventDefault();
     const trimmed = query.trim();
@@ -71,6 +94,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
   }
 
   return (
+    <>
     <header className="sticky top-0 z-40 border-b border-[#D2C0A8]/70 bg-[#F8F5EE]/97 backdrop-blur-xs">
       {/* Section 1: Thin Champagne / Ivory Announcement Bar */}
       <div className="border-b border-[#D2C0A8]/50 bg-[#EDE5D8]">
@@ -109,9 +133,11 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open navigation menu"
-              className="inline-flex h-10 w-10 items-center justify-center text-[#49392E] transition-colors hover:text-[#242220] lg:hidden"
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-navigation"
+              className="inline-flex h-11 w-11 items-center justify-center text-[#49392E] transition-colors hover:text-[#242220] lg:hidden"
             >
-              <Menu className="h-5 w-5" strokeWidth={1.5} />
+              <Menu className="h-6 w-6" strokeWidth={1.5} />
             </button>
             <Link
               href="/about"
@@ -314,32 +340,42 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
         </div>
       )}
 
-      {/* Mobile Navigation Drawer */}
+    </header>
+
+      {/*
+        Mobile Navigation — full-screen overlay.
+        Rendered OUTSIDE <header> on purpose: the header uses
+        backdrop-blur, and backdrop-filter makes an element the
+        containing block for fixed-position descendants. Inside the
+        header, `fixed inset-0` resolved against the header strip
+        instead of the viewport, clipping the menu to the top of
+        the screen on phones.
+      */}
       {mobileOpen && (
         <div
+          id="mobile-navigation"
           role="dialog"
           aria-modal="true"
           aria-label="Mobile Navigation"
-          className="fixed inset-0 z-50 flex lg:hidden"
+          className="mobile-menu-overlay fixed inset-0 z-[100] flex h-[100dvh] w-full lg:hidden"
         >
-          <div
-            className="fixed inset-0 bg-[#242220]/45"
-            onClick={() => setMobileOpen(false)}
-          />
-          <div className="relative z-10 flex h-full w-80 max-w-[85vw] flex-col overflow-y-auto border-r border-[#D2C0A8] bg-[#F8F5EE] p-6">
+          <div className="relative flex h-full w-full flex-col overflow-y-auto overscroll-contain bg-[#F8F5EE] px-6 pt-[max(1.5rem,env(safe-area-inset-top))] pr-[max(1.5rem,env(safe-area-inset-right))] pb-[max(2rem,env(safe-area-inset-bottom))] pl-[max(1.5rem,env(safe-area-inset-left))]">
             <div className="flex items-center justify-between border-b border-[#D2C0A8]/60 pb-4">
-              <BrandLogo
-                logoUrl={settings.logoUrl}
-                variant="compact"
-                href="/"
-              />
+              <div onClick={() => setMobileOpen(false)}>
+                <BrandLogo
+                  logoUrl={settings.logoUrl}
+                  variant="compact"
+                  href="/"
+                />
+              </div>
               <button
+                ref={mobileCloseRef}
                 type="button"
                 onClick={() => setMobileOpen(false)}
                 aria-label="Close navigation menu"
-                className="p-2 text-[#49392E]"
+                className="inline-flex h-11 w-11 items-center justify-center text-[#49392E]"
               >
-                <X className="h-5 w-5" />
+                <X className="h-6 w-6" />
               </button>
             </div>
 
@@ -353,7 +389,8 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search interiors..."
-                className="w-full bg-transparent text-sm text-[#242220] placeholder:text-[#947B69] focus:outline-none"
+                aria-label="Search Maison Élégance"
+                className="w-full bg-transparent text-base text-[#242220] placeholder:text-[#947B69] focus:outline-none"
               />
             </form>
 
@@ -364,37 +401,44 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                   <Link
                     href="/"
                     onClick={() => setMobileOpen(false)}
-                    className="block py-2 text-sm text-[#242220]"
+                    className="block py-3 text-base text-[#242220]"
                   >
                     Home
                   </Link>
                   <Link
                     href="/categories/interior-colour-palettes"
                     onClick={() => setMobileOpen(false)}
-                    className="block py-2 text-sm text-[#242220]"
+                    className="block py-3 text-base text-[#242220]"
                   >
                     Colour Palettes
                   </Link>
                   <Link
                     href="/categories/luxury-on-a-budget"
                     onClick={() => setMobileOpen(false)}
-                    className="block py-2 text-sm text-[#242220]"
+                    className="block py-3 text-base text-[#242220]"
                   >
                     Luxury on a Budget
                   </Link>
                   <Link
                     href="/categories/outdoor-living"
                     onClick={() => setMobileOpen(false)}
-                    className="block py-2 text-sm text-[#242220]"
+                    className="block py-3 text-base text-[#242220]"
                   >
                     Outdoor Living
                   </Link>
                   <Link
                     href="/categories/seasonal-home-decor"
                     onClick={() => setMobileOpen(false)}
-                    className="block py-2 text-sm text-[#242220]"
+                    className="block py-3 text-base text-[#242220]"
                   >
                     Seasonal Decor
+                  </Link>
+                  <Link
+                    href="/about"
+                    onClick={() => setMobileOpen(false)}
+                    className="block py-3 text-base text-[#242220]"
+                  >
+                    About
                   </Link>
                 </div>
               </div>
@@ -409,7 +453,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                       key={item.href}
                       href={item.href}
                       onClick={() => setMobileOpen(false)}
-                      className="block py-1.5 text-sm text-[#49392E]"
+                      className="block py-3 text-base text-[#49392E]"
                     >
                       {item.label}
                     </Link>
@@ -427,7 +471,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                       key={item.href}
                       href={item.href}
                       onClick={() => setMobileOpen(false)}
-                      className="block py-1.5 text-sm text-[#49392E]"
+                      className="block py-3 text-base text-[#49392E]"
                     >
                       {item.label}
                     </Link>
@@ -455,6 +499,6 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
           </div>
         </div>
       )}
-    </header>
+    </>
   );
 }

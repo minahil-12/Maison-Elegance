@@ -82,3 +82,25 @@ body {
   background-color: #EDE5D8;
   color: #242220;
 }
+
+/* Full-screen mobile navigation entrance */
+@keyframes mobile-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mobile-menu-overlay {
+  animation: mobile-menu-in 0.25s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-menu-overlay {
+    animation: none;
+  }
+}
