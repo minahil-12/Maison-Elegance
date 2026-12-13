@@ -730,6 +730,26 @@ export function AdminDashboard({
               />
             </div>
 
+            <div>
+              <label className="editorial-label block text-[#947B69]">
+                Key Points / Key Takeaways (one point per line)
+              </label>
+              <textarea
+                rows={5}
+                value={(editingArticle.keyTakeaways || []).join("\n")}
+                onChange={(e) =>
+                  setEditingArticle({
+                    ...editingArticle,
+                    keyTakeaways: e.target.value
+                      .split("\n")
+                      .map((s) => s.trim())
+                      .filter(Boolean),
+                  })
+                }
+                className="mt-1.5 w-full border border-[#D2C0A8] bg-[#F8F5EE] p-3 text-sm"
+              />
+            </div>
+
             <div className="space-y-4">
               <div className="flex items-center justify-between">
                 <p className="editorial-label text-[#947B69]">

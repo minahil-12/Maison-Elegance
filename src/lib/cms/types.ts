@@ -88,6 +88,7 @@ export interface Article {
   updatedAt: string;
   scheduledFor?: string;
   intro: string[];
+  keyTakeaways?: string[];
   sections: ArticleSection[];
   closingNote?: string;
   relatedArticleSlugs: string[];
