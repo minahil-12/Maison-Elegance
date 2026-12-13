@@ -131,13 +131,19 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
           <div className="flex items-center justify-start">
             <button
               type="button"
-              onClick={() => setMobileOpen(true)}
-              aria-label="Open navigation menu"
+              onClick={() => setMobileOpen((prev) => !prev)}
+              aria-label={
+                mobileOpen ? "Close navigation menu" : "Open navigation menu"
+              }
               aria-expanded={mobileOpen}
               aria-controls="mobile-navigation"
               className="inline-flex h-11 w-11 items-center justify-center text-[#49392E] transition-colors hover:text-[#242220] lg:hidden"
             >
-              <Menu className="h-6 w-6" strokeWidth={1.5} />
+              {mobileOpen ? (
+                <X className="h-6 w-6" strokeWidth={1.5} />
+              ) : (
+                <Menu className="h-6 w-6" strokeWidth={1.5} />
+              )}
             </button>
             <Link
               href="/about"
@@ -357,7 +363,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
           role="dialog"
           aria-modal="true"
           aria-label="Mobile Navigation"
-          className="mobile-menu-overlay fixed inset-0 z-[100] flex h-[100dvh] w-full lg:hidden"
+          className="mobile-menu-overlay fixed inset-0 z-[100] flex h-[100dvh] w-[100vw] max-w-none lg:hidden"
         >
           <div className="relative flex h-full w-full flex-col overflow-y-auto overscroll-contain bg-[#F8F5EE] px-6 pt-[max(1.5rem,env(safe-area-inset-top))] pr-[max(1.5rem,env(safe-area-inset-right))] pb-[max(2rem,env(safe-area-inset-bottom))] pl-[max(1.5rem,env(safe-area-inset-left))]">
             <div className="flex items-center justify-between border-b border-[#D2C0A8]/60 pb-4">
