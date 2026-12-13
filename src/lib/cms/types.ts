@@ -109,6 +109,7 @@ export interface Article {
   intro: string[];
   keyTakeaways?: string[];
   designerTips?: string[];
+  designerTipsSubtitle?: string;
   palettePairings?: PalettePairing[];
   budgetVsLuxury?: BudgetVsLuxuryRow[];
   faq?: ArticleFaq[];
