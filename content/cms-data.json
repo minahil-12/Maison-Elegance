@@ -1645,65 +1645,309 @@
       "status": "published",
       "featured": true,
       "isMaisonEdit": true,
-      "heroImage": "/images/editorial/quiet-luxury-neutral-living-room.jpg",
-      "heroImageAlt": "Quiet luxury neutral living room with ivory limewash walls, tailored linen sofa, and travertine plinth fireplace",
-      "heroImageCaption": "Conceptual interior inspiration: quiet luxury living room anchored by a travertine fireplace and aged brass lighting.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/205709541969494016/original",
+      "heroImageAlt": "Quiet luxury living room with limewash plaster walls, monolithic travertine fireplace, tailored Belgian linen sofa, sculptural bouclé chairs, large wool rug and alabaster lighting",
+      "heroImageCaption": "Limewash, travertine and tailored linen — restraint composed in warm neutrals.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 8,
+      "readingTimeMinutes": 15,
       "publishedAt": "2026-11-28T09:00:00Z",
-      "updatedAt": "2026-12-06T12:00:00Z",
+      "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
-        "Quiet luxury in a living room is defined less by conspicuous ornament than by material integrity. When a room relies on warm plaster, honed stone, and deeply proportioned upholstery, every detail feels considered.",
-        "Below are the foundational principles and fifteen architectural ideas that shape an effortlessly refined neutral living space."
+        "Quiet luxury is often mistaken for beige minimalism, yet its real subject is proportion. In the living rooms of Axel Vervoordt, Vincent Van Duysen and Rose Uniacke, nothing competes for attention because everything has been considered: walls finished in limewash plaster rather than flat paint, a fireplace cut from a single mass of travertine, seating upholstered in Belgian linen with the discipline of tailoring. Colour stays tonal, materials carry the ornament, and empty space is treated as a finish in its own right.",
+        "The fifteen ideas that follow translate that architecture-led approach into decisions you can specify, measure and brief. Some are structural — panelling, joinery, a stone hearth — while others cost little more than restraint: one oversized artwork, a branch in a stone vessel, a shelf left deliberately half-empty. Taken together they build a room that photographs softly, ages gracefully and feels expensive in the hand and underfoot, long after louder trends have dated."
       ],
       "sections": [
         {
-          "id": "ql-plaster-walls",
-          "heading": "1. Replace Flat Paint with Limewash or Venetian Plaster",
           "body": [
-            "Flat latex paint absorbs light uniformly, often leaving large neutral rooms feeling sterile. Mineral limewash or soft matte plaster introduces subtle tonal clouding that responds gracefully as daylight shifts from morning to dusk.",
-            "Choose warm alabaster, bone, or soft oatmeal hues with zero cool blue undertone."
+            "Flat emulsion reflects light evenly and therefore reveals nothing; limewash does the opposite. Its mineral pigment and slaked-lime base dry to a cloudy, suede-like movement that shifts as daylight crosses the wall, giving plain architecture the depth of old European plaster. Brands such as Bauwerk and Portola offer warm off-whites — bone, parchment, soft mushroom — that sit naturally beside travertine and oak. Two cross-hatched coats over the correct mineral primer are essential, and the slight variation between brushstrokes is the point, not a defect to sand away.",
+            "Venetian plaster, or polished marmorino, is the more formal sibling: trowelled in thin layers and burnished until it holds a low, stone-like sheen. Reserve it for a fireplace wall, an alcove or the wall behind shelving, where candlelight can graze the surface. Whichever finish you choose, carry it onto the ceiling or at least the cornice line so the room reads as one enveloping volume. Sample generously on boards first — limewash dries several shades paler than it appears wet, and north light will cool it further."
           ],
-          "imageUrl": "/images/editorial/quiet-luxury-neutral-living-room.jpg",
-          "imageAlt": "Quiet luxury neutral living room with warm limewash walls",
+          "colourPaletteDetails": "Bone and parchment limewash, warm ivory ceiling, travertine and pale oak accents.",
+          "furnitureAndMaterials": "Limewash or marmorino plaster, mineral primer, wide block brush, steel trowel for burnished finishes.",
+          "heading": "1. Replace Flat Paint with Limewash or Venetian Plaster",
+          "id": "ql-plaster-walls",
+          "imageAlt": "Quiet luxury living room wall in warm bone limewash plaster with soft cloudy movement behind a Belgian linen sofa and travertine side table",
+          "imageCaption": "Mineral plaster turns a plain wall into a surface that holds light.",
           "imageSourceType": "conceptual_ai",
-          "practicalAdvice": "Sample large plaster boards on two perpendicular walls before committing, observing them at 9 a.m. and 7 p.m.",
-          "pinterestCaption": "Quiet luxury neutral living room with limewash walls and linen seating — Maison Élégance.",
-          "utmContent": "ql_limewash"
+          "lightingRecommendations": "Graze walls with warm 2700K sconces or picture light so plaster movement reads after dark.",
+          "pinterestCaption": "Limewash plaster walls in warm bone for a quiet luxury living room — Maison Élégance.",
+          "practicalAdvice": "Order 20 percent extra pigment-matched material; limewash cannot be touched up invisibly, so whole walls are recoated.",
+          "subheading": "Mineral finishes that give plain walls depth and shadow",
+          "utmContent": "quiet_luxury_15_section-1",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205709602187116544/original"
         },
         {
-          "id": "ql-stone-hearth",
+          "body": [
+            "A quiet-luxury hearth is less a mantelpiece than a piece of architecture: a monolithic surround in honed travertine, its vein running continuously across lintel and legs, with no applied moulding and no polished shine. Proportions should be assertive — a surround 150 to 180 centimetres wide, opening roughly 90 by 90 centimetres — so the fire becomes the room's gravitational centre. Book-matched slabs, mitred corners and a flush hearth stone extending 40 centimetres into the room keep the composition sculptural rather than decorative.",
+            "Travertine's pitted, honed surface suits this restraint because it absorbs light instead of reflecting it, and its warm ivory-to-honey range bridges plaster, linen and oak without introducing a new colour. Specify unfilled or lightly filled stone for texture, sealed with a breathable impregnator rather than a glossy coating. Inside, a simple blackened-steel firebox or bioethanol insert preserves the clean geometry. Style the mantel, if there is a ledge at all, with a single vessel or nothing — the stone is the ornament."
+          ],
+          "colourPaletteDetails": "Honed ivory travertine, blackened steel, warm plaster, oatmeal linen.",
+          "furnitureAndMaterials": "Book-matched honed travertine slabs, mitred surround, flush hearth stone, blackened-steel insert.",
           "heading": "2. Anchor the Room with a Monolithic Travertine Fireplace",
-          "body": [
-            "A floor-to-ceiling or stepped plinth fireplace carved from honed travertine or limestone acts as the architectural anchor of the salon. Keep the mantel uncluttered—a single antique mirror or sculptural ceramic vessel lets the veining shine."
-          ]
+          "id": "ql-stone-hearth",
+          "imageAlt": "Monolithic honed travertine fireplace with continuous veining and blackened steel firebox anchoring a neutral quiet luxury living room",
+          "imageCaption": "One mass of honed stone, no moulding — the hearth as architecture.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Let firelight do the work; add low alabaster sconces either side at 160cm height.",
+          "pinterestCaption": "Monolithic travertine fireplace for a calm, architectural living room — Maison Élégance.",
+          "practicalAdvice": "Confirm floor loading and flue or insert clearances with a stonemason before slab sizes are finalised.",
+          "subheading": "Honed stone, mitred corners and a fire as focal point",
+          "utmContent": "quiet_luxury_15_section-2",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205709669669273600/original"
         },
         {
-          "id": "ql-seating-scale",
+          "body": [
+            "Seating sets the room's posture. A low, deep sofa in washed Belgian linen — seat height near 42 centimetres, depth 100 centimetres or more — reads relaxed yet tailored when its cushions are feather-wrapped, its seams are piped or French-seamed, and its base sits on a recessed plinth rather than spindly legs. Keep arms slim and squared so the silhouette stays architectural, and choose a warm oatmeal or flax tone with visible weave; the textile, not a pattern, supplies the interest.",
+            "Against that horizontal calm, a pair of sculptural accent chairs provides the counterpoint: curved bouclé barrels, a low slipper chair in ivory wool, or a timber-framed lounge chair with a cane or leather sling. Angle them slightly toward the hearth, leave 60 to 75 centimetres between pieces for circulation, and resist matching sets. The dialogue between a disciplined sofa and two characterful chairs is what stops tonal rooms feeling like showroom suites — form becomes the decoration that colour has declined to provide."
+          ],
+          "colourPaletteDetails": "Flax and oatmeal linen, ivory bouclé, smoked oak, warm taupe wool.",
+          "furnitureAndMaterials": "Belgian linen sofa with feather-wrapped cushions, bouclé accent chairs, recessed plinth bases.",
           "heading": "3. Balance Tailored Linen Sofas with Sculptural Accent Chairs",
-          "body": [
-            "Avoid matching three-piece sofa sets. Pair a deep, bench-cushion Belgian linen sofa with two sculptural walnut-and-shearling or bouclé lounge chairs angled slightly inward to encourage conversation."
-          ]
+          "id": "ql-seating-scale",
+          "imageAlt": "Tailored oatmeal Belgian linen sofa balanced with two sculptural ivory bouclé accent chairs around a travertine coffee table",
+          "imageCaption": "A disciplined linen sofa, two sculptural chairs — form as ornament.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Floor lamp behind one chair for reading; keep pendants high so silhouettes stay uninterrupted.",
+          "pinterestCaption": "Belgian linen sofa with sculptural bouclé chairs, quiet luxury seating — Maison Élégance.",
+          "practicalAdvice": "Tape full-size footprints on the floor before ordering; depth, not width, is what overwhelms smaller rooms.",
+          "subheading": "Low, deep and feather-wrapped, with form doing the talking",
+          "utmContent": "quiet_luxury_15_section-3",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710069772320768/original"
         },
         {
-          "id": "ql-rug-proportion",
+          "body": [
+            "An undersized rug is the fastest way to make considered furniture look temporary. In a quiet-luxury scheme the rug is a floor plane, not an accessory: it should extend at least 20 to 30 centimetres beyond the sofa on each side and carry the front legs — ideally all legs — of every chair. For most living rooms that means 300 by 400 centimetres or larger, custom-cut if necessary. The larger field quiets the room, unifies disparate pieces and leaves a calm border of timber or stone visible around the composition.",
+            "Material matters as much as dimension. Hand-loomed wool, a wool-and-silk blend or a dense undyed flatweave in ivory, sand or pale greige will soften acoustics and reward bare feet, while silk content catches lamplight with a faint lustre that flat synthetics cannot imitate. Choose a low pile around 8 to 12 millimetres so furniture sits level, add a quality underlay, and avoid borders or medallions that reintroduce pattern. A plain, generous, natural-fibre rug is quiet luxury at its most literal: expensive because of scale and substance, not decoration."
+          ],
+          "colourPaletteDetails": "Ivory and sand wool, pale greige silk blend, warm oak floor border.",
+          "furnitureAndMaterials": "Hand-loomed wool or wool-silk rug, low pile, felt-and-rubber underlay, custom edging.",
           "heading": "4. Size Your Wool or Silk Rug Generously",
-          "body": [
-            "Nothing undermines a luxury living room faster than an undersized rug floating in the centre of the floor. Ensure at least the front legs—and ideally all four legs—of every primary seating piece rest comfortably on a hand-knotted wool or wool-silk blend rug."
-          ]
+          "id": "ql-rug-proportion",
+          "imageAlt": "Generously sized ivory wool and silk rug extending beyond a linen sofa and accent chairs in a quiet luxury living room",
+          "imageCaption": "A rug as floor plane — every leg settled, every piece unified.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Raking daylight reveals pile direction; rotate the rug annually for even wear and fading.",
+          "pinterestCaption": "Oversized wool rug proportions for an elegant neutral living room — Maison Élégance.",
+          "practicalAdvice": "Measure the seating group, then add 60cm in each dimension; if between sizes, always go larger.",
+          "subheading": "The rug as a floor plane, not a floating accessory",
+          "utmContent": "quiet_luxury_15_section-4",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710387327270912/original"
         },
         {
-          "id": "ql-aged-metals",
-          "heading": "5. Specify Unlacquered Brass, Aged Bronze, and Alabaster Lighting",
           "body": [
-            "Replace harsh overhead downlights with architectural floor lamps, library picture lights, and translucent alabaster sconces at eye level. Warm 2700K bulbs transform ivory textures into an inviting evening sanctuary."
-          ]
+            "Metals in a quiet room should look lived with, not lacquered for a showroom. Unlacquered brass darkens where hands touch it, aged bronze settles to a deep brown-black, and both develop the patina that signals permanence. Repeat one or two finishes across picture lights, floor-lamp stems, curtain hardware, cabinet pulls and the fire tools, keeping profiles slim and unadorned. The repetition creates a quiet thread through the scheme, while the ageing surface prevents the room from ever looking newly installed.",
+            "For light itself, alabaster is the signature material: carved into pendants, sconces or table-lamp shades, its translucent stone diffuses a candle-like glow that flatters plaster and skin alike. Pair it with linen-shaded lamps and strict 2700K, high-CRI bulbs on dimmers, layered at low, seated and standing heights. Avoid chrome, polished nickel and anything with a mirror shine; in a palette of matte stone and washed linen, a single reflective fitting reads as noise. Warmth, weight and softness are the brief."
+          ],
+          "colourPaletteDetails": "Unlacquered brass, aged bronze, creamy alabaster, warm candlelight amber.",
+          "furnitureAndMaterials": "Solid brass and bronze fittings, carved alabaster pendants and sconces, linen lampshades, dimmers.",
+          "heading": "5. Specify Unlacquered Brass, Aged Bronze, and Alabaster Lighting",
+          "id": "ql-aged-metals",
+          "imageAlt": "Alabaster pendant and aged bronze floor lamp with unlacquered brass picture light in a warm neutral quiet luxury living room",
+          "imageCaption": "Alabaster glow and metals allowed to patina — light with weight.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "2700K high-CRI bulbs throughout, dimmed in layers; alabaster shades soften every source.",
+          "pinterestCaption": "Alabaster lighting with aged bronze and unlacquered brass accents — Maison Élégance.",
+          "practicalAdvice": "Accept fingerprints on unlacquered brass; specify a living finish and brief cleaners never to polish it.",
+          "subheading": "Living finishes and stone-diffused light, layered warmly",
+          "utmContent": "quiet_luxury_15_section-5",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710467178430464/original"
+        },
+        {
+          "body": [
+            "Panelling belongs in quiet luxury only when it is restrained enough to feel architectural rather than applied. Think shallow, large-scale rectangles with a slim 20 to 30 millimetre bead, or flush shadow-gap panels that articulate a long wall without ornament. Align panel widths with doorways, shelving bays and artwork centres so the grid feels inevitable, and keep the dado, if any, low and simple. Painted in the same limewash-look tone as the surrounding wall, the moulding registers as shadow and rhythm rather than decoration.",
+            "In contemporary rooms, floor-to-ceiling timber slats are usually too busy; a better translation is full-height flat panels in smoked oak or plaster with a 10 millimetre reveal between boards. Either approach gives the eye a measured cadence across an otherwise empty wall and provides natural hanging zones for art and sconces. Avoid raised-and-fielded Victorian profiles, ornate cornices and contrasting paint colours — the moment panelling starts performing period charm, the room leaves quiet luxury behind."
+          ],
+          "colourPaletteDetails": "Tone-on-tone warm ivory panelling, plaster walls, smoked oak reveals.",
+          "furnitureAndMaterials": "Slim timber or plaster mouldings, flush wall panels, shadow-gap detailing, matt mineral paint.",
+          "heading": "6. Add Restrained Wall Panelling and Architectural Moulding",
+          "id": "ql-panelling",
+          "imageAlt": "Restrained tone-on-tone wall panelling with slim mouldings and shadow gaps behind a linen sofa in a quiet luxury living room",
+          "imageCaption": "Shallow panels, same colour as the wall — rhythm without ornament.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Wall-washing sconces reveal panel shadows; avoid downlights that flatten the relief.",
+          "pinterestCaption": "Restrained architectural wall panelling in warm ivory, quiet luxury style — Maison Élégance.",
+          "practicalAdvice": "Draw the panel grid to scale first, aligning verticals with doors, art and shelving before cutting timber.",
+          "subheading": "Shallow grids and shadow gaps instead of period ornament",
+          "utmContent": "quiet_luxury_15_section-6",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710542160003072/original"
+        },
+        {
+          "body": [
+            "The palette is a gradient, not a single beige. Layer ivory, oatmeal, mushroom, greige and warm taupe so closely that the differences register as temperature rather than colour, then let texture separate them: rough plaster against smooth travertine, nubby bouclé against washed linen, matte wool against a silk cushion's sheen. Undertone discipline is everything — keep every neutral on the warm, yellow-red side of the spectrum, and test fabrics together in the room's actual daylight before committing.",
+            "Stark, blue-based white is the enemy because it turns cream textiles yellow by comparison and makes natural stone look dirty. Ceilings, woodwork and shelving interiors should be a warm ivory a half-shade lighter than the walls, never brilliant white. If the scheme needs depth, take it from materials rather than hue: smoked oak, aged bronze and a charcoal-brown throw will ground the composition while keeping faith with the tonal idea. One muted olive or clay accent, used once, is plenty."
+          ],
+          "colourPaletteDetails": "Ivory, oatmeal, mushroom, greige and warm taupe, grounded by smoked oak and bronze.",
+          "furnitureAndMaterials": "Warm-undertone paints, undyed natural textiles, honed stone, dark timber accents.",
+          "heading": "7. Build a Tonal Ivory, Oatmeal and Taupe Palette",
+          "id": "ql-tonal-palette",
+          "imageAlt": "Tonal quiet luxury living room layered in ivory oatmeal mushroom and taupe textiles with travertine and smoked oak",
+          "imageCaption": "A gradient of warm neutrals, separated by texture rather than colour.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Warm 2700K light preserves undertones; cool bulbs will grey the entire palette.",
+          "pinterestCaption": "Tonal ivory oatmeal and taupe palette ideas for a quiet luxury home — Maison Élégance.",
+          "practicalAdvice": "Assemble a physical sample board and view it morning and evening; reject anything with a blue or pink cast.",
+          "subheading": "Warm undertones throughout — and no stark white anywhere",
+          "utmContent": "quiet_luxury_15_section-7",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710691359784960/original"
+        },
+        {
+          "body": [
+            "Coffee tables in this idiom are closer to plinths than furniture: a monolithic block of honed travertine, a drum of cast bronze, or a low slab of smoked oak with eased edges, sized generously at 120 to 150 centimetres long and kept low, around 32 to 38 centimetres high, so sightlines across the seating stay open. The mass anchors the rug's centre and gives books, a stone tray and a vessel something substantial to sit upon. Delicate glass tops and hairpin legs belong to a different, chattier style of room.",
+            "Side tables should echo the same material language at smaller scale — a travertine cube, a bronze pedestal, a turned oak drum — placed where a hand naturally falls beside sofa and chairs, roughly level with the seat or arm. One material repeated, in varied silhouettes, reads as a collection rather than a set. Keep surfaces nearly empty: a single art book, a small alabaster lamp, perhaps a ceramic cup. Weight, in every sense, is what these pieces contribute."
+          ],
+          "colourPaletteDetails": "Honed travertine, cast bronze, smoked oak, ivory ceramic.",
+          "furnitureAndMaterials": "Monolithic stone or bronze coffee table, pedestal side tables, stone tray, linen-bound books.",
+          "heading": "8. Choose Monolithic Stone and Bronze Coffee Tables",
+          "id": "ql-stone-tables",
+          "imageAlt": "Monolithic honed travertine coffee table and bronze pedestal side table styled with art books in a quiet luxury living room",
+          "imageCaption": "Plinth-like tables in stone and bronze, surfaces kept nearly empty.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Candlelight or a low alabaster lamp at table height to model the stone surface.",
+          "pinterestCaption": "Travertine coffee table styling for a calm architectural living room — Maison Élégance.",
+          "practicalAdvice": "Check floor loading for solid stone pieces and specify felt pads; travertine marks with acids, so use trays.",
+          "subheading": "Plinth-like pieces that anchor the seating group",
+          "utmContent": "quiet_luxury_15_section-8",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710751925534720/original"
+        },
+        {
+          "body": [
+            "Drapery is where quiet rooms gain their softness and their height. Hang unlined or lightly lined Belgian linen from ceiling to floor on a slim aged-brass or blackened-steel track, recessed into a pelmet or ceiling slot where possible, with panels stacking clear of the glass. A gentle wave or pinch-pleat heading keeps the fall disciplined, and a 1 centimetre break at the floor — kissing, not pooling — preserves the tailored line. Fullness of roughly twice the track width gives the fabric its slow, weighty folds.",
+            "Behind the linen, sheer voile in warm ivory diffuses harsh daylight into the even, photographic glow these interiors depend on, protecting textiles while preserving privacy. Choose sheers without shine or pattern, hemmed with a weighted bottom bar so they hang as a calm plane. In rooms with garden views, dress only the sides and let the architecture frame the green; a single muted natural accent beyond the glass is often the most luxurious colour in the whole scheme."
+          ],
+          "colourPaletteDetails": "Warm ivory linen and voile, aged brass track, garden green beyond the glass.",
+          "furnitureAndMaterials": "Belgian linen panels, sheer voile, recessed ceiling track, weighted hems, pinch-pleat headings.",
+          "heading": "9. Hang Floor-to-Ceiling Linen Drapery and Sheers",
+          "id": "ql-drapery",
+          "imageAlt": "Floor-to-ceiling Belgian linen drapery with sheer voile panels on a recessed track in a quiet luxury living room",
+          "imageCaption": "Ceiling to floor, kissing the boards — drapery as soft architecture.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Sheers diffuse daylight evenly; add a concealed warm LED pelmet wash for evenings.",
+          "pinterestCaption": "Floor-to-ceiling linen curtains and sheers for an elegant neutral living room — Maison Élégance.",
+          "practicalAdvice": "Measure after flooring is laid and allow for linen relaxing 2 to 3 centimetres in its first months.",
+          "subheading": "Ceiling-mounted linen with voile for diffused daylight",
+          "utmContent": "quiet_luxury_15_section-9",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710810066976768/original"
+        },
+        {
+          "body": [
+            "Built-in shelving should look like part of the wall, not furniture pushed against it: full-height joinery in painted timber or smoked oak, with uprights aligned to the panelling grid and shelves 30 to 35 centimetres deep, thick enough — 30 millimetres or more — to span without sagging. Painted in the wall tone, the unit recedes; in oak, it becomes the room's warm timber note. Either way, concealed warm lighting on each shelf, washed down the back panel, turns storage into a softly lit architectural feature after dark.",
+            "Styling is an exercise in subtraction. Fill perhaps half the shelves: linen-bound books laid in short horizontal stacks, a stone vessel, a bronze object, a framed drawing leant rather than hung. Leave entire bays empty so the joinery's proportions can be read, vary heights slowly, and banish small clutter, bright spines and souvenir groupings. The most convincing shelves in quiet-luxury homes look as though objects were removed over years, not arranged in an afternoon — because, ideally, they were."
+          ],
+          "colourPaletteDetails": "Painted ivory or smoked oak joinery, linen book cloth, stone and bronze objects.",
+          "furnitureAndMaterials": "Full-height built-in shelving, thick timber shelves, concealed LED shelf lighting, stone vessels.",
+          "heading": "10. Style Built-In Shelving with Restraint",
+          "id": "ql-shelving",
+          "imageAlt": "Built-in shelving styled with restraint, linen-bound books, stone vessels and empty bays in a quiet luxury living room",
+          "imageCaption": "Half-filled shelves and empty bays — storage composed like architecture.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Concealed 2700K LED strips washing each shelf back panel, dimmed separately.",
+          "pinterestCaption": "Built-in shelving styling with books and stone objects, quiet luxury — Maison Élégance.",
+          "practicalAdvice": "Remove a third of what you first place; photograph the shelves and edit again from the image.",
+          "subheading": "Half-empty bays, linen-bound books and room to breathe",
+          "utmContent": "quiet_luxury_15_section-10",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710880053133312/original"
+        },
+        {
+          "body": [
+            "One oversized artwork, given a whole wall, is the boldest gesture a quiet room allows itself. Scale is non-negotiable: 120 by 160 centimetres or larger above a sofa, a single canvas or work on paper in muted mineral tones — chalk, clay, soft umber, washed black — whose composition rewards the negative space around it. Abstract, landscape-derived or textile art all suit the idiom, provided the palette stays within the room's tonal family and the surface has some material presence, whether impasto, raw canvas or handmade paper.",
+            "Frame it simply in slim oak, blackened steel or a shadow-gap tray, hang the centre near 145 centimetres, and light it with an aged-brass picture light or a ceiling washer. Then stop. No flanking sconces competing at the same height, no console crowded beneath, no second piece apologising on the adjacent wall. The confidence to leave plaster empty around a single serious work is precisely what distinguishes a collected interior from a decorated one — and it costs nothing but nerve."
+          ],
+          "colourPaletteDetails": "Chalk, clay and soft umber artwork, warm plaster wall, slim oak frame, brass picture light.",
+          "furnitureAndMaterials": "Oversized canvas or work on paper, shadow-gap oak frame, aged-brass picture light.",
+          "heading": "11. Hang One Oversized Artwork and Honour the Negative Space",
+          "id": "ql-large-art",
+          "imageAlt": "One oversized muted abstract artwork in a slim oak frame with generous negative space above a linen sofa",
+          "imageCaption": "A single serious work, a whole wall of plaster — confidence as decoration.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Aged-brass picture light or ceiling washer at 2700K, angled to avoid canvas glare.",
+          "pinterestCaption": "Oversized abstract art above a sofa in a quiet luxury living room — Maison Élégance.",
+          "practicalAdvice": "Tape the exact dimensions on the wall for a week; if it feels too large, it is probably right.",
+          "subheading": "Gallery scale, mineral tones and plaster left empty",
+          "utmContent": "quiet_luxury_15_section-11",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710938253295616/original"
+        },
+        {
+          "body": [
+            "Timber supplies the warmth that stone and plaster withhold, and the quiet-luxury choice is always a dark, muted species: smoked oak with its grey-brown depth, American walnut oiled rather than lacquered, or fumed eucalyptus for cabinetry and doors. Use it where the hand and eye land — a low media credenza, shelving uprights, a panelled door, the frame of a lounge chair — and keep grain straight, book-matched and finished in hardwax oil so the surface feels like wood, not plastic.",
+            "Flooring follows the same logic: wide oak boards, 220 millimetres or more, in a smoked or natural oiled finish, laid in long lengths with minimal variation, or large-format limestone where the architecture allows. Avoid orange-toned varnishes, high-gloss lacquer and busy herringbone in small rooms, all of which shout. One timber family repeated calmly through floor, joinery and furniture frames will warm the entire tonal palette without adding a single new colour."
+          ],
+          "colourPaletteDetails": "Smoked oak and oiled walnut, warm ivory plaster, aged bronze hardware.",
+          "furnitureAndMaterials": "Smoked oak joinery, oiled walnut credenza, wide-plank oak flooring, hardwax oil finish.",
+          "heading": "12. Ground the Room with Smoked Oak and Walnut Joinery",
+          "id": "ql-wood-joinery",
+          "imageAlt": "Smoked oak joinery and oiled walnut credenza with wide-plank oak flooring in a quiet luxury living room",
+          "imageCaption": "Dark, oiled timber repeated calmly — warmth without new colour.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Warm light deepens smoked oak; test finish samples under evening lamplight before specifying.",
+          "pinterestCaption": "Smoked oak and walnut joinery ideas for a warm neutral living room — Maison Élégance.",
+          "practicalAdvice": "Specify hardwax oil over lacquer so scratches can be spot-repaired invisibly over the years.",
+          "subheading": "Oiled, straight-grained timber as the room's warm note",
+          "utmContent": "quiet_luxury_15_section-12",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205710991843917824/original"
+        },
+        {
+          "body": [
+            "With pattern almost entirely banished, textiles become the room's pattern. Layer them by handle and pile: a cashmere throw folded over the sofa arm, bouclé on the accent chairs, a wool blanket with a hand-loomed stripe so subtle it reads as texture, silk or silk-velvet cushions catching the light beside matte linen ones. Cushions should be feather-filled, generously sized at 55 to 60 centimetres, and limited in number — four on a three-seat sofa is abundance; eight is a bedding department.",
+            "Keep every textile within the tonal gradient and let weave do the distinguishing: slubbed linen against smooth silk, looped bouclé against flat wool, a ribbed knit against brushed cashmere. Natural fibres only — they drape, breathe and age in ways synthetics imitate badly — and wash or dry-clean according to the maker so colours stay true to one another. A room you can judge with your eyes closed, by hand and underfoot, is the truest test of the style."
+          ],
+          "colourPaletteDetails": "Ivory cashmere, oatmeal bouclé, taupe wool, champagne silk, flax linen.",
+          "furnitureAndMaterials": "Cashmere throw, bouclé upholstery, silk-velvet cushions, feather inserts, hand-loomed wool blanket.",
+          "heading": "13. Layer Cashmere, Bouclé, Wool and Silk Textiles",
+          "id": "ql-textiles",
+          "imageAlt": "Layered quiet luxury textiles with cashmere throw, bouclé chair, silk cushions and wool blanket in ivory and oatmeal tones",
+          "imageCaption": "Pattern banished, weave promoted — textiles judged by the hand.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Side light rakes across pile and weave; avoid overhead glare that flattens silk.",
+          "pinterestCaption": "Cashmere bouclé and silk textile layering for a quiet luxury sofa — Maison Élégance.",
+          "practicalAdvice": "Buy cushion inserts 5cm larger than covers and rotate throws seasonally to rest the fibres.",
+          "subheading": "Texture as pattern, natural fibres only",
+          "utmContent": "quiet_luxury_15_section-13",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205711051918934016/original"
+        },
+        {
+          "body": [
+            "Flowers in a quiet room are architectural, not abundant. A single sculptural branch — olive, magnolia, twisted hazel, a stem of dried pampas in winter — rising 80 to 120 centimetres from a heavy stone or ceramic vessel gives the composition height, movement and a living line that no ornament can supply. Place it where its silhouette reads against plaster or glass: on the travertine table, a console, or the floor beside the hearth in an oversized urn.",
+            "Keep the vessel as considered as the stem: honed stone, unglazed ceramic, aged bronze, with a narrow neck that holds branches at a deliberate angle. Muted greens and dried neutrals belong; bright bouquets, mixed arrangements and anything in a shiny vase do not. Change stems with the seasons and accept bare weeks between them. The discipline of one branch, well chosen, says more about a household's confidence than a florist's weekly delivery ever could."
+          ],
+          "colourPaletteDetails": "Olive and magnolia green, dried wheat tones, honed stone and unglazed ceramic vessels.",
+          "furnitureAndMaterials": "Stone or ceramic vessel with narrow neck, sculptural branches, dried grasses, bronze urn.",
+          "heading": "14. Arrange Sculptural Branches in Stone Vessels",
+          "id": "ql-stems",
+          "imageAlt": "Sculptural olive branches in a honed stone vessel on a travertine table in a quiet luxury living room",
+          "imageCaption": "One branch, a heavy vessel, a living line against the plaster.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Backlight stems against sheers by day; candlelight throws branch shadows after dark.",
+          "pinterestCaption": "Sculptural branches in a stone vase, quiet luxury table styling — Maison Élégance.",
+          "practicalAdvice": "Cut stems at an angle, use a flower frog or gravel in the neck to hold the chosen lean.",
+          "subheading": "Height and movement from a single living line",
+          "utmContent": "quiet_luxury_15_section-14",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205711115219369984/original"
+        },
+        {
+          "body": [
+            "The final idea is the one that governs the other fourteen: edit ruthlessly, and treat negative space as a luxury material in its own right. Empty plaster around the artwork, a shelf bay left bare, a coffee table holding one book and one vessel, a corner with nothing in it at all — these absences are what allow plaster, stone, timber and linen to be read properly. A room filled to its edges, however expensive its contents, can never feel calm, and calm is the entire proposition.",
+            "Practise the edit in passes. Remove everything that is merely decorative, live with the spareness for a week, then return only what the room genuinely misses. Keep surfaces two-thirds empty, walls mostly bare, and storage hidden behind the joinery you specified earlier. What remains will be fewer, better things, each earning its place — and the space around them, which costs nothing and cannot be bought later, will quietly become the most luxurious element in the home."
+          ],
+          "colourPaletteDetails": "Warm plaster, empty ivory walls, single stone and linen accents, deep shadow.",
+          "furnitureAndMaterials": "Edited furniture group, hidden joinery storage, one stone vessel, one linen-bound book.",
+          "heading": "15. Edit Ruthlessly — Negative Space Is the Luxury",
+          "id": "ql-negative-space",
+          "imageAlt": "Edited quiet luxury living room with generous negative space, bare plaster walls, linen sofa and a single stone vessel",
+          "imageCaption": "Surfaces two-thirds empty, walls mostly bare — absence, composed.",
+          "imageSourceType": "conceptual_ai",
+          "lightingRecommendations": "Pools of warm light with shadow between them; darkness is part of the composition.",
+          "pinterestCaption": "Negative space and ruthless editing in a quiet luxury living room — Maison Élégance.",
+          "practicalAdvice": "Edit in passes a week apart; only return objects the room demonstrably misses.",
+          "subheading": "Fewer, better things — and space around every one",
+          "utmContent": "quiet_luxury_15_section-15",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205711344060596224/original"
         }
       ],
       "relatedArticleSlugs": [
         "10-breathtaking-luxury-dining-room-ideas",
         "7-affordable-ways-make-home-look-expensive",
-        "12-luxury-bedroom-ideas-five-star-hotel"
+        "12-luxury-bedroom-ideas-five-star-hotel",
+        "12-cream-and-beige-living-room-ideas"
       ],
       "affiliateIds": [],
       "seo": {
@@ -1731,7 +1975,16 @@
         "utmCampaign": "living_rooms",
         "utmContent": "quiet_luxury_15",
         "status": "ready"
-      }
+      },
+      "keyTakeaways": [
+        "Start with the architecture: limewash or Venetian plaster, restrained panelling and a monolithic travertine hearth give the room its permanent, gallery-like calm.",
+        "Keep the palette tonal — ivory, oatmeal, mushroom and taupe layered by texture rather than contrast — and avoid stark blue-white paint, which flattens natural materials.",
+        "Scale generously: a rug that holds all seating, floor-to-ceiling linen drapery and one oversized artwork do more for elegance than any number of small accessories.",
+        "Specify materials that patina beautifully — unlacquered brass, aged bronze, smoked oak, walnut, honed stone and alabaster — and let them age rather than polishing them back to new.",
+        "Layer touch through cashmere, bouclé, wool, silk and washed Belgian linen, keeping pattern almost absent so weave and pile become the decoration.",
+        "Edit ruthlessly: styled shelving, sculptural stems and deliberate negative space are what separate a composed quiet-luxury room from a merely neutral one."
+      ],
+      "closingNote": "Quiet luxury is not a shopping list but a discipline: plaster that holds light, stone with real weight, linen that softens with use, and rooms edited until only the essential remains. Build the architecture first, keep the palette tonal, light it warmly and resist the final decorative gesture. What is left will not shout its cost. It will simply feel inevitable — calm, proportioned and made to be lived in for decades."
     },
     {
       "id": "art-03",
@@ -1745,49 +1998,261 @@
       "status": "published",
       "featured": true,
       "isMaisonEdit": true,
-      "heroImage": "/images/editorial/five-star-hotel-luxury-bedroom.jpg",
-      "heroImageAlt": "Five-star hotel luxury bedroom with channel-tufted cream bouclé headboard and champagne velvet throw",
-      "heroImageCaption": "Conceptual interior inspiration: primary suite layered in cream bouclé, crisp Belgian linen, and brushed brass.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/205678093275234304/original",
+      "heroImageAlt": "Five-star hotel luxury bedroom with layered ivory linen bedding, tall channel-tufted upholstered headboard, symmetrical smoked oak nightstands and brass lamps",
+      "heroImageCaption": "Layered ivory linen, a channel-tufted headboard wall and matched bedside lamps — the five-star formula, edited calm.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 7,
+      "readingTimeMinutes": 12,
       "publishedAt": "2026-11-24T09:00:00Z",
-      "updatedAt": "2026-12-05T14:00:00Z",
+      "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
-        "What separates an ordinary bedroom from a five-star suite in Paris or Milan is disciplined calm. Five-star rooms eliminate cord clutter, invest in tactile headboards, and dress the bed with architectural crispness.",
-        "Here are twelve thoughtful design choices that bring serene hotel luxury home."
+        "The great hotel bedrooms — a suite above the Place Vendôme, a quiet floor at Claridge's, a ryokan-inspired room in Kyoto — share a quality that has little to do with thread count. It is edited calm. Nothing shouts, nothing is left to chance, and everything the eye lands on, from the fold of the top sheet to the weight of the curtain, has been considered twice. The bed is dressed like architecture, the light falls in layers rather than floods, and the palette is restrained enough that texture does the talking.",
+        "None of that requires a concierge. It requires twelve disciplined decisions, made in the right order: bedding first, then the headboard wall, symmetry at the bedside, layered light, true darkness, and finally the small rituals — a tray, a bench, a turned-down duvet — that make a room feel serviced rather than merely furnished. Work through them and an ordinary primary bedroom acquires the particular hush of a five-star suite."
+      ],
+      "keyTakeaways": [
+        "Dress the bed in layers, not a set: crisp percale sheets, a folded top sheet over the duvet, a quilted coverlet and one throw — hotels build warmth in strata you can shed.",
+        "Make the headboard a wall, not a cushion: a tall, channel-tufted upholstered panel in ivory bouclé or linen anchors the room visually and softens it acoustically.",
+        "Symmetry is the hotel signature: matched nightstands, matched lamps and matched styling either side of the bed read as calm before a single detail registers.",
+        "Layer light at three heights — pendants or sconces at the headboard, lamps at the bedside, candles or a floor lamp beyond — all warm, around 2700K, and dimmable.",
+        "True darkness is a luxury: ceiling-tracked blackout drapery over sheers, hung high and wide, gives the sealed, silent sleep hotels are actually selling.",
+        "Finish with ritual, not objects: a bench at the foot, a tray with carafe and book, slippers placed, duvet turned down — small serviced gestures complete the illusion."
       ],
       "sections": [
         {
-          "id": "bed-headboard",
-          "heading": "1. Invest in an Oversized Upholstered Bouclé or Linen Headboard",
+          "id": "bed-layered-bedding",
+          "heading": "1. Dress the Bed in Layers, the Hotel Way",
+          "subheading": "Triple sheeting, a coverlet, and one throw — warmth in strata",
           "body": [
-            "A tall channel-tufted or wide-winged headboard upholstered in warm ivory bouclé immediately anchors the room acoustically and visually, framing the bed like a bespoke architectural feature."
+            "Hotels never dress a bed with a matching set. They build it in strata: a fitted sheet pulled drum-tight, a flat sheet, the duvet, then a second flat sheet folded back over the duvet's top edge — the crisp white band you see in every suite photograph. Over that goes a quilted coverlet or matelassé bedspread, folded at the foot or drawn up to the pillows, and finally one throw in cashmere, alpaca or washed linen, placed with apparent carelessness and actual precision. Each layer can be shed as the night warms, which is precisely why hotel beds sleep so well.",
+            "Choose long-staple cotton percale for the sheets — matte, cool, and crisper than sateen — in white or the palest ivory, and iron or steam at least the pillowcases and the folded top band. Pillows follow the hotel rule of four: two firmer sleeping pillows against the headboard, two softer in front, with a single long lumbar cushion if you want a tailored finish. Resist the cushion pile. Five-star beds look abundant because the layers are generous, not because they are crowded."
           ],
-          "imageUrl": "/images/editorial/five-star-hotel-luxury-bedroom.jpg",
-          "imageAlt": "Channel-tufted cream bouclé headboard in a luxury primary bedroom",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205679579556216832/original",
+          "imageAlt": "Layered five-star hotel bedding with crisp white percale sheets folded over duvet, ivory quilted coverlet, oatmeal throw and plump pillows",
+          "imageCaption": "Triple sheeting and a quilted coverlet — warmth built in layers you can shed.",
           "imageSourceType": "conceptual_ai",
-          "pinterestCaption": "Five-star hotel bedroom with cream bouclé headboard and brass sconces — Maison Élégance.",
-          "utmContent": "hotel_bedroom_headboard"
+          "colourPaletteDetails": "White and ivory percale, oatmeal throw, warm taupe lumbar cushion.",
+          "furnitureAndMaterials": "Long-staple cotton percale, down or down-alternative duvet, quilted cotton coverlet, cashmere or washed-linen throw.",
+          "lightingRecommendations": "Morning light across the bed; avoid overhead glare on white linen.",
+          "practicalAdvice": "Buy two sets of sheets and rotate weekly; hotel crispness is mostly laundry discipline, not price.",
+          "pinterestCaption": "Layered hotel bedding with crisp white sheets, ivory coverlet and oatmeal throw — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-1"
         },
         {
-          "id": "bed-lighting",
-          "heading": "2. Swap Table Lamps for Hardwired Brass Bedside Sconces",
+          "id": "bed-headboard-wall",
+          "heading": "2. Make the Headboard a Wall, Not a Cushion",
+          "subheading": "Channel-tufted upholstery with architectural presence",
           "body": [
-            "Wall-mounted brushed brass sconces with warm linen shades free up valuable nightstand surface area for a single carafe, art book, or floral bud vase—giving the bedside an unmistakably tailored hotel silhouette."
-          ]
+            "In a great suite the headboard is not furniture; it is architecture. A panel that rises 140 to 160 centimetres from the floor and extends beyond the mattress on both sides — sometimes the full width of the wall — frames the bed the way a proscenium frames a stage. Upholstered in ivory bouclé, washed linen or a fine wool, channel-tufted in vertical flutes, it also does quiet acoustic work, absorbing the echo that makes ordinary bedrooms feel bare. It is the single purchase that most changes how the room photographs and how it feels at midnight.",
+            "Proportion is everything. The panel should start just above the mattress line, or run to the floor behind the nightstands for a fully tailored wall, and its top edge should clear the pillows by at least 60 centimetres. Trim it, if you like, with a hairline of brushed brass or a smoked-oak shadow gap where it meets the wall. Keep the fabric plain and let the fluting cast the pattern; a busy headboard in a calm room is like a loud voice in a library."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205680960849575936/original",
+          "imageAlt": "Tall channel-tufted ivory bouclé headboard wall with smoked oak and brass trim, wall sconces and king bed in a luxury hotel bedroom",
+          "imageCaption": "A headboard treated as architecture — fluted ivory bouclé, brass hairline, acoustic calm.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory bouclé, smoked oak, brushed brass, warm white walls.",
+          "furnitureAndMaterials": "Channel-tufted upholstered panel in bouclé or linen, timber or brass trim.",
+          "lightingRecommendations": "Sconces or pendants mounted on or beside the panel at 150–160cm, 2700K.",
+          "practicalAdvice": "Measure ceiling height first; in rooms under 2.6m, stop the panel 30cm below the cornice to keep the proportions elegant.",
+          "pinterestCaption": "Channel-tufted ivory headboard wall in a five-star hotel bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-2"
         },
         {
-          "id": "bed-drapery",
-          "heading": "3. Layer Sheer Linen Under Blackout Velvet Drapery",
+          "id": "bed-symmetrical-nightstands",
+          "heading": "3. Keep the Bedside Perfectly Symmetrical",
+          "subheading": "Matched nightstands, matched lamps, matched calm",
           "body": [
-            "Double drapery tracks let soft daylight filter through sheer Belgian voile during the afternoon while heavyweight lined drapery closes cleanly for uninterrupted rest at night."
-          ]
+            "Walk into any five-star suite and your eye relaxes before you know why. The answer is symmetry. Two identical nightstands, two identical lamps, two small arrangements mirrored across the bed — the composition is resolved, so the mind stops scanning. Asymmetry may be charming in a sitting room; at the bedside it reads as unfinished. Hotels understood this a century ago and have never deviated.",
+            "Choose nightstands with presence: 55 to 65 centimetres wide, drawers rather than open shelves so the clutter of charging cables and hand cream disappears, in smoked oak, ebonised timber or lacquer with a stone top — travertine is the current hotel favourite. Style each side identically but not robotically: a lamp, a small stack of books, a carafe and glass, one stem in a bud vase. Leave a third of the surface empty. That emptiness is the luxury."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205681196535906304/original",
+          "imageAlt": "Symmetrical smoked oak nightstands with travertine tops, brass lamps with linen shades, books and carafe flanking a hotel bed",
+          "imageCaption": "Matched nightstands and lamps — symmetry is the oldest hotel trick, and still the best.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Smoked oak, travertine, brushed brass, ivory linen shades.",
+          "furnitureAndMaterials": "Drawer nightstands in smoked oak with stone tops, brass table lamps.",
+          "lightingRecommendations": "Lamp shades at roughly eye level when sitting up in bed, warm 2700K bulbs.",
+          "practicalAdvice": "Hide charging inside the top drawer with a cable grommet; visible cords undo the entire effect.",
+          "pinterestCaption": "Symmetrical hotel nightstands with brass lamps and travertine tops — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-3"
+        },
+        {
+          "id": "bed-layered-lighting",
+          "heading": "4. Layer the Light at Three Heights",
+          "subheading": "Pendants, lamps and candlelight — never one overhead flood",
+          "body": [
+            "The fastest way to make a bedroom feel like a hotel is to banish the single ceiling light. Suites are lit in strata: pendants or sconces flanking the headboard for reading, table lamps for the warm pool of light at pillow height, and a third, lower source — a floor lamp by the chaise, a candle on the dresser — that gives the room depth after dark. Every source is warm, around 2700 kelvin, and every one is dimmable. The room should be able to go from dressing-room bright to almost-dark in three touches.",
+            "Pendants hung either side of the bed, their drops ending about 60 centimetres above the nightstand, are the contemporary hotel gesture — they free the bedside surface and draw the eye up the headboard wall. Brass with opal glass or a linen shade keeps the glow diffuse; exposed filament bulbs are too harsh at pillow distance. Put the whole scheme on dimmers and, if you can, a single bedside switch that kills everything. Hotels call it the master switch. You will call it the best money you spent."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205681291029381120/original",
+          "imageAlt": "Evening luxury bedroom with brass pendant lights either side of upholstered headboard, warm sconce glow and candles on nightstand",
+          "imageCaption": "Light in strata — pendants at the headboard, lamps at the pillow, candlelight beyond.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Brushed brass, opal glass, warm ivory, candlelight amber.",
+          "furnitureAndMaterials": "Brass pendants or sconces, linen-shaded lamps, dimmer controls.",
+          "lightingRecommendations": "All sources 2700K and dimmable; pendants ending ~60cm above nightstands.",
+          "practicalAdvice": "Install a bedside master switch for all bedroom lighting — the defining hotel convenience.",
+          "pinterestCaption": "Layered warm lighting with brass pendants in a luxury hotel bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-4"
+        },
+        {
+          "id": "bed-blackout-drapery",
+          "heading": "5. Hang Drapery for True Darkness",
+          "subheading": "Ceiling-tracked blackout over sheers, high and wide",
+          "body": [
+            "What a five-star hotel is really selling is sleep, and sleep begins with darkness. The suite formula is double drapery on ceiling-mounted tracks: a sheer linen voile closest to the glass for softened daylight and privacy, and a heavyweight blackout curtain — wool, velvet or a dense linen with a blackout lining — that closes to a sealed, silent dark. Hung from the ceiling rather than the window frame, and extending 20 to 30 centimetres beyond the glass on each side, the drapery also makes the window, and therefore the room, feel a full size larger.",
+            "Length is non-negotiable: curtains should just kiss the floor, with no more than a centimetre of break, and the fabric should be generous — two to two-and-a-half times the track width gathered into soft, even waves. Choose warm ivory, oatmeal or the palest taupe so the wall of fabric reads as architecture rather than decoration. Add a pelmet or recess the track if light leaks at the top; the goal is the particular, enveloping dark that makes you sleep past your alarm."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205681529572032512/original",
+          "imageAlt": "Floor-to-ceiling ivory blackout curtains with sheer linen layer on ceiling track in a luxury hotel bedroom, soft daylight filtering through",
+          "imageCaption": "Double drapery, ceiling-tracked — sheers for daylight, blackout for sealed sleep.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm ivory wool, sheer Belgian linen, brushed brass or matt black track.",
+          "furnitureAndMaterials": "Blackout-lined wool or velvet curtains, linen voile sheers, ceiling track.",
+          "lightingRecommendations": "Sheers diffuse daylight; blackout layer eliminates light leak for sleep.",
+          "practicalAdvice": "Hang tracks 20–30cm wider than the window each side so curtains stack clear of the glass.",
+          "pinterestCaption": "Ceiling-tracked blackout curtains and sheers in a five-star bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-5"
+        },
+        {
+          "id": "bed-bench-foot",
+          "heading": "6. Add a Bench at the Foot of the Bed",
+          "subheading": "The luggage bench, promoted to furniture",
+          "body": [
+            "Every suite has somewhere to sit that is not the bed, and somewhere to put a suitcase that is not the floor. At home, a bench at the foot of the bed does both jobs and finishes the composition, giving the bed a foreground the way a plinth finishes a sculpture. Upholstered in ivory bouclé or a woven wool, on brushed-brass or smoked-oak legs, it is where the throw is folded at night, where clothes are laid out in the morning, and where you sit to put on shoes like a person whose life is in order.",
+            "Size it to the bed: roughly two-thirds to three-quarters of the mattress width, 40 to 45 centimetres deep and a touch lower than the top of the mattress, with 60 centimetres of clear floor between bench and wall or dresser. A bolster at each end or a shallow tray in the middle keeps it styled rather than storage. If space is tight, a pair of small ottomans achieves the same tailored line with more flexibility."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205681592494981120/original",
+          "imageAlt": "Ivory bouclé bench with brushed brass legs at foot of king bed with folded throw and tray, layered bedding and rug in luxury bedroom",
+          "imageCaption": "A bouclé bench at the foot — foreground for the bed, ritual for the morning.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory bouclé, brushed brass, oatmeal throw, warm taupe rug.",
+          "furnitureAndMaterials": "Upholstered bench in bouclé or wool, brass or smoked-oak legs.",
+          "lightingRecommendations": "Soft ambient light; bench should not sit in a hard shadow line.",
+          "practicalAdvice": "Keep 60cm clear between bench and opposite furniture so the room still breathes.",
+          "pinterestCaption": "Bouclé bench at the foot of a luxury hotel bed — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-6"
+        },
+        {
+          "id": "bed-calm-palette",
+          "heading": "7. Restrict the Palette, Multiply the Texture",
+          "subheading": "Warm neutrals, layered until they feel rich",
+          "body": [
+            "Hotel bedrooms are almost never colourful, and it is not timidity — it is strategy. A restricted palette of warm ivory, oatmeal, taupe and the palest greige lowers the visual temperature of the room, flatters skin in lamplight, and lets texture become the decoration. Bouclé against percale, wool against travertine, smoked oak against brass: in a neutral room, every material is audible. Introduce colour the way hotels do, in one restrained note — a cushion in deep olive, a throw in bitter chocolate, art with a single ochre gesture — and let it be the only voice raised.",
+            "Warmth is the difference between serene and sterile. Choose neutrals with yellow or red undertones rather than blue-grey, paint walls a warm white rather than a brilliant one, and repeat each tone at least three times around the room so the scheme feels intentional. The test is lamplight at 10pm: if the room glows amber and calm, the palette is right; if it turns grey, the undertones are wrong."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205682932424114176/original",
+          "imageAlt": "Calm neutral luxury bedroom with warm ivory walls, taupe upholstered bed, oatmeal linen, smoked oak floor and brass accents",
+          "imageCaption": "Warm neutrals, multiplied textures — colour kept to a single quiet note.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm ivory, oatmeal, taupe, greige, smoked oak, brushed brass.",
+          "furnitureAndMaterials": "Bouclé, percale, wool, travertine, smoked oak, brass.",
+          "lightingRecommendations": "Warm 2700K light to keep neutrals amber, never grey.",
+          "practicalAdvice": "Test paint and fabric samples at night under your actual lamps before committing.",
+          "pinterestCaption": "Warm neutral palette with layered textures in a luxury bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-7"
+        },
+        {
+          "id": "bed-rug-under-bed",
+          "heading": "8. Float the Bed on a Generous Rug",
+          "subheading": "Wool underfoot, sized like a suite",
+          "body": [
+            "In a suite, your feet never meet cold floor. A large, low-pile wool rug runs beneath the bed and extends at least 60 to 90 centimetres beyond it on both sides and at the foot, so the first step of the morning lands on softness and the bed appears to float on a pale island. It is also acoustic: a big rug is why hotel rooms sound hushed, swallowing the echo that hard floors throw back at 6am.",
+            "Size is where most bedrooms fail — a rug that ends at the nightstands looks like a bath mat under a monument. For a king bed, start at 270 by 360 centimetres and go larger if the room allows; the front legs of the bench and any bedside chairs should sit on it. Choose undyed or ivory wool with a subtle texture or a tone-on-tone border, low pile so doors clear and vacuuming is sane, and always a proper underlay. Luxury, here, is measured in centimetres of margin."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205686133902802944/original",
+          "imageAlt": "Large plush ivory wool rug extending beyond king bed on smoked oak floor, bench feet and layered bedding in luxury bedroom",
+          "imageCaption": "A wool rug sized like a suite — margin on every side, hush underfoot.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory undyed wool, smoked oak floor, warm taupe border tones.",
+          "furnitureAndMaterials": "Low-pile wool rug with underlay, smoked oak flooring.",
+          "lightingRecommendations": "Soft daylight to show rug texture; avoid harsh downlights.",
+          "practicalAdvice": "Extend the rug 60–90cm beyond the bed on three sides; front bench legs on the rug.",
+          "pinterestCaption": "Generous ivory wool rug under a luxury hotel bed — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-8"
+        },
+        {
+          "id": "bed-seating-corner",
+          "heading": "9. Create a Seating Corner, Not a Clothes Chair",
+          "subheading": "A chaise, a lamp, a small table — a room within the room",
+          "body": [
+            "The difference between a bedroom and a suite is a second place to be. A chaise longue or a curved bouclé armchair in the corner by the window, with a floor lamp arcing over it and a small travertine side table for tea and a book, turns the room into somewhere you spend the morning, not just the night. It is also, frankly, the piece that stops clothes accumulating on the bed — a chair with a purpose resists becoming a wardrobe.",
+            "Keep the silhouette low and sculptural: a chaise in ivory wool, a slipper chair in oatmeal linen, one cushion in the room's single accent colour. Angle it toward the window or the bed rather than flat against the wall, and give it the same lighting respect as the bedside — a warm, dimmable lamp at reading height. In a smaller room, a window seat with two cushions and a throw achieves the same suite-like generosity in half the footprint."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205686652767567872/original",
+          "imageAlt": "Ivory bouclé chaise longue reading corner in luxury bedroom with brass floor lamp, travertine side table, book and tea cup",
+          "imageCaption": "A chaise, a lamp, a small table — the second place to be that makes a suite.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory bouclé, oatmeal linen, travertine, brushed brass.",
+          "furnitureAndMaterials": "Bouclé chaise or curved armchair, brass floor lamp, stone side table.",
+          "lightingRecommendations": "Dimmable floor lamp at reading height, 2700K.",
+          "practicalAdvice": "Angle the chair toward light or view; a chair flat to the wall reads as storage.",
+          "pinterestCaption": "Bouclé chaise reading corner in a five-star hotel bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-9"
+        },
+        {
+          "id": "bed-tray-ritual",
+          "heading": "10. Style the Small Rituals: Tray, Carafe, Book",
+          "subheading": "The serviced details guests actually remember",
+          "body": [
+            "Ask anyone what made a hotel room feel luxurious and they rarely mention the furniture. They mention the carafe of water by the bed, the tray with glasses, the book left open, the single stem in a vase. These are serviced details, and they cost almost nothing to replicate: a travertine or lacquered tray on the bench or dresser holding a carafe and two glasses, a small vase with white roses or eucalyptus refreshed weekly, a cloth-bound book you are genuinely reading.",
+            "The discipline is editing. One tray, styled once and maintained, reads as intention; surfaces scattered with chargers, receipts and half-empty mugs read as life happening to you. Give every object a home — jewellery in a small stone dish, glasses on the book, phone charging inside the nightstand drawer — and reset the room for two minutes each morning the way housekeeping would. The ritual is the luxury; the objects are just its props."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205686907831582720/original",
+          "imageAlt": "Travertine tray on layered ivory hotel bedding with carafe, glass, white roses, linen napkin and book in morning light",
+          "imageCaption": "Carafe, roses, a book — the serviced details guests actually remember.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Travertine, ivory linen, white roses, warm glass and brass.",
+          "furnitureAndMaterials": "Stone or lacquer tray, glass carafe, ceramic vase, cloth-bound book.",
+          "lightingRecommendations": "Morning light across the bed; candlelight for the evening reset.",
+          "practicalAdvice": "Reset surfaces for two minutes each morning — housekeeping discipline is the effect.",
+          "pinterestCaption": "Styled tray with carafe and roses on luxury hotel bedding — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-10"
+        },
+        {
+          "id": "bed-art-mirror",
+          "heading": "11. Hang One Large Artwork, Leave the Rest Bare",
+          "subheading": "Scale and restraint over gallery walls",
+          "body": [
+            "Suites do not do gallery walls. They hang one large, quiet artwork — an abstract in ivory and taupe, a soft landscape, a line drawing with acres of breathing room — opposite the bed or above the dresser, in a thin brass or ebonised frame, and leave the remaining walls bare. The restraint is the point: in a room designed for rest, art should lower the heart rate, and a single generous piece does that while a cluster of small frames keeps the eye busy.",
+            "Scale generously: artwork at least two-thirds the width of the furniture beneath it, hung with its centre around 150 centimetres from the floor, and lit, if at all, by the room's ambient glow rather than a picture light. A tall leaning mirror in a brass frame is the other hotel staple, placed where it catches window light and doubles the drapery — but never directly opposite the bed if you are superstitious about waking to movement. Bare walls, in this context, are not empty. They are calm, on purpose."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205686978908258304/original",
+          "imageAlt": "Large abstract neutral artwork in thin brushed brass frame above smoked oak dresser with ceramic vessels in luxury bedroom",
+          "imageCaption": "One large, quiet artwork — scale and restraint instead of a gallery wall.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory and taupe abstraction, brushed brass frame, smoked oak dresser.",
+          "furnitureAndMaterials": "Large-scale artwork, thin metal frame, ceramic vessels, oak dresser.",
+          "lightingRecommendations": "Ambient warm light only; no harsh picture light in a sleep space.",
+          "practicalAdvice": "Artwork two-thirds the width of the furniture below, centre at ~150cm.",
+          "pinterestCaption": "Large neutral artwork above a dresser in a luxury hotel bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-11"
+        },
+        {
+          "id": "bed-turndown",
+          "heading": "12. End the Day with a Turndown Ritual",
+          "subheading": "Folded duvet, slippers placed, lights lowered",
+          "body": [
+            "The final hotel gesture is the turndown: duvet folded back in a crisp triangle, pillows plumped and stacked, slippers placed parallel to the bed, a glass of water poured, lamps lowered to a glow and, in the grandest houses, something small and sweet on the pillow. It takes four minutes and it transforms going to bed from a collapse into a ceremony. Rooms, like people, respond to being prepared for.",
+            "Build your own version and keep it identical nightly — consistency is what makes it feel like service rather than effort. Fold the throw over the bench, turn the duvet down on both sides, set out tomorrow's clothes on the chaise, light the candle while you brush your teeth and blow it out last. Add scent if you like it, one signature note — fig, cedar, neroli — used nowhere else in the house, so the bedroom smells like arrival. Then lights out, in true darkness, in a bed dressed like architecture. That is the whole secret, and it was never really about the hotel."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205687058021220352/original",
+          "imageAlt": "Evening hotel turndown with folded ivory duvet, slippers beside bed, warm lamp glow, candle and robe draped on bench",
+          "imageCaption": "The turndown — duvet folded, slippers placed, lights lowered to a glow.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory bedding, warm amber lamplight, oatmeal robe and throw.",
+          "furnitureAndMaterials": "Layered linen bedding, bench, candle, slippers, robe.",
+          "lightingRecommendations": "Lamps dimmed low, candlelight last; blackout drapery closed.",
+          "practicalAdvice": "Keep the ritual identical nightly — consistency is what reads as service.",
+          "pinterestCaption": "Evening turndown ritual in a five-star hotel bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-12"
         }
       ],
+      "closingNote": "A hotel bedroom is not a style; it is a standard of care. Dress the bed in layers, give the headboard architectural presence, keep the bedside symmetrical, light the room in warm strata and seal it in real darkness — then add the rituals. Do those things in that order and the room stops being where you sleep and becomes where you recover. That, more than any single purchase, is what five stars actually means.",
       "relatedArticleSlugs": [
         "8-luxury-walk-in-closet-ideas",
         "12-luxury-bathroom-ideas-private-spa",
-        "15-quiet-luxury-living-room-ideas"
+        "15-quiet-luxury-living-room-ideas",
+        "12-cream-and-beige-living-room-ideas"
       ],
       "affiliateIds": [],
       "seo": {
@@ -1830,52 +2295,157 @@
       "featured": true,
       "isMaisonEdit": true,
       "isLuxuryForLess": true,
-      "heroImage": "/images/editorial/champagne-beige-contemporary-dining-room.jpg",
-      "heroImageAlt": "Serene warm beige interior showing high-hung drapery, warm lighting, and uncluttered styling",
-      "heroImageCaption": "Conceptual interior inspiration: elevated proportions and cohesive warm tones create quiet luxury without excess.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/205707613143302144/original",
+      "heroImageAlt": "Affordable luxury living room with high-hung oatmeal linen curtains, ivory sofa with feather cushions, large rug, oak coffee table, brass floor lamp and oversized matted art",
+      "heroImageCaption": "Proportion, warm light and edited styling — the affordable formula behind an expensive-looking room.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 6,
+      "readingTimeMinutes": 10,
       "publishedAt": "2026-11-20T09:00:00Z",
-      "updatedAt": "2026-12-04T11:00:00Z",
+      "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
-        "A room rarely looks expensive because of a single costly purchase; it looks refined because proportions, colour temperature, and material finishes align harmoniously.",
-        "Before replacing major furniture, consider these seven accessible adjustments used regularly by interior stylists."
+        "Expensive-looking rooms are rarely the ones with the largest budgets. They are the ones where somebody understood proportion: curtains hung to the ceiling rather than the window frame, a rug large enough to hold the furniture, art scaled to the wall instead of apologising to it, and light that flatters plaster, wood and skin in equal measure. Money can buy those decisions, but it cannot substitute for them — which is why a modest room, edited with discipline, so often outclasses a costly one assembled at random.",
+        "The seven moves that follow are the stylist's shortlist, ordered by impact per pound spent. None requires a renovation, a contractor or a single statement purchase. Most can be done in a weekend, several in an afternoon, and together they address the four things the eye actually reads as luxury: height, warmth, weight and restraint. Start at the top of the list, stop when the room settles, and resist the urge to add one more thing."
       ],
       "sections": [
         {
           "id": "budget-curtains",
           "heading": "1. Hang Linen Curtains High and Wide",
+          "subheading": "The cheapest ceiling-raising trick in interior design",
           "body": [
-            "Mounting drapery rods two inches below the ceiling crown and extending six to ten inches past the window frame immediately stretches perceived ceiling height. Choose weighted linen-blend panels that kiss the floor cleanly."
+            "Nothing betrays a budget room faster than curtains that begin at the top of the window and end at the sill. Mount the rod 5 centimetres below the ceiling — or hard against the cornice if you have one — and extend it 15 to 25 centimetres beyond the frame on each side, so the panels stack against the wall and the full width of glass is revealed. The eye reads the curtain line, not the window, as the room's height, and a standard 2.4-metre ceiling suddenly performs like a period apartment. It is the single highest-impact change on this list, and it costs only the difference between short panels and long ones.",
+            "Choose ready-made linen or linen-blend panels in oatmeal, ivory or warm white, and buy them longer than you need so they can be hemmed to just kiss the floor — pooling looks romantic in photographs and dusty in real life. Pinch pleats or a hidden tab heading read tailored; grommets read rental. If the fabric feels thin, sew or clip in a simple lining, or double the panels on each side for fullness: curtain fullness, roughly twice the width of the rod, is what separates hotel drapery from a bedsheet on a pole. Expect to spend the equivalent of a modest dinner out per window, and budget an extra hour with a steamer — creased linen undoes the whole effect."
           ],
-          "practicalAdvice": "Avoid short curtains that end at the windowsill or grommet tops; pleated pinch or hidden-tab linen headers look tailored at any price point."
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205707694718320640/original",
+          "imageAlt": "Tall pinch-pleat oatmeal linen curtains hung near the ceiling and wide of the window in an elegant dining room with round oak table and cane chairs",
+          "imageCaption": "Rod to the ceiling, panels to the floor — proportion does the expensive work.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Oatmeal and ivory linen, warm white walls, oak and cane.",
+          "furnitureAndMaterials": "Linen-blend pinch-pleat panels, slim matte black or brushed brass rod, curtain weights.",
+          "lightingRecommendations": "Sheers behind for daytime diffusion; let morning light rake across the linen texture.",
+          "practicalAdvice": "Measure floor to rod, then hem to a 1cm break. Steam after hanging, never before — gravity is your tailor.",
+          "pinterestCaption": "High and wide linen curtains that make ceilings look taller — affordable luxury trick, Maison Élégance.",
+          "utmContent": "affordable_7_section-1"
         },
         {
           "id": "budget-lighting",
           "heading": "2. Standardise Every Bulb to Warm 2700K",
+          "subheading": "One colour temperature, layered at three heights",
           "body": [
-            "Mixing cool daylight bulbs with warm bedside lamps fractures a room's atmosphere. Replacing every bulb in a living space with high-CRI 2700K warm bulbs instantly unifies plaster, wood, and brass tones."
-          ]
+            "Walk into a room that feels vaguely cheap and the culprit is usually overhead: a cool daylight bulb in the ceiling, a warm lamp in the corner, and a bluish strip under a shelf, each rendering the same wall a different colour. Replace every bulb in the room with warm 2700K, high-CRI (90 or above) equivalents — a full room costs less than a takeaway — and plaster, oak, brass and skin tones immediately agree with one another. Warm light is the light of hotels, restaurants and every interior photograph you have ever saved; cool light is the light of offices and service stations. The furniture does not change. The verdict does.",
+            "Then layer it. Expensive rooms are lit at three heights: something low and glowing (a table lamp with a linen shade), something at standing eye level (a floor lamp or wall sconce), and something high or architectural (a pendant, a picture light, candlelight on a mantel). Two second-hand lamps with new linen shades will outperform one costly ceiling fitting every time, because pools of light create depth where a single overhead source creates interrogation. Put the main lamps on dimmers or smart plugs, keep shades pale and unlined so light escapes upward, and switch the ceiling light off in the evening entirely. Guests will call the room cosy, atmospheric, expensive — they will be describing your bulbs."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205707758106836992/original",
+          "imageAlt": "Evening living room lit by warm 2700K table and floor lamps with linen shades, brass details, ivory sofa and candlelight",
+          "imageCaption": "Pools of warm light at three heights — the hotel trick, at bulb prices.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm ivory, brass, oatmeal linen shades, candlelight amber.",
+          "furnitureAndMaterials": "2700K high-CRI bulbs, linen lampshades, brass or ceramic lamp bases, dimmers.",
+          "lightingRecommendations": "2700K throughout, layered low/mid/high, ceiling light off after dark.",
+          "practicalAdvice": "Buy bulbs in multipacks and replace room by room; keep two spares so a failure never reintroduces a cool bulb.",
+          "pinterestCaption": "Warm 2700K layered lighting that makes any living room look expensive — Maison Élégance.",
+          "utmContent": "affordable_7_section-2"
         },
         {
           "id": "budget-hardware",
           "heading": "3. Upgrade Cabinet Pulls and Door Hardware to Brushed Brass or Bronze",
+          "subheading": "Luxury is felt in the hand before it is seen",
           "body": [
-            "Tactile touchpoints—drawer pulls, door levers, and switch plates—shape how a home feels in the hand. Swapping builder-grade chrome for substantial brushed brass or dark bronze hardware delivers quiet bespoke character in an afternoon."
-          ]
+            "A home is judged, subconsciously, by its touchpoints: the weight of a door lever, the cool solidity of a drawer pull, the click of a switch plate. Builder-grade chrome and hollow aluminium announce their price every time they are touched, and no amount of styling elsewhere quite compensates. Swapping cabinet pulls, knobs and door levers for substantial brushed brass, aged bronze or matte black hardware is an afternoon's work with a screwdriver, and a kitchen's worth of solid-feeling pulls typically costs less than one designer cushion. Choose one metal family and repeat it ruthlessly — kitchen, hallway doors, bathroom — because consistency is what reads as bespoke.",
+            "Proportion matters as much as finish. Longer bar pulls, 128 to 160 millimetres on drawers, look architectural where small knobs look apologetic; cup pulls suit shaker cabinetry and hide fingerprints; knurled or reeded detailing catches light like jewellery. If the budget stretches to one further gesture, repaint tired cabinetry in a warm putty or deep sage before the new hardware goes on — paint plus brass is the classic affordable kitchen transformation, and the before-and-after photographs that fill Pinterest are almost always exactly this. Keep the old hardware in a labelled box if you rent; landlords forgive almost anything that can be unscrewed."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205707814998376448/original",
+          "imageAlt": "Affordable kitchen refresh with putty painted shaker cabinets, brushed brass cup pulls and knobs, marble-look worktop and brass tap",
+          "imageCaption": "Paint plus brushed brass — the afternoon kitchen transformation.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm putty cabinetry, brushed brass, marble-look stone, oak accents.",
+          "furnitureAndMaterials": "Solid brushed brass or bronze pulls and levers, cabinet paint, marble-look worktop.",
+          "lightingRecommendations": "Warm under-cabinet light to make brass glow against painted cabinetry.",
+          "practicalAdvice": "Measure existing screw-hole centres before ordering; matching the drilling makes the swap a true afternoon job.",
+          "pinterestCaption": "Brushed brass cabinet hardware on painted shaker cabinets — budget kitchen luxury, Maison Élégance.",
+          "utmContent": "affordable_7_section-3"
         },
         {
           "id": "budget-coffee-table",
           "heading": "4. Edit Surfaces Using the Rule of Three",
+          "subheading": "One vignette, generously scaled, with room to breathe",
           "body": [
-            "Clear crowded tabletops and style a single grounded vignette: one stack of neutral linen-bound monographs, a natural stone tray or ceramic bowl, and a single sculptural branch."
-          ]
+            "Crowded surfaces are the visual equivalent of talking too much. Clear the coffee table, console and bedside entirely — everything off, into a basket — then rebuild with three elements only: a stack of two or three large, neutral linen-bound books, a single object with material presence (a travertine tray, a handmade ceramic bowl, a stone box), and something alive or sculptural, such as an olive branch, eucalyptus or dried grasses in a heavy vase. Vary the heights, group them off-centre, and leave at least a third of the surface empty. That emptiness is not wasted space; it is the luxury signal, the same restraint that makes a gallery plinth look intentional.",
+            "Scale is where affordable styling usually fails. Small ornaments scattered widely read as clutter at any price, while one generous object reads as a decision. Buy fewer, larger pieces: the biggest ceramic vessel the table can hold, books chosen for their cloth bindings and proportions rather than their titles, a tray that corrals remotes and coasters into architecture. Second-hand and charity-shop shelves are ideal hunting grounds for stone, brass and ceramic with genuine patina — objects that have already lived look collected, and collected is the opposite of bought-in-one-trip. If a surface still feels busy, remove one thing. It will almost always be the right edit."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205707865380356096/original",
+          "imageAlt": "Styled coffee table with stack of neutral art books, travertine tray, ceramic bowl, olive branch in stone vase and brass candle holder",
+          "imageCaption": "Books, stone, branch — three elements, one composed vignette.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Travertine, ivory ceramic, oatmeal book cloth, olive green, brass.",
+          "furnitureAndMaterials": "Linen-bound art books, travertine or marble tray, handmade ceramic, stone vase.",
+          "lightingRecommendations": "Candlelight at table height; avoid overhead glare on stone and ceramic.",
+          "practicalAdvice": "Style in odd numbers and varied heights, then photograph it — the camera reveals clutter the eye forgives.",
+          "pinterestCaption": "Coffee table styling rule of three with art books and travertine tray — Maison Élégance.",
+          "utmContent": "affordable_7_section-4"
+        },
+        {
+          "id": "budget-art",
+          "heading": "5. Go Large with Art and Mirrors",
+          "subheading": "One oversized piece beats a scatter of small frames",
+          "body": [
+            "The gallery wall of small, mismatched frames is charming in a student flat and fatal to any ambition of elegance. Expensive interiors hang art the way they hang curtains: larger than you first think reasonable. One oversized print — 70 by 100 centimetres or bigger — in a slim oak or black frame with a wide white mat will anchor a sofa, console or bed with the calm authority of a commissioned piece, and museum-shop, print-on-demand and vintage poster sources make that scale genuinely affordable. The mat is the secret: generous white space inside the frame is what galleries use, and it makes a modest print look curated rather than reproduced.",
+            "Hang it lower than instinct suggests, with the centre around 145 centimetres from the floor, or 15 to 20 centimetres above the furniture it belongs to, so art and sofa read as one composition. A large mirror does the same work with added light: an arched or round mirror over a console or mantel, leant rather than hung if you rent, doubles the room's brightness and gives the wall a focal point no cluster of small objects can. Add a battery picture light above a favourite piece and the effect turns unmistakably hotel-like for very little money. If you own small art you love, regroup it tightly in matching frames with identical mats — discipline can rescue scale, but it cannot be faked by spacing pieces further apart."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205707922326421504/original",
+          "imageAlt": "Entryway with oversized abstract art print in oak frame with wide white mat above slim console table, ceramic lamp and woven basket",
+          "imageCaption": "Wide mats and generous scale — how modest prints look curated.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm ivory walls, oak frame, white mat, muted abstract tones, brass accent.",
+          "furnitureAndMaterials": "Large-format print, slim oak frame, wide acid-free mat, slim console, ceramic lamp.",
+          "lightingRecommendations": "Battery picture light above the frame for a gallery glow without wiring.",
+          "practicalAdvice": "Centre art at 145cm from the floor; when in doubt, size up — too-large art is a rarer mistake than too-small.",
+          "pinterestCaption": "Oversized matted art above a console table for an expensive-looking entryway — Maison Élégance.",
+          "utmContent": "affordable_7_section-5"
+        },
+        {
+          "id": "budget-paint",
+          "heading": "6. Colour-Drench Walls, Skirting and Doors",
+          "subheading": "Paint is the cheapest architecture you can buy",
+          "body": [
+            "Designers reach for paint when the budget will not stretch to panelling, and the current form of the trick is colour-drenching: walls, skirting boards, architraves, radiators and doors all in a single warm, muted tone — putty, mushroom, soft sage, clay — so the room's edges dissolve and its proportions feel considered rather than defaulted. White woodwork against coloured walls chops a small room into stripes; one continuous colour wraps it like a tailored suit. Two tins of good paint and a weekend of careful cutting-in will do what new furniture cannot, and limewash-look or mineral finishes add the soft, cloudy movement that makes flat walls feel like plaster.",
+            "Choose the colour by the light, not the swatch card. North-facing rooms want warmth — putty and clay over grey — while sunlit rooms can carry cooler sage and stone. Paint large sample cards and move them around the room for a full day before committing; the right tone at noon can turn muddy by lamplight, and lamplight is where the room will be judged. Finish matters too: eggshell or satin on woodwork, matt on walls, both in the same colour, gives a subtle tonal shift that reads as craftsmanship. Carry the colour onto the inside of the front door and the hallway ceiling if you are feeling brave. Guests may not name what changed, but they will use the word 'designed' — and that word is the whole point."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205707971315892224/original",
+          "imageAlt": "Colour-drenched bedroom in warm putty sage limewash-look paint with matching skirting and panelled door, brass lever and linen bedding",
+          "imageCaption": "One colour, every surface — edges dissolve, proportions settle.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm putty-sage walls and woodwork, ivory linen, brass, oak.",
+          "furnitureAndMaterials": "Mineral or limewash-look paint, eggshell for woodwork, brass door lever, linen bedding.",
+          "lightingRecommendations": "Warm 2700K lamplight to deepen the colour in the evening; test samples after dark.",
+          "practicalAdvice": "Sample on large cards, view morning and night, then buy one tin more than calculated — touch-ups must match.",
+          "pinterestCaption": "Colour-drenched putty sage bedroom with painted skirting and door — affordable luxury, Maison Élégance.",
+          "utmContent": "affordable_7_section-6"
+        },
+        {
+          "id": "budget-textiles",
+          "heading": "7. Spend on Touch: Rugs, Inserts and Linen",
+          "subheading": "Luxury is felt before it is seen",
+          "body": [
+            "If one category deserves the largest share of a small budget, it is textiles — because textiles are where the body meets the room. A rug that is too small, floating like a bath mat under the coffee table, shrinks everything above it; the largest rug you can fit, with at least the front legs of sofa and chairs on it, makes the same furniture look settled and intentional. Affordable flatweaves and wool-look rugs in ivory and oatmeal achieve the effect, and layering a smaller patterned or jute rug beneath adds the collected depth designers charge for. Underlay is not optional: it is the difference between a rug that feels substantial underfoot and one that skates.",
+            "Apply the same logic upward. Replace hollow polyester cushion pads with feather or feather-blend inserts one size larger than the cover — a 50-centimetre insert in a 45-centimetre cover — and cushions acquire the soft, karate-chopped plumpness of a hotel sofa for a few pounds each. Washed linen or linen-blend cushion covers, a single generous throw in wool or cotton knit, and bedding in crisp cotton percale rather than shiny microfibre complete the transformation. None of these purchases photographs as dramatically as a new sofa, but together they change how every seat, bed and bare foot in the home feels — and feeling, in the end, is what expensive actually means."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205708025682460672/original",
+          "imageAlt": "Layered textiles with large ivory rug over jute, feather-filled linen cushions in ivory oatmeal and sage, washed linen throw and oak side table",
+          "imageCaption": "Feather inserts, washed linen, a rug that holds the room — touch is the tell.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory and oatmeal textiles, sage accent cushions, jute, warm oak.",
+          "furnitureAndMaterials": "Wool-look or flatweave rug, jute layer, feather inserts, washed linen covers and throw.",
+          "lightingRecommendations": "Soft side light to reveal textile texture; avoid harsh overhead on pale fabrics.",
+          "practicalAdvice": "Size cushion inserts 5cm larger than covers, and always use rug underlay — substance underfoot sells the illusion.",
+          "pinterestCaption": "Layered rug and feather linen cushions for an expensive-looking living room — Maison Élégance.",
+          "utmContent": "affordable_7_section-7"
         }
       ],
       "relatedArticleSlugs": [
         "15-quiet-luxury-living-room-ideas",
         "10-breathtaking-luxury-dining-room-ideas",
-        "12-luxury-bedroom-ideas-five-star-hotel"
+        "12-luxury-bedroom-ideas-five-star-hotel",
+        "12-cream-and-beige-living-room-ideas"
       ],
       "affiliateIds": [],
       "seo": {
@@ -1903,7 +2473,16 @@
         "utmCampaign": "luxury_for_less",
         "utmContent": "affordable_7_ways",
         "status": "ready"
-      }
+      },
+      "keyTakeaways": [
+        "Hang curtains high and wide: mount the rod 5cm below the ceiling and 15–25cm beyond the frame, with weighted linen-blend panels that just kiss the floor — instant ceiling height for the price of extra fabric.",
+        "Standardise every bulb to warm 2700K, high-CRI light and layer lamps at three heights; mixed colour temperatures are the fastest way to make good furniture look cheap.",
+        "Swap builder-grade chrome for substantial brushed brass or bronze hardware — cabinet pulls, door levers, switch plates. Touchpoints are where a home feels expensive in the hand.",
+        "Edit surfaces with the rule of three: one stack of books, one stone or ceramic object, one sculptural branch. Negative space is what separates styling from clutter.",
+        "Go large and paint boldly: one oversized wide-matted print, and colour-drenched walls, skirting and doors in warm putty or sage — scale and paint are the cheapest architecture.",
+        "Spend on touch, save on show: feather cushion inserts, washed linen and the largest rug you can fit will outperform any ornament — luxury is felt before it is seen."
+      ],
+      "closingNote": "An expensive-looking home is an edited one. Raise the curtains, warm the light, weight the hardware, clear the surfaces, scale up the art, drench the paintwork and spend what remains on the things your hands and feet actually touch. Do those seven things in order and the room stops apologising for its budget — because proportion, warmth and restraint were never for sale in the first place."
     },
     {
       "id": "art-05",
@@ -2142,41 +2721,223 @@
       "status": "published",
       "featured": false,
       "isDiningCollection": true,
-      "heroImage": "/images/editorial/modern-black-gold-luxury-dining-room.jpg",
-      "heroImageAlt": "Modern black and gold luxury dining room with matte charcoal brass-inlaid walls and Nero Marquina marble table",
-      "heroImageCaption": "Conceptual interior inspiration: matte charcoal panelling with slim brushed gold inlay and black marble.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/205671770370342912/original",
+      "heroImageAlt": "Black and gold luxury dining room with matte charcoal boiserie, brushed brass inlay, Nero Marquina marble table, ivory boucle chairs and sculptural gold chandelier",
+      "heroImageCaption": "Matte charcoal boiserie, Nero Marquina marble and brushed brass — black and gold kept architectural.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 6,
+      "readingTimeMinutes": 9,
       "publishedAt": "2026-11-12T09:00:00Z",
-      "updatedAt": "2026-12-02T09:00:00Z",
+      "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
-        "Black and gold can veer ostentatious if executed in high-gloss lacquer and mirror chrome. Yet when black is rendered in chalky matte charcoal and gold is softened to brushed satin brass, the effect is unmistakably architectural."
+        "Black and gold is the most theatrical pairing in interior design, and the easiest to get wrong. In high-gloss lacquer and mirror-polished chrome it can feel like a nightclub; rendered in chalky matte charcoal, honed black marble and brushed satin brass, it becomes something else entirely — architectural, composed, almost Parisian. The difference is never the colours themselves. It is the finish, the proportion, and how much pale, quiet material you allow to stand between them.",
+        "A successful black and gold dining room is built like a good suit: a dark, tailored ground, a few precise lines of metal, and enough ivory, stone and candlelight to keep the drama human. These ten ideas work from the walls inward — panelling, marble, lighting, chairs, mirror, textiles and the table itself — so the room glows at dinner without swallowing the people sitting in it."
+      ],
+      "keyTakeaways": [
+        "Keep black matte and gold brushed: chalky charcoal walls and satin brass read architectural, while gloss black and mirror chrome read ostentatious.",
+        "Let Nero Marquina marble do the pattern work — its white calcite veining breaks up dark massing and echoes ivory linen and upholstery.",
+        "Hang the chandelier 75–90cm above the tabletop and layer it with sconces and candlelight at 2700K; one overhead source flattens a dark room.",
+        "Balance roughly 70% dark ground, 20% ivory or cream, and no more than 10% gold — the metal should be punctuation, not upholstery.",
+        "Use antiqued smoked mirror, not clear mirror, to bounce candlelight and double the chandelier without hard reflections.",
+        "Finish at the table: matte black stoneware, brushed gold cutlery, crystal and tall candlesticks carry the palette to where guests actually sit."
       ],
       "sections": [
         {
           "id": "bg-matte-walls",
           "heading": "1. Contrast Chalky Matte Charcoal with Brushed Brass Inlay",
+          "subheading": "The dark ground everything else stands on",
           "body": [
-            "Deep charcoal wall panelling (#242220) absorbs harsh daylight and makes warm metallic lines glow gently."
+            "Begin with the walls, and keep them matte. A chalky charcoal — think #242220, softened with a whisper of brown — absorbs harsh daylight instead of reflecting it, so the room feels enveloping rather than stark. Flat colour alone can look like a coat of paint; boiserie panelling gives the darkness architecture. Slim raised mouldings, a picture rail and a deeper skirting turn four dark planes into a composed, almost Haussmann envelope, and shadow does the decorating.",
+            "Into that panelling, set hairlines of brushed brass inlay — 6 to 10mm strips following the panel geometry, never wider. Brushed, not polished, is the crucial word: satin brass glows in candlelight where mirror gold glares. Keep the inlay to one or two walls, ideally the one behind the sideboard or the head of the table, so it reads as a drawn line rather than a cage. The same brass should reappear in sconces and chair legs, tying the room together at three heights."
           ],
-          "imageUrl": "/images/editorial/modern-black-gold-luxury-dining-room.jpg",
-          "imageAlt": "Matte black and brushed gold dining room",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205671832261492736/original",
+          "imageAlt": "Matte charcoal boiserie wall panelling with slim brushed brass inlay and brass sconces in a black and gold dining room",
+          "imageCaption": "Chalky charcoal boiserie with hairline brass inlay — drama with discipline.",
           "imageSourceType": "conceptual_ai",
-          "pinterestCaption": "Black and gold luxury dining room with Nero Marquina marble — Maison Élégance.",
-          "utmContent": "black_gold_detail"
+          "colourPaletteDetails": "Chalky charcoal #242220, brushed satin brass, ivory accents.",
+          "furnitureAndMaterials": "Painted timber boiserie, brass inlay strips, matte emulsion finish.",
+          "lightingRecommendations": "Brass wall sconces at 160–170cm, 2700K, dimmable.",
+          "practicalAdvice": "Sample charcoal on the wall and live with it for a day; it shifts dramatically between noon and candlelight.",
+          "pinterestCaption": "Matte charcoal boiserie with brushed brass inlay in a luxury black and gold dining room — Maison Élégance.",
+          "utmContent": "black_gold_10_section-1"
         },
         {
           "id": "bg-nero-marquina",
           "heading": "2. Anchor the Room with Veined Nero Marquina Marble",
+          "subheading": "Black stone, drawn through with white lightning",
           "body": [
-            "Crisp white calcite veining across black Spanish marble breaks up dark massing and naturally echoes ivory table linens."
-          ]
+            "If the walls are the suit, the table is the stone set into it. Nero Marquina, quarried in the Basque country, is the classic black dining marble for a reason: a near-black ground shot through with crisp white calcite veining, occasionally warmed by a thread of gold. That veining is doing serious compositional work. It breaks up what would otherwise be a slab of darkness, echoes ivory linen and upholstery, and gives every place setting a naturally patterned ground.",
+            "Choose the finish with intention. Honed marble feels matte and contemporary and hides fingerprints; polished marble mirrors the chandelier and doubles the candlelight, at the cost of showing every ring and crumb. Either way, seal it — black marble records lemon, wine and vinegar with enthusiasm. A rectangular top of 220–260cm seats eight to ten comfortably; pair it with a brushed brass pedestal or slab legs so the stone appears to float, and keep at least 90cm of clear floor behind each chair."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205671888792322048/original",
+          "imageAlt": "Nero Marquina black marble dining table with white veining, brushed brass base, black stoneware and crystal glassware",
+          "imageCaption": "Nero Marquina marble — white veining against black stone, brass beneath.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Nero Marquina black, calcite white, brushed brass, crystal.",
+          "furnitureAndMaterials": "Honed or polished marble top, brass pedestal or slab base.",
+          "lightingRecommendations": "Candlelight and low chandelier light to catch the veining; avoid harsh downlights on polished stone.",
+          "practicalAdvice": "Seal black marble on installation and use coasters and trivets — acid etches it permanently.",
+          "pinterestCaption": "Nero Marquina marble dining table with white veining and brushed brass base — Maison Élégance.",
+          "utmContent": "black_gold_10_section-2"
+        },
+        {
+          "id": "bg-chandelier",
+          "heading": "3. Make the Chandelier Sculpture, Not Just Lighting",
+          "subheading": "One gold gesture, hung at conversation height",
+          "body": [
+            "In a dark room the chandelier is not a fitting; it is the ceiling's artwork and the table's jewellery in one. Sculptural brushed-brass forms — branching arms, clustered alabaster globes, a ring of hand-blown glass — suit black walls far better than crystal cascades, which can tip the room toward ballroom. Scale it generously: roughly half to two-thirds the width of the table, so a 240cm table carries a fitting 120–150cm across, and hang its lowest point 75–90cm above the tabletop, low enough to pool light on faces, high enough to see across.",
+            "Then refuse to let it work alone. A single overhead source in a charcoal room carves hard shadows and leaves the corners dead. Layer brass sconces on the panelled walls, a pair of table lamps on the sideboard, and real candles on the table, all at 2700K and on dimmers. Three heights of warm light are what turn black from flat to velvety — and they are why these rooms photograph so beautifully after dark."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205671951698493440/original",
+          "imageAlt": "Sculptural brushed gold chandelier with glass globes over a black marble dining table in a charcoal dining room",
+          "imageCaption": "A sculptural brass chandelier, hung low over black marble.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Brushed brass, warm alabaster glass, charcoal, candlelight amber.",
+          "furnitureAndMaterials": "Brushed brass frame, alabaster or opal glass shades.",
+          "lightingRecommendations": "2700K, dimmable, lowest point 75–90cm above the tabletop; sconces and candles as second and third layers.",
+          "practicalAdvice": "Check sightlines seated: you should see the person opposite without ducking under the fitting.",
+          "pinterestCaption": "Sculptural brushed gold chandelier over a black marble dining table — Maison Élégance.",
+          "utmContent": "black_gold_10_section-3"
+        },
+        {
+          "id": "bg-chairs",
+          "heading": "4. Choose Chairs for Silhouette: Black Velvet, Brass Legs",
+          "subheading": "Comfort that reads as sculpture from the door",
+          "body": [
+            "Dining chairs are the room's repeated motif — eight or ten identical silhouettes in a row — so their outline matters as much as their comfort. Curved, enveloping backs in black cotton velvet give a charcoal room its softness; velvet drinks light, which is precisely why it looks expensive next to marble and brass. Slim brushed-brass legs or a brass sabre base lift the dark upholstery off the floor and repeat the inlay line from the walls at ankle height.",
+            "Mind the dimensions that decide whether dinner lasts three hours or forty minutes. Seat height around 46–48cm, a back that supports the shoulder blades without forcing posture, and arms only on the two host chairs — armed side chairs slow people down and crowd the table. If all-black seating feels too funereal, alternate: black velvet side chairs with ivory bouclé hosts, a quiet inversion that photographs beautifully and marks the ends of the table."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205672009470836736/original",
+          "imageAlt": "Black velvet dining chairs with curved backs and brushed brass legs around a black marble dining table",
+          "imageCaption": "Black velvet, curved backs, brass legs — chairs as repeated sculpture.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Black cotton velvet, brushed brass, ivory bouclé on host chairs.",
+          "furnitureAndMaterials": "Cotton velvet upholstery, solid brass or brass-clad legs, foam-and-feather seat pads.",
+          "lightingRecommendations": "Low side light to model the velvet pile; avoid overhead glare on dark fabric.",
+          "practicalAdvice": "Order one chair first and sit through a meal in it before committing to ten.",
+          "pinterestCaption": "Black velvet dining chairs with brushed brass legs in a luxury dining room — Maison Élégance.",
+          "utmContent": "black_gold_10_section-4"
+        },
+        {
+          "id": "bg-mirror",
+          "heading": "5. Double the Candlelight with Antiqued Smoked Mirror",
+          "subheading": "Reflection, softened to a glow",
+          "body": [
+            "Clear mirror in a black room is a hard, silvery interruption. Antiqued smoked mirror — bronze or grey-tinted, with the foxed, clouded edges of old mercury glass — is something else: it returns light as a haze rather than an image, doubling the chandelier and the candles without ever showing you the kitchen door. Panelled into the boiserie with slim brass framing, a wall of smoked mirror becomes the room's second window, and the one that works best at night.",
+            "Placement is everything. Put mirror where it reflects something worth seeing — the chandelier, the panelled wall opposite, a window's last light — never directly behind a seated guest's head, where movement becomes a distraction. A grid of large panels, each at least 60cm wide, reads as architecture; small bevelled tiles read as a hotel corridor from 1987. In a smaller dining room, one tall arched smoked mirror leaning above the sideboard achieves most of the effect for a fraction of the joinery."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205672590293860352/original",
+          "imageAlt": "Antiqued smoked mirror wall panels with brass framing reflecting a gold chandelier in a black dining room",
+          "imageCaption": "Antiqued smoked mirror — candlelight doubled, reflections softened.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Smoked bronze mirror, charcoal, brushed brass, amber candlelight.",
+          "furnitureAndMaterials": "Antiqued mirror glass, slim brass or ebonised timber framing.",
+          "lightingRecommendations": "Position to catch chandelier and candlelight; keep sconces off the mirror wall to avoid glare.",
+          "practicalAdvice": "Ask for antiquing samples — intensity varies wildly, and too much foxing looks like damage.",
+          "pinterestCaption": "Antiqued smoked mirror panels with brass framing in a black and gold dining room — Maison Élégance.",
+          "utmContent": "black_gold_10_section-5"
+        },
+        {
+          "id": "bg-ivory",
+          "heading": "6. Give the Darkness Air: Ivory, Cream and Pale Stone",
+          "subheading": "The 20 percent that makes the 70 percent work",
+          "body": [
+            "Every memorable black and gold room is secretly a three-colour room. Ivory is the mediator: a cream wool rug under the table, pale linen, bouclé or stone-coloured upholstery, travertine or alabaster in the lamps. Without it, charcoal walls, black marble and black chairs merge into a single dark mass and the brass has nothing to strike against. With it, each dark element separates, and the gold reads as warmth rather than glitter.",
+            "Think in proportions — roughly 70 percent dark ground, 20 percent ivory and cream, 10 percent gold — and spend the pale share where the eye lands first. A rug sized so every chair leg stays on it when pulled out, at least 60cm beyond the table on all sides, defines the dining zone and softens the acoustics of stone and panelling. Ivory seat pads or host chairs lift the middle of the room. Even the ceiling can join in: a warm off-white above charcoal walls keeps the room from closing over like a lid."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205672677296308224/original",
+          "imageAlt": "Black and gold dining room balanced with cream wool rug, ivory boucle chairs and pale linen runner on black marble table",
+          "imageCaption": "Ivory and cream give black and gold their air — and their contrast.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory, cream wool, charcoal, black marble, brushed brass.",
+          "furnitureAndMaterials": "Wool or wool-blend rug, bouclé upholstery, washed linen, travertine.",
+          "lightingRecommendations": "Warm 2700K light flatters cream textiles; cool light turns them grey against black.",
+          "practicalAdvice": "Choose a rug with a low, dense pile — dining chairs need to slide, and crumbs need to vacuum out.",
+          "pinterestCaption": "Cream rug and ivory boucle chairs balancing a black and gold dining room — Maison Élégance.",
+          "utmContent": "black_gold_10_section-6"
+        },
+        {
+          "id": "bg-sideboard",
+          "heading": "7. Ground One Wall with a Black Lacquer Sideboard",
+          "subheading": "Storage, serving surface and stage set in one",
+          "body": [
+            "A dining room needs one piece of furniture that is not the table, and the sideboard earns its place three times over: it stores the good glassware, it serves as the drinks and dessert station that keeps the table clear, and it stages the wall behind it. In black lacquer — here, and only here, a soft satin sheen is welcome — with long brushed-brass handles, it echoes the walls while standing slightly proud of them, especially against panelling or smoked mirror.",
+            "Style its top like a still life with a job to do. A pair of brass table lamps with ivory shades for the room's second light layer, a sculptural vessel with branches for height, a tray that corrals decanters and glasses. Above it, hang one large artwork rather than a gallery of small frames; in a dark room, scale is confidence. Keep the sideboard's top at 80–90cm and its depth near 45cm, so serving dishes and elbows both fit, and leave breathing room at each end rather than wall-to-wall cabinetry."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205672755289391104/original",
+          "imageAlt": "Black lacquer sideboard with brushed brass handles, brass table lamps and large abstract gold artwork in charcoal dining room",
+          "imageCaption": "A black lacquer sideboard stages the wall — lamps, art and serving space.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Satin black lacquer, brushed brass, ivory shades, gold-toned art.",
+          "furnitureAndMaterials": "Lacquered timber or MDF, solid brass handles, stone or timber top.",
+          "lightingRecommendations": "Pair of table lamps at 2700K as the room's second lighting layer.",
+          "practicalAdvice": "Fit soft-close drawers for cutlery and linen; a sideboard you use weekly stays styled, one you don't becomes storage.",
+          "pinterestCaption": "Black lacquer sideboard with brass handles and lamps in a luxury dining room — Maison Élégance.",
+          "utmContent": "black_gold_10_section-7"
+        },
+        {
+          "id": "bg-tablescape",
+          "heading": "8. Set the Table in Black Stoneware and Gold Cutlery",
+          "subheading": "Where the palette meets the guest",
+          "body": [
+            "Guests experience the room at table height, so the setting is where black and gold either becomes hospitality or stays a mood board. Matte black stoneware — slightly irregular, handmade-looking rims — sits beautifully on Nero Marquina, its softness against the marble's polish. Brushed gold cutlery repeats the room's metal in the hand; choose a satin finish and a balanced weight, because cutlery that looks right and feels tinny undoes the whole effect in one bite.",
+            "Crystal is the third material, and it matters more here than in a pale room: in candlelight, cut glass throws the sparks that black surfaces absorb. Tall, slender candlesticks in brass, at two or three heights, with ivory tapers, give the table its skyline — keep flames below eye level or above it, never exactly at it. Dark linen napkins, a low arrangement of branches or a single sculptural bowl, and the table is dressed. Everything else — chargers, place cards, favours — is optional, and usually better omitted."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205672820305297408/original",
+          "imageAlt": "Luxury tablescape on black marble with matte black stoneware plates, brushed gold cutlery, crystal glasses and brass candlesticks",
+          "imageCaption": "Black stoneware, gold cutlery, crystal and candlelight — the palette at hand height.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Matte black stoneware, brushed gold, crystal, ivory candle wax, dark linen.",
+          "furnitureAndMaterials": "Stoneware, PVD-coated gold cutlery, lead-free crystal, solid brass candlesticks.",
+          "lightingRecommendations": "Ivory taper candles at varied heights; flames clear of seated eye level.",
+          "practicalAdvice": "Check gold cutlery is dishwasher-safe PVD, not plated — plating wears within a year of weekly use.",
+          "pinterestCaption": "Black stoneware and brushed gold cutlery tablescape on black marble — Maison Élégance.",
+          "utmContent": "black_gold_10_section-8"
+        },
+        {
+          "id": "bg-drapes",
+          "heading": "9. Dress the Windows Floor to Ceiling",
+          "subheading": "Charcoal velvet, ivory sheers, one brass line",
+          "body": [
+            "Windows are where a dark dining room negotiates with daylight. The elegant answer is two layers on one brushed-brass rod: ivory or warm-white sheers that soften noon glare and give privacy without stealing light, and full-length charcoal velvet drapes that close at night to complete the cocoon. Velvet's pile echoes the chairs, its weight improves the acoustics, and its folds catch candlelight in vertical bands that rhyme with the boiserie.",
+            "Hang them high and wide — rod as close to the ceiling as the architecture allows, extending 25–30cm beyond the window each side, hems just kissing the floor. Skimpy curtains are the fastest way to make an expensive room look rented. If the room has no real windows, steal the gesture anyway: a full-height draped wall behind the host chair, in charcoal wool or velvet, gives the table a theatrical backdrop and softens a hard, echoing end wall."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205672985099501568/original",
+          "imageAlt": "Floor-to-ceiling charcoal velvet drapes and ivory sheers on brushed brass rod in black and gold dining room",
+          "imageCaption": "Charcoal velvet and ivory sheers — daylight softened, night completed.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Charcoal velvet, ivory sheer linen, brushed brass rod.",
+          "furnitureAndMaterials": "Cotton or wool velvet, linen sheers, solid brass pole and rings.",
+          "lightingRecommendations": "Sheers diffuse daylight; closed velvet deepens candlelight contrast at night.",
+          "practicalAdvice": "Interline the velvet — it hangs in deeper folds and insulates a room built for long evenings.",
+          "pinterestCaption": "Charcoal velvet drapes with ivory sheers and brass rod in a luxury dining room — Maison Élégance.",
+          "utmContent": "black_gold_10_section-9"
+        },
+        {
+          "id": "bg-finishing",
+          "heading": "10. Edit the Gold, Then Add Art and Something Living",
+          "subheading": "The final 10 percent, and the discipline behind it",
+          "body": [
+            "The last idea is a rule disguised as styling: count the gold. Chandelier, sconces, inlay, chair legs, cutlery, candlesticks, picture frame, lamp bases — a black and gold room accumulates metal at every decision, and past a certain density the effect flips from tailored to themed. Walk the room and remove or darken one gold element in every view. What remains will look more expensive, not less; scarcity is what makes brass read as jewellery.",
+            "Then soften the architecture with the two things it cannot supply itself: art and life. One large, moody abstract or a dark still life with gilded tones, hung lower than instinct suggests — centre near 145cm — gives the charcoal wall a focal point that is not a mirror. A sculptural black vessel with olive branches, magnolia or dried grasses on the sideboard or table brings the organic line every rectilinear room needs. Finish with scent, low and woody, and stop. The room is done when removing one more thing would make it better — and you actually remove it."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205673081455247360/original",
+          "imageAlt": "Finished black and gold dining corner with moody abstract artwork, brass sconce, black vase with olive branches and ivory chair",
+          "imageCaption": "Art, branches and edited gold — the finishing discipline.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Charcoal, antique gold tones, olive green, ivory, black ceramic.",
+          "furnitureAndMaterials": "Framed canvas or photographic art, ceramic vessel, natural branches.",
+          "lightingRecommendations": "Picture light or focused sconce at 2700K to warm dark artwork.",
+          "practicalAdvice": "Photograph the room and squint: if gold sparkles from more than three places in one frame, edit one out.",
+          "pinterestCaption": "Moody artwork and olive branches finishing a black and gold dining room — Maison Élégance.",
+          "utmContent": "black_gold_10_section-10"
         }
       ],
+      "closingNote": "The rooms that make black and gold feel timeless share one discipline: restraint in the metal, generosity in the light. Build the dark architecture first — matte walls, veined marble, a rug that holds the table — then add brass the way a jeweller adds gold to a black dress, in a few exact places. Sit down, light the candles, and let the ivory, crystal and faces do the rest. Drama, done properly, is mostly editing.",
       "relatedArticleSlugs": [
         "10-breathtaking-luxury-dining-room-ideas",
         "15-quiet-luxury-living-room-ideas",
-        "7-affordable-ways-make-home-look-expensive"
+        "7-affordable-ways-make-home-look-expensive",
+        "12-cream-and-beige-living-room-ideas"
       ],
       "affiliateIds": [],
       "seo": {
