@@ -1745,49 +1745,261 @@
       "status": "published",
       "featured": true,
       "isMaisonEdit": true,
-      "heroImage": "/images/editorial/five-star-hotel-luxury-bedroom.jpg",
-      "heroImageAlt": "Five-star hotel luxury bedroom with channel-tufted cream bouclé headboard and champagne velvet throw",
-      "heroImageCaption": "Conceptual interior inspiration: primary suite layered in cream bouclé, crisp Belgian linen, and brushed brass.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/205678093275234304/original",
+      "heroImageAlt": "Five-star hotel luxury bedroom with layered ivory linen bedding, tall channel-tufted upholstered headboard, symmetrical smoked oak nightstands and brass lamps",
+      "heroImageCaption": "Layered ivory linen, a channel-tufted headboard wall and matched bedside lamps — the five-star formula, edited calm.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 7,
+      "readingTimeMinutes": 12,
       "publishedAt": "2026-11-24T09:00:00Z",
-      "updatedAt": "2026-12-05T14:00:00Z",
+      "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
-        "What separates an ordinary bedroom from a five-star suite in Paris or Milan is disciplined calm. Five-star rooms eliminate cord clutter, invest in tactile headboards, and dress the bed with architectural crispness.",
-        "Here are twelve thoughtful design choices that bring serene hotel luxury home."
+        "The great hotel bedrooms — a suite above the Place Vendôme, a quiet floor at Claridge's, a ryokan-inspired room in Kyoto — share a quality that has little to do with thread count. It is edited calm. Nothing shouts, nothing is left to chance, and everything the eye lands on, from the fold of the top sheet to the weight of the curtain, has been considered twice. The bed is dressed like architecture, the light falls in layers rather than floods, and the palette is restrained enough that texture does the talking.",
+        "None of that requires a concierge. It requires twelve disciplined decisions, made in the right order: bedding first, then the headboard wall, symmetry at the bedside, layered light, true darkness, and finally the small rituals — a tray, a bench, a turned-down duvet — that make a room feel serviced rather than merely furnished. Work through them and an ordinary primary bedroom acquires the particular hush of a five-star suite."
+      ],
+      "keyTakeaways": [
+        "Dress the bed in layers, not a set: crisp percale sheets, a folded top sheet over the duvet, a quilted coverlet and one throw — hotels build warmth in strata you can shed.",
+        "Make the headboard a wall, not a cushion: a tall, channel-tufted upholstered panel in ivory bouclé or linen anchors the room visually and softens it acoustically.",
+        "Symmetry is the hotel signature: matched nightstands, matched lamps and matched styling either side of the bed read as calm before a single detail registers.",
+        "Layer light at three heights — pendants or sconces at the headboard, lamps at the bedside, candles or a floor lamp beyond — all warm, around 2700K, and dimmable.",
+        "True darkness is a luxury: ceiling-tracked blackout drapery over sheers, hung high and wide, gives the sealed, silent sleep hotels are actually selling.",
+        "Finish with ritual, not objects: a bench at the foot, a tray with carafe and book, slippers placed, duvet turned down — small serviced gestures complete the illusion."
       ],
       "sections": [
         {
-          "id": "bed-headboard",
-          "heading": "1. Invest in an Oversized Upholstered Bouclé or Linen Headboard",
+          "id": "bed-layered-bedding",
+          "heading": "1. Dress the Bed in Layers, the Hotel Way",
+          "subheading": "Triple sheeting, a coverlet, and one throw — warmth in strata",
           "body": [
-            "A tall channel-tufted or wide-winged headboard upholstered in warm ivory bouclé immediately anchors the room acoustically and visually, framing the bed like a bespoke architectural feature."
+            "Hotels never dress a bed with a matching set. They build it in strata: a fitted sheet pulled drum-tight, a flat sheet, the duvet, then a second flat sheet folded back over the duvet's top edge — the crisp white band you see in every suite photograph. Over that goes a quilted coverlet or matelassé bedspread, folded at the foot or drawn up to the pillows, and finally one throw in cashmere, alpaca or washed linen, placed with apparent carelessness and actual precision. Each layer can be shed as the night warms, which is precisely why hotel beds sleep so well.",
+            "Choose long-staple cotton percale for the sheets — matte, cool, and crisper than sateen — in white or the palest ivory, and iron or steam at least the pillowcases and the folded top band. Pillows follow the hotel rule of four: two firmer sleeping pillows against the headboard, two softer in front, with a single long lumbar cushion if you want a tailored finish. Resist the cushion pile. Five-star beds look abundant because the layers are generous, not because they are crowded."
           ],
-          "imageUrl": "/images/editorial/five-star-hotel-luxury-bedroom.jpg",
-          "imageAlt": "Channel-tufted cream bouclé headboard in a luxury primary bedroom",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205679579556216832/original",
+          "imageAlt": "Layered five-star hotel bedding with crisp white percale sheets folded over duvet, ivory quilted coverlet, oatmeal throw and plump pillows",
+          "imageCaption": "Triple sheeting and a quilted coverlet — warmth built in layers you can shed.",
           "imageSourceType": "conceptual_ai",
-          "pinterestCaption": "Five-star hotel bedroom with cream bouclé headboard and brass sconces — Maison Élégance.",
-          "utmContent": "hotel_bedroom_headboard"
+          "colourPaletteDetails": "White and ivory percale, oatmeal throw, warm taupe lumbar cushion.",
+          "furnitureAndMaterials": "Long-staple cotton percale, down or down-alternative duvet, quilted cotton coverlet, cashmere or washed-linen throw.",
+          "lightingRecommendations": "Morning light across the bed; avoid overhead glare on white linen.",
+          "practicalAdvice": "Buy two sets of sheets and rotate weekly; hotel crispness is mostly laundry discipline, not price.",
+          "pinterestCaption": "Layered hotel bedding with crisp white sheets, ivory coverlet and oatmeal throw — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-1"
         },
         {
-          "id": "bed-lighting",
-          "heading": "2. Swap Table Lamps for Hardwired Brass Bedside Sconces",
+          "id": "bed-headboard-wall",
+          "heading": "2. Make the Headboard a Wall, Not a Cushion",
+          "subheading": "Channel-tufted upholstery with architectural presence",
           "body": [
-            "Wall-mounted brushed brass sconces with warm linen shades free up valuable nightstand surface area for a single carafe, art book, or floral bud vase—giving the bedside an unmistakably tailored hotel silhouette."
-          ]
+            "In a great suite the headboard is not furniture; it is architecture. A panel that rises 140 to 160 centimetres from the floor and extends beyond the mattress on both sides — sometimes the full width of the wall — frames the bed the way a proscenium frames a stage. Upholstered in ivory bouclé, washed linen or a fine wool, channel-tufted in vertical flutes, it also does quiet acoustic work, absorbing the echo that makes ordinary bedrooms feel bare. It is the single purchase that most changes how the room photographs and how it feels at midnight.",
+            "Proportion is everything. The panel should start just above the mattress line, or run to the floor behind the nightstands for a fully tailored wall, and its top edge should clear the pillows by at least 60 centimetres. Trim it, if you like, with a hairline of brushed brass or a smoked-oak shadow gap where it meets the wall. Keep the fabric plain and let the fluting cast the pattern; a busy headboard in a calm room is like a loud voice in a library."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205680960849575936/original",
+          "imageAlt": "Tall channel-tufted ivory bouclé headboard wall with smoked oak and brass trim, wall sconces and king bed in a luxury hotel bedroom",
+          "imageCaption": "A headboard treated as architecture — fluted ivory bouclé, brass hairline, acoustic calm.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory bouclé, smoked oak, brushed brass, warm white walls.",
+          "furnitureAndMaterials": "Channel-tufted upholstered panel in bouclé or linen, timber or brass trim.",
+          "lightingRecommendations": "Sconces or pendants mounted on or beside the panel at 150–160cm, 2700K.",
+          "practicalAdvice": "Measure ceiling height first; in rooms under 2.6m, stop the panel 30cm below the cornice to keep the proportions elegant.",
+          "pinterestCaption": "Channel-tufted ivory headboard wall in a five-star hotel bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-2"
         },
         {
-          "id": "bed-drapery",
-          "heading": "3. Layer Sheer Linen Under Blackout Velvet Drapery",
+          "id": "bed-symmetrical-nightstands",
+          "heading": "3. Keep the Bedside Perfectly Symmetrical",
+          "subheading": "Matched nightstands, matched lamps, matched calm",
           "body": [
-            "Double drapery tracks let soft daylight filter through sheer Belgian voile during the afternoon while heavyweight lined drapery closes cleanly for uninterrupted rest at night."
-          ]
+            "Walk into any five-star suite and your eye relaxes before you know why. The answer is symmetry. Two identical nightstands, two identical lamps, two small arrangements mirrored across the bed — the composition is resolved, so the mind stops scanning. Asymmetry may be charming in a sitting room; at the bedside it reads as unfinished. Hotels understood this a century ago and have never deviated.",
+            "Choose nightstands with presence: 55 to 65 centimetres wide, drawers rather than open shelves so the clutter of charging cables and hand cream disappears, in smoked oak, ebonised timber or lacquer with a stone top — travertine is the current hotel favourite. Style each side identically but not robotically: a lamp, a small stack of books, a carafe and glass, one stem in a bud vase. Leave a third of the surface empty. That emptiness is the luxury."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205681196535906304/original",
+          "imageAlt": "Symmetrical smoked oak nightstands with travertine tops, brass lamps with linen shades, books and carafe flanking a hotel bed",
+          "imageCaption": "Matched nightstands and lamps — symmetry is the oldest hotel trick, and still the best.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Smoked oak, travertine, brushed brass, ivory linen shades.",
+          "furnitureAndMaterials": "Drawer nightstands in smoked oak with stone tops, brass table lamps.",
+          "lightingRecommendations": "Lamp shades at roughly eye level when sitting up in bed, warm 2700K bulbs.",
+          "practicalAdvice": "Hide charging inside the top drawer with a cable grommet; visible cords undo the entire effect.",
+          "pinterestCaption": "Symmetrical hotel nightstands with brass lamps and travertine tops — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-3"
+        },
+        {
+          "id": "bed-layered-lighting",
+          "heading": "4. Layer the Light at Three Heights",
+          "subheading": "Pendants, lamps and candlelight — never one overhead flood",
+          "body": [
+            "The fastest way to make a bedroom feel like a hotel is to banish the single ceiling light. Suites are lit in strata: pendants or sconces flanking the headboard for reading, table lamps for the warm pool of light at pillow height, and a third, lower source — a floor lamp by the chaise, a candle on the dresser — that gives the room depth after dark. Every source is warm, around 2700 kelvin, and every one is dimmable. The room should be able to go from dressing-room bright to almost-dark in three touches.",
+            "Pendants hung either side of the bed, their drops ending about 60 centimetres above the nightstand, are the contemporary hotel gesture — they free the bedside surface and draw the eye up the headboard wall. Brass with opal glass or a linen shade keeps the glow diffuse; exposed filament bulbs are too harsh at pillow distance. Put the whole scheme on dimmers and, if you can, a single bedside switch that kills everything. Hotels call it the master switch. You will call it the best money you spent."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205681291029381120/original",
+          "imageAlt": "Evening luxury bedroom with brass pendant lights either side of upholstered headboard, warm sconce glow and candles on nightstand",
+          "imageCaption": "Light in strata — pendants at the headboard, lamps at the pillow, candlelight beyond.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Brushed brass, opal glass, warm ivory, candlelight amber.",
+          "furnitureAndMaterials": "Brass pendants or sconces, linen-shaded lamps, dimmer controls.",
+          "lightingRecommendations": "All sources 2700K and dimmable; pendants ending ~60cm above nightstands.",
+          "practicalAdvice": "Install a bedside master switch for all bedroom lighting — the defining hotel convenience.",
+          "pinterestCaption": "Layered warm lighting with brass pendants in a luxury hotel bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-4"
+        },
+        {
+          "id": "bed-blackout-drapery",
+          "heading": "5. Hang Drapery for True Darkness",
+          "subheading": "Ceiling-tracked blackout over sheers, high and wide",
+          "body": [
+            "What a five-star hotel is really selling is sleep, and sleep begins with darkness. The suite formula is double drapery on ceiling-mounted tracks: a sheer linen voile closest to the glass for softened daylight and privacy, and a heavyweight blackout curtain — wool, velvet or a dense linen with a blackout lining — that closes to a sealed, silent dark. Hung from the ceiling rather than the window frame, and extending 20 to 30 centimetres beyond the glass on each side, the drapery also makes the window, and therefore the room, feel a full size larger.",
+            "Length is non-negotiable: curtains should just kiss the floor, with no more than a centimetre of break, and the fabric should be generous — two to two-and-a-half times the track width gathered into soft, even waves. Choose warm ivory, oatmeal or the palest taupe so the wall of fabric reads as architecture rather than decoration. Add a pelmet or recess the track if light leaks at the top; the goal is the particular, enveloping dark that makes you sleep past your alarm."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205681529572032512/original",
+          "imageAlt": "Floor-to-ceiling ivory blackout curtains with sheer linen layer on ceiling track in a luxury hotel bedroom, soft daylight filtering through",
+          "imageCaption": "Double drapery, ceiling-tracked — sheers for daylight, blackout for sealed sleep.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm ivory wool, sheer Belgian linen, brushed brass or matt black track.",
+          "furnitureAndMaterials": "Blackout-lined wool or velvet curtains, linen voile sheers, ceiling track.",
+          "lightingRecommendations": "Sheers diffuse daylight; blackout layer eliminates light leak for sleep.",
+          "practicalAdvice": "Hang tracks 20–30cm wider than the window each side so curtains stack clear of the glass.",
+          "pinterestCaption": "Ceiling-tracked blackout curtains and sheers in a five-star bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-5"
+        },
+        {
+          "id": "bed-bench-foot",
+          "heading": "6. Add a Bench at the Foot of the Bed",
+          "subheading": "The luggage bench, promoted to furniture",
+          "body": [
+            "Every suite has somewhere to sit that is not the bed, and somewhere to put a suitcase that is not the floor. At home, a bench at the foot of the bed does both jobs and finishes the composition, giving the bed a foreground the way a plinth finishes a sculpture. Upholstered in ivory bouclé or a woven wool, on brushed-brass or smoked-oak legs, it is where the throw is folded at night, where clothes are laid out in the morning, and where you sit to put on shoes like a person whose life is in order.",
+            "Size it to the bed: roughly two-thirds to three-quarters of the mattress width, 40 to 45 centimetres deep and a touch lower than the top of the mattress, with 60 centimetres of clear floor between bench and wall or dresser. A bolster at each end or a shallow tray in the middle keeps it styled rather than storage. If space is tight, a pair of small ottomans achieves the same tailored line with more flexibility."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205681592494981120/original",
+          "imageAlt": "Ivory bouclé bench with brushed brass legs at foot of king bed with folded throw and tray, layered bedding and rug in luxury bedroom",
+          "imageCaption": "A bouclé bench at the foot — foreground for the bed, ritual for the morning.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory bouclé, brushed brass, oatmeal throw, warm taupe rug.",
+          "furnitureAndMaterials": "Upholstered bench in bouclé or wool, brass or smoked-oak legs.",
+          "lightingRecommendations": "Soft ambient light; bench should not sit in a hard shadow line.",
+          "practicalAdvice": "Keep 60cm clear between bench and opposite furniture so the room still breathes.",
+          "pinterestCaption": "Bouclé bench at the foot of a luxury hotel bed — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-6"
+        },
+        {
+          "id": "bed-calm-palette",
+          "heading": "7. Restrict the Palette, Multiply the Texture",
+          "subheading": "Warm neutrals, layered until they feel rich",
+          "body": [
+            "Hotel bedrooms are almost never colourful, and it is not timidity — it is strategy. A restricted palette of warm ivory, oatmeal, taupe and the palest greige lowers the visual temperature of the room, flatters skin in lamplight, and lets texture become the decoration. Bouclé against percale, wool against travertine, smoked oak against brass: in a neutral room, every material is audible. Introduce colour the way hotels do, in one restrained note — a cushion in deep olive, a throw in bitter chocolate, art with a single ochre gesture — and let it be the only voice raised.",
+            "Warmth is the difference between serene and sterile. Choose neutrals with yellow or red undertones rather than blue-grey, paint walls a warm white rather than a brilliant one, and repeat each tone at least three times around the room so the scheme feels intentional. The test is lamplight at 10pm: if the room glows amber and calm, the palette is right; if it turns grey, the undertones are wrong."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205682932424114176/original",
+          "imageAlt": "Calm neutral luxury bedroom with warm ivory walls, taupe upholstered bed, oatmeal linen, smoked oak floor and brass accents",
+          "imageCaption": "Warm neutrals, multiplied textures — colour kept to a single quiet note.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm ivory, oatmeal, taupe, greige, smoked oak, brushed brass.",
+          "furnitureAndMaterials": "Bouclé, percale, wool, travertine, smoked oak, brass.",
+          "lightingRecommendations": "Warm 2700K light to keep neutrals amber, never grey.",
+          "practicalAdvice": "Test paint and fabric samples at night under your actual lamps before committing.",
+          "pinterestCaption": "Warm neutral palette with layered textures in a luxury bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-7"
+        },
+        {
+          "id": "bed-rug-under-bed",
+          "heading": "8. Float the Bed on a Generous Rug",
+          "subheading": "Wool underfoot, sized like a suite",
+          "body": [
+            "In a suite, your feet never meet cold floor. A large, low-pile wool rug runs beneath the bed and extends at least 60 to 90 centimetres beyond it on both sides and at the foot, so the first step of the morning lands on softness and the bed appears to float on a pale island. It is also acoustic: a big rug is why hotel rooms sound hushed, swallowing the echo that hard floors throw back at 6am.",
+            "Size is where most bedrooms fail — a rug that ends at the nightstands looks like a bath mat under a monument. For a king bed, start at 270 by 360 centimetres and go larger if the room allows; the front legs of the bench and any bedside chairs should sit on it. Choose undyed or ivory wool with a subtle texture or a tone-on-tone border, low pile so doors clear and vacuuming is sane, and always a proper underlay. Luxury, here, is measured in centimetres of margin."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205686133902802944/original",
+          "imageAlt": "Large plush ivory wool rug extending beyond king bed on smoked oak floor, bench feet and layered bedding in luxury bedroom",
+          "imageCaption": "A wool rug sized like a suite — margin on every side, hush underfoot.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory undyed wool, smoked oak floor, warm taupe border tones.",
+          "furnitureAndMaterials": "Low-pile wool rug with underlay, smoked oak flooring.",
+          "lightingRecommendations": "Soft daylight to show rug texture; avoid harsh downlights.",
+          "practicalAdvice": "Extend the rug 60–90cm beyond the bed on three sides; front bench legs on the rug.",
+          "pinterestCaption": "Generous ivory wool rug under a luxury hotel bed — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-8"
+        },
+        {
+          "id": "bed-seating-corner",
+          "heading": "9. Create a Seating Corner, Not a Clothes Chair",
+          "subheading": "A chaise, a lamp, a small table — a room within the room",
+          "body": [
+            "The difference between a bedroom and a suite is a second place to be. A chaise longue or a curved bouclé armchair in the corner by the window, with a floor lamp arcing over it and a small travertine side table for tea and a book, turns the room into somewhere you spend the morning, not just the night. It is also, frankly, the piece that stops clothes accumulating on the bed — a chair with a purpose resists becoming a wardrobe.",
+            "Keep the silhouette low and sculptural: a chaise in ivory wool, a slipper chair in oatmeal linen, one cushion in the room's single accent colour. Angle it toward the window or the bed rather than flat against the wall, and give it the same lighting respect as the bedside — a warm, dimmable lamp at reading height. In a smaller room, a window seat with two cushions and a throw achieves the same suite-like generosity in half the footprint."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205686652767567872/original",
+          "imageAlt": "Ivory bouclé chaise longue reading corner in luxury bedroom with brass floor lamp, travertine side table, book and tea cup",
+          "imageCaption": "A chaise, a lamp, a small table — the second place to be that makes a suite.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory bouclé, oatmeal linen, travertine, brushed brass.",
+          "furnitureAndMaterials": "Bouclé chaise or curved armchair, brass floor lamp, stone side table.",
+          "lightingRecommendations": "Dimmable floor lamp at reading height, 2700K.",
+          "practicalAdvice": "Angle the chair toward light or view; a chair flat to the wall reads as storage.",
+          "pinterestCaption": "Bouclé chaise reading corner in a five-star hotel bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-9"
+        },
+        {
+          "id": "bed-tray-ritual",
+          "heading": "10. Style the Small Rituals: Tray, Carafe, Book",
+          "subheading": "The serviced details guests actually remember",
+          "body": [
+            "Ask anyone what made a hotel room feel luxurious and they rarely mention the furniture. They mention the carafe of water by the bed, the tray with glasses, the book left open, the single stem in a vase. These are serviced details, and they cost almost nothing to replicate: a travertine or lacquered tray on the bench or dresser holding a carafe and two glasses, a small vase with white roses or eucalyptus refreshed weekly, a cloth-bound book you are genuinely reading.",
+            "The discipline is editing. One tray, styled once and maintained, reads as intention; surfaces scattered with chargers, receipts and half-empty mugs read as life happening to you. Give every object a home — jewellery in a small stone dish, glasses on the book, phone charging inside the nightstand drawer — and reset the room for two minutes each morning the way housekeeping would. The ritual is the luxury; the objects are just its props."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205686907831582720/original",
+          "imageAlt": "Travertine tray on layered ivory hotel bedding with carafe, glass, white roses, linen napkin and book in morning light",
+          "imageCaption": "Carafe, roses, a book — the serviced details guests actually remember.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Travertine, ivory linen, white roses, warm glass and brass.",
+          "furnitureAndMaterials": "Stone or lacquer tray, glass carafe, ceramic vase, cloth-bound book.",
+          "lightingRecommendations": "Morning light across the bed; candlelight for the evening reset.",
+          "practicalAdvice": "Reset surfaces for two minutes each morning — housekeeping discipline is the effect.",
+          "pinterestCaption": "Styled tray with carafe and roses on luxury hotel bedding — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-10"
+        },
+        {
+          "id": "bed-art-mirror",
+          "heading": "11. Hang One Large Artwork, Leave the Rest Bare",
+          "subheading": "Scale and restraint over gallery walls",
+          "body": [
+            "Suites do not do gallery walls. They hang one large, quiet artwork — an abstract in ivory and taupe, a soft landscape, a line drawing with acres of breathing room — opposite the bed or above the dresser, in a thin brass or ebonised frame, and leave the remaining walls bare. The restraint is the point: in a room designed for rest, art should lower the heart rate, and a single generous piece does that while a cluster of small frames keeps the eye busy.",
+            "Scale generously: artwork at least two-thirds the width of the furniture beneath it, hung with its centre around 150 centimetres from the floor, and lit, if at all, by the room's ambient glow rather than a picture light. A tall leaning mirror in a brass frame is the other hotel staple, placed where it catches window light and doubles the drapery — but never directly opposite the bed if you are superstitious about waking to movement. Bare walls, in this context, are not empty. They are calm, on purpose."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205686978908258304/original",
+          "imageAlt": "Large abstract neutral artwork in thin brushed brass frame above smoked oak dresser with ceramic vessels in luxury bedroom",
+          "imageCaption": "One large, quiet artwork — scale and restraint instead of a gallery wall.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory and taupe abstraction, brushed brass frame, smoked oak dresser.",
+          "furnitureAndMaterials": "Large-scale artwork, thin metal frame, ceramic vessels, oak dresser.",
+          "lightingRecommendations": "Ambient warm light only; no harsh picture light in a sleep space.",
+          "practicalAdvice": "Artwork two-thirds the width of the furniture below, centre at ~150cm.",
+          "pinterestCaption": "Large neutral artwork above a dresser in a luxury hotel bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-11"
+        },
+        {
+          "id": "bed-turndown",
+          "heading": "12. End the Day with a Turndown Ritual",
+          "subheading": "Folded duvet, slippers placed, lights lowered",
+          "body": [
+            "The final hotel gesture is the turndown: duvet folded back in a crisp triangle, pillows plumped and stacked, slippers placed parallel to the bed, a glass of water poured, lamps lowered to a glow and, in the grandest houses, something small and sweet on the pillow. It takes four minutes and it transforms going to bed from a collapse into a ceremony. Rooms, like people, respond to being prepared for.",
+            "Build your own version and keep it identical nightly — consistency is what makes it feel like service rather than effort. Fold the throw over the bench, turn the duvet down on both sides, set out tomorrow's clothes on the chaise, light the candle while you brush your teeth and blow it out last. Add scent if you like it, one signature note — fig, cedar, neroli — used nowhere else in the house, so the bedroom smells like arrival. Then lights out, in true darkness, in a bed dressed like architecture. That is the whole secret, and it was never really about the hotel."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/205687058021220352/original",
+          "imageAlt": "Evening hotel turndown with folded ivory duvet, slippers beside bed, warm lamp glow, candle and robe draped on bench",
+          "imageCaption": "The turndown — duvet folded, slippers placed, lights lowered to a glow.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory bedding, warm amber lamplight, oatmeal robe and throw.",
+          "furnitureAndMaterials": "Layered linen bedding, bench, candle, slippers, robe.",
+          "lightingRecommendations": "Lamps dimmed low, candlelight last; blackout drapery closed.",
+          "practicalAdvice": "Keep the ritual identical nightly — consistency is what reads as service.",
+          "pinterestCaption": "Evening turndown ritual in a five-star hotel bedroom — Maison Élégance.",
+          "utmContent": "hotel_bedroom_12_section-12"
         }
       ],
+      "closingNote": "A hotel bedroom is not a style; it is a standard of care. Dress the bed in layers, give the headboard architectural presence, keep the bedside symmetrical, light the room in warm strata and seal it in real darkness — then add the rituals. Do those things in that order and the room stops being where you sleep and becomes where you recover. That, more than any single purchase, is what five stars actually means.",
       "relatedArticleSlugs": [
         "8-luxury-walk-in-closet-ideas",
         "12-luxury-bathroom-ideas-private-spa",
-        "15-quiet-luxury-living-room-ideas"
+        "15-quiet-luxury-living-room-ideas",
+        "12-cream-and-beige-living-room-ideas"
       ],
       "affiliateIds": [],
       "seo": {
