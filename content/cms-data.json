@@ -4006,32 +4006,229 @@
       "id": "art-12",
       "slug": "10-timeless-luxury-interior-colour-palettes",
       "title": "10 Timeless Luxury Interior Colour Palettes",
-      "excerpt": "Complete HEX and material pairing guides—from ivory and champagne to mocha, emerald, and obsidian.",
+      "excerpt": "Cream and ivory, emerald, navy, burgundy, sage and brass — ten timeless luxury colour palettes with exact material pairings for elegant, cohesive rooms.",
       "categorySlug": "interior-colour-palettes",
       "categoryName": "Interior Colour Palettes",
       "authorId": "editorial-team",
-      "status": "draft",
+      "status": "published",
       "featured": false,
-      "heroImage": "/images/editorial/chocolate-brown-bronze-dining-room.jpg",
-      "heroImageAlt": "Warm chocolate, mocha, and bronze luxury colour palette",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/206444601215549440/original",
+      "heroImageAlt": "Timeless luxury interior colour palette with layered cream and ivory neutrals, emerald velvet accent chair and aged brass lighting",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 8,
+      "readingTimeMinutes": 13,
       "publishedAt": "2026-12-16T09:00:00Z",
-      "updatedAt": "2026-12-08T09:00:00Z",
+      "updatedAt": "2026-12-16T06:28:06Z",
       "intro": [
-        "Timeless palettes rely on balanced light reflectance and harmonious undertones across paint, stone, timber, and hardware."
+        "There is a particular kind of room you remember years later, and it is rarely the one with the most furniture. It is the one where the colour felt inevitable — where the walls, the upholstery, the stone under your hand and the metal catching the last of the afternoon light all seemed to have been chosen by the same quiet instinct. That instinct is not mysterious. It is palette discipline, practised slowly.",
+        "Trends will keep arriving, dressed as certainty. What survives them is not a single colour but a set of relationships: a warm ground that flatters skin and wood, a deeper tone that gives the eye somewhere to rest, and a small, deliberate accent — a jewel, a metal, a leather — that makes the whole composition feel intended rather than assembled. The ten palettes that follow are the ones interior designers return to decade after decade, from Parisian apartments to five-star hotel suites, precisely because they bend without breaking. Each can be quiet or dramatic, traditional or modern, depending on proportion and material. Choose the one whose mood you want to live inside, then let texture, not novelty, do the work of keeping it interesting."
       ],
       "sections": [
         {
-          "id": "pal-guide",
-          "heading": "1. The 60-30-10 Architectural Colour Ratio",
           "body": [
-            "Allocate 60% to calming architectural surfaces, 30% to secondary upholstery and stone, and 10% to restrained metallic or jewel accents."
-          ]
+            "Begin with the room that looks effortless and is anything but. A layered cream palette works because no two surfaces share quite the same white: walls in a warm ivory limewash, a sofa in natural boucle with a faint oatmeal fleck, curtains in washed linen a half-tone deeper, and a rug that pulls all three together with a low, tonal pattern. That half-tone difference is the entire secret. Flat, matching whites read as a showroom; layered whites read as a home that has been considered.",
+            "Where it works: living rooms that need to feel larger and calmer, bedrooms where you want hotel softness without sterility, and hallways that borrow light from adjoining rooms. Keep the 60-30-10 split inside the family — 60% ivory ground, 30% deeper cream and warm beige in upholstery and wood, 10% accent in aged brass, a dark bronze frame, or one piece of ebonised oak to stop the room floating away.",
+            "Carry it with materials that have grain: honed travertine, white oak with a matte oil finish, unbleached wool, plaster. The common mistake is cool, blue-based white paint under warm lighting, which turns faintly grey by evening. Sample warm whites against your flooring, not against a white card."
+          ],
+          "colourPaletteDetails": "Warm ivory limewash, oatmeal boucle, washed linen, aged brass",
+          "furnitureAndMaterials": "Honed travertine, white oak matte oil, boucle, washed linen",
+          "heading": "1. Cream, Ivory and Warm White — Layered Neutrals",
+          "id": "cream-ivory-warm-white",
+          "imageAlt": "Layered cream ivory and warm white living room with boucle sofa linen curtains and honed travertine table",
+          "imageCaption": "Half-tone layering does the work — boucle, linen and travertine in neighbouring creams.",
+          "lightingRecommendations": "Soft west light; warm 2700K lamps by evening",
+          "pinterestCaption": "Layered cream and ivory living room — boucle, linen and travertine in neighbouring tones",
+          "practicalAdvice": "Sample warm whites against flooring, not a white card; keep one dark anchor.",
+          "subheading": "Layered whites, never matched whites",
+          "utmContent": "timeless_palettes_10_section-1",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/206444713283158016/original",
+          "imageSourceType": "conceptual_ai"
+        },
+        {
+          "body": [
+            "Greige — that in-between of grey and beige — earned its place not by being fashionable but by being forgiving. A mushroom-toned wall softens strong daylight, flatters both pale oak and dark walnut, and gives cream upholstery something to sit against so it does not disappear. It is the base coat of quiet luxury: present, composed, never asking for applause.",
+            "Think of it as a supporting actor. In a living room, let greige take the walls and the largest upholstery pieces, then bring warmth back through cognac leather, a travertine side table, and linen in a slightly rosier beige. In a bedroom, push it deeper — a mushroom headboard wall behind ivory bedding has the cocooning quality of a boutique hotel without the darkness of charcoal.",
+            "Proportion matters more here than pigment. At roughly 60% greige, 30% warm cream and wood, 10% blackened bronze or deep olive, the room feels tailored. Tip past that into grey flooring and grey curtains and the warmth drains out; you have built a waiting room. If your room faces north, choose a greige with a visible beige undertone. South-facing rooms can carry the cooler, more taupe-leaning versions beautifully."
+          ],
+          "colourPaletteDetails": "Mushroom greige, warm cream, cognac leather, blackened bronze",
+          "furnitureAndMaterials": "Pale oak, travertine, rosier beige linen, cognac leather",
+          "heading": "2. Greige and Mushroom — The Quiet-Luxury Base",
+          "id": "greige-mushroom",
+          "imageAlt": "Greige and mushroom quiet luxury living room with cream upholstery cognac leather and pale oak flooring",
+          "imageCaption": "Mushroom walls give cream upholstery something to sit against; cognac brings the warmth back.",
+          "lightingRecommendations": "North rooms need beige undertone; south rooms carry cooler taupe",
+          "pinterestCaption": "Greige and mushroom living room with cream upholstery and cognac leather warmth",
+          "practicalAdvice": "Hold roughly 60% greige, 30% cream and wood, 10% dark accent.",
+          "subheading": "The forgiving quiet-luxury base",
+          "utmContent": "timeless_palettes_10_section-2",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/206444787786579968/original",
+          "imageSourceType": "conceptual_ai"
+        },
+        {
+          "body": [
+            "A question we are asked often: can black be timeless rather than theatrical? Yes — provided it is soft black, not jet. Charcoal with a brown or blue undertone, used on joinery, a fireplace surround, or the lower half of a dining room wall, gives a room its architecture. It makes brass glow, makes cream upholstery look deliberate, and gives art a ground that flatters almost everything.",
+            "The proportion is the discipline. Charcoal rarely wants the full 60% unless the room is large, tall and generously lit — a library or a moody dining room can carry it, especially with picture lights and a pale ceiling to lift the volume. More often it earns its keep at 30%: kitchen cabinetry against warm white walls, a charcoal sofa anchoring a cream room, blackened steel crittall doors dividing without darkening. The final 10% should be warmth — cognac, brass, a rug with rust or ochre threaded through it — so the contrast feels hospitable rather than stark.",
+            "Finishes decide whether charcoal reads expensive. Matte, slightly textured surfaces — limewash, honed slate, brushed blackened oak — absorb light softly. High-gloss black, outside a lacquered door or a single sculptural piece, quickly dates. And never pair soft black with cool grey flooring; warm the floor, and the whole palette exhales."
+          ],
+          "colourPaletteDetails": "Soft charcoal, cream, cognac, brass, rust thread",
+          "furnitureAndMaterials": "Limewash, honed slate, brushed blackened oak, cream upholstery",
+          "heading": "3. Charcoal and Soft Black — Contrast Without Harshness",
+          "id": "charcoal-soft-black",
+          "imageAlt": "Charcoal and soft black interior with cream sofa brass picture lights and warm oak floor contrast",
+          "imageCaption": "Soft black, warm floor, brass light — contrast that feels hospitable, not stark.",
+          "lightingRecommendations": "Brass picture lights against charcoal; pale ceiling lifts volume",
+          "pinterestCaption": "Charcoal joinery and cream sofa — soft black contrast with brass picture lights",
+          "practicalAdvice": "Use charcoal at 30% in most rooms; warm the floor always.",
+          "subheading": "Contrast with warmth, not harshness",
+          "utmContent": "timeless_palettes_10_section-3",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/206444997707300864/original",
+          "imageSourceType": "conceptual_ai"
+        },
+        {
+          "body": [
+            "Emerald is the colour people apologise for loving, as if depth were an indulgence. In practice it is one of the most liveable jewel tones: green sits at the centre of the visible spectrum, the eye rests in it, and deep forest shades behave almost like neutrals once the light drops — which is why they have dressed libraries, dining rooms and hotel bars for a century.",
+            "There are two ways in. The enveloping route: colour-drench a dining room or study in deep forest green, walls, skirting and ceiling in the same family, then let brass picture lights, a marble table and cream upholstery do the contrasting. The accent route, kinder to smaller rooms: keep the ground cream or greige and give emerald its 10–30% in a velvet sofa, lacquered cabinetry, or a pair of armchairs that become the room's signature. Velvet matters here — emerald in flat cotton can look costume-like, while cotton velvet or mohair gives it the shadow and sheen that make it feel grown-up.",
+            "Pair it with warm metals and pale stone. Unlacquered brass, Calacatta marble with soft gold veining, and white oak keep emerald luminous; chrome and cool grey marble push it towards corporate. One caution: emerald under cold LED light turns blue-green and hard. Warm 2700K bulbs are not a detail in this palette; they are half the palette."
+          ],
+          "colourPaletteDetails": "Deep forest green, emerald velvet, cream wool, unlacquered brass",
+          "furnitureAndMaterials": "Cotton velvet or mohair, Calacatta marble, white oak",
+          "heading": "4. Emerald and Deep Forest Green — Jewel Depth",
+          "id": "emerald-forest-green",
+          "imageAlt": "Emerald and deep forest green dining room with marble table cream chairs and unlacquered brass lighting",
+          "imageCaption": "Colour-drenched forest green, marble and candlelight warmth: emerald at its most liveable.",
+          "lightingRecommendations": "Warm 2700K only — cold LED turns emerald hard and blue",
+          "pinterestCaption": "Emerald colour-drenched dining room with marble table and brass lighting",
+          "practicalAdvice": "Colour-drench dining/study, or 10–30% velvet accent in small rooms.",
+          "subheading": "Jewel depth that behaves like a neutral",
+          "utmContent": "timeless_palettes_10_section-4",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/206444599919509504/original",
+          "imageSourceType": "conceptual_ai"
+        },
+        {
+          "body": [
+            "Navy endures because it borrows the authority of black and the calm of blue in the same gesture. An ink-blue room feels dressed. It is the palette of panelled libraries, tailored bedrooms and kitchens that want colour without committing to green — and it pairs with almost every wood tone, which is why designers reach for it when a client wants depth that will not need repainting in five years.",
+            "In a bedroom, navy works best enveloping: walls and headboard in the same deep tone, bedding in ivory and a muted stripe, bedside lamps in brass with linen shades. The room becomes a cocoon, and white bedding against ink walls is one of the most reliably beautiful contrasts in interiors. In a living room, reverse it — pale walls, navy sofa or navy joinery as the 30%, with cognac leather and a rug that carries a thread of rust or ochre to warm the blue.",
+            "Watch the undertone. Navy with a violet base can turn purple under evening light; navy with a grey or green base stays composed. Test beside your wood: against orange-leaning oak, a slightly greyed navy calms both; against pale ash, you can afford the richer, inkier version. Finish with texture — wool, velvet, matte lacquer — because flat navy paint on a large, unbroken wall can read as a void. Panelling, shelving or art breaks it into architecture."
+          ],
+          "colourPaletteDetails": "Ink navy, ivory, cognac, brass, rust or ochre thread",
+          "furnitureAndMaterials": "Wool, velvet, matte lacquer, walnut",
+          "heading": "5. Navy and Ink Blue — The Classic Library Palette",
+          "id": "navy-ink-blue",
+          "imageAlt": "Navy and ink blue bedroom with panelled walls ivory bedding and brass bedside lamps",
+          "imageCaption": "Ink-blue panelling and ivory bedding — the classic library palette, softened for sleep.",
+          "lightingRecommendations": "Brass bedside lamps with linen shades; layered evening light",
+          "pinterestCaption": "Ink-blue panelled bedroom with ivory bedding and brass lamps",
+          "practicalAdvice": "Choose grey/green-based navy; break large walls with panelling or art.",
+          "subheading": "The classic library palette",
+          "utmContent": "timeless_palettes_10_section-5",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/206444711718682624/original",
+          "imageSourceType": "conceptual_ai"
+        },
+        {
+          "body": [
+            "Burgundy has returned to favour, but the honest truth is it never really left the rooms that matter — the dining rooms with panelled walls, the hotel lounges with leather club chairs, the studies where the light is low and the conversation is long. Oxblood, its browner, deeper sibling, is perhaps the most forgiving rich colour of all: it flatters skin, candlelight and old wood simultaneously, which is why it suits rooms built around gathering.",
+            "Use it where evening is the point. A burgundy dining room, colour-drenched or panelled to dado height with cream above, makes a marble or dark oak table feel ceremonial. In a living room, burgundy earns its place in upholstery — a velvet armchair, a leather ottoman in oxblood that will patina rather than wear out — against a greige or mushroom ground that stops the richness tipping into heaviness.",
+            "The 60-30-10 here is really a temperature balance: roughly 60% warm neutral ground, 30% burgundy in its various depths, 10% antique brass and cream to lift it. Materials should lean traditional but not costume: full-grain leather, wool tweed, dark stained oak, honed marble with warm veining. The mistake is pairing burgundy with cool grey or bright white, which makes it look like a stage set. Warm the neutrals, and burgundy becomes what it has always been — hospitality, in colour form."
+          ],
+          "colourPaletteDetails": "Burgundy, oxblood, greige, cream, antique brass",
+          "furnitureAndMaterials": "Full-grain leather, wool velvet and tweed, dark stained oak",
+          "heading": "6. Burgundy and Oxblood — Rich, Traditional Warmth",
+          "id": "burgundy-oxblood",
+          "imageAlt": "Burgundy and oxblood dining room with dark oak table leather chairs and antique brass chandelier",
+          "imageCaption": "Burgundy and oxblood with antique brass: hospitality, in colour form.",
+          "lightingRecommendations": "Candlelight and low warm light flatter burgundy most",
+          "pinterestCaption": "Burgundy dining room with oxblood leather chairs and antique brass",
+          "practicalAdvice": "Warm neutrals only — no cool grey or bright white beside burgundy.",
+          "subheading": "Hospitality, in colour form",
+          "utmContent": "timeless_palettes_10_section-6",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/206444758602612736/original",
+          "imageSourceType": "conceptual_ai"
+        },
+        {
+          "body": [
+            "Some palettes are built from paint; this one is built from material. Camel, cognac and tan are the colours of good leather, oiled oak, rattan and undyed wool — which is why a room in these tones feels warm even before you add a single cushion. It is the palette of Italian apartments and Ralph Lauren interiors, and it ages better than almost any other, because leather and wood do not fade so much as deepen.",
+            "Start with the anchor piece: a cognac leather sofa or a pair of tan club chairs will set the temperature for everything around them. Then layer the family — camel wool throw, a rug in undyed jute or a warm beige wool, curtains in natural linen, side tables in travertine or mid-tone oak. Walls should stay a step paler than the leather, a warm ivory or soft greige, so the cognac reads as the accent it deserves to be rather than blending into the ground.",
+            "Proportion, roughly: 60% pale warm ground, 30% camel and tan in textiles and wood, 10% cognac leather and aged brass at their richest. Two cautions. First, match leathers loosely, not exactly — three identical tans look like a set bought in one afternoon; three related tans look collected. Second, this palette needs one cool or dark note to stay sophisticated: blackened bronze, a deep olive cushion, or charcoal in a single frame. Without it, warmth can drift into monotone."
+          ],
+          "colourPaletteDetails": "Cognac, camel, tan, warm ivory, blackened bronze",
+          "furnitureAndMaterials": "Leather, oiled oak, rattan, undyed wool, travertine",
+          "heading": "7. Camel, Cognac and Tan Leather Tones",
+          "id": "camel-cognac-tan",
+          "imageAlt": "Camel cognac and tan leather living room with cognac sofa wool throw and travertine side table",
+          "imageCaption": "Cognac leather sets the temperature; related tans, loosely matched, look collected.",
+          "lightingRecommendations": "Natural light on leather grain; warm lamps deepen patina",
+          "pinterestCaption": "Cognac leather sofa with camel wool and travertine — tan tones that age well",
+          "practicalAdvice": "Match leathers loosely, not exactly; add one dark or cool note.",
+          "subheading": "A palette built from material",
+          "utmContent": "timeless_palettes_10_section-7",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/206444966333906944/original",
+          "imageSourceType": "conceptual_ai"
+        },
+        {
+          "body": [
+            "Blush suffers from its reputation. Done in sugary pink, it dates in a season; done in dusty rose and mauve — pink greyed down, deepened, given a little brown — it becomes one of the most elegant neutrals a bedroom or dressing room can wear. The difference is saturation. Timeless blush is always a whisper, never an announcement.",
+            "The most successful rooms treat it as a warm neutral with a pulse. Walls in a plastery dusty rose, bedding in ivory and oatmeal, a headboard in oatmeal boucle or a deeper mauve velvet, and accents in antique brass and dark walnut to give the softness some spine. In a living room, blush works in smaller doses: a pair of dusty-rose armchairs against greige walls, or a rug whose pattern threads rose through cream and taupe so the colour arrives as atmosphere rather than statement.",
+            "Light is the test. North-facing rooms cool blush towards mauve-grey, which many people love; strong south light can bleach it to near-white by midday and turn it peach by evening. Sample on two walls. And keep the supporting cast warm and grown-up — travertine, walnut, unlacquered brass, cream wool. Blush with chrome and bright white reads youthful; blush with walnut and brass reads like a Parisian apartment that has been beautiful for fifty years."
+          ],
+          "colourPaletteDetails": "Dusty rose, mauve, ivory, oatmeal, antique brass, walnut",
+          "furnitureAndMaterials": "Plaster walls, boucle, mauve velvet, walnut, brass",
+          "heading": "8. Blush, Dusty Rose and Mauve — Softened Romance",
+          "id": "blush-dusty-rose-mauve",
+          "imageAlt": "Blush dusty rose and mauve bedroom with plaster walls ivory bedding walnut and antique brass accents",
+          "imageCaption": "Dusty rose greyed down and given spine with walnut and brass — blush, grown up.",
+          "lightingRecommendations": "Sample on two walls — north cools to mauve, south can bleach",
+          "pinterestCaption": "Dusty rose bedroom with mauve velvet headboard, walnut and brass",
+          "practicalAdvice": "Keep saturation whispered; support with walnut and brass, not chrome.",
+          "subheading": "Dusty rose as a warm neutral",
+          "utmContent": "timeless_palettes_10_section-8",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/206444609893564416/original",
+          "imageSourceType": "conceptual_ai"
+        },
+        {
+          "body": [
+            "Sage is what happens when green decides to behave like a neutral. Greyed, softened, halfway to stone, it brings the calm of a garden into rooms that cannot face one — and it has quietly become the designer's answer for kitchens, bathrooms and bedrooms that want colour without commitment. Eucalyptus, its bluer cousin, suits cooler light and pairs beautifully with marble.",
+            "In a kitchen, sage cabinetry with honed marble or quartzite worktops, unlacquered brass hardware and white oak stools is a combination that will look current in a decade, because every element in it is a classic. In a bedroom, sage walls behind ivory linen and a walnut bed frame give the restful, slightly botanical quality people chase with far more saturated greens, at a fraction of the visual weight. Bathrooms love it too: sage zellige or plaster-effect tiles, brushed brass, and warm white sanitaryware.",
+            "Keep the proportion generous — sage can comfortably take the 60% ground role, with 30% warm cream and wood and 10% deeper green, charcoal or brass for definition. The mistake is pairing sage with cool grey flooring or chrome, which drains its warmth and leaves it looking institutional. Warm it, always: brass over chrome, oak over grey laminate, cream over bright white. Sage rewards warmth the way emerald rewards candlelight."
+          ],
+          "colourPaletteDetails": "Sage, eucalyptus, warm cream, white oak, brass",
+          "furnitureAndMaterials": "Matte lacquer cabinetry, honed marble, zellige tile, oak",
+          "heading": "9. Sage and Eucalyptus — Calm Botanical Neutrals",
+          "id": "sage-eucalyptus",
+          "imageAlt": "Sage and eucalyptus kitchen with sage cabinetry honed marble worktop and unlacquered brass hardware",
+          "imageCaption": "Sage cabinetry, honed marble and brass — a kitchen palette built to last a decade.",
+          "lightingRecommendations": "Brass over chrome; warm light keeps sage from going institutional",
+          "pinterestCaption": "Sage kitchen cabinetry with honed marble and unlacquered brass hardware",
+          "practicalAdvice": "Sage can take the 60% ground; warm it with cream and wood.",
+          "subheading": "Green that behaves like a neutral",
+          "utmContent": "timeless_palettes_10_section-9",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/206444725694103552/original",
+          "imageSourceType": "conceptual_ai"
+        },
+        {
+          "body": [
+            "Every palette in this article has quietly relied on the same finishing move, so it deserves its own section: metal is not hardware, it is colour — the 10% that makes the other 90% look intentional. Unlacquered brass warms and patinas; antique gold deepens traditional rooms; champagne bronze sits between gold and silver and suits palettes that cannot decide, which is precisely its gift.",
+            "Choose one family per room and repeat it at least three times, at different heights: picture lights or a pendant above, handles and hinges at hand level, a tray, frame or lamp base lower down. That triangle is what makes metal read as a palette decision rather than a series of purchases. Mixing metals is allowed — designers do it constantly — but mix with a ratio, roughly two parts dominant metal to one part accent, and keep the finishes in the same temperature. Polished chrome beside antique brass rarely convinces; brushed nickel beside champagne bronze often does.",
+            "Scale matters. A single large gesture — an oversized brass pendant, a champagne-framed mirror leaning against a wall — carries more luxury than ten small gold objects scattered hopefully. And let metal work against matte surfaces: brass against limewash, gold against velvet, champagne against honed stone. Shine needs something quiet to shine against. Get that contrast right, and even the simplest cream room acquires the quality people mean when they say a home looks expensive."
+          ],
+          "colourPaletteDetails": "Unlacquered brass, antique gold, champagne bronze, limewash, velvet",
+          "furnitureAndMaterials": "Brass, champagne metal, honed stone, velvet, limewash",
+          "heading": "10. Gold, Brass and Champagne Metallics — The Unifying Accent",
+          "id": "gold-brass-champagne",
+          "imageAlt": "Gold brass and champagne metallic accents with brass pendant champagne mirror and limewash wall",
+          "imageCaption": "Metal repeated at three heights against matte limewash — the 10% that unifies the rest.",
+          "lightingRecommendations": "Shine against matte surfaces; repeat metal at three heights",
+          "pinterestCaption": "Brass pendant and champagne mirror against limewash — metal as the accent",
+          "practicalAdvice": "One metal family per room, repeated three times, then stop.",
+          "subheading": "Metal is colour, not hardware",
+          "utmContent": "timeless_palettes_10_section-10",
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/206444786888998912/original",
+          "imageSourceType": "conceptual_ai"
         }
       ],
       "relatedArticleSlugs": [
-        "10-breathtaking-luxury-dining-room-ideas"
+        "12-cream-and-beige-living-room-ideas",
+        "15-quiet-luxury-living-room-ideas",
+        "10-black-and-gold-dining-room-ideas",
+        "10-emerald-green-interior-design-ideas"
       ],
       "affiliateIds": [],
       "seo": {
@@ -4058,7 +4255,98 @@
         "utmCampaign": "colour_palettes",
         "utmContent": "timeless_palettes_10",
         "status": "ready"
-      }
+      },
+      "subtitle": "Ten palettes designers return to decade after decade — built on undertone, proportion and material, not trend.",
+      "heroImageCaption": "Layered cream and ivory, one emerald velvet chair, aged brass — timeless colour is proportion, not novelty.",
+      "keyTakeaways": [
+        "Timeless does not mean beige. The palettes that endure — cream and ivory, emerald, navy, burgundy — share one quality: they are built on undertone, not trend. Warmth, depth and a deliberate accent matter more than the named colour.",
+        "Use the 60-30-10 rule as a starting proportion, not a formula: roughly 60% dominant ground, 30% supporting tone, 10% accent. In small rooms, shrink the accent; in double-height rooms, you can afford more of it.",
+        "Layer within one family before you add contrast. Three creams in boucle, limewash and honed travertine will read richer than cream, grey and black fighting for attention.",
+        "Metal is a colour. Unlacquered brass, champagne bronze and antique gold each pull a palette in a different direction — choose one metal family per room and repeat it at least three times.",
+        "Test paint at scale and in your light. A 60 × 60 cm sample board, moved morning to evening, will tell you more than any swatch card — north light cools, west light gilds.",
+        "The mistake is rarely the palette; it is the finish. Flat, chalky versions of rich colours look tired. Velvet, limewash, honed stone and oiled wood give the same hue its luxury."
+      ],
+      "closingNote": "A timeless palette is not a refusal of change; it is a foundation that lets change be small, pleasurable and reversible. When the ground of a room is right — warm where it should be warm, deep where it needs depth, finished with a metal chosen on purpose — you can swap cushions with the seasons, bring home art that would fight a trendier scheme, and let leather, wood and stone grow more beautiful rather than more dated. Start with the palette whose mood you recognised somewhere in these ten, test it honestly in your light, and then invest in texture before novelty. Rooms built that way do not need to be redecorated to stay relevant. They simply settle, deepen, and become the backdrop against which life looks good — which, in the end, is all luxury colour has ever been for.",
+      "designerTipsSubtitle": "Styling Secrets From the Colour Studio",
+      "designerTips": [
+        "Paint the sample board, not the wall. Two coats on a 60 × 60 cm board, propped in the room for 48 hours and checked morning, noon and under lamps. Colours that survive all three lights are the ones to keep.",
+        "Match undertones before you match colours. Warm whites, warm greiges and warm woods belong together; cool versions belong together. Most \"the colour is wrong\" problems are undertone clashes, not colour mistakes.",
+        "Give every room one dark note. A charcoal frame, a walnut side table, blackened bronze hardware. Without a single deep anchor, even beautiful pale palettes float.",
+        "Repeat your accent three times, then stop. Three touches of emerald, brass or cognac read as intention. Seven read as a theme. Edit the fourth onwards out.",
+        "Buy the rug after the paint, not before — but size it first. A rug that is 30 cm too small will undermine any palette. Aim for front legs of sofas and chairs on the rug, with 30–45 cm of floor showing at the edges in a typical living room."
+      ],
+      "palettePairings": [
+        {
+          "name": "Cream & Ivory, layered",
+          "palette": "Warm ivory limewash walls, natural boucle, washed linen a half-tone deeper, aged brass, one ebonised oak accent",
+          "materials": "Honed travertine, white oak matte oil finish, boucle, washed linen, aged brass",
+          "note": "Layered half-tones, one dark anchor only — flat matching whites read as a showroom.",
+          "swatches": [
+            "#F3EDE2",
+            "#E8DCC8",
+            "#C8A87E",
+            "#8A6B4F"
+          ]
+        },
+        {
+          "name": "Emerald & Forest Green, enveloping",
+          "palette": "Deep forest green walls/joinery, emerald velvet, cream wool, unlacquered brass",
+          "materials": "Cotton velvet or mohair, Calacatta marble soft gold veining honed, white oak or dark walnut, unlacquered brass",
+          "note": "Warm 2700K lighting throughout; chrome and cool grey marble push emerald towards corporate.",
+          "swatches": [
+            "#0F3D2E",
+            "#14532D",
+            "#B89352",
+            "#F3EDE2"
+          ]
+        },
+        {
+          "name": "Burgundy, Oxblood & Warm Neutral",
+          "palette": "Greige/mushroom ground, oxblood leather, burgundy velvet, antique brass, cream wool",
+          "materials": "Full-grain leather, wool velvet, dark stained oak, honed marble warm veining, antique brass, wool tweed",
+          "note": "No cool grey anywhere — warm the neutrals and burgundy becomes hospitality in colour form.",
+          "swatches": [
+            "#5C1A24",
+            "#3B0F16",
+            "#B89352",
+            "#EFE7D8"
+          ]
+        },
+        {
+          "name": "Sage, Cream & Brass",
+          "palette": "Sage cabinetry/walls, cream, white oak, unlacquered/brushed brass",
+          "materials": "Honed marble or quartzite, white oak, brushed brass hardware, sage zellige tile",
+          "note": "Avoid chrome and cool grey flooring, which drain sage of its warmth.",
+          "swatches": [
+            "#9CAF88",
+            "#F3EDE2",
+            "#B89352",
+            "#C8A87E"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "What is the most timeless interior colour palette?",
+          "answer": "Layered cream, ivory and warm white is the safest long-term ground, because it flatters wood, stone and skin in almost any light — provided the whites share a warm undertone and are layered by texture rather than matched exactly. Add one dark anchor and one metal family so the room has definition."
+        },
+        {
+          "question": "How do I use the 60-30-10 rule without my room looking formulaic?",
+          "answer": "Treat it as proportion guidance, not paint-by-numbers. Let the 60% be your ground (walls and largest surfaces), the 30% your supporting tone (upholstery, curtains, wood), and the 10% a deliberate accent (jewel colour, leather, metal). Vary texture inside each band and the result reads collected, not calculated."
+        },
+        {
+          "question": "Can dark colours like charcoal, navy or emerald work in small rooms?",
+          "answer": "Yes — often better than pale colours, which can make small rooms feel merely under-lit. Colour-drenching a small study, bedroom or dining room in ink blue or forest green creates cocooning depth. Keep ceilings in the same family or a warm off-white, add layered warm lighting, and break large walls with shelving, art or panelling."
+        },
+        {
+          "question": "Which metal finish goes with warm colour palettes?",
+          "answer": "Unlacquered brass and antique gold suit cream, emerald, burgundy and cognac palettes; champagne bronze is the bridge finish for rooms mixing warm and cool tones. Choose one dominant metal per room, repeat it at least three times at different heights, and keep any second metal to roughly one-third of the total."
+        },
+        {
+          "question": "How do I test a colour properly before committing?",
+          "answer": "Paint two coats on a 60 × 60 cm sample board, move it around the room over 48 hours, and check it in morning light, midday light and under your evening lamps. Compare it against your flooring and largest upholstery piece, not against a white swatch card. If it holds in all three lights, it will hold for years."
+        }
+      ]
     },
     {
       "id": "art-13",
