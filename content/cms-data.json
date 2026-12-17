@@ -637,6 +637,42 @@
         "interior-styling-tips"
       ],
       "indexable": false
+    },
+    {
+      "slug": "architectural-interior-details",
+      "name": "Architectural Interior Details",
+      "shortLabel": "Architecture",
+      "seoTitle": "Architectural Interior Details: Arches, Panelling & Mouldings | Maison Élégance",
+      "metaDescription": "Architectural interior details for elegant homes: arches, wall panelling, mouldings, niches, cornices and timeless period features in soft natural light.",
+      "intro": "Arches, panelling, cornices and niches — the quiet architecture that gives a home structure, shadow and timelessness before furniture arrives.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207164831956992000/original",
+      "heroImageAlt": "Arched doorway in warm ivory limewash plaster framing a travertine plinth with ceramic vessel and olive branches",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "styling",
+      "relatedCategorySlugs": [
+        "elegant-hallways-and-staircases",
+        "quiet-luxury-interiors",
+        "interior-colour-palettes"
+      ],
+      "indexable": true
+    },
+    {
+      "slug": "elegant-hallways-and-staircases",
+      "name": "Elegant Hallways & Staircases",
+      "shortLabel": "Hallways",
+      "seoTitle": "Elegant Hallway and Staircase Ideas for a Grand Entrance | Maison Élégance",
+      "metaDescription": "Elegant hallway and staircase ideas: painted panelling, stair runners, brass rails, landing windows and sculptural lighting for a grand yet calm entrance.",
+      "intro": "The entrance sequence — hall, stair and landing — composed as architecture: colour-drenched panelling, stone treads, vintage runners and landing light.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207170320698703872/original",
+      "heroImageAlt": "Panelled hallway colour-drenched in deep forest green with brass sconces, wool runner and linen-curtained window",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "rooms",
+      "relatedCategorySlugs": [
+        "architectural-interior-details",
+        "quiet-luxury-interiors",
+        "interior-styling-tips"
+      ],
+      "indexable": true
     }
   ],
   "colourPalettes": [
@@ -4812,6 +4848,588 @@
         "destinationPath": "/articles/15-luxury-mansion-interior-design-ideas",
         "utmCampaign": "mansion_interiors",
         "utmContent": "mansion_15",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-22",
+      "slug": "architectural-interior-details-timeless-home",
+      "title": "Architectural Interior Details That Make a Home Feel Timeless",
+      "subtitle": "Arches, panelling, cornices and niches — the quiet architecture that furniture can never replace.",
+      "excerpt": "Architectural interior details — arched doorways, wall panelling, cornices, niches and dark trim — that give a home timeless structure, shadow and light.",
+      "categorySlug": "architectural-interior-details",
+      "categoryName": "Architectural Interior Details",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207164831956992000/original",
+      "heroImageAlt": "Arched doorway in warm ivory limewash plaster framing a travertine plinth with ceramic vessel and olive branches",
+      "heroImageCaption": "An arch, a plinth, olive branches: architecture doing the decorating.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 6,
+      "publishedAt": "2026-12-17T16:00:00Z",
+      "updatedAt": "2026-12-17T16:00:00Z",
+      "intro": [
+        "Walk into a house that feels expensive and you will rarely be able to name why. The furniture is good, certainly, but the feeling arrives before you register a single chair. It comes from the architecture: the thickness of a wall revealed at a doorway, shadow pooling in panelling, a cornice finishing the ceiling like punctuation. These are the details that separate a decorated room from a designed home.",
+        "The encouraging news is that most of them can be added, restored or simply emphasised in an ordinary house. This guide works through the eight details that deliver the most timelessness per effort — what each one does, how to colour and light it, and where people most often get it wrong."
+      ],
+      "keyTakeaways": [
+        "Architecture outlasts furniture: invest in arches, panelling and plasterwork first.",
+        "Low-sheen, chalky paint lets moulding read through shadow, not shine.",
+        "Dark trim against pale plaster outlines a room like a drawing.",
+        "A coloured ceiling makes white cornices and roses glow by contrast.",
+        "Deep window reveals and internal glass doors borrow light deep into a plan.",
+        "Restraint is the styling rule: the detail is the artwork, objects are punctuation."
+      ],
+      "sections": [
+        {
+          "id": "arch-panelling",
+          "heading": "Wall Panelling That Gives a Plain Room Its Architecture",
+          "subheading": "Proportion before decoration",
+          "body": [
+            "A flat wall asks furniture to do all the work. Raised or applied panelling changes the contract: the room gains rhythm, shadow lines and a scale against which everything else can be quieter. The most convincing schemes borrow their proportions from the house itself — panel widths that echo window bays, a dado line that aligns with door furniture, stiles that land where the eye expects a pause. Painted in a chalky, low-sheen finish, the moulding reads as architecture rather than applied decoration.",
+            "Colour decides whether panelling feels period or contemporary. A warm putty or mushroom keeps the shadow play gentle in north light, while a deep green or ink turns the same joinery into a cocoon. Keep the sheen low — eggshell at most — so light rakes across the profile instead of bouncing off it. One well-placed picture light or sconce will do more for panelled walls than any amount of additional ornament."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207164908230410240/original",
+          "imageAlt": "Raised wall panelling painted warm putty with aged brass picture light and framed landscape art",
+          "imageCaption": "Panelling earns its keep through shadow: low-sheen paint, honest proportions, one good light.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm putty, mushroom, aged brass, ivory mount boards",
+          "furnitureAndMaterials": "Applied timber moulding, oak console, handmade ceramic",
+          "lightingRecommendations": "Brass picture lights; avoid downlights grazing uneven plaster",
+          "practicalAdvice": "Set panel widths from window/door bays; test sheen in raking light before committing",
+          "pinterestCaption": "Wall panelling in warm putty with brass picture light",
+          "utmContent": "arch-panelling"
+        },
+        {
+          "id": "arch-cornice",
+          "heading": "Cornices and Ceiling Roses: The Fifth Wall, Finished",
+          "subheading": "Look up, then paint bravely",
+          "body": [
+            "Ceilings are the largest uninterrupted surface in most rooms, yet they are usually left as a blank afterthought. A cornice draws the eye upward and gives the wall a proper ending; a ceiling rose gives a pendant or chandelier something to belong to. In period homes, restoring these profiles is often the single most transformative repair. In newer homes, a simple cove or stepped cornice adds the same sense of intention without pretending to be Georgian.",
+            "The contemporary move is colour. A dusty blue, sage or clay ceiling above chalky white moulding makes the plasterwork glow by contrast and lowers the perceived height of a tall, echoing room in the most flattering way. Keep the cornice itself in a warm white rather than brilliant white — the slight creaminess is what separates plaster from plastic."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207165007803187200/original",
+          "imageAlt": "Chalky white ceiling cornice and plaster rose against a soft sage-green painted ceiling",
+          "imageCaption": "A coloured ceiling makes white plasterwork read as craft, not filler.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Sage or dusty blue ceiling, warm white cornice, brass pendant",
+          "furnitureAndMaterials": "Plaster cornice, ceiling rose, limewash-look ceiling paint",
+          "lightingRecommendations": "Centre pendants on the rose; warm 2700K lamps below",
+          "practicalAdvice": "Match cornice projection to ceiling height; taller rooms carry deeper profiles",
+          "pinterestCaption": "Ceiling cornice and rose against a sage fifth wall",
+          "utmContent": "arch-cornice"
+        },
+        {
+          "id": "arch-niche",
+          "heading": "Arched Niches: Storage That Behaves Like Sculpture",
+          "subheading": "A shelf with a silhouette",
+          "body": [
+            "An arched niche turns a structural awkwardness — a chimney breast, a thick wall, a dead corner — into the most photographed moment in the room. The curve softens everything placed inside it, and the recess creates natural shadow that makes ceramics, books and vessels look collected rather than stored. Limewash or tadelakt-style plaster inside the arch deepens that effect, its movement catching light differently through the day.",
+            "Style a niche with restraint: three heights, one material family, generous empty space. Handmade ceramics in cream, terracotta and sage against aged oak shelves is a pairing that never dates because it is built from earth, not trend. Resist filling every shelf; the arch itself is the artwork, and the objects are simply its punctuation."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207165077776760832/original",
+          "imageAlt": "Arched limewashed plaster niche with aged oak shelves and handmade ceramic vessels",
+          "imageCaption": "The arch is the artwork; ceramics are its punctuation.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limewash cream, terracotta, sage, aged oak",
+          "furnitureAndMaterials": "Handmade stoneware, aged oak shelving, plain-spined art books",
+          "lightingRecommendations": "Leaf shadow and side light beat spotlights in a niche",
+          "practicalAdvice": "Leave one shelf nearly empty; group objects in odd numbers",
+          "pinterestCaption": "Arched niche with handmade ceramics on aged oak",
+          "utmContent": "arch-niche"
+        },
+        {
+          "id": "arch-dark-trim",
+          "heading": "Dark Trim Against Pale Plaster",
+          "subheading": "The outline is the ornament",
+          "body": [
+            "Painting doors, architraves and skirting in a deep off-black or bronze-brown against pale plaster walls is the fastest way to make ordinary joinery look designed. The dark outline frames every opening like a drawing, gives the eye a route around the room, and makes warm white walls look intentional rather than unfinished. It is a technique with deep roots in period houses, where trim was often the darkest element in the room.",
+            "Hardware completes the gesture. Unlacquered brass that will patina, or blackened bronze, sits naturally against dark paint; polished chrome fights it. Keep floors pale and warm — oiled oak is ideal — so the contrast stays elegant rather than stark. If a whole house feels too brave, begin with a hallway: dark trim there makes every doorway off it feel like an entrance."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207165145720291328/original",
+          "imageAlt": "Off-black panelled door and architrave against warm ivory plaster with unlacquered brass handle",
+          "imageCaption": "Dark trim outlines a room the way ink outlines a drawing.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Off-black trim, warm ivory plaster, unlacquered brass, pale oak",
+          "furnitureAndMaterials": "Panelled timber doors, brass lever handles, oiled oak floor",
+          "lightingRecommendations": "Raking daylight shows the profile; warm lamps soften it at night",
+          "practicalAdvice": "Use eggshell sheen on trim, matt on walls, for a subtle hierarchy",
+          "pinterestCaption": "Dark painted trim against pale plaster walls",
+          "utmContent": "arch-dark-trim"
+        },
+        {
+          "id": "arch-glass-doors",
+          "heading": "Internal Glass Doors That Borrow Light",
+          "subheading": "Rooms that see each other",
+          "body": [
+            "The most luxurious thing a floor plan can offer is borrowed light. Slender steel-framed glass doors between rooms let daylight travel deep into a house while keeping sound, cooking smells and heating zones where they belong. The black grid reads as architecture, not partition, especially against limewashed plaster and honed stone thresholds that continue the floor story from one space to the next.",
+            "Proportion is everything: narrow stiles, generous panes, and a transom or full-height leaf where ceiling height allows. Fluted or reeded glass is the softer alternative for studies and dressing rooms, blurring silhouettes while keeping the glow. Either way, specify the handle as carefully as the frame — a long aged-brass pull turns a functional door into a piece of furniture."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207167580132081664/original",
+          "imageAlt": "Black steel-framed glass internal doors opening between limewashed plaster rooms with stone threshold",
+          "imageCaption": "Borrowed light is a floor plan's greatest luxury.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Blackened steel, limewash plaster, honed stone, aged brass",
+          "furnitureAndMaterials": "Steel and glass doors, stone threshold, terracotta and olive",
+          "lightingRecommendations": "Let daylight do the work; add low warm lamps beyond the glass",
+          "practicalAdvice": "Check acoustic and fire requirements before removing solid doors",
+          "pinterestCaption": "Steel-framed glass doors borrowing light between rooms",
+          "utmContent": "arch-glass-doors"
+        },
+        {
+          "id": "arch-fireplace",
+          "heading": "The Fireplace Surround as Architecture",
+          "subheading": "A focal point with a past life",
+          "body": [
+            "Even unlit, a fireplace surround anchors a room the way nothing else can. Honed limestone or marble, simply profiled, carries centuries of association: gathering, warmth, ceremony. The surround's job is architectural, so resist over-styling the mantel. An antique mirror, two or three ceramics, beeswax candles — then stop. The stone should remain the loudest voice.",
+            "Where no chimney exists, a shallow surround built against a panelled wall still earns its place as composition, provided it is honest about being a frame rather than a fake firebox. Keep the opening dark and empty, or fill it with stacked logs or a sculptural vessel. Proportion matters more than material cost: a surround scaled generously to the wall will always outclass a mean one in expensive marble."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207169808553213952/original",
+          "imageAlt": "Honed limestone fireplace surround with antique gilt mirror and handmade ceramics on the mantel",
+          "imageCaption": "Stone first, styling second: the surround is the architecture.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Honed limestone, warm plaster, gilt, beeswax cream",
+          "furnitureAndMaterials": "Limestone or marble surround, antique mirror, stoneware",
+          "lightingRecommendations": "Candlelight and side window light flatter honed stone",
+          "practicalAdvice": "Scale the surround to the wall, not the room's furniture",
+          "pinterestCaption": "Limestone fireplace surround with antique mirror",
+          "utmContent": "arch-fireplace"
+        },
+        {
+          "id": "arch-window",
+          "heading": "Deep Window Reveals and the Architecture of Light",
+          "subheading": "Thick walls, soft edges",
+          "body": [
+            "Nothing signals a well-built house like a deep window reveal. Thick walls turn a window into a place — somewhere for a stone sill, a ceramic vessel, a curtain that falls inside the architecture rather than across it. Splaying the reveal, angling its sides outward, throws daylight deeper into the room and softens the contrast between bright glass and interior wall that makes photographs and faces look harsh.",
+            "Dress deep reveals lightly. Sheer Belgian linen on a ceiling-fixed track, or a simple roman blind set inside the reveal, preserves the architecture while filtering glare. Paint the reveal the same colour as the wall, or a half-shade lighter to bounce light inward. The reveal is where a house shows its construction; let it."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207169880875597824/original",
+          "imageAlt": "Deep limewashed window reveal with arched window, sheer linen curtain and stone sill",
+          "imageCaption": "A deep reveal turns a window into a place.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limewash plaster, Belgian linen, honed stone, garden green",
+          "furnitureAndMaterials": "Stone sill, linen curtain, handmade ceramic",
+          "lightingRecommendations": "North light for calm; sheer linen tames south glare",
+          "practicalAdvice": "Splay reveals where structure allows to deepen daylight",
+          "pinterestCaption": "Deep window reveal with linen and stone sill",
+          "utmContent": "arch-window"
+        },
+        {
+          "id": "arch-curved-stair",
+          "heading": "Curved Plaster and the Sculptural Staircase",
+          "subheading": "Movement, made visible",
+          "body": [
+            "A staircase is the one piece of architecture every visitor physically experiences, and a curved plaster stair wall turns that journey into theatre. The sweep of the wall, a small round window washing it with light, oak treads warming underfoot, a slender brass rail tracing the curve — these are the details people remember long after they forget the furniture.",
+            "Curves need calm surfaces. Limewash or fine plaster lets shadow do the decorating, shifting across the wall from morning to evening. Keep the balustrade minimal — a single brass or blackened-steel line — so the geometry stays legible. One sculptural vessel on the landing is enough; a curved stair is already a complete sentence."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207170123939708928/original",
+          "imageAlt": "Curved limewashed plaster staircase wall with round window, oak treads and slender brass handrail",
+          "imageCaption": "A curved stair is a complete sentence; add nothing.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limewash ivory, aged oak, brushed brass",
+          "furnitureAndMaterials": "Plaster stair wall, oak treads, brass handrail",
+          "lightingRecommendations": "A round or slot window turns the wall into a sundial",
+          "practicalAdvice": "Keep balustrades to one clean line on curved stairs",
+          "pinterestCaption": "Curved plaster staircase with brass rail",
+          "utmContent": "arch-curved-stair"
+        }
+      ],
+      "closingNote": "Furniture comes and goes; architecture stays and appreciates. A house with honest panelling, a finished ceiling, deep reveals and one good arch will look composed with almost any furniture placed inside it, and will still look composed in twenty years when today's sofas are long gone. Start with the detail your house is already hinting at — the thick wall, the tall ceiling, the awkward corner — and give it the finish it deserves. Timelessness is rarely bought. It is built, one shadow line at a time.",
+      "relatedArticleSlugs": [
+        "12-elegant-hallway-and-staircase-ideas",
+        "10-timeless-luxury-interior-colour-palettes",
+        "15-quiet-luxury-living-room-ideas",
+        "7-affordable-ways-make-home-look-expensive"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Architecture Desk",
+      "designerTips": [
+        {
+          "title": "Borrow proportions from the house",
+          "body": "Set panel widths, cornice depth and arch heights from existing window and door bays. Details that echo the building's own rhythm look original; imported proportions look applied."
+        },
+        {
+          "title": "Test paint in raking light",
+          "body": "Moulding is read by shadow. Sample eggshell versus matt on the actual profile at the actual time of day the room is used, not on a flat card at noon."
+        },
+        {
+          "title": "One metal, repeated three times",
+          "body": "Unlacquered brass on handles, picture lights and a rail ties separate details into one scheme. A fourth metal is where elegance starts to unravel."
+        },
+        {
+          "title": "Edit the niche monthly",
+          "body": "Remove one object every time you add one. Architectural details need empty space around them to register at all."
+        },
+        {
+          "title": "Light the detail, not the room",
+          "body": "A picture light over panelling or a sconce beside an arch does more for atmosphere than doubling the ceiling downlights."
+        }
+      ],
+      "palettePairings": [
+        {
+          "title": "Limewash and honed stone",
+          "palette": "Warm ivory limewash, honed travertine, aged oak, olive green",
+          "materials": "Limewash plaster, travertine, oak, handmade stoneware",
+          "mood": "Calm, sun-washed, Mediterranean-leaning timelessness."
+        },
+        {
+          "title": "Deep green panelling",
+          "palette": "Forest green, warm cream, aged brass, cognac leather",
+          "materials": "Painted timber panelling, brass, wool runner",
+          "mood": "Cocooning and club-like; superb in north light."
+        },
+        {
+          "title": "Dark trim, pale plaster",
+          "palette": "Off-black trim, warm ivory walls, pale oak, blackened bronze",
+          "materials": "Panelled doors, oiled oak floor, bronze hardware",
+          "mood": "Graphic yet warm; the outline is the ornament."
+        },
+        {
+          "title": "Coloured fifth wall",
+          "palette": "Dusty blue or sage ceiling, chalky white cornice, brass",
+          "materials": "Plaster cornice and rose, limewash ceiling paint",
+          "mood": "Playful formality; plasterwork glows by contrast."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can architectural details be added to a new-build home?",
+          "answer": "Yes. Applied panelling, a stepped cornice, deeper skirting and architraves, and arched internal openings can all be retrofitted. Borrow proportions from the existing windows and doors so additions look original rather than applied."
+        },
+        {
+          "question": "What paint finish suits panelling and moulding?",
+          "answer": "Low sheen — matt on walls, eggshell at most on trim. Chalky finishes let shadow model the profile; gloss highlights every imperfection and reads as plastic."
+        },
+        {
+          "question": "Are arched doorways just a trend?",
+          "answer": "Arches have structured interiors for millennia and soften the hard geometry of modern plans. A single well-proportioned arch in limewash plaster will outlast most furniture bought alongside it."
+        },
+        {
+          "question": "How do I make a plain hallway feel architectural?",
+          "answer": "Start with dark painted trim, a long wool runner and one composed console vignette. Add panelling or a picture light when budget allows; shadow and rhythm do the rest."
+        },
+        {
+          "question": "Do ceiling roses suit modern rooms?",
+          "answer": "A simple rose gives a pendant something to belong to and finishes the ceiling plane. Paired with a coloured ceiling and warm white cornice, it reads contemporary rather than costume."
+        }
+      ],
+      "seo": {
+        "metaTitle": "Architectural Interior Details for a Timeless Home | Maison Élégance",
+        "metaDescription": "Arched doorways, panelling, cornices, niches and dark trim — architectural details that make a home feel timeless, with colour and lighting guidance.",
+        "focusKeyword": "architectural interior details",
+        "secondaryKeywords": [
+          "wall panelling ideas",
+          "arched doorway ideas",
+          "ceiling cornice ideas"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "Architectural Interior Details That Make a Home Feel Timeless",
+        "pinDescription": "Arches, panelling, cornices and niches in soft natural light — save these architectural interior details for a timeless, elegant home.",
+        "altText": "Arched doorway in warm ivory limewash plaster framing a travertine plinth with ceramic vessel and olive branches",
+        "targetBoard": "Architectural Interior Details",
+        "keywords": [
+          "wall panelling ideas",
+          "arched doorway ideas",
+          "ceiling cornice ideas",
+          "architectural interior details"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/207164831956992000/original",
+        "destinationPath": "/articles/architectural-interior-details-timeless-home",
+        "utmCampaign": "day1_architecture",
+        "utmContent": "architectural-interior-details-timeless-home",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-23",
+      "slug": "12-elegant-hallway-and-staircase-ideas",
+      "title": "12 Elegant Hallway and Staircase Ideas for a Grand Entrance",
+      "subtitle": "Colour-drenched panelling, stone treads, vintage runners and landing light — the entrance, composed.",
+      "excerpt": "Elegant hallway and staircase ideas: deep green panelling, honed stone stairs, vintage runners, gallery walls and sculptural lighting for a grand entrance.",
+      "categorySlug": "elegant-hallways-and-staircases",
+      "categoryName": "Elegant Hallways & Staircases",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207170320698703872/original",
+      "heroImageAlt": "Panelled hallway colour-drenched in deep forest green with brass sconces, wool runner and linen-curtained window",
+      "heroImageCaption": "Deep green, brass and garden light: an entrance with a pulse.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 6,
+      "publishedAt": "2026-12-17T16:00:00Z",
+      "updatedAt": "2026-12-17T16:00:00Z",
+      "intro": [
+        "The hallway is the only room every guest experiences and the one most houses apologise for. Yet it sets the emotional temperature of everything beyond it. A colour-drenched panelled hall with a worn wool runner and brass sconces promises a house with a point of view; a magnolia corridor with a floating rug promises nothing at all.",
+        "Staircases raise the stakes further — architecture you touch, climb and see from half the rooms in the house. These eight ideas treat hall, stair and landing as one composed sequence, from stone treads and sculptural rails to the landing desk that turns circulation into a room."
+      ],
+      "keyTakeaways": [
+        "Treat hall, stair and landing as one composed sequence, not leftover space.",
+        "Colour-drenching panelling in deep green makes an entrance cocooning, not dark.",
+        "A vintage wool runner sets the palette for the whole hall.",
+        "Honed stone treads and a sculptural rail turn stairs into architecture.",
+        "Light vertically: pendant clusters, sconces and picture lights at three heights.",
+        "Under-stair and landing spaces become rooms with one desk or chair."
+      ],
+      "sections": [
+        {
+          "id": "hall-staircase",
+          "heading": "A Stone Staircase with a Sculptural Rail",
+          "subheading": "The entrance, in section",
+          "body": [
+            "Honed limestone treads have a gravity that carpeted stairs never achieve. They cool the hall in summer, record footsteps softly rather than echoing them, and pair with almost every wall colour from warm plaster to deep green. The rail is where sculpture enters: a curved blackened-iron balustrade with an oak handrail gives the hand something warm and the eye something drawn in a single confident line.",
+            "Landing light makes or breaks a staircase. A tall window with sheer linen at the turn washes the treads in diffused daylight and silhouettes the ironwork beautifully. Where no window exists, a cluster of glass pendants at varied heights does the same job after dark. Either way, light the stair as architecture, not as corridor."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207170600446197760/original",
+          "imageAlt": "Honed limestone staircase with curved blackened iron balustrade and oak handrail in landing light",
+          "imageCaption": "Stone underfoot, iron in profile, light from the landing.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Honed limestone, blackened iron, warm oak, limewash",
+          "furnitureAndMaterials": "Limestone treads, iron balustrade, oak handrail",
+          "lightingRecommendations": "Tall landing window or pendant cluster; avoid harsh downlights",
+          "practicalAdvice": "Honed, not polished, stone for grip and softness",
+          "pinterestCaption": "Stone staircase with curved iron balustrade",
+          "utmContent": "hall-staircase"
+        },
+        {
+          "id": "hall-runner",
+          "heading": "The Runner That Sets the Whole Palette",
+          "subheading": "Pattern underfoot, calm above",
+          "body": [
+            "A vintage wool runner is the hardest-working textile in a house. In a hallway it absorbs sound, warms stone or oak, and — most importantly — introduces pattern and colour at floor level, where they can be rich without overwhelming. Faded rust, indigo and saffron in a worn tribal pattern will quietly dictate every other choice in the hall: wall colour, brass tone, even the art.",
+            "Buy longer than you think and let the runner run door to door; a short rug floating mid-hall looks like an apology. Wool is non-negotiable for resilience and for the way it mellows with age. Keep walls calm above it — warm plaster, soft mushroom, deep green — and let the floor carry the story."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207172234236657664/original",
+          "imageAlt": "Faded vintage wool runner in rust and indigo over pale oak hallway boards with brass sconces",
+          "imageCaption": "Let the floor carry the pattern; keep walls calm.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Rust, indigo, saffron, warm plaster, aged brass",
+          "furnitureAndMaterials": "Vintage wool runner, pale oak boards, brass sconces",
+          "lightingRecommendations": "Sconces at eye level warm wool colours; avoid cool LED",
+          "practicalAdvice": "Runner should run nearly door to door, not float",
+          "pinterestCaption": "Vintage wool runner setting a hallway palette",
+          "utmContent": "hall-runner"
+        },
+        {
+          "id": "hall-gallery",
+          "heading": "A Staircase Gallery With Rhythm, Not Clutter",
+          "subheading": "Art that climbs",
+          "body": [
+            "Stair walls are the most underused gallery space in the house: tall, seen daily, and viewed in motion, which forgives — even rewards — a collected hang. The secret is rhythm. Align frame tops or centres to a line that follows the stair's slope, repeat two frame finishes at most, and let gilt and dark wood alternate like beats in a bar of music.",
+            "Landscapes, architectural prints and small portraits suit the climb; anything text-heavy or fiddly is wasted on a moving viewer. Brass picture lights over the largest pieces turn the gallery into the hall's evening lighting scheme. Leave breathing gaps — a gallery that covers every centimetre reads as storage, not curation."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207173163174330368/original",
+          "imageAlt": "Staircase gallery wall of gilt and dark wood framed landscape paintings with brass picture lights",
+          "imageCaption": "Rhythm up the slope, two frame finishes, breathing gaps.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm plaster, gilt, dark wood, landscape greens",
+          "furnitureAndMaterials": "Framed landscapes and prints, brass picture lights",
+          "lightingRecommendations": "Picture lights double as evening hall lighting",
+          "practicalAdvice": "Align to the stair slope; repeat frame finishes",
+          "pinterestCaption": "Staircase gallery wall with brass picture lights",
+          "utmContent": "hall-gallery"
+        },
+        {
+          "id": "hall-console",
+          "heading": "The Console Vignette That Greets You",
+          "subheading": "First impressions, composed",
+          "body": [
+            "Every entrance needs one composed moment: a console, a mirror, a lamp, something living. Honed travertine or aged oak gives the vignette weight; an arched antique mirror borrows light and doubles the depth of a narrow hall; a ceramic lamp with a linen shade provides the warm pool of light that makes arriving home feel like an event rather than a transaction.",
+            "Style in threes and vary the heights — mirror high, lamp mid, a low stack of books or a stoneware vase of olive branches. A woven basket beneath the console quietly absorbs shoes, post and the beautiful mess of real life. The vignette should look effortless, which means editing it monthly and removing one thing every time you add one."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207173399309451264/original",
+          "imageAlt": "Travertine entry console with arched antique mirror, ceramic lamp and olive branches in stoneware",
+          "imageCaption": "Mirror, lamp, something living: the entrance formula.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Travertine, antique gilt, linen, olive green",
+          "furnitureAndMaterials": "Travertine console, arched mirror, ceramic lamp, woven basket",
+          "lightingRecommendations": "Lamp on a timer for a lit welcome at dusk",
+          "practicalAdvice": "Three heights, one living element, basket below for real life",
+          "pinterestCaption": "Entry console vignette with arched mirror",
+          "utmContent": "hall-console"
+        },
+        {
+          "id": "hall-lighting",
+          "heading": "Lighting the Stairwell Like a Sculpture",
+          "subheading": "Glow at three heights",
+          "body": [
+            "Stairwells are vertical rooms and deserve vertical lighting. A cluster of amber glass pendants dropped at varied heights through the stair void turns circulation space into the house's chandelier moment, visible from hall, landing and half the rooms off them. Hand-blown or Murano-style glass earns its cost here, because the fittings are seen from every angle, lit and unlit.",
+            "Layer beneath the drama: brass sconces at the turn of the stair, a picture light over landing art, and warm 2700K sources throughout so stone and plaster stay golden after dark. Put the whole scheme on dimmers. A stairwell that can glow at candle level for evening and shine for a party is lighting design doing its full job."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207173446491176960/original",
+          "imageAlt": "Cluster of amber glass pendants at varied heights in a curved plaster stairwell",
+          "imageCaption": "A vertical room deserves vertical light.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Amber glass, limewash plaster, stone, brass",
+          "furnitureAndMaterials": "Glass pendant cluster, brass sconces, stone treads",
+          "lightingRecommendations": "Dim everything; 2700K keeps plaster golden",
+          "practicalAdvice": "Vary pendant heights through the void, not in a row",
+          "pinterestCaption": "Glass pendant cluster in a stairwell",
+          "utmContent": "hall-lighting"
+        },
+        {
+          "id": "hall-understair",
+          "heading": "Under the Stairs: A Reading Nook, Not a Cupboard",
+          "subheading": "Dead space, revived",
+          "body": [
+            "The triangle under a staircase is usually surrendered to vacuum cleaners and regret. Panelled, painted deep ink or forest, and fitted with simple oak shelves, it becomes the most coveted seat in the house: a reading nook with the psychological shelter of a cave and the dignity of a library. A small leather chair, a brass reading lamp, shelves of art books — the recipe is short because the architecture does the rest.",
+            "Keep the palette darker than the hall around it; the contrast is what makes the nook feel discovered rather than leftover. If reading is not the need, the same shell takes a writing desk, a bar cabinet or closed storage with panelled doors that match the stair joinery. Anything except the cupboard of shame."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207173562300104704/original",
+          "imageAlt": "Under-stair reading nook with oak shelves, leather chair and brass lamp against ink-blue panelling",
+          "imageCaption": "Darker than the hall, so it feels discovered.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ink blue panelling, aged oak, cognac leather, brass",
+          "furnitureAndMaterials": "Oak shelving, leather chair, brass reading lamp",
+          "lightingRecommendations": "One warm lamp; the nook should glow against the hall",
+          "practicalAdvice": "Paint the nook darker than its surroundings",
+          "pinterestCaption": "Under-stair reading nook with oak shelves",
+          "utmContent": "hall-understair"
+        },
+        {
+          "id": "hall-landing",
+          "heading": "The Landing as a Room, Not a Corridor",
+          "subheading": "Pause at the top of the stairs",
+          "body": [
+            "A generous landing is a room that happens to have stairs arriving in it. Treat it that way: a small writing desk under the arched window, a chair that invites a morning coffee, art books stacked with intent, a ceramic lamp for the evening. Landings get some of the best light in the house, high and unobstructed, and it is wasted on a thoroughfare.",
+            "Sheer linen curtains keep that light soft and private without stealing it. Keep furniture low and few — the landing must still circulate — but choose pieces with the same care as any study. A landing that works as a room quietly adds a whole extra space to the house for the price of a desk and a chair."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207173609561522176/original",
+          "imageAlt": "Sunlit stair landing with arched window, oak writing desk, chair and ceramic lamp",
+          "imageCaption": "The best light in the house deserves a desk, not a thoroughfare.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm plaster, sheer linen, aged oak, garden green",
+          "furnitureAndMaterials": "Oak desk and chair, ceramic lamp, art books",
+          "lightingRecommendations": "Morning light for writing; lamp for evening glow",
+          "practicalAdvice": "Low, few pieces — circulation must stay effortless",
+          "pinterestCaption": "Stair landing styled as a writing room",
+          "utmContent": "hall-landing"
+        },
+        {
+          "id": "hall-bench",
+          "heading": "The Boot-Room Bench: Practicality, Beautifully Dressed",
+          "subheading": "Where the house exhales",
+          "body": [
+            "The most honest luxury in a hallway is a place to sit while you take your shoes off. An aged oak bench with a linen cushion, brass hooks above for hats and totes, stone underfoot that forgives muddy boots, and a terracotta pot of olive by the door: this is the boot-room idea scaled to a hallway wall, and it changes daily life more than any chandelier.",
+            "Paint the panelling behind it a warm mushroom or putty that hides scuffs gracefully, and let materials age in public — oak that dents, brass that patinas, stone that records weather. A hallway that welcomes real life beautifully will always outclass one that must be tiptoed through."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207173661730275328/original",
+          "imageAlt": "Aged oak hallway bench with linen cushion, brass hooks and stone floor in warm mushroom panelling",
+          "imageCaption": "A place to sit, hooks that patina, stone that forgives.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm mushroom panelling, aged oak, brass, terracotta",
+          "furnitureAndMaterials": "Oak bench, linen cushion, brass hooks, stone floor",
+          "lightingRecommendations": "Daylight by the door; warm sconce for winter evenings",
+          "practicalAdvice": "Choose materials that age gracefully in public",
+          "pinterestCaption": "Boot-room bench with brass hooks and stone floor",
+          "utmContent": "hall-bench"
+        }
+      ],
+      "closingNote": "Nobody remembers a house by its corridor paint, but everybody remembers how arriving felt. A hallway that greets you with deep colour, worn wool, warm brass and light falling down a stone stair is making a promise the rest of the house then gets to keep. Compose the sequence — door, hall, stair, landing — as one piece of architecture, and the grand entrance stops being a style and becomes simply how your house behaves, every single day.",
+      "relatedArticleSlugs": [
+        "architectural-interior-details-timeless-home",
+        "10-timeless-luxury-interior-colour-palettes",
+        "8-luxury-walk-in-closet-ideas",
+        "15-quiet-luxury-living-room-ideas"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Entrance Hall",
+      "designerTips": [
+        {
+          "title": "Drench, don't dabble",
+          "body": "If you choose deep green or ink for a hall, take walls, trim and ceiling together. A single dark wall looks like indecision; a full envelope looks like intent."
+        },
+        {
+          "title": "Buy the runner first",
+          "body": "A vintage runner's faded palette will choose your wall colour, metal and art more reliably than any paint chart. Build upward from the floor."
+        },
+        {
+          "title": "Warm light or nothing",
+          "body": "Stone, wool and dark paint all die under cool LED. Specify 2700K everywhere in the hall and put it on dimmers."
+        },
+        {
+          "title": "One vignette, edited monthly",
+          "body": "Console, mirror, lamp, something living — then stop. Entrances accumulate clutter faster than any room; edit ruthlessly."
+        },
+        {
+          "title": "Let materials age in public",
+          "body": "Oak that dents, brass that patinas and stone that records weather make a hallway feel lived-in rather than staged."
+        }
+      ],
+      "palettePairings": [
+        {
+          "title": "Deep green envelope",
+          "palette": "Forest green panelling, brass, rust runner, cream linen",
+          "materials": "Painted panelling, wool runner, aged brass sconces",
+          "mood": "Cocooning, grand, garden-lit."
+        },
+        {
+          "title": "Stone and iron",
+          "palette": "Honed limestone, blackened iron, warm oak, limewash",
+          "materials": "Limestone treads, iron balustrade, oak handrail",
+          "mood": "Architectural gravity with a drawn line of iron."
+        },
+        {
+          "title": "Warm plaster gallery",
+          "palette": "Warm plaster, gilt frames, dark wood, landscape green",
+          "materials": "Framed art, brass picture lights, oak rail",
+          "mood": "Collected and calm; art that climbs."
+        },
+        {
+          "title": "Ink-blue nook",
+          "palette": "Ink blue panelling, cognac leather, aged oak, brass",
+          "materials": "Oak shelving, leather chair, brass lamp",
+          "mood": "A discovered library under the stairs."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Will a dark hallway feel smaller?",
+          "answer": "A colour-drenched hall in deep green or ink feels cocooning rather than small, especially with brass sconces, a patterned runner and light at the far end. Halls are transitional spaces; drama suits them."
+        },
+        {
+          "question": "What is the best runner for a hallway?",
+          "answer": "Wool, long enough to run nearly door to door. Vintage patterns in rust, indigo and saffron hide wear, absorb sound and set a palette the rest of the hall can follow."
+        },
+        {
+          "question": "How do I light a staircase without a window?",
+          "answer": "Layer vertically: a pendant cluster through the stair void, sconces at the turn, and picture lights over landing art, all warm 2700K and dimmable."
+        },
+        {
+          "question": "Are stone stairs practical in a family home?",
+          "answer": "Honed limestone is grippy, cool and hard-wearing, and a wool runner can be fitted over the centre if softness is wanted. Avoid polished stone on treads."
+        },
+        {
+          "question": "What should go on a landing?",
+          "answer": "Treat it as a room: a small desk or reading chair by the window, art books, a ceramic lamp. Landings often have the best light in the house."
+        }
+      ],
+      "seo": {
+        "metaTitle": "12 Elegant Hallway and Staircase Ideas | Maison Élégance",
+        "metaDescription": "Elegant hallway and staircase ideas — colour-drenched panelling, stone stairs, vintage runners, gallery walls and sculptural lighting for a grand entrance.",
+        "focusKeyword": "elegant hallway and staircase ideas",
+        "secondaryKeywords": [
+          "hallway ideas",
+          "staircase design ideas",
+          "panelled hallway"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "12 Elegant Hallway and Staircase Ideas for a Grand Entrance",
+        "pinDescription": "Deep green panelling, stone treads and brass light — save these elegant hallway and staircase ideas for a grand, calm entrance.",
+        "altText": "Panelled hallway colour-drenched in deep forest green with brass sconces, wool runner and linen-curtained window",
+        "targetBoard": "Elegant Hallways & Staircases",
+        "keywords": [
+          "hallway ideas",
+          "staircase design ideas",
+          "panelled hallway",
+          "elegant hallway and staircase ideas"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/207170320698703872/original",
+        "destinationPath": "/articles/12-elegant-hallway-and-staircase-ideas",
+        "utmCampaign": "day1_architecture",
+        "utmContent": "12-elegant-hallway-and-staircase-ideas",
         "status": "ready"
       }
     }
