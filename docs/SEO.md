@@ -1,13 +1,20 @@
 # Maison Élégance — Technical SEO
 
-Canonical domain (temporary, until the custom domain is bought):
-**https://maison-elegance-theta.vercel.app/**
+Canonical domain (connected in Vercel with SSL, 17 Dec 2026):
+**https://maisonelegance.art/** — apex primary, `www` 308-redirects to apex.
 
-When `maisonelegance.com` is purchased and connected in Vercel:
-1. Set `NEXT_PUBLIC_SITE_URL=https://maisonelegance.com` in Vercel.
-2. Restore the default in `src/lib/pinterest.ts` to `https://maisonelegance.com`.
-3. Redeploy, re-run `npm run seo:audit`, and re-verify the sitemap,
-   robots.txt, canonicals and Google Search Console.
+Canonical switch (this change):
+1. Default in `src/lib/pinterest.ts` and `.env.example` set to
+   `https://maisonelegance.art`; Vercel production
+   `NEXT_PUBLIC_SITE_URL` must match it (or be unset so the default applies).
+2. Canonical, sitemap, robots, Open Graph/Twitter, JSON-LD and Pinterest
+   destination URLs all derive from that one base (`SITE_BASE_URL`).
+3. After merge/deploy, set the `maison-elegance-theta.vercel.app` domain in
+   Vercel to 308-redirect to `maisonelegance.art` so already-published and
+   already-scheduled Pins to the old host keep landing on the same paths.
+   Do not remove the vercel.app domain.
+4. Re-run `npm run seo:audit` and re-verify sitemap, robots.txt,
+   canonicals and Google Search Console on the .art host.
 
 ## Reference: every-app/open-seo
 
@@ -33,7 +40,7 @@ URLs). Run it after any template, routing, or CMS change:
 ```bash
 npm run seo:audit
 # or against another deployment:
-SITE_URL=https://maison-elegance-theta.vercel.app node scripts/seo-audit.mjs
+SITE_URL=https://maisonelegance.art node scripts/seo-audit.mjs
 ```
 
 It exits non-zero on critical issues only.
@@ -94,20 +101,17 @@ It exits non-zero on critical issues only.
 ## Google Search Console (once this branch is deployed)
 
 1. Go to [Google Search Console](https://search.google.com/search-console)
-   → Add property → **URL prefix** → `https://maison-elegance-theta.vercel.app/`
-   (a Domain property does not apply to a vercel.app subdomain).
-2. Verify by HTML tag: copy the `content` value Google gives you
-   into `googleSiteVerification` in `content/cms-data.json`
-   (or `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` if you add that env
-   var), redeploy, then click Verify. The layout emits
-   `<meta name="google-site-verification">` when it is set.
+   → Add property → **Domain** → `maisonelegance.art`.
+2. Verify by DNS TXT in Spaceship Advanced DNS (Type TXT, Host `@`,
+   Value the full `google-site-verification=…` string Google shows;
+   keep the A/CNAME records untouched), then click Verify.
+   HTML-tag alternative: copy the `content` value into
+   `googleSiteVerification` in `content/cms-data.json`, redeploy, Verify.
 3. Submit the sitemap: Sitemaps → Add a new sitemap →
-   `https://maison-elegance-theta.vercel.app/sitemap.xml`
-4. Request indexing for the homepage and the 8 published articles
-   (URL Inspection → Request indexing), then check Pages / Coverage
-   and confirm Google chose the vercel.app canonical.
-5. After the custom domain switch, repeat steps 1–4 for
-   `https://maisonelegance.com/`.
+   `https://maisonelegance.art/sitemap.xml`
+4. Request indexing for the homepage and priority articles
+   (URL Inspection → Request indexing), then check Page indexing
+   and confirm Google chose the maisonelegance.art canonical.
 
 Pinterest: fill `pinterestDomainVerification` in the CMS, redeploy,
 then claim the domain in Pinterest settings. The layout emits

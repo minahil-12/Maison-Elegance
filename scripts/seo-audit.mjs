@@ -20,10 +20,10 @@
  *
  * Usage:
  *   npm run seo:audit
- *   SITE_URL=https://maison-elegance-theta.vercel.app node scripts/seo-audit.mjs
+ *   SITE_URL=https://maisonelegance.art node scripts/seo-audit.mjs
  */
-const SITE_URL = (process.env.SITE_URL || "https://maison-elegance-theta.vercel.app").replace(/\/$/, "");
-const OLD_DOMAIN = "maisonelegance.com";
+const SITE_URL = (process.env.SITE_URL || "https://maisonelegance.art").replace(/\/$/, "");
+const OLD_DOMAINS = ["maison-elegance-theta.vercel.app", "maisonelegance.com"];
 
 const critical = [];
 const warnings = [];
@@ -103,9 +103,11 @@ async function checkPage(url) {
     note("json-ld-types", url, types.join(", "));
   }
 
-  // Old domain must not appear as a link (contact email is fine).
-  const oldLinks = [...html.matchAll(new RegExp(`href=["']https?://(www\\.)?${OLD_DOMAIN.replace(".", "\\.")}[^"']*["']`, "gi"))];
-  if (oldLinks.length) crit("link-to-old-domain", url, `${oldLinks.length} link(s) to ${OLD_DOMAIN}`);
+  // Old hosts must not appear as links (contact email is fine).
+  for (const oldDomain of OLD_DOMAINS) {
+    const oldLinks = [...html.matchAll(new RegExp(`href=["']https?://(www\\.)?${oldDomain.replace(/\./g, "\\.")}[^"']*["']`, "gi"))];
+    if (oldLinks.length) crit("link-to-old-domain", url, `${oldLinks.length} link(s) to ${oldDomain}`);
+  }
 
   // Images without alt (sample of the page)
   const imgs = [...html.matchAll(/<img[^>]*>/gi)];
