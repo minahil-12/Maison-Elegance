@@ -5045,51 +5045,60 @@
       "affiliateIds": [],
       "designerTipsSubtitle": "Styling Secrets From the Architecture Desk",
       "designerTips": [
-        {
-          "title": "Borrow proportions from the house",
-          "body": "Set panel widths, cornice depth and arch heights from existing window and door bays. Details that echo the building's own rhythm look original; imported proportions look applied."
-        },
-        {
-          "title": "Test paint in raking light",
-          "body": "Moulding is read by shadow. Sample eggshell versus matt on the actual profile at the actual time of day the room is used, not on a flat card at noon."
-        },
-        {
-          "title": "One metal, repeated three times",
-          "body": "Unlacquered brass on handles, picture lights and a rail ties separate details into one scheme. A fourth metal is where elegance starts to unravel."
-        },
-        {
-          "title": "Edit the niche monthly",
-          "body": "Remove one object every time you add one. Architectural details need empty space around them to register at all."
-        },
-        {
-          "title": "Light the detail, not the room",
-          "body": "A picture light over panelling or a sconce beside an arch does more for atmosphere than doubling the ceiling downlights."
-        }
+        "Borrow proportions from the house. Set panel widths, cornice depth and arch heights from existing window and door bays. Details that echo the building's own rhythm look original; imported proportions look applied.",
+        "Test paint in raking light. Moulding is read by shadow. Sample eggshell versus matt on the actual profile at the actual time of day the room is used, not on a flat card at noon.",
+        "One metal, repeated three times. Unlacquered brass on handles, picture lights and a rail ties separate details into one scheme. A fourth metal is where elegance starts to unravel.",
+        "Edit the niche monthly. Remove one object every time you add one. Architectural details need empty space around them to register at all.",
+        "Light the detail, not the room. A picture light over panelling or a sconce beside an arch does more for atmosphere than doubling the ceiling downlights."
       ],
       "palettePairings": [
         {
-          "title": "Limewash and honed stone",
+          "name": "Limewash and honed stone",
           "palette": "Warm ivory limewash, honed travertine, aged oak, olive green",
           "materials": "Limewash plaster, travertine, oak, handmade stoneware",
-          "mood": "Calm, sun-washed, Mediterranean-leaning timelessness."
+          "note": "Calm, sun-washed, Mediterranean-leaning timelessness.",
+          "swatches": [
+            "#F3EDE2",
+            "#8A6B4F",
+            "#2E4038",
+            "#C8A87E"
+          ]
         },
         {
-          "title": "Deep green panelling",
+          "name": "Deep green panelling",
           "palette": "Forest green, warm cream, aged brass, cognac leather",
           "materials": "Painted timber panelling, brass, wool runner",
-          "mood": "Cocooning and club-like; superb in north light."
+          "note": "Cocooning and club-like; superb in north light.",
+          "swatches": [
+            "#F3EDE2",
+            "#8A6B4F",
+            "#2E4038",
+            "#C8A87E"
+          ]
         },
         {
-          "title": "Dark trim, pale plaster",
+          "name": "Dark trim, pale plaster",
           "palette": "Off-black trim, warm ivory walls, pale oak, blackened bronze",
           "materials": "Panelled doors, oiled oak floor, bronze hardware",
-          "mood": "Graphic yet warm; the outline is the ornament."
+          "note": "Graphic yet warm; the outline is the ornament.",
+          "swatches": [
+            "#F3EDE2",
+            "#8A6B4F",
+            "#2E4038",
+            "#C8A87E"
+          ]
         },
         {
-          "title": "Coloured fifth wall",
+          "name": "Coloured fifth wall",
           "palette": "Dusty blue or sage ceiling, chalky white cornice, brass",
           "materials": "Plaster cornice and rose, limewash ceiling paint",
-          "mood": "Playful formality; plasterwork glows by contrast."
+          "note": "Playful formality; plasterwork glows by contrast.",
+          "swatches": [
+            "#F3EDE2",
+            "#8A6B4F",
+            "#2E4038",
+            "#C8A87E"
+          ]
         }
       ],
       "faq": [
@@ -5336,51 +5345,60 @@
       "affiliateIds": [],
       "designerTipsSubtitle": "Styling Secrets From the Entrance Hall",
       "designerTips": [
-        {
-          "title": "Drench, don't dabble",
-          "body": "If you choose deep green or ink for a hall, take walls, trim and ceiling together. A single dark wall looks like indecision; a full envelope looks like intent."
-        },
-        {
-          "title": "Buy the runner first",
-          "body": "A vintage runner's faded palette will choose your wall colour, metal and art more reliably than any paint chart. Build upward from the floor."
-        },
-        {
-          "title": "Warm light or nothing",
-          "body": "Stone, wool and dark paint all die under cool LED. Specify 2700K everywhere in the hall and put it on dimmers."
-        },
-        {
-          "title": "One vignette, edited monthly",
-          "body": "Console, mirror, lamp, something living — then stop. Entrances accumulate clutter faster than any room; edit ruthlessly."
-        },
-        {
-          "title": "Let materials age in public",
-          "body": "Oak that dents, brass that patinas and stone that records weather make a hallway feel lived-in rather than staged."
-        }
+        "Drench, don't dabble. If you choose deep green or ink for a hall, take walls, trim and ceiling together. A single dark wall looks like indecision; a full envelope looks like intent.",
+        "Buy the runner first. A vintage runner's faded palette will choose your wall colour, metal and art more reliably than any paint chart. Build upward from the floor.",
+        "Warm light or nothing. Stone, wool and dark paint all die under cool LED. Specify 2700K everywhere in the hall and put it on dimmers.",
+        "One vignette, edited monthly. Console, mirror, lamp, something living — then stop. Entrances accumulate clutter faster than any room; edit ruthlessly.",
+        "Let materials age in public. Oak that dents, brass that patinas and stone that records weather make a hallway feel lived-in rather than staged."
       ],
       "palettePairings": [
         {
-          "title": "Deep green envelope",
+          "name": "Deep green envelope",
           "palette": "Forest green panelling, brass, rust runner, cream linen",
           "materials": "Painted panelling, wool runner, aged brass sconces",
-          "mood": "Cocooning, grand, garden-lit."
+          "note": "Cocooning, grand, garden-lit.",
+          "swatches": [
+            "#F3EDE2",
+            "#8A6B4F",
+            "#2E4038",
+            "#C8A87E"
+          ]
         },
         {
-          "title": "Stone and iron",
+          "name": "Stone and iron",
           "palette": "Honed limestone, blackened iron, warm oak, limewash",
           "materials": "Limestone treads, iron balustrade, oak handrail",
-          "mood": "Architectural gravity with a drawn line of iron."
+          "note": "Architectural gravity with a drawn line of iron.",
+          "swatches": [
+            "#F3EDE2",
+            "#8A6B4F",
+            "#2E4038",
+            "#C8A87E"
+          ]
         },
         {
-          "title": "Warm plaster gallery",
+          "name": "Warm plaster gallery",
           "palette": "Warm plaster, gilt frames, dark wood, landscape green",
           "materials": "Framed art, brass picture lights, oak rail",
-          "mood": "Collected and calm; art that climbs."
+          "note": "Collected and calm; art that climbs.",
+          "swatches": [
+            "#F3EDE2",
+            "#8A6B4F",
+            "#2E4038",
+            "#C8A87E"
+          ]
         },
         {
-          "title": "Ink-blue nook",
+          "name": "Ink-blue nook",
           "palette": "Ink blue panelling, cognac leather, aged oak, brass",
           "materials": "Oak shelving, leather chair, brass lamp",
-          "mood": "A discovered library under the stairs."
+          "note": "A discovered library under the stairs.",
+          "swatches": [
+            "#F3EDE2",
+            "#8A6B4F",
+            "#2E4038",
+            "#C8A87E"
+          ]
         }
       ],
       "faq": [
