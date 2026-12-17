@@ -13,6 +13,7 @@ import {
   Trash2,
   Upload,
 } from "lucide-react";
+import { buildPinterestUtmUrl } from "@/lib/pinterest";
 import type {
   AffiliateRecommendation,
   Article,
@@ -1203,7 +1204,12 @@ export function AdminDashboard({
             <div className="grid grid-cols-1 gap-4">
               {db.articles.map((art) => {
                 const pinTitle = art.pinterest.pinTitle || art.title;
-                const utmLink = `https://maisonelegance.com/articles/${art.slug}?utm_source=pinterest&utm_medium=organic&utm_campaign=${art.pinterest.utmCampaign}&utm_content=${art.pinterest.utmContent}`;
+                const utmLink = buildPinterestUtmUrl({
+                  destinationPath:
+                    art.pinterest.destinationPath || `/articles/${art.slug}`,
+                  utmCampaign: art.pinterest.utmCampaign,
+                  utmContent: art.pinterest.utmContent,
+                });
                 return (
                   <div
                     key={art.id}
