@@ -673,6 +673,42 @@
         "interior-styling-tips"
       ],
       "indexable": true
+    },
+    {
+      "slug": "home-libraries-and-reading-corners",
+      "name": "Home Libraries & Reading Corners",
+      "shortLabel": "Libraries",
+      "seoTitle": "Home Library and Reading Corner Ideas | Maison Élégance",
+      "metaDescription": "Home library and reading corner ideas: floor-to-ceiling shelves, rolling ladders, bouclé chairs and lamplight for a collected, calm reading room.",
+      "intro": "Shelves, ladders and a chair pulled close to the light — rooms built for reading slowly and collecting beautifully.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207197320540848128/original",
+      "heroImageAlt": "Home library with tall shelves and reading chair in soft light",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "rooms",
+      "relatedCategorySlugs": [
+        "architectural-interior-details",
+        "elegant-home-offices",
+        "quiet-luxury-interiors"
+      ],
+      "indexable": true
+    },
+    {
+      "slug": "analog-collections",
+      "name": "Analog Collections at Home",
+      "shortLabel": "Collections",
+      "seoTitle": "Analog Collections at Home: Vinyl, Books & Objects | Maison Élégance",
+      "metaDescription": "Analog collection ideas for the home: vinyl shelves, stacked magazines, film cameras and collected objects styled as calm, elegant decor.",
+      "intro": "Hard copy as decor — records, magazines, cameras and objects arranged with the restraint of a gallery and the warmth of a home.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207196377745195008/original",
+      "heroImageAlt": "Walnut shelves with vinyl records and collected objects in warm light",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "styling",
+      "relatedCategorySlugs": [
+        "home-libraries-and-reading-corners",
+        "elegant-home-offices",
+        "interior-styling-tips"
+      ],
+      "indexable": true
     }
   ],
   "colourPalettes": [
@@ -5448,6 +5484,823 @@
         "destinationPath": "/articles/12-elegant-hallway-and-staircase-ideas",
         "utmCampaign": "day1_architecture",
         "utmContent": "12-elegant-hallway-and-staircase-ideas",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-24",
+      "slug": "home-library-and-reading-corner-ideas",
+      "title": "Home Library and Reading Corner Ideas for Slow, Beautiful Rooms",
+      "subtitle": "Sage shelves, a window seat in morning light, one perfect chair — rooms that make reading feel like an appointment with yourself.",
+      "excerpt": "Home library and reading corner ideas: colour-drenched shelves, a window-seat nook, doorway bookcases and fireside chairs, with palettes and lighting for every size of room.",
+      "categorySlug": "home-libraries-and-reading-corners",
+      "categoryName": "Home Libraries & Reading Corners",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207197320540848128/original",
+      "heroImageAlt": "Pale sage-green floor-to-ceiling bookshelves with plain cloth-bound books and ceramics, cognac leather armchair and brass arc lamp beside an arched window",
+      "heroImageCaption": "Sage shelves, worn leather, arched light: a library that lowers the heart rate on entry.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 6,
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "updatedAt": "2026-12-18T16:00:00Z",
+      "intro": [
+        "There is a particular silence that only a room full of books can make. It is not empty silence; it is upholstered, papered, faintly woody, and it changes how people behave the moment they cross the threshold. Voices drop. Phones stay in pockets a little longer. A chair that might have been merely comfortable becomes, in the company of shelves, an invitation to stay for one more chapter. That is the real luxury of a home library — not the joinery, however beautiful, but the permission it gives a household to slow down on purpose.",
+        "You do not need a spare room, a ladder, or a first edition to earn that feeling. A single wall painted the colour of deep water, a window seat flanked by shelves, a doorway framed in books, even one ochre chair beneath three oak ledges can hold the same quiet. What follows are six ways to build it, from the full colour-drenched library to the smallest corner, each with the palette, materials and lighting that make the difference between storage for books and a room that reads you back."
+      ],
+      "keyTakeaways": [
+        "Paint shelves and walls one colour — deep teal for cocooning, pale sage or dusty blue-grey for calm — so books become the pattern.",
+        "A window seat between two bookcases is the hardest-working reading nook: daylight, storage and a daybed in one footprint.",
+        "One good chair, a side table at elbow height and a lamp over the shoulder beat a roomful of almost-right furniture.",
+        "Shelving around and over a doorway turns circulation space into a library without taking a single square metre of floor.",
+        "Style shelves in thirds: upright books, one horizontal stack, one object — then leave breathing room.",
+        "Layer light for evening: a warm sconce or table lamp at reading height, never a ceiling downlight alone."
+      ],
+      "sections": [
+        {
+          "id": "library-colour-drenched",
+          "heading": "The Colour-Drenched Library, Painted Like Deep Water",
+          "subheading": "One colour, floor to ceiling, no apologies",
+          "body": [
+            "Some rooms ask to be looked at; a colour-drenched library asks to be entered. When walls, shelves, skirting and even the cupboard doors below share one deep teal, the joinery stops reading as furniture and becomes architecture, and the books — cream, ochre, burgundy — glow against it like lit windows. It flatters everything placed in front of it: rust velvet turns ember-like, brass warms, skin looks rested. North-facing rooms, so often apologised for, are secretly the best candidates; the colour holds its depth all day instead of bleaching at noon.",
+            "Commitment is the whole technique. Test the colour on the shelf backs, not just the wall, because that is where shadow will deepen it by two shades, and keep the finish eggshell so lamplight pools rather than glares. Then furnish against the darkness with one saturated chair, a pale wool throw, and a rug repeating both colours. The result is a room with a temperature, and on a winter evening, with the sconce lit and the door pulled to, it is very hard to leave."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207196469315239936/original",
+          "imageAlt": "Deep teal colour-drenched home library with built-in shelves of plain cloth-bound books, rust velvet armchair and glowing brass wall sconce",
+          "imageCaption": "Deep teal on every surface, rust velvet against it: the library as a held breath.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Deep teal, rust orange, cream wool, aged brass, burgundy book cloth",
+          "furnitureAndMaterials": "Painted built-in shelving with cupboards below, velvet armchair, brass sconce, wool rug",
+          "lightingRecommendations": "Warm brass sconce at seated shoulder height; dimmable, 2700K",
+          "practicalAdvice": "Paint shelf backs first and live with the test for a day; shadow deepens colour by roughly two shades",
+          "pinterestCaption": "Colour-drenched teal home library with rust velvet reading chair",
+          "utmContent": "library-colour-drenched"
+        },
+        {
+          "id": "library-window-seat",
+          "heading": "A Window Seat Between Bookcases",
+          "subheading": "Morning light, garden view, nowhere else to be",
+          "body": [
+            "If the colour-drenched library belongs to the evening, the window seat belongs to the first hour of the day. Build bookcases into the reveals on either side of a tall window, run a deep cushioned bench between them, and you have created the seat everyone in the house will quietly compete for: back against the shelves, feet up, garden doing its slow theatre beyond the glass. Cream-painted joinery keeps the whole arrangement luminous, while cushions in sage and terracotta linen borrow their colours from the view so the nook feels planted rather than decorated.",
+            "Depth is what separates a window seat you perch on from one you inhabit. Sixty centimetres of cushion, minimum, with a firm base and a softer top layer, plus drawers beneath for blankets and the books currently in rotation. Keep the shelves within arm's reach stocked with the household's real reading, not its showpieces, and add a sheer linen curtain for the hour when sun turns from companion to interrogator. A mug, two books, nowhere to be: this is architecture at its most persuasive."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207196920580407296/original",
+          "imageAlt": "Built-in window seat reading nook with cream bookcases either side of a tall sash window, linen cushions in sage and terracotta, garden view",
+          "imageCaption": "Bookcases as bookends, the garden as the picture: the morning seat.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm cream joinery, sage and terracotta linen, oatmeal upholstery, garden green",
+          "furnitureAndMaterials": "Painted built-in bookcases, storage bench with linen cushion, sheer linen curtain",
+          "lightingRecommendations": "Daylight first; add small brass reading lights in the shelf reveals for winter afternoons",
+          "practicalAdvice": "Make the seat at least 60cm deep and the cushion firm-based, or it will only ever be perched on",
+          "pinterestCaption": "Window seat reading nook between cream bookcases with garden view",
+          "utmContent": "library-window-seat"
+        },
+        {
+          "id": "library-small-corner",
+          "heading": "The One-Chair Library for Small Rooms",
+          "subheading": "Three shelves, one lamp, total conviction",
+          "body": [
+            "Not every home can spare a wall, and honestly, not every reader needs one. A reading corner succeeds on concentration rather than scale: one generously proportioned chair in a colour with a pulse — ochre velvet against warm plaster is hard to beat — three floating oak shelves staggered above it, a stone side table exactly where the hand expects to set down a cup, and a floor lamp whose shade sits just above shoulder height. Arranged tightly, these four things read as a destination. Scattered, they are just furniture that happens to be near some books.",
+            "The discipline is in the editing. Floating shelves should hold the current constellation only — the novel in progress, the poetry you return to, the beautiful object that makes you pause — while the rest of the collection lives elsewhere. A woven jute rug under the chair draws the boundary line without walls, and a trailing plant on the top shelf softens the geometry. In a studio or a bedroom corner, this small, deliberate territory can become the most defended square metre in the home."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207197065057402880/original",
+          "imageAlt": "Small reading corner with ochre velvet armchair, three floating oak shelves of plain cloth-bound books, brass floor lamp and travertine side table",
+          "imageCaption": "One chair, three shelves, a lamp at the shoulder: a library at its most concentrated.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ochre velvet, warm plaster, natural oak, travertine, olive and clay book cloth",
+          "furnitureAndMaterials": "Velvet armchair, floating oak shelves, travertine side table, jute rug, brass floor lamp",
+          "lightingRecommendations": "Floor lamp with linen shade just above seated shoulder height, warm bulb",
+          "practicalAdvice": "Keep only current reading on the shelves; a small corner dies by overfilling",
+          "pinterestCaption": "Small reading corner with ochre velvet chair and floating oak shelves",
+          "utmContent": "library-small-corner"
+        },
+        {
+          "id": "library-doorway-shelves",
+          "heading": "Books Around the Doorway",
+          "subheading": "The library hidden in the architecture",
+          "body": [
+            "Every house has a doorway it walks through a hundred times a week without seeing. Frame that doorway in shelving — up both sides and across the top, in a dusty blue-grey that feels like morning fog — and the most ordinary threshold in the home becomes its most literary. It is a genuinely old idea, borrowed from Georgian houses where no wall was allowed to be idle, and it remains the cleverest answer for homes with more books than rooms: the library occupies the circulation, and the floor stays free.",
+            "Proportion makes or breaks it. Keep the shelf depth shallow, around twenty centimetres, so the doorway never feels tunnelled, and let the cornice run unbroken across the top so the whole composition reads as one piece of architecture. A small slipper chair in faded terracotta beneath, a brass picture light washing the top shelf, a basket for the overflow — and suddenly the passage to somewhere else has become a place to stop. Guests will browse on their way through. That is rather the point."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207197119759515648/original",
+          "imageAlt": "Dusty blue-grey built-in bookshelves framing and continuing over a cream panelled door, terracotta slipper chair and brass picture light",
+          "imageCaption": "Shelves over and around the door: the library that takes no floor at all.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Dusty blue-grey joinery, cream door, terracotta linen, sage and cream book cloth, brass",
+          "furnitureAndMaterials": "Painted built-in shelving, panelled door, linen slipper chair, woven basket, oak floor",
+          "lightingRecommendations": "Brass picture light over the doorway shelf; soft daylight from the side",
+          "practicalAdvice": "Keep shelves around 20cm deep so the doorway stays a threshold, not a tunnel",
+          "pinterestCaption": "Bookshelves built around and over a doorway in dusty blue-grey",
+          "utmContent": "library-doorway-shelves"
+        },
+        {
+          "id": "library-shelf-styling",
+          "heading": "Styling Shelves That Look Collected, Not Arranged",
+          "subheading": "Thirds, stacks and the courage to leave a gap",
+          "body": [
+            "The shelves people photograph are never the fullest ones. They breathe. The rhythm that works, shelf after shelf, is a quiet rule of thirds: a run of upright books, one horizontal stack that changes the tempo, and a single object with some soul — a stoneware bowl, a travertine bookend, a small landscape leaning where a book might have stood. Plain cloth bindings in cream, sage, terracotta and charcoal do the colour work, which is why turning a few volumes page-edge outward can calm a shelf that has grown shouty.",
+            "Resist the two great temptations: colour-coding into a rainbow, which turns a library into a sweetshop, and filling every centimetre, which turns it into storage. Leave a hand's width of emptiness on most shelves; it is the negative space that tells the eye the collection is alive and still growing. Group by affection rather than alphabet if you like — the shelf of books you press on visitors, the shelf that raised you. A library styled this way stops being a backdrop and becomes a portrait."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207197181990404096/original",
+          "imageAlt": "Close detail of walnut library shelf with plain cloth-bound books in cream, sage and terracotta, horizontal stack with stoneware bowl, travertine bookend and framed landscape",
+          "imageCaption": "Upright run, horizontal stack, one good object, then air: the shelf rhythm.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Walnut, cream, sage, terracotta and charcoal cloth bindings, stoneware, travertine",
+          "furnitureAndMaterials": "Walnut shelving, plain cloth-bound books, handmade stoneware, travertine bookend",
+          "lightingRecommendations": "Raking natural light across the shelf; avoid spotlights that flatten cloth texture",
+          "practicalAdvice": "Leave a hand's width of empty shelf on most runs; fullness reads as storage",
+          "pinterestCaption": "How to style library shelves with plain cloth books and ceramics",
+          "utmContent": "library-shelf-styling"
+        },
+        {
+          "id": "library-fireside",
+          "heading": "Two Chairs by the Fire",
+          "subheading": "The library as conversation, not solitude",
+          "body": [
+            "For all its reputation as a solitary pursuit, reading has always had a social form: two chairs angled toward a fire, a shared table between them, books within reach of both seats. Walnut shelves flanking a limestone fireplace give the arrangement its gravity, olive velvet chairs give it its embrace, and a small round table — lamp, two cups, the book being argued about — gives it its plot. This is the library as the house's evening room, where chapters are read aloud and then disputed, happily, until the logs settle.",
+            "Symmetry is your friend here, but only up to a point. Mirror the shelving and the chairs, then break the spell with the living details: a throw over one arm only, candles at uneven heights, a vase of branches leaning its own way. Keep the mantel almost empty — one picture, breathing room — so the fire remains the artwork. And choose the rug large enough to hold both chairs and the table inside its border; a conversation, like a fire, needs its hearth drawn clearly around it."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207197255046791168/original",
+          "imageAlt": "Fireside home library with two olive velvet armchairs, limestone fireplace, walnut bookshelves either side and brass table lamp in evening light",
+          "imageCaption": "Two olive chairs, one fire, walnut shelves: reading as a shared evening.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Olive velvet, dark walnut, honed limestone, ivory and rust wool, aged brass",
+          "furnitureAndMaterials": "Walnut built-in shelving, limestone fireplace, velvet armchairs, wool rug, brass lamp",
+          "lightingRecommendations": "Firelight plus one shaded table lamp between the chairs; candles on the mantel",
+          "practicalAdvice": "Size the rug to contain both chairs and the table, or the conversation drifts apart",
+          "pinterestCaption": "Fireside home library with olive velvet chairs and walnut shelves",
+          "utmContent": "library-fireside"
+        }
+      ],
+      "closingNote": "A library is the one room that improves every year without being touched, because the collection — and the reader — keep changing. Start where your house allows: a wall, a window, a doorway, a corner with one brave chair. Paint it a colour with a memory in it, light it for the evening as carefully as for the morning, and shelve only what you love within reach. The rest is simply time, which a good reading room has a way of making more of.",
+      "relatedArticleSlugs": [
+        "analog-collections-at-home",
+        "elegant-home-office-ideas",
+        "architectural-interior-details-timeless-home",
+        "12-elegant-hallway-and-staircase-ideas"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Reading Room",
+      "designerTips": [
+        "Shelve at eye level what you actually read; the top shelf is for the beautiful, the bottom for the heavy.",
+        "A chair you can curl sideways in will be used three times as often as a chair that only sits properly.",
+        "Put the lamp behind the shoulder, never in front of the eyes — glare ends more chapters than tiredness.",
+        "One plant per bookcase is enough; libraries want a hint of garden, not a greenhouse.",
+        "Leave one shelf deliberately unfinished. A library with no room to grow has stopped being a library."
+      ],
+      "palettePairings": [
+        {
+          "name": "Sage shelves, cognac leather",
+          "palette": "Pale sage joinery, cognac leather, warm ivory limewash, aged brass",
+          "materials": "Painted shelving, leather armchair, walnut side table, wool throw",
+          "note": "Calm and sunlit; the gentle library for morning readers.",
+          "swatches": [
+            "#A8B39A",
+            "#9A5B33",
+            "#F1E9DA",
+            "#B08D57"
+          ]
+        },
+        {
+          "name": "Deep teal, rust velvet",
+          "palette": "Deep teal walls and shelves, rust velvet, cream wool, burgundy cloth",
+          "materials": "Colour-drenched joinery, velvet chair, brass sconce, wool rug",
+          "note": "Cocooning and evening-led; superb in north light.",
+          "swatches": [
+            "#0F4C55",
+            "#B44A22",
+            "#EFE6D4",
+            "#6E2434"
+          ]
+        },
+        {
+          "name": "Dusty blue-grey, terracotta",
+          "palette": "Dusty blue-grey shelving, cream door, terracotta linen, sage book cloth",
+          "materials": "Painted doorway shelving, linen slipper chair, oak floor, woven basket",
+          "note": "Soft architecture; the library hidden in a threshold.",
+          "swatches": [
+            "#8FA3AD",
+            "#F3EDE0",
+            "#C4744E",
+            "#9AA88A"
+          ]
+        },
+        {
+          "name": "Walnut, olive and limestone",
+          "palette": "Dark walnut, olive velvet, honed limestone, ivory and rust wool",
+          "materials": "Walnut bookcases, limestone fireplace, velvet chairs, brass lamp",
+          "note": "Grave and warm; the fireside conversation library.",
+          "swatches": [
+            "#4A3423",
+            "#5A6136",
+            "#D9CDB8",
+            "#A85B38"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How do I create a home library without a spare room?",
+          "answer": "Claim one wall, a window bay or the space around a doorway. Shelving over and beside a door, a window seat between bookcases, or even three floating shelves above one good chair all create a real reading territory without taking a room. Paint the shelving and wall one colour so it reads as architecture, not storage."
+        },
+        {
+          "question": "What is the best colour for library shelves?",
+          "answer": "Deep teal or green makes books glow and suits evening, north-facing rooms; pale sage and dusty blue-grey keep a library calm and luminous in daylight. Whichever you choose, paint walls, shelves and skirting the same colour and test it on the shelf backs, where shadow deepens it."
+        },
+        {
+          "question": "How deep should bookshelves be?",
+          "answer": "Around 20–25cm suits most books and keeps a room feeling spacious; go to 30cm only for large art books. Around a doorway, stay near 20cm so the threshold does not become a tunnel, and make a window seat at least 60cm deep to truly lounge on."
+        },
+        {
+          "question": "What lighting does a reading corner need?",
+          "answer": "A warm lamp at or just above seated shoulder height — a sconce, floor lamp or shaded table lamp with a 2700K bulb — positioned behind the shoulder so light falls on the page without glare. Layer it with daylight or firelight; a ceiling downlight alone flattens the room and tires the eyes."
+        },
+        {
+          "question": "How do I style bookshelves so they look elegant?",
+          "answer": "Work in thirds on each shelf: a run of upright books, one horizontal stack, one object such as a ceramic vessel or small framed picture, then leave a gap. Plain cloth bindings in a restrained palette, a few books turned page-edge outward, and breathing room will always look more collected than shelves filled edge to edge."
+        }
+      ],
+      "seo": {
+        "metaTitle": "Home Library and Reading Corner Ideas | Maison Élégance",
+        "metaDescription": "Home library and reading corner ideas: colour-drenched shelves, window-seat nooks, doorway bookcases and fireside chairs, with palettes and lighting.",
+        "focusKeyword": "home library and reading corner ideas",
+        "secondaryKeywords": [
+          "home library ideas",
+          "reading corner ideas",
+          "window seat reading nook",
+          "bookshelf styling ideas"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "Home Library and Reading Corner Ideas for Slow, Beautiful Rooms",
+        "pinDescription": "Sage shelves, a window seat in morning light and a colour-drenched teal library — save these home library and reading corner ideas for a slower, more beautiful room.",
+        "altText": "Pale sage-green floor-to-ceiling bookshelves with plain cloth-bound books and ceramics, cognac leather armchair and brass arc lamp beside an arched window",
+        "targetBoard": "Home Libraries & Reading Corners",
+        "keywords": [
+          "home library ideas",
+          "reading corner ideas",
+          "window seat reading nook",
+          "home library and reading corner ideas"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/207197320540848128/original",
+        "destinationPath": "/articles/home-library-and-reading-corner-ideas",
+        "utmCampaign": "day2_library",
+        "utmContent": "home-library-and-reading-corner-ideas",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-25",
+      "slug": "analog-collections-at-home",
+      "title": "Analog Collections at Home: Vinyl, Print, Film and the Collected Interior",
+      "subtitle": "Record players, print magazines, film cameras and paper rituals — how to collect slowly and display beautifully, without the clutter.",
+      "excerpt": "Analog collections at home, styled the collected way: a vinyl listening corner, print magazines, film cameras, a paper writing desk and games that bring evenings back offline.",
+      "categorySlug": "analog-collections",
+      "categoryName": "Analog Collections at Home",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207196377745195008/original",
+      "heroImageAlt": "Sunlit collected-home corner with pale oak credenza, turntable and plain vinyl sleeves, boucle armchair and travertine side table with print magazines",
+      "heroImageCaption": "The collected corner: a record on, print within reach, nowhere else to be.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 7,
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "updatedAt": "2026-12-18T16:00:00Z",
+      "intro": [
+        "There is a sound a room makes when it is not asking anything of you. A needle settles into a groove. Pages turn at the speed of thought rather than the speed of a feed. Somewhere a chess piece is set down on wood, and nobody reaches for a phone to check what it meant. The analog revival is often described as nostalgia, but in the homes doing it best it looks like something else entirely: editing. Fewer, better objects, each one chosen, each one used, arranged with the same care a gallery gives a wall.",
+        "That is the difference between a collection and a pile. A pile accumulates; a collection is composed — of vinyl you actually play, magazines you actually finish, cameras that still take photographs, paper that still receives ink. This guide is about building that kind of interior: where each analog ritual earns its surface, how to store the overflow without hiding the joy, and how to keep the whole thing feeling like a home rather than a very tasteful storage unit."
+      ],
+      "keyTakeaways": [
+        "Collect around a ritual, not a shelf: one listening corner, one reading stack, one desk — use decides what stays.",
+        "Give vinyl a low, stable credenza and keep only the current rotation upright and visible; archive the rest vertically, out of direct sun.",
+        "Print magazines are a styling material: a fanned stack of three to five, refreshed monthly, beats a permanent tower.",
+        "Film cameras and prints display best as a still life on stone or oak, away from radiators and bathroom humidity.",
+        "Paper needs a home with a lid: cloth-bound notebooks, a pen that lives on the desk, and one box for letters worth keeping.",
+        "Edit by rotation, not by purge — what is out should be in use this season; everything else rests in linen archive boxes."
+      ],
+      "sections": [
+        {
+          "id": "vinyl-listening-corner",
+          "heading": "The Vinyl Listening Corner, Composed Like Furniture",
+          "subheading": "Low, stable, and within arm's reach of the good chair",
+          "body": [
+            "Start with the chair, not the equipment. A listening corner succeeds when the seat is the most comfortable in the room and the turntable sits close enough that flipping a record feels like turning a page, not running an errand. A low credenza in pale oak — around 45 to 55 centimetres high — puts the platter at a graceful height, keeps the silhouette calm against a limewashed wall, and gives amplifiers and sleeves a home behind closed doors. What stays on top should be edited to a still life: the turntable, one small lamp, perhaps a ceramic vessel. Everything else is behind the doors, and the room breathes.",
+            "The records themselves want two tiers of storage. The current rotation — eight to twelve sleeves you are genuinely playing this month — stands upright in a simple rack or leaning in a shallow tray, covers facing out like a small, changing exhibition. The archive lives vertically in the credenza or in linen boxes, spines out, away from radiators and the patch of afternoon sun that warps vinyl and fades sleeves. Handle records by the edges, return them to their inner sleeves, and the ritual stays pleasurable rather than precious. A collection you are afraid to touch is just inventory."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207194564564353024/original",
+          "imageAlt": "Turntable on a pale oak credenza with plain solid-colour vinyl sleeves in cream, dusty blue and ochre beside a brass lamp",
+          "imageCaption": "The rotation, upright and visible; the archive rests behind closed doors.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm ivory limewash, pale oak, cream, dusty blue and ochre sleeves, aged brass",
+          "furnitureAndMaterials": "Pale oak credenza, turntable, brass lamp, linen curtain",
+          "lightingRecommendations": "Warm 2700K lamp at credenza height; keep direct sun off sleeves and vinyl",
+          "practicalAdvice": "Keep 8–12 records in the visible rotation; store the archive vertically, never stacked flat",
+          "pinterestCaption": "Vinyl listening corner with pale oak credenza and plain record sleeves",
+          "utmContent": "vinyl-listening-corner"
+        },
+        {
+          "id": "print-magazines",
+          "heading": "Print Magazines as a Styling Material",
+          "subheading": "Three to five, fanned, refreshed — never a tower",
+          "body": [
+            "A stack of print magazines is the fastest way to make a room look lived in by someone with taste, and the fastest way to make it look like a waiting room. The difference is number and intention. Three to five current issues, fanned slightly on a travertine or stone table so each cover gets a sliver of presence, reads as a reading life. Fifteen, squared into a tower, reads as backlog. Choose titles the way you choose art — for the covers as much as the contents — and let one strong colour in the stack talk to a cushion or a throw across the room.",
+            "Give print a rhythm. A monthly refresh — new issues in, finished ones passed on, recycled or filed — keeps the stack honest and the room current. The keepers, the issues you genuinely return to, earn a different fate: a linen archive box or a single shelf run, spines aligned, treated with the same respect as books. Everything in between is allowed to leave. The luxury of print was never owning all of it; it is the unhurried hour with one issue, coffee cooling, phone in another room."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207195754358374400/original",
+          "imageAlt": "Fanned stack of print magazines with plain ivory, sage and clay covers on a travertine table beside espresso and reading glasses",
+          "imageCaption": "Print, fanned and current: a reading life, not a backlog.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory, sage green and clay covers, travertine, oatmeal linen",
+          "furnitureAndMaterials": "Travertine table, linen sofa, wool throw, handmade ceramic cup",
+          "lightingRecommendations": "Daylight from the side; a reading lamp within reach of the seat",
+          "practicalAdvice": "Refresh monthly: three to five issues out, keepers archived, the rest passed on",
+          "pinterestCaption": "Print magazine stack styled on a travertine coffee table",
+          "utmContent": "print-magazines"
+        },
+        {
+          "id": "film-cameras-prints",
+          "heading": "Film Cameras and Prints, Displayed as a Still Life",
+          "subheading": "Objects with a past life, still in use",
+          "body": [
+            "A film camera is a beautiful object that happens to take photographs, and it displays best when you treat it that way: on a pale stone console or oak bench, in profile, with space around it. Two cameras maximum in one vignette — a third turns still life into shop display. Beside them, a small stack of matte prints, edges slightly uneven, does the storytelling: these are not props, they are tools with results. A wooden box for film and batteries, a ceramic bowl, branches in a stoneware vase, and the composition holds together without a single label or frame.",
+            "Care is mostly about placement. Keep cameras and prints out of direct sun, away from radiators, and never in the bathroom's humidity; a stable, dry room is all they ask. Rotate the prints seasonally — the coast in summer, the city in winter — and frame only the few that keep earning it, in thin oak with generous ivory mounts. And use the cameras. A collection that still produces new prints has a pulse; one that only commemorates old ones slowly becomes a museum of yourself."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207196043916345344/original",
+          "imageAlt": "Two vintage film cameras with plain unbranded bodies and a stack of matte landscape prints on a travertine console with olive branches",
+          "imageCaption": "Tools, not props: cameras beside the prints they made.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm putty limewash, travertine, black and silver camera bodies, olive green",
+          "furnitureAndMaterials": "Travertine console, oak box, stoneware vase, jute rug",
+          "lightingRecommendations": "Soft side daylight; never direct sun on prints or camera leather",
+          "practicalAdvice": "Two cameras per vignette; rotate prints seasonally; store film cool and dry",
+          "pinterestCaption": "Film camera collection styled with matte photographic prints",
+          "utmContent": "film-cameras-prints"
+        },
+        {
+          "id": "paper-writing-desk",
+          "heading": "The Paper Desk: Notebooks, Letters and One Good Pen",
+          "subheading": "A surface that invites handwriting back into the day",
+          "body": [
+            "Every collected home needs one surface that is not a screen. A small pale oak desk by a window — or the end of a longer table, claimed permanently — with blank paper, a cloth-bound notebook and a fountain pen that lives there rather than travelling in a bag. The arrangement matters more than the furniture: paper squared, pen resting where the hand expects it, a brass lamp for the early dark, a ceramic pot for ink or pencils. It should look like someone was just writing and will return in a moment, because someone will.",
+            "Paper collections grow quietly, so give them boundaries with lids. One notebook in use, one waiting; finished notebooks shelved together like a diary of years. Letters and cards worth keeping go into a single beautiful box — when the box is full, you edit, which is a far kinder system than drawers of guilt. Handwriting is slow in exactly the way the rest of the house is learning to be: a list made by hand is remembered, a thank-you note written by hand is kept. The desk is where analog stops being decor and becomes behaviour."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207196182097690624/original",
+          "imageAlt": "Pale oak writing desk by a tall window with blank cream paper, fountain pen, plain cloth-bound notebooks and brass lamp",
+          "imageCaption": "One surface that is not a screen, ready at any hour.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm ivory, pale oak, sage and ink-blue notebook cloth, aged brass",
+          "furnitureAndMaterials": "Pale oak desk, cane chair, brass lamp, ceramic ink pot",
+          "lightingRecommendations": "Window daylight plus a warm brass desk lamp for evenings",
+          "practicalAdvice": "One notebook in use, one waiting; one lidded box for letters, edited when full",
+          "pinterestCaption": "Analog writing desk with fountain pen and cloth-bound notebooks",
+          "utmContent": "paper-writing-desk"
+        },
+        {
+          "id": "analog-games-evenings",
+          "heading": "Games, Chess and the Offline Evening",
+          "subheading": "The table as an invitation, not a surface",
+          "body": [
+            "The most persuasive argument for analog collections is not visual at all — it is what happens around them at nine in the evening. A chess set left mid-game on a round marble table, cards in a plain box, a board game whose pieces are wood rather than plastic: these are invitations that work without a notification. In a deep olive or ink-painted corner with candlelight and a brass sconce, the games table becomes the room's second hearth, and guests gravitate to it the way they once gravitated to the piano.",
+            "Choose games the way you choose furniture — few, beautiful, and actually played. A weighted chess set, one or two board games in muted, shelf-worthy boxes, a deck of cards that feels good in the hand. Store the rest in a closed cabinet; what is out should be mid-use or ready to start. Leave a game unfinished overnight without apology. A half-played board is the collected home's equivalent of an open book face-down on the arm of a chair: proof of a life being lived at human speed."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207196239198945280/original",
+          "imageAlt": "Wooden chess set mid-game on a round marble table with plain green and rust game boxes, candlelight and deep olive wall",
+          "imageCaption": "Mid-game and unhurried: the table as a second hearth.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Deep olive plaster, honed marble, walnut and maple chess pieces, rust and green boxes",
+          "furnitureAndMaterials": "Marble table, linen chairs, brass sconce, wool rug",
+          "lightingRecommendations": "Candlelight plus a warm brass sconce; dim everything else",
+          "practicalAdvice": "Keep only games in current play out; store the rest closed away",
+          "pinterestCaption": "Chess and board games on a marble table in candlelight",
+          "utmContent": "analog-games-evenings"
+        },
+        {
+          "id": "rotation-storage-edit",
+          "heading": "Rotation and Storage: The Edit That Keeps It Elegant",
+          "subheading": "Archive boxes, breathing space, and permission to rest things",
+          "body": [
+            "Every collection eventually faces the same question: where does the overflow live, and why does the shelf suddenly look like a shop? The answer is rotation, borrowed from museums and applied without their solemnity. What is out should be in use this season. The rest — records between rotations, back issues, spare notebooks, the second camera — rests in linen archive boxes on painted shelving, fronts blank, proportions calm. Painted cream or putty shelving, rather than dark timber, keeps a storage wall feeling like architecture instead of inventory, especially with ceramics and a woven basket breaking up the runs.",
+            "Leave breathing space as a deliberate material. A shelf that is seventy per cent full looks curated; one that is full looks stored, however beautiful the objects. Group by material and tone rather than by category — cloth spines together, ceramics together, one brass clock as punctuation — and step back monthly for the two-minute edit: one thing out, one thing rested, one thing released. Collections stay elegant not by growing carefully but by being edited kindly, again and again."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207196312335024128/original",
+          "imageAlt": "Cream painted shelving with linen archive boxes, plain book spines, handmade ceramics, brass clock and woven basket with breathing space",
+          "imageCaption": "Seventy per cent full: storage that reads as architecture.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Cream painted timber, natural linen, stoneware, aged brass, woven seagrass",
+          "furnitureAndMaterials": "Painted shelving, linen archive boxes, ceramics, seagrass basket",
+          "lightingRecommendations": "Even daylight; avoid spotlights that turn shelves into retail",
+          "practicalAdvice": "Rotate seasonally; keep shelves around seventy per cent full; edit monthly",
+          "pinterestCaption": "Analog collection storage with linen archive boxes and ceramics",
+          "utmContent": "rotation-storage-edit"
+        }
+      ],
+      "closingNote": "A collected home is not a themed home. Nothing here needs to match, and nothing should be bought all at once — the turntable corner this winter, the paper desk when the right table appears, the chess set inherited or found. What unites vinyl, print, film and paper is not nostalgia but tempo: each one asks you to do one thing at a time, with your hands, at the speed the thing itself sets. Build the surfaces for that, edit kindly and often, and the rooms will start to sound the way they look — calm, personal, and unmistakably yours.",
+      "relatedArticleSlugs": [
+        "home-library-and-reading-corner-ideas",
+        "elegant-home-office-ideas",
+        "architectural-interior-details-timeless-home",
+        "10-timeless-luxury-interior-colour-palettes"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Collected Home",
+      "designerTips": [
+        "Buy the chair before the turntable. A listening corner is furniture first and equipment second; comfort is what makes the ritual daily.",
+        "Cap every visible stack: five magazines, twelve records, two cameras, one notebook. Limits are what separate a collection from a pile.",
+        "Store archives in identical linen boxes with blank fronts. Uniform storage lets the objects on display be as varied as they like.",
+        "Keep analog things out of direct sun and away from radiators — vinyl warps, prints fade, and leather dries. North light is the collector's friend.",
+        "Edit monthly for two minutes: one thing out, one thing rested, one thing released. Small, kind edits beat the annual purge."
+      ],
+      "palettePairings": [
+        {
+          "name": "Limewash, Pale Oak & Sleeve Colours",
+          "palette": "Warm ivory limewash, bleached oak, cream, sage and terracotta record sleeves",
+          "materials": "Limewash plaster, pale oak credenza, boucle, travertine",
+          "note": "The listening-corner scheme: a calm ground that lets sleeve colours rotate like art.",
+          "swatches": [
+            "#F3EDE2",
+            "#C8A87E",
+            "#8A9A7B",
+            "#B4654A"
+          ]
+        },
+        {
+          "name": "Putty, Travertine & Film Black",
+          "palette": "Warm putty plaster, pale travertine, black and silver camera bodies, olive green",
+          "materials": "Travertine console, stoneware, oak box, jute",
+          "note": "For cameras and prints — stone cools the composition, olive keeps it alive.",
+          "swatches": [
+            "#E8DFD0",
+            "#D8C7AE",
+            "#26241F",
+            "#5A6B4F"
+          ]
+        },
+        {
+          "name": "Deep Olive, Marble & Candlelight",
+          "palette": "Deep olive plaster, honed marble, walnut chess pieces, rust and green game boxes",
+          "materials": "Painted plaster, marble table, linen chairs, aged brass",
+          "note": "The evening scheme. Dark walls make candlelight and wood glow; keep metals warm.",
+          "swatches": [
+            "#3E4A38",
+            "#EFE7D8",
+            "#6B4A2F",
+            "#A85B3F"
+          ]
+        },
+        {
+          "name": "Cream Shelving & Natural Linen",
+          "palette": "Cream painted timber, natural linen boxes, stoneware, seagrass, one brass accent",
+          "materials": "Painted shelving, linen archive boxes, ceramics, woven basket",
+          "note": "Storage as architecture: pale, uniform, and seventy per cent full at most.",
+          "swatches": [
+            "#F3EDE2",
+            "#D9CBB2",
+            "#B89352",
+            "#8A6B4F"
+          ]
+        }
+      ],
+      "budgetVsLuxury": [
+        {
+          "element": "Listening corner",
+          "budget": "A sturdy second-hand turntable on a low flat-pack credenza with oak-look doors; sleeves in a simple wire rack.",
+          "luxury": "A precision turntable on a bespoke pale oak credenza with closed storage and a dedicated warm lamp circuit."
+        },
+        {
+          "element": "Print & reading",
+          "budget": "Two or three subscriptions you finish, fanned on a stone-look side table; keepers in a linen box.",
+          "luxury": "A travertine table, a reading chair chosen for the corner, and archive boxes for a decade of keepers."
+        },
+        {
+          "element": "Film & prints",
+          "budget": "One serviced vintage camera, matte prints unframed in a rotating stack on an oak bench.",
+          "luxury": "Two collectible bodies, seasonal prints framed in thin oak with ivory mounts, climate-stable storage."
+        },
+        {
+          "element": "Paper desk",
+          "budget": "A small second-hand oak desk, one good fountain pen, cloth-bound notebooks bought two at a time.",
+          "luxury": "A bespoke window desk with drawers sized for paper, a brass lamp, and a letter box made to measure."
+        },
+        {
+          "element": "Games table",
+          "budget": "A weighted wooden chess set and one beautiful board game on the existing dining table, candles lit.",
+          "luxury": "A round marble games table in a colour-drenched corner with sconces, linen chairs and closed game storage."
+        }
+      ],
+      "faq": [
+        {
+          "question": "How do I display a vinyl collection without it looking cluttered?",
+          "answer": "Split it in two. Keep a visible rotation of eight to twelve records upright with covers facing out, and store the archive vertically behind closed credenza doors or in linen boxes. The changing covers become a small exhibition, the room stays calm, and you actually play what is out."
+        },
+        {
+          "question": "Where should a turntable sit in a living room?",
+          "answer": "On a low, stable credenza around 45 to 55 centimetres high, within arm's reach of your most comfortable chair, away from speakers' vibration, radiators and direct sun. Level and solid beats expensive and wobbly — stability is sound quality."
+        },
+        {
+          "question": "How many magazines should be out on a coffee table?",
+          "answer": "Three to five current issues, fanned so each cover shows a sliver. Refresh monthly: new issues in, finished ones passed on or recycled, and genuine keepers filed in an archive box or a single shelf run like books."
+        },
+        {
+          "question": "Can film cameras be left out on display safely?",
+          "answer": "Yes, in a dry room out of direct sunlight and away from radiators or bathroom humidity. Display one or two as a still life on stone or oak, keep film cool and dry in a closed box, and rotate prints seasonally so nothing fades in place."
+        },
+        {
+          "question": "How do I stop analog collections taking over the house?",
+          "answer": "Rotate rather than accumulate. What is out should be in use this season; the rest rests in uniform linen archive boxes on shelving kept around seventy per cent full. A two-minute monthly edit — one thing out, one rested, one released — keeps the collection elegant."
+        }
+      ],
+      "seo": {
+        "metaTitle": "Analog Collections at Home: Vinyl, Print & Film | Maison Élégance",
+        "metaDescription": "Analog collections at home, styled elegantly: a vinyl listening corner, print magazines, film cameras and a paper desk — collected, not cluttered.",
+        "focusKeyword": "analog collections at home",
+        "secondaryKeywords": [
+          "vinyl listening corner",
+          "collected home decor",
+          "film camera display",
+          "print magazine styling"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "Analog Collections at Home: Vinyl, Print, Film and the Collected Interior",
+        "pinDescription": "A vinyl listening corner, print magazines, film cameras and a paper desk — save these analog collection ideas for a calm, collected home.",
+        "altText": "Sunlit collected-home corner with pale oak credenza, turntable and plain vinyl sleeves, boucle armchair and print magazines",
+        "targetBoard": "Home Libraries & Reading Corners",
+        "keywords": [
+          "analog collections at home",
+          "vinyl listening corner",
+          "collected home decor",
+          "reading corner ideas"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/207196377745195008/original",
+        "destinationPath": "/articles/analog-collections-at-home",
+        "utmCampaign": "day2_analog_collections",
+        "utmContent": "analog-collections-at-home",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-26",
+      "slug": "elegant-home-office-ideas",
+      "title": "Elegant Home Office Ideas",
+      "subtitle": "Warm plaster, sage panelling, oxblood leather and library walls — a study composed around daylight, calm colour and honest materials.",
+      "excerpt": "Elegant home office ideas: desks placed for daylight, sage colour-drenched panelling, oxblood leather, alcove nooks, library walls and layered evening light.",
+      "categorySlug": "elegant-home-offices",
+      "categoryName": "Elegant Home Offices",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207199162926628864/original",
+      "heroImageAlt": "Elegant home office in warm ivory limewash plaster with arched garden window, aged oak desk and sage upholstered chair",
+      "heroImageCaption": "Warm plaster, an arched window, aged oak: the study as a place to seek out.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 6,
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "updatedAt": "2026-12-18T16:00:00Z",
+      "intro": [
+        "The home office has quietly become the room by which a house is judged. Not the kitchen, not the sitting room — the study, where a door closes, a lamp pools warm light over oak, and work is given the dignity of a setting. The elegant version is not about square metres or a designer chair. It is about daylight placed correctly, colour that calms rather than performs, storage with a public face, and materials — plaster, walnut, leather, brass — that improve with every year of use.",
+        "These six ideas move from the window inward: how to orient a desk, when to drench a room in sage, where oxblood leather earns its drama, how an alcove becomes a complete office, what a library wall should hide, and how to light the room for the hours after five. Whether your office is a panelled study or a nook under the eaves, the principles are the same — and none of them requires starting again."
+      ],
+      "keyTakeaways": [
+        "Place the desk side-on to the window; daylight should fall across the page, not into your eyes.",
+        "Warm plaster and sheer linen soften light better than any gadget.",
+        "Sage colour-drenching — walls, trim and shelves together — makes a study cocooning, not dark.",
+        "One deep accent, such as oxblood leather, used twice gives dark wood gravitas without gloom.",
+        "An alcove with panelling and a built-in desk is a complete office, however small.",
+        "Layer warm light for after five, and always add a chair that is not the desk chair."
+      ],
+      "sections": [
+        {
+          "id": "office-daylight",
+          "heading": "Begin With the Window, Not the Desk",
+          "subheading": "Daylight is the first piece of furniture",
+          "body": [
+            "Every elegant home office is, before anything else, a negotiation with light. Sit with your back to the window and you will spend the day silhouetted on calls, squinting at glare; face it head-on and the view — however lovely — competes with the work. The old writing rooms got this right instinctively: desk side-on to the glass, daylight falling across the page from the left, the garden present in peripheral vision like a held breath. It is the single decision that separates a room you tolerate from a room you seek out.",
+            "Warm plaster walls help more than any gadget. Limewash or a chalky matt paint in ivory, putty or pale clay bounces daylight softly instead of reflecting it in hard patches, and sheer Belgian linen at the window filters south sun to the consistency of morning. Keep the desk itself honest — aged oak with visible grain, a closed linen notebook, a ceramic cup — and let the light do the decorating. A room arranged around daylight needs very little else to feel composed."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207197627228356608/original",
+          "imageAlt": "Pale oak home office desk side-on to a tall sash window with sheer linen, cream boucle chair and warm plaster walls",
+          "imageCaption": "Side-on to the glass: daylight across the page, garden in peripheral vision.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm plaster, pale oak, cream boucle, garden green",
+          "furnitureAndMaterials": "Aged oak desk, boucle desk chair, sheer linen curtain",
+          "lightingRecommendations": "Side daylight; sheer linen for south glare; brass task lamp for evenings",
+          "practicalAdvice": "Place the desk perpendicular to the window, never flat against it",
+          "pinterestCaption": "Elegant home office desk beside a tall window in warm plaster",
+          "utmContent": "office-daylight"
+        },
+        {
+          "id": "office-sage",
+          "heading": "Sage Panelling: Colour That Lowers the Heart Rate",
+          "subheading": "Drench the joinery, calm the mind",
+          "body": [
+            "There is a reason libraries and studies have always leaned green. It is the colour of shade, of gardens seen from indoors, of concentration without strain — and in its muted sage form it flatters both north light and warm lamplight. The contemporary move is to drench: walls, panelling, built-in shelves and skirting all in the same sage, so the room reads as one enveloping envelope rather than a set of painted parts. Joinery disappears into colour, and what remains is shadow, proportion and calm.",
+            "Against that green, materials should warm rather than match. A walnut desk, a cognac leather chair that will darken where hands rest, aged brass picture lights washing the shelves — each adds a temperature the paint deliberately withholds. Books become the pattern, ceramics the punctuation. If a whole room of colour feels brave, remember that a study is the one room where cocooning is the point; nobody ever wished their office felt more like a corridor."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207197685810200576/original",
+          "imageAlt": "Sage green colour-drenched panelled home office with walnut desk, cognac leather chair and brass picture lights",
+          "imageCaption": "Drench walls, shelves and trim together; warm it with walnut and cognac leather.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Sage green, walnut, cognac leather, aged brass, cream wool",
+          "furnitureAndMaterials": "Panelled built-in shelves, walnut desk, leather desk chair",
+          "lightingRecommendations": "Brass picture lights over shelves; 2700K task lamp",
+          "practicalAdvice": "Take one colour over walls, trim and joinery for a true envelope",
+          "pinterestCaption": "Sage green panelled home office with walnut desk",
+          "utmContent": "office-sage"
+        },
+        {
+          "id": "office-oxblood",
+          "heading": "Oxblood Leather and Dark Wood: Gravitas, Softened",
+          "subheading": "One deep note, played quietly",
+          "body": [
+            "Some rooms need weight. A study lined in dark-stained oak, anchored by a desk with drawers that close like a held secret, carries an authority that pale minimalism cannot fake — but weight without softness curdles into gloom. The counterweight is colour used sparingly and luxuriously: a desk chair in oxblood leather, its burgundy depth somewhere between wine and old book cloth, and a single velvet cushion echoing it on the window seat. Two notes, no more, and the room exhales.",
+            "Cream plaster is what makes the scheme sing. Against dark wood and oxblood, warm ivory walls keep the light moving and stop the furniture from merging into a brown mass, while a landscape painting in a gilt frame supplies the third temperature — gold, but aged. Herringbone oak underfoot, a brass lamp with a linen shade, olive branches in stoneware: the recipe is short because every ingredient is doing visible work. Gravitas, it turns out, is mostly restraint."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207197785835962368/original",
+          "imageAlt": "Elegant study with oxblood leather desk chair, dark oak desk and library shelves against warm cream plaster",
+          "imageCaption": "Oxblood leather against cream plaster: weight, with the light left in.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Oxblood leather, dark oak, warm cream plaster, aged brass, gilt",
+          "furnitureAndMaterials": "Dark oak desk and shelves, leather desk chair, window seat",
+          "lightingRecommendations": "Linen-shaded brass lamp; afternoon window light",
+          "practicalAdvice": "Use one deep accent colour twice, then stop",
+          "pinterestCaption": "Oxblood leather chair in an elegant dark wood study",
+          "utmContent": "office-oxblood"
+        },
+        {
+          "id": "office-alcove",
+          "heading": "The Alcove Office: Small Space, Complete Room",
+          "subheading": "Architecture first, square metres second",
+          "body": [
+            "Not every home office gets a room of its own, and the best ones often don't. An arched alcove under a sloping ceiling, a landing nook, the dead triangle beside a chimney breast — given panelling, a built-in desk and two honest shelves, these fragments become the most coveted seat in the house. Smallness, handled well, reads as intention. The arch frames the work the way a proscenium frames a stage, and the sloping ceiling supplies the shelter that open-plan desks never can.",
+            "Paint it a half-shade deeper than the room around it — mushroom, taupe, warm greige — so the nook feels discovered rather than leftover. A round window or a single brass sconce becomes jewellery at this scale. Keep the furniture to a desk, a stool or small chair, and a woven basket that swallows chargers and paper; everything else is editing. The alcove office proves the oldest rule in decorating: a complete small room beats an incomplete large one, every time."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207197848784076800/original",
+          "imageAlt": "Small home office alcove with arched shelves, mushroom taupe panelling, built-in oak desk and round window",
+          "imageCaption": "An arch, two shelves, a deeper paint: the complete small room.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Mushroom taupe panelling, aged oak, oatmeal linen, brass",
+          "furnitureAndMaterials": "Built-in oak desk and shelves, upholstered stool, woven basket",
+          "lightingRecommendations": "Brass sconce plus round-window daylight",
+          "practicalAdvice": "Paint the nook deeper than its surroundings; edit ruthlessly",
+          "pinterestCaption": "Small alcove home office nook with arched shelves",
+          "utmContent": "office-alcove"
+        },
+        {
+          "id": "office-library",
+          "heading": "A Library Wall That Hides the Working Week",
+          "subheading": "Storage with a public face",
+          "body": [
+            "The difference between a study and a spare room with a desk in it is storage that behaves. A floor-to-ceiling library wall — oak shelves above, closed panelled cupboards below — gives a home office its public face: clothbound books in cream, rust and sage, handmade ceramics, breathing space. Behind the cupboard doors, meanwhile, lives the unphotogenic truth of working life: printers, files, cables, the chair nobody loves. Elegance here is not tidiness; it is architecture that makes tidiness possible.",
+            "Clay or terracotta limewash behind oak shelving warms the whole wall and stops books from reading as a barcode. A brass ladder rail adds the vertical line that tall shelves need, and grouping books by tone rather than subject — heresy to librarians, balm to everyone else — turns a working collection into a palette. Leave one shelf nearly empty. A library wall with no air in it is just a warehouse with better joinery."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207198854100025344/original",
+          "imageAlt": "Floor-to-ceiling oak library wall with clay limewash plaster, clothbound books, ceramics and closed cupboards below",
+          "imageCaption": "Open shelves for the collection, closed doors for the working week.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Clay limewash, aged oak, cream and rust cloth bindings, brass",
+          "furnitureAndMaterials": "Oak library shelving, panelled cupboards, brass ladder rail",
+          "lightingRecommendations": "Soft side daylight; picture lights for evening shelves",
+          "practicalAdvice": "Hide equipment behind closed doors; group books by tone",
+          "pinterestCaption": "Oak library wall in a clay plaster home office",
+          "utmContent": "office-library"
+        },
+        {
+          "id": "office-evening-light",
+          "heading": "Layered Light for the Hours After Five",
+          "subheading": "A desk lamp, a pendant, a place to read",
+          "body": [
+            "An office that only works in daylight is half a room. The elegant study plans its second shift: a brass desk lamp with a linen shade pooling warm light exactly where hands and paper meet, an amber glass pendant lowering the ceiling's mood, and — the piece most home offices forget — a reading chair that is not the desk chair. Deep olive velvet, a wool throw, a small side table for tea: this corner is where the room stops being a workplace and becomes the place you actually want to spend the evening.",
+            "Keep every source warm, around 2700K, and put the layers on separate switches or dimmers so the room can change key as the day ends. Candlelight is not a cliché here; it is the oldest task light there is, and its flicker against plaster and book cloth does what no downlight can. When the window turns blue-grey at dusk and the lamps take over, a well-lit office earns its keep twice — once for the work, and once for the life around it."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207199108060938240/original",
+          "imageAlt": "Elegant home office at dusk with glowing brass desk lamp, amber pendant and olive velvet reading chair",
+          "imageCaption": "Three warm layers, and a chair that is not the desk chair.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Cream plaster, walnut, deep olive velvet, amber glass, brass",
+          "furnitureAndMaterials": "Walnut desk, velvet reading chair, oak shelves, wool rug",
+          "lightingRecommendations": "Desk lamp, amber pendant and candle; all 2700K, dimmable",
+          "practicalAdvice": "Light in layers on separate switches; add a reading corner",
+          "pinterestCaption": "Home office at dusk with layered warm lighting",
+          "utmContent": "office-evening-light"
+        }
+      ],
+      "closingNote": "A beautiful office is not a reward for finishing work; it is part of how the work gets done. Daylight from the side, colour that lowers the pulse, one deep note of leather or velvet, shelves that hide the machinery and light that changes key at dusk — assemble those, and the room starts to pull you toward the desk instead of pushing you away from it. Begin with the window, edit everything that does not earn its place, and let plaster, oak and brass age in public. The most elegant home offices are never finished in a weekend. They are composed, slowly, like the work they were built to hold.",
+      "relatedArticleSlugs": [
+        "home-library-and-reading-corner-ideas",
+        "analog-collections-at-home",
+        "architectural-interior-details-timeless-home",
+        "12-elegant-hallway-and-staircase-ideas"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Study Desk",
+      "designerTips": [
+        "Orient before you decorate. Desk side-on to the window, daylight from the left, view in peripheral vision — no furniture purchase fixes a badly placed desk.",
+        "Drench, don't dabble. If you choose sage or mushroom, take walls, panelling, shelves and skirting together; a single coloured wall reads as indecision.",
+        "Repeat one metal three times. Aged brass on the task lamp, picture lights and ladder rail ties a study together; a fourth metal starts the unravelling.",
+        "Hide the machinery. Printers, chargers and files belong behind closed panelled doors, so the open shelves can hold books and ceramics with air around them.",
+        "Edit the desk weekly. A closed notebook, one vessel, one lamp — the surface should look composed at the end of the day, ready to invite you back."
+      ],
+      "palettePairings": [
+        {
+          "name": "Warm plaster and sage",
+          "palette": "Ivory limewash, sage upholstery, aged oak, olive green",
+          "materials": "Limewash plaster, oak desk, linen curtain, stoneware",
+          "note": "Sun-washed and calm; the daylight scheme.",
+          "swatches": [
+            "#F3EDE2",
+            "#9CAF88",
+            "#8A6B4F",
+            "#5C6650"
+          ]
+        },
+        {
+          "name": "Sage envelope",
+          "palette": "Muted sage panelling, walnut, cognac leather, aged brass",
+          "materials": "Painted joinery, walnut desk, leather chair, wool rug",
+          "note": "Cocooning and club-like; superb in north light.",
+          "swatches": [
+            "#8FA08A",
+            "#6B4A2F",
+            "#A9713F",
+            "#C8A87E"
+          ]
+        },
+        {
+          "name": "Oxblood and dark oak",
+          "palette": "Oxblood leather, dark-stained oak, warm cream, gilt",
+          "materials": "Leather desk chair, oak library shelves, brass lamp",
+          "note": "Gravitas softened by cream plaster and one deep note.",
+          "swatches": [
+            "#4A1F24",
+            "#3E2A1E",
+            "#F1E8D8",
+            "#B08D57"
+          ]
+        },
+        {
+          "name": "Clay library wall",
+          "palette": "Clay terracotta limewash, aged oak, cream and rust bindings",
+          "materials": "Oak shelving, panelled cupboards, handmade ceramics",
+          "note": "Collected and warm; books become the pattern.",
+          "swatches": [
+            "#B07A5B",
+            "#A67C52",
+            "#EFE6D4",
+            "#7A4A35"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Where should a desk go in a home office?",
+          "answer": "Side-on to the window, so daylight falls across the desk from the side and the view sits in peripheral vision. Facing the window causes glare; sitting with your back to it silhouettes you on calls."
+        },
+        {
+          "question": "What colour makes a home office feel calm and elegant?",
+          "answer": "Muted, nature-led tones: warm plaster ivory, sage green, mushroom taupe or clay. Colour-drenching walls, trim and joinery in one sage or taupe makes a study feel enveloping rather than dark."
+        },
+        {
+          "question": "How do I make a small home office look elegant?",
+          "answer": "Treat an alcove or nook as a complete room: panelling painted a half-shade deeper than its surroundings, a built-in desk, two shelves and one good sconce. Editing matters more than size."
+        },
+        {
+          "question": "How can I hide office equipment elegantly?",
+          "answer": "Build closed panelled cupboards into the lower half of a library wall for printers, files and cables, keeping open shelves for books and ceramics with breathing space."
+        },
+        {
+          "question": "What lighting does an elegant home office need?",
+          "answer": "Three warm layers around 2700K: daylight filtered by sheer linen, a brass task lamp with a linen shade, and ambient light from a pendant or picture lights — plus a reading chair corner for evenings."
+        }
+      ],
+      "seo": {
+        "metaTitle": "Elegant Home Office Ideas | Maison Élégance",
+        "metaDescription": "Elegant home office ideas — warm plaster, sage panelling, oxblood leather, alcove desks, library walls and layered light for a calm, beautiful study.",
+        "focusKeyword": "elegant home office ideas",
+        "secondaryKeywords": [
+          "home office inspiration",
+          "sage green home office",
+          "small home office nook",
+          "library wall home office"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "Elegant Home Office Ideas: Warm Plaster, Sage Panelling and Library Walls",
+        "pinDescription": "Warm plaster, sage panelling, oxblood leather and a library wall — save these elegant home office ideas for a calm, beautiful study.",
+        "altText": "Elegant home office in warm ivory limewash plaster with arched garden window, aged oak desk and sage upholstered chair",
+        "targetBoard": "Home Office Inspiration",
+        "keywords": [
+          "home office inspiration",
+          "sage green home office",
+          "small home office nook",
+          "library wall home office",
+          "elegant home office ideas"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/207199162926628864/original",
+        "destinationPath": "/articles/elegant-home-office-ideas",
+        "utmCampaign": "day2_home_office",
+        "utmContent": "elegant-home-office-ideas",
         "status": "ready"
       }
     }
