@@ -709,6 +709,42 @@
         "interior-styling-tips"
       ],
       "indexable": true
+    },
+    {
+      "slug": "fireplace-and-mantel-styling",
+      "name": "Fireplace & Mantel Styling",
+      "shortLabel": "Fireplaces",
+      "seoTitle": "Fireplace & Mantel Styling Ideas | Maison Élégance",
+      "metaDescription": "Fireplace and mantel styling ideas: pale limestone surrounds, colour-drenched chimney breasts, sculptural travertine and designer mantel rules.",
+      "intro": "The hearth as the room's quiet centre — limestone, colour and sculpture, styled with restraint for every season.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207508545900380160/original",
+      "heroImageAlt": "Cream marble fireplace with a softly burning fire, antique arched mirror and olive branches on the mantel in a warm plaster room at dusk",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "rooms",
+      "relatedCategorySlugs": [
+        "architectural-interior-details",
+        "elegant-hallways-and-staircases",
+        "quiet-luxury-interiors"
+      ],
+      "indexable": true
+    },
+    {
+      "slug": "natural-materials-and-textures",
+      "name": "Natural Materials & Textures",
+      "shortLabel": "Materials",
+      "seoTitle": "Natural Materials & Textures Ideas | Maison Élégance",
+      "metaDescription": "Natural materials and textures for a luxury home: limewash plaster, travertine, oak, cane and linen, with palettes that age beautifully.",
+      "intro": "Texture, not colour, makes a room feel expensive — limewash, stone, oak, cane and linen, edited with restraint.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207514983209107456/original",
+      "heroImageAlt": "Natural materials interior corner with limewash plaster walls, oak bench with folded linen, travertine side table and handmade ceramics in sunlight",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "styling",
+      "relatedCategorySlugs": [
+        "architectural-interior-details",
+        "quiet-luxury-interiors",
+        "neutral-home-decor"
+      ],
+      "indexable": true
     }
   ],
   "colourPalettes": [
@@ -6301,6 +6337,502 @@
         "destinationPath": "/articles/elegant-home-office-ideas",
         "utmCampaign": "day2_home_office",
         "utmContent": "elegant-home-office-ideas",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-27",
+      "slug": "elegant-fireplace-and-mantel-styling-ideas",
+      "title": "Elegant Fireplace and Mantel Styling Ideas for a Timeless Hearth",
+      "subtitle": "Pale limestone, colour-drenched panelling and sculptural travertine — the fireplace as the room's quiet centre, styled for every season.",
+      "excerpt": "Elegant fireplace and mantel styling ideas: pale limestone surrounds, colour-drenched chimney breasts, sculptural travertine and the designer rules behind a timeless hearth.",
+      "categorySlug": "fireplace-and-mantel-styling",
+      "categoryName": "Fireplace & Mantel Styling",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207508545900380160/original",
+      "heroImageAlt": "Cream marble fireplace with a softly burning fire, antique arched mirror and olive branches on the mantel in a warm plaster room at dusk",
+      "heroImageCaption": "Firelight, marble and olive branches: the hearth as the room's quiet centre.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 6,
+      "publishedAt": "2026-12-18T14:30:00Z",
+      "updatedAt": "2026-12-18T14:30:00Z",
+      "intro": [
+        "There is a moment, on a winter evening, when a room reorganises itself around the fire. Chairs angle inward, conversation lowers, and the mantel — with its mirror, its ceramics, its candle burned halfway down — becomes the still point everything else is measured against. That is not nostalgia; it is design. The fireplace is the one architectural feature that offers light, warmth, sculpture and a shelf for the objects a household loves, all in a single gesture.",
+        "This guide treats the hearth with the seriousness it deserves: three enduring looks, from pale limestone calm to colour-drenched drama to sculptural travertine, the mantel-styling rules designers actually use, and how to keep the whole composition timeless long after winter ends. Whether your fireplace burns logs, gas or nothing at all, it can be the most elegant wall in the house."
+      ],
+      "keyTakeaways": [
+        "Style the fireplace first; the room arranges itself around the hearth.",
+        "Honed limestone and warm plaster give calm by day and glow by night.",
+        "Colour drenching panelling to mantel turns the chimney breast into sculpture.",
+        "Sculptural travertine with a log store earns its place even unlit.",
+        "Mantel rules: odd numbers, varied heights, one living element, negative space.",
+        "Keep the architecture permanent and restyle only the living layer by season."
+      ],
+      "sections": [
+        {
+          "id": "fire-quiet-centre",
+          "heading": "The Fireplace as the Room's Quiet Centre",
+          "subheading": "Why the mantel sets the tone",
+          "body": [
+            "Every room has a centre of gravity, and in winter it is rarely the sofa. It is the fireplace: the one place where light moves, where people instinctively turn their chairs, where a mantel shelf holds the small evidence of a life — ceramics gathered on travels, a candle burned to a stub, branches brought in from the garden. Designers understand this, which is why they style the hearth first and let the rest of the room arrange itself around that decision. Get the fireplace right and even ordinary furniture looks intentional; get it wrong and no amount of cushions will settle the room.",
+            "Think of the mantel as a horizon line. Everything above it — mirror, artwork, sconces — should feel composed against that line, and everything below it, from hearth stone to log basket, should ground it. When the composition holds, the eye rests. That restfulness, more than any single object, is what guests register as elegance."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207508716654690304/original",
+          "imageAlt": "Handmade ceramic vessels, plain cloth-bound books and a lit taper candle in an aged brass holder on a stone mantel above firelight",
+          "imageCaption": "The mantel is a horizon line: compose above it, ground below it, then let the eye rest.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm plaster, stoneware cream and terracotta, aged brass, firelight amber",
+          "furnitureAndMaterials": "Handmade ceramics, cloth-bound books, brass candlestick, stone mantel",
+          "lightingRecommendations": "Candlelight and firelight; keep overhead light low and warm",
+          "practicalAdvice": "Style the hearth before the furniture; the room will follow its lead",
+          "pinterestCaption": "Mantel styling with ceramics, books and candlelight",
+          "utmContent": "fire-quiet-centre"
+        },
+        {
+          "id": "fire-limestone",
+          "heading": "Pale Stone, Soft Firelight: The Limestone Look",
+          "subheading": "Calm stone, warm walls, nothing shouting",
+          "body": [
+            "Pale limestone is the fireplace material of quiet confidence. Honed rather than polished, it holds firelight in its surface instead of reflecting it back, and its soft, slightly irregular grain pairs naturally with limewashed plaster, natural linen and handmade ceramics. A simple limestone surround — generous in proportion, restrained in profile — reads as architecture rather than decoration, which is precisely why it never dates. Against a warm plaster wall, the whole chimney breast becomes a study in tone rather than contrast.",
+            "Style it with the same restraint. Terracotta and cream vessels, a branch of eucalyptus or olive, perhaps a low stack of books, and then stop. A stone hearth bench or a folded wool throw at the base softens the geometry and invites someone to sit close to the fire with a drink. In morning light the look is serene; by evening, with the fire lit, it is the warmest corner in the house."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207508818874073088/original",
+          "imageAlt": "Pale limestone fireplace with a gentle fire, terracotta and cream ceramics with eucalyptus on the mantel and a stone hearth bench with a wool throw",
+          "imageCaption": "Honed limestone holds firelight rather than reflecting it — calm by day, glowing by night.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Pale limestone, warm ivory plaster, terracotta, eucalyptus green",
+          "furnitureAndMaterials": "Limestone surround, stoneware vessels, wool throw, stone hearth",
+          "lightingRecommendations": "Side daylight by day; firelight and one candle by night",
+          "practicalAdvice": "Choose honed, not polished, stone; scale the surround generously to the wall",
+          "pinterestCaption": "Limestone fireplace with ceramics and eucalyptus",
+          "utmContent": "fire-limestone"
+        },
+        {
+          "id": "fire-colour-drench",
+          "heading": "Colour Drenching the Chimney Breast",
+          "subheading": "One deep colour, panelling to mantel",
+          "body": [
+            "If pale stone is a whisper, colour drenching is a held note. Painting the chimney breast, its panelling, the mantel itself and even the skirting in one deep colour — forest green, ink blue, oxblood — turns the fireplace wall into a single sculptural gesture. The firebox becomes a glowing inset, brass sconces read as jewellery against the darkness, and a marble hearth provides the one cool, pale counterpoint. It is a look with roots in panelled Georgian rooms, yet it feels entirely contemporary because the colour does all the work that ornament used to do.",
+            "Commitment is the technique. Carry the colour onto the mantel shelf and the returns of the chimney breast, keep the finish eggshell so candlelight pools rather than glares, and test the shade beside the firebox, where heat and shadow will deepen it. Furnish against the darkness with one saturated chair or a rug that repeats the wall colour in a faded pattern. North-facing rooms, so often apologised for, are the best candidates of all: the colour holds its depth from breakfast to midnight."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207509332089110528/original",
+          "imageAlt": "Deep ink-blue colour-drenched panelled chimney breast and mantel with brass candle sconces, round antique mirror, marble hearth and lit fire",
+          "imageCaption": "One deep colour from panelling to mantel; the fire becomes a glowing inset.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Deep ink blue or forest green, aged brass, white marble, candlelight",
+          "furnitureAndMaterials": "Painted panelling and mantel, brass sconces, marble hearth, antique mirror",
+          "lightingRecommendations": "Brass sconces at mantel height; dim everything else",
+          "practicalAdvice": "Test the colour beside the firebox where shadow deepens it two shades",
+          "pinterestCaption": "Colour-drenched fireplace with brass sconces",
+          "utmContent": "fire-colour-drench"
+        },
+        {
+          "id": "fire-travertine",
+          "heading": "Sculptural Stone: Travertine and Built-In Log Stores",
+          "subheading": "The fireplace as a piece of sculpture",
+          "body": [
+            "The most contemporary fireplaces are barely fireplaces at all — they are sculptures that happen to contain a fire. A curved travertine surround with an arched opening, a low honed plinth instead of a raised hearth, a log store carved into the wall beside it: the composition is about mass, curve and shadow. Travertine suits this treatment perfectly. Its pitted, layered grain catches daylight beautifully, and its warm, sandy tone sits comfortably with plaster, oak and linen, so the whole wall feels carved from one calm material family.",
+            "Keep styling architectural. One large abstract artwork or a tall stone vase of dried grasses is enough above; the curve is the ornament. A built-in log store is both practical and quietly graphic — rows of cut log ends become pattern — but keep it honest and tidy, refilled before it empties to a sad scatter. In soft daylight, unlit, this kind of fireplace still earns its place, which is the true test of a sculptural hearth."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207509501719347200/original",
+          "imageAlt": "Sculptural curved travertine fireplace with arched opening, built-in log store, abstract earth-toned artwork and dried grasses in a stone vase",
+          "imageCaption": "Mass, curve and shadow: a fireplace that earns its place even unlit.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Travertine sand, warm plaster, dried grass gold, oak",
+          "furnitureAndMaterials": "Travertine surround and plinth, stone vase, abstract artwork",
+          "lightingRecommendations": "Soft daylight across the stone grain; firelight after dark",
+          "practicalAdvice": "Let one artwork or one tall vase be enough; the curve is the ornament",
+          "pinterestCaption": "Sculptural travertine fireplace with log store",
+          "utmContent": "fire-travertine"
+        },
+        {
+          "id": "fire-mantel-rules",
+          "heading": "Mantel Styling Rules Designers Actually Use",
+          "subheading": "Odd numbers, varied heights, room to breathe",
+          "body": [
+            "Ask a designer how a mantel was styled and the answer is almost always arithmetic disguised as instinct. Objects are grouped in odd numbers — three or five — because the eye finds them dynamic where pairs feel static. Heights vary deliberately: something tall to anchor one end, something mid-height to bridge, something low to settle the composition. And there is always negative space, a stretch of empty shelf that lets the groupings read as intentional rather than accumulated. A mantel styled edge to edge looks like a shop display; a mantel with air in it looks like a home.",
+            "Two further rules separate the elegant from the cluttered. First, one living element — branches, a small olive sapling, fresh greenery — because a mantel without anything alive quickly feels like a museum shelf. Second, a limited material palette: stone, ceramic, brass and glass, say, repeated rather than multiplied. Lean a mirror or artwork rather than hanging it flat, overlap it slightly with the tallest object, and edit monthly. The most reliable styling tool is removal."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207509557671362560/original",
+          "imageAlt": "Pale stone mantel styled with a leaning antique gilt mirror, brass candlesticks, a small potted olive and ceramic bowls with generous negative space",
+          "imageCaption": "Odd numbers, varied heights, one living thing, and air between the groupings.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Pale stone, antique gilt, brass, olive green, warm plaster",
+          "furnitureAndMaterials": "Stone mantel, gilt mirror, brass candlesticks, ceramic bowls",
+          "lightingRecommendations": "Side daylight; candlelight in the evening",
+          "practicalAdvice": "Group in threes, vary heights, leave a stretch of shelf empty",
+          "pinterestCaption": "Designer mantel styling with mirror and brass",
+          "utmContent": "fire-mantel-rules"
+        },
+        {
+          "id": "fire-beyond-winter",
+          "heading": "Keeping It Timeless Beyond Winter",
+          "subheading": "Restyle the season, not the fireplace",
+          "body": [
+            "A fireplace styled only for December becomes a problem by March: the garlands go, and the mantel is left looking undressed. The timeless approach is to keep a permanent architecture — mirror or artwork, two or three good vessels, candlesticks — and change only the living layer with the seasons. Bare branches and beeswax in winter; fresh green stems and white ceramics in spring; a single sculptural vessel and nothing else in high summer, when the hearth itself can hold a neat stack of pale birch logs as its own quiet still life.",
+            "An unlit firebox deserves the same care as a lit one. Stacked logs, a large stone vessel, or simply a clean, dark opening all work; what never works is the forgotten grate full of ash. Treat the fireplace as a year-round composition and it will repay you in every month — the room's centre in January, its calmest wall in July, and the first place anyone looks, whatever the weather."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207511252912570368/original",
+          "imageAlt": "Unlit limestone fireplace in spring daylight with birch logs stacked in the firebox and fresh green branches and white ceramics on the mantel",
+          "imageCaption": "Keep the architecture permanent; change only the living layer with the seasons.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limestone, fresh leaf green, white ceramic, sheer linen, birch pale",
+          "furnitureAndMaterials": "Limestone surround, glass vase, white stoneware, birch logs",
+          "lightingRecommendations": "Bright daylight through sheer linen; no fire needed",
+          "practicalAdvice": "Restyle the living layer seasonally; keep the firebox composed all year",
+          "pinterestCaption": "Spring mantel styling with green branches",
+          "utmContent": "fire-beyond-winter"
+        }
+      ],
+      "closingNote": "A fireplace is the closest thing a house has to a heartbeat: light that moves, warmth that gathers people, a shelf that holds the story of the household in ceramics and candle stubs. Style it with restraint, choose materials that age gracefully, and restyle only its living layer as the seasons turn. Do that, and the hearth will do what it has done for centuries — hold the room, and everyone in it, exactly where they want to be.",
+      "relatedArticleSlugs": [
+        "natural-materials-and-textures-luxury-home",
+        "architectural-interior-details-timeless-home",
+        "home-library-and-reading-corner-ideas",
+        "10-timeless-luxury-interior-colour-palettes"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Hearthside",
+      "designerTips": [
+        "Scale the surround to the wall, not the furniture. A generous limestone or marble surround on a wide chimney breast will always outclass a mean one in expensive stone.",
+        "Lean, don't hang. A mirror or artwork leaning on the mantel, overlapping the tallest object, creates depth that a flat-hung frame never will.",
+        "One metal, repeated. Brass sconces, candlesticks and fire tools in the same aged finish tie the hearth together; a second metal starts the unraveling.",
+        "Keep the firebox composed all year. Stacked birch logs or a single stone vessel in summer; never a grate of forgotten ash.",
+        "Edit monthly, remove first. Take one object off the mantel before adding anything; elegance is usually one thing fewer."
+      ],
+      "palettePairings": [
+        {
+          "name": "Limestone, plaster and ceramic",
+          "palette": "Pale limestone, warm ivory plaster, terracotta, eucalyptus green",
+          "materials": "Honed limestone, limewash plaster, handmade stoneware, wool",
+          "note": "Calm and sunlit; the serene hearth for pale rooms.",
+          "swatches": [
+            "#E8DFD0",
+            "#F1E9DA",
+            "#B0714F",
+            "#7D8B6F"
+          ]
+        },
+        {
+          "name": "Deep colour, brass and marble",
+          "palette": "Forest green or ink blue, aged brass, white marble, candlelight",
+          "materials": "Colour-drenched panelling, brass sconces, marble hearth",
+          "note": "Moody and cocooning; superb in north light.",
+          "swatches": [
+            "#22392E",
+            "#B08D57",
+            "#F4F1EA",
+            "#3A3A38"
+          ]
+        },
+        {
+          "name": "Travertine, oak and linen",
+          "palette": "Travertine sand, warm plaster, aged oak, natural linen",
+          "materials": "Sculptural travertine, oak, linen, dried grasses",
+          "note": "Quiet luxury; sculptural even when unlit.",
+          "swatches": [
+            "#D9C7AC",
+            "#EFE6D8",
+            "#8A6B4F",
+            "#C8BBA6"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How do I style a mantel without a TV above it?",
+          "answer": "Treat the mantel as a horizon line: lean an antique mirror or one large artwork above it, group ceramics and candlesticks in odd numbers with varied heights, add one living element such as branches, and leave a stretch of shelf empty. The negative space is what makes it look designed rather than accumulated."
+        },
+        {
+          "question": "How do I style an unlit or non-working fireplace?",
+          "answer": "Compose the firebox rather than ignoring it: stack pale birch logs neatly, place one large stone vessel inside, or keep the opening clean and dark as a graphic inset. Style the mantel exactly as you would a working hearth, changing the living layer with the seasons."
+        },
+        {
+          "question": "Is it safe to style candles and branches on a mantel?",
+          "answer": "Keep branches and dried grasses well away from candle flames and the firebox opening, use stable holders on a level stone shelf, and never leave lit candles unattended. When in doubt, put the living element at one end of the mantel and candles at the other."
+        },
+        {
+          "question": "What is the best material for an elegant fireplace surround?",
+          "answer": "Honed limestone for calm, timeless rooms; marble for a cooler, more formal note; travertine for a sculptural contemporary look. In every case choose a honed rather than polished finish and scale the surround generously to the chimney breast."
+        }
+      ],
+      "seo": {
+        "metaTitle": "Elegant Fireplace and Mantel Styling Ideas | Maison Élégance",
+        "metaDescription": "Elegant fireplace and mantel styling ideas: pale limestone, colour-drenched panelling, sculptural travertine and designer rules for a timeless hearth.",
+        "focusKeyword": "elegant fireplace and mantel styling ideas",
+        "secondaryKeywords": [
+          "limestone fireplace ideas",
+          "mantel styling ideas",
+          "colour drenched fireplace",
+          "travertine fireplace"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "Elegant Fireplace and Mantel Styling Ideas for a Timeless Hearth",
+        "pinDescription": "Pale limestone, colour-drenched panelling and sculptural travertine — save these elegant fireplace and mantel styling ideas for a timeless hearth.",
+        "altText": "Cream marble fireplace with a softly burning fire, antique arched mirror and olive branches on the mantel in a warm plaster room at dusk",
+        "targetBoard": "Fireplace & Mantel Styling",
+        "keywords": [
+          "limestone fireplace ideas",
+          "mantel styling ideas",
+          "colour drenched fireplace",
+          "travertine fireplace",
+          "elegant fireplace and mantel styling ideas"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/207508545900380160/original",
+        "destinationPath": "/articles/elegant-fireplace-and-mantel-styling-ideas",
+        "utmCampaign": "day3-fireplace",
+        "utmContent": "elegant-fireplace-and-mantel-styling-ideas",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-28",
+      "slug": "natural-materials-and-textures-luxury-home",
+      "title": "Natural Materials and Textures for a Luxury Home That Ages Beautifully",
+      "subtitle": "Limewash plaster, travertine, oak, cane and linen — texture, not colour, is what makes a room feel expensive.",
+      "excerpt": "Natural materials and textures for a luxury home: limewash plaster walls, honed travertine, warm oak, woven cane and natural linen, with palettes that age beautifully.",
+      "categorySlug": "natural-materials-and-textures",
+      "categoryName": "Natural Materials & Textures",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/207514983209107456/original",
+      "heroImageAlt": "Natural materials interior corner with limewash plaster walls, oak bench with folded linen, travertine side table and handmade ceramics in sunlight",
+      "heroImageCaption": "Limewash, oak, travertine and linen: texture doing the decorating.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 6,
+      "publishedAt": "2026-12-18T14:30:00Z",
+      "updatedAt": "2026-12-18T14:30:00Z",
+      "intro": [
+        "Luxury is often mistaken for shine. In the rooms that stay with you — the ones photographed in soft morning light, the ones guests photograph without being asked — the opposite is true. The walls have movement, the stone has grain, the wood shows its years, the linen creases where a hand has rested. Nothing gleams, and everything glows. That glow is texture: natural materials giving light something to land on, and giving a room the depth that flat finishes, however expensive, can never manufacture.",
+        "This guide is a tour of the five materials that do that work — limewash plaster, travertine and limestone, oak with cane and rattan, and linen — and, just as importantly, how to combine them into a palette that improves with age. Because the real promise of natural materials is not how they look on the first day. It is how they look on the thousandth."
+      ],
+      "keyTakeaways": [
+        "Texture, not colour, is what makes a room feel expensive.",
+        "Limewash plaster gives walls cloudy movement that flatters stone and oak.",
+        "Honed travertine and limestone ground a room; polish fights the calm.",
+        "Oak, cane and rattan bring warmth and hand-made pattern — repeat sparingly.",
+        "Linen is the quiet layer: sheer for windows, heavy for upholstery.",
+        "Cap dominant textures at three per view and welcome patina."
+      ],
+      "sections": [
+        {
+          "id": "nat-texture-luxury",
+          "heading": "Why Texture Reads as Luxury",
+          "subheading": "Light needs something to land on",
+          "body": [
+            "Walk into a room that feels expensive and run your eye across the walls. Almost always, the surfaces are doing quiet work: plaster with movement in it, stone with grain, wood that shows its growth, linen that creases honestly. Flat, uniform finishes — however costly — give light nothing to land on, so the room reads as a rendering rather than a place. Texture is what turns illumination into atmosphere. A single shaft of morning sun across a limewashed wall can do more for a room than any object placed in front of it.",
+            "This is why natural materials have outlasted every trend cycle that tried to replace them. They age in public and improve: oak deepens, brass patinas, travertine softens at the edges, linen grows more supple with washing. A luxury home built from them is not finished on the day the decorators leave; it is started. The sections that follow take each material in turn — what it does, where it belongs, and how to combine them so the whole house feels collected rather than decorated."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207515049583968256/original",
+          "imageAlt": "Raking morning light across a textured limewash plaster wall with a honed stone vessel and olive branch casting a soft shadow",
+          "imageCaption": "Texture turns illumination into atmosphere; flat finishes give light nothing to land on.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limewash ivory, honed stone, olive green, aged oak",
+          "furnitureAndMaterials": "Limewash plaster, stone vessel, oak surface",
+          "lightingRecommendations": "Raking side light reveals plaster movement",
+          "practicalAdvice": "Judge materials in raking light, not under showroom spots",
+          "pinterestCaption": "Limewash plaster wall in raking light",
+          "utmContent": "nat-texture-luxury"
+        },
+        {
+          "id": "nat-limewash",
+          "heading": "Limewash and Plaster: Walls with Weather in Them",
+          "subheading": "Cloud, movement and the arched niche",
+          "body": [
+            "Limewash is paint with weather in it. Applied in loose, overlapping strokes, it dries into cloudy tonal movement — paler where the brush lifted, deeper where it lingered — so a wall holds light the way a sky holds cloud. No two walls are alike, and that slight irregularity is the point: it is the visual opposite of the flat, sprayed finish that makes new rooms feel temporary. In warm ivory, putty or pale clay, limewash flatters stone, oak and ceramics alike, which is why it has become the backdrop of choice for editorial interiors.",
+            "Architecture amplifies it. An arched niche or a gently curved wall washed in limewash becomes sculpture, its recesses holding shadow through the day; oak shelves inside it, styled with handmade ceramics in cream and terracotta, need nothing else. Practicalities are friendly, too: limewash is breathable, forgiving of old plaster, and can be refreshed with another coat rather than stripped. Test it large — a full wall, not a swatch — because its movement only reveals itself at scale and in changing light."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207517380564221952/original",
+          "imageAlt": "Curved limewash plaster wall with recessed niches holding handmade ceramics on aged oak shelves and a woven basket of folded linen",
+          "imageCaption": "Limewash holds light the way a sky holds cloud — movement no flat paint can fake.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limewash cream, terracotta, aged oak, natural linen",
+          "furnitureAndMaterials": "Limewash plaster, oak shelving, handmade stoneware, woven basket",
+          "lightingRecommendations": "Daylight raking across the curve; soft shadow in niches",
+          "practicalAdvice": "Test limewash on a full wall; movement only shows at scale",
+          "pinterestCaption": "Limewash niches with handmade ceramics",
+          "utmContent": "nat-limewash"
+        },
+        {
+          "id": "nat-stone",
+          "heading": "Stone with a Soft Edge: Travertine and Limestone",
+          "subheading": "Honed, warm and quietly sculptural",
+          "body": [
+            "Marble gets the headlines, but travertine and limestone do the daily work of a luxury home. Honed to a matte finish, they are warm to the eye and almost soft to the touch, their pitted grain and fossil flecks giving even a simple side table the presence of a carved object. A pair of stone tables at different heights beside a linen sofa, a limestone bowl on an oak console, a travertine plinth under a ceramic vase — these are the pieces that make a room feel grounded, literally and visually.",
+            "Choose honed over polished every time; polish turns stone into a mirror and fights the calm. Embrace the patina, too. Travertine will record a ring from a glass and a softening where hands rest, and that record is character, not damage — though a penetrating sealer, reapplied yearly, keeps stains from becoming permanent. Mix stones within one warm family rather than matching exactly: travertine with limestone, limestone with plaster. The slight variation is what makes a palette feel gathered over time."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207520496860790784/original",
+          "imageAlt": "Honed travertine and limestone side tables with stone bowls and a ceramic vase of dried seed heads beside a natural linen sofa",
+          "imageCaption": "Honed stone is warm to the eye and almost soft to the touch.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Travertine sand, limestone cream, linen oat, dried grass gold",
+          "furnitureAndMaterials": "Travertine and limestone tables, stone bowls, ceramic vase",
+          "lightingRecommendations": "Soft daylight showing stone grain; avoid harsh spots",
+          "practicalAdvice": "Seal travertine yearly; choose honed, never polished",
+          "pinterestCaption": "Travertine and limestone side tables",
+          "utmContent": "nat-stone"
+        },
+        {
+          "id": "nat-oak-cane",
+          "heading": "Oak, Cane and Rattan: Warmth You Can Touch",
+          "subheading": "Grain, weave and the human hand",
+          "body": [
+            "If plaster and stone are a room's architecture, oak and cane are its handshake. Oak brings visible grain and a warmth that deepens with age; woven cane and rattan bring pattern made by hand, each hexagon of the weave catching light and shadow in miniature. A cane-fronted oak cabinet against a limewashed wall, a rattan chair with a linen cushion, a ceramic lamp on top — the combination is centuries old and still feels fresh, because it is built from touch rather than fashion.",
+            "Details decide whether it reads as craft or as costume. Look for solid oak with a matte oil finish rather than a glossy lacquer, cane that is genuinely woven rather than printed, and joinery you can see and admire. Repeat the weave sparingly — one cabinet, one chair, perhaps a basket — so it stays a texture rather than becoming a theme. And let oak tones vary slightly from piece to piece; a room where every timber matches exactly looks bought in a day, while gentle variation looks lived in for years."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207522841128599552/original",
+          "imageAlt": "Warm oak cabinet with woven cane door fronts and brass knobs beside a rattan chair with linen cushion and a ceramic lamp",
+          "imageCaption": "Oak is the handshake; cane is pattern made by hand.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm oak, cane honey, linen cream, aged brass, limewash",
+          "furnitureAndMaterials": "Oak and cane cabinet, rattan chair, ceramic lamp, linen cushion",
+          "lightingRecommendations": "Soft daylight; lamp glow in the evening",
+          "practicalAdvice": "Repeat weave sparingly; let oak tones vary gently",
+          "pinterestCaption": "Oak and cane cabinet with rattan chair",
+          "utmContent": "nat-oak-cane"
+        },
+        {
+          "id": "nat-linen",
+          "heading": "Linen and Natural Fibres: The Quiet Layer",
+          "subheading": "Curtains, cushions and the crease that means quality",
+          "body": [
+            "Linen is the material that makes hard surfaces feel hospitable. Sheer linen curtains turn glare into glow; stonewashed linen cushions soften a stone bench; a folded stack of ivory and oat throws on an oak seat promises comfort before anyone sits down. Its famous creasing is not a flaw to iron away but the signature of a natural fibre — rooms dressed in linen look relaxed in a way that crisp cotton or synthetic blends never quite manage, however expensive they are.",
+            "Weight is the decision that matters. Sheers should be genuinely sheer, pooling slightly and moving with the air; upholstery linen wants a heavier weave that holds its shape on a chair; throws sit between, washed soft. Keep the palette within the natural family — ivory, oat, flax, stone — and let texture, not colour, separate one layer from the next. Washed regularly and dried in open air, linen improves for years, which is more than can be said for almost any other textile in the house."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207527628939198464/original",
+          "imageAlt": "Sheer natural linen curtains at a tall window with folded stonewashed linen in ivory and oat tones on an oak bench and a ceramic bowl",
+          "imageCaption": "Linen turns glare into glow and hard surfaces into hospitality.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory and oat linen, garden green, aged oak, warm plaster",
+          "furnitureAndMaterials": "Sheer linen curtains, stonewashed throws, oak bench, ceramic bowl",
+          "lightingRecommendations": "Filtered daylight through sheers; garden light beyond",
+          "practicalAdvice": "Choose weight by job: sheer for windows, heavy for upholstery",
+          "pinterestCaption": "Sheer linen curtains and folded throws",
+          "utmContent": "nat-linen"
+        },
+        {
+          "id": "nat-palette-ages",
+          "heading": "Building a Materials Palette That Ages Well",
+          "subheading": "Three textures per view, patina welcomed",
+          "body": [
+            "The secret of a natural-materials home is not any single material but the editing. Designers work to a simple discipline: no more than three dominant textures in any one view. Plaster, oak and linen, say, with stone and ceramic as accents; or travertine, cane and wool against limewash. Beyond three, textures start competing and the calm that made them luxurious evaporates. Lay the actual samples together — a plaster finish, a stone offcut, a cane swatch, folded linen, a brass knob — and judge them in the room's own light, morning and evening, before committing.",
+            "Then, welcome the ageing. Brass will darken where hands touch it, oak will record the sun, travertine will soften, linen will relax. A palette chosen for patina gets more beautiful on a schedule no redecoration can match, and maintenance becomes ritual rather than repair: oil the oak, seal the stone, wash the linen, leave the brass alone. Build the palette once, build it honestly, and the house will keep finishing itself for decades."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/207528122436812800/original",
+          "imageAlt": "Natural materials palette on an aged oak table with travertine, limewash plaster, woven cane, folded linen, handmade ceramic and aged brass",
+          "imageCaption": "Three textures per view, judged in the room's own light, patina welcomed.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Travertine, limewash cream, cane honey, linen oat, aged brass",
+          "furnitureAndMaterials": "Stone, plaster, cane, linen, ceramic and brass samples",
+          "lightingRecommendations": "Window light morning and evening before committing",
+          "practicalAdvice": "Lay real samples together; cap dominant textures at three per view",
+          "pinterestCaption": "Natural materials palette with stone and linen",
+          "utmContent": "nat-palette-ages"
+        }
+      ],
+      "closingNote": "A home built from natural materials is never quite finished, and that is its great advantage. The plaster holds the morning, the oak deepens, the stone softens, the linen relaxes, and the whole house grows more itself with every year of use. Choose the palette honestly, edit it to three textures at a time, and then let time do the decorating. It is the most reliable designer you will ever hire.",
+      "relatedArticleSlugs": [
+        "elegant-fireplace-and-mantel-styling-ideas",
+        "architectural-interior-details-timeless-home",
+        "12-cream-and-beige-living-room-ideas",
+        "15-quiet-luxury-living-room-ideas"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Materials Library",
+      "designerTips": [
+        "Judge every material in raking light. Plaster, stone and cane reveal themselves when light skims across them; showroom spots flatter everything and tell you nothing.",
+        "Lay real samples together in the room, morning and evening. A palette that sings at noon can turn grey at dusk; natural materials must pass both tests.",
+        "Repeat each texture at least twice, in different forms. Linen curtains and a linen throw, oak bench and oak shelves — repetition is what makes a palette feel intentional.",
+        "Let tones vary gently. Oak that does not match exactly, stone from the same warm family rather than the same slab: variation reads as collected, matching reads as bought.",
+        "Maintain by ritual, not repair. Oil the oak, seal the stone, wash the linen, leave the brass to patina. Ageing is the design."
+      ],
+      "palettePairings": [
+        {
+          "name": "Plaster, oak and linen",
+          "palette": "Warm ivory limewash, aged oak, oat linen, olive green",
+          "materials": "Limewash plaster, oak joinery, stonewashed linen, ceramics",
+          "note": "Calm and sun-washed; the foundational natural palette.",
+          "swatches": [
+            "#F1E9DA",
+            "#8A6B4F",
+            "#D8CBB6",
+            "#7D8B6F"
+          ]
+        },
+        {
+          "name": "Travertine, cane and stone",
+          "palette": "Travertine sand, cane honey, limestone cream, aged brass",
+          "materials": "Honed travertine, woven cane, limestone, brass",
+          "note": "Warm and tactile; texture in every view.",
+          "swatches": [
+            "#D9C7AC",
+            "#C19A63",
+            "#E8DFD0",
+            "#B08D57"
+          ]
+        },
+        {
+          "name": "Clay, terracotta and wool",
+          "palette": "Pale clay plaster, terracotta, cream wool, dark walnut",
+          "materials": "Clay-toned limewash, terracotta ceramics, wool, walnut",
+          "note": "Earthier and cocooning; beautiful in evening light.",
+          "swatches": [
+            "#CBB49C",
+            "#B0714F",
+            "#EFE6D8",
+            "#5C4633"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can limewash be applied over existing paint?",
+          "answer": "Often, yes, with preparation: limewash needs a porous, matte surface to grip, so glossy or sealed paint usually needs a suitable mineral primer first. Test a full wall section, because limewash movement only shows at scale and in changing light."
+        },
+        {
+          "question": "Does travertine need sealing?",
+          "answer": "Yes — a penetrating sealer, reapplied roughly yearly on tables and hearths, keeps wine, oil and water from staining permanently while preserving the honed, matte finish. Expect gentle patina regardless; that softening is part of its character."
+        },
+        {
+          "question": "How do I care for woven cane and rattan?",
+          "answer": "Dust with a soft brush, keep it out of prolonged harsh sun and away from radiators so the weave does not dry and split, and wipe spills promptly with a barely damp cloth. Genuine cane, treated gently, lasts for decades."
+        },
+        {
+          "question": "How many textures should a room have?",
+          "answer": "No more than three dominant textures in any one view — plaster, oak and linen, for example — with stone, ceramic or brass as accents. Beyond three, textures compete and the calm that makes natural materials luxurious disappears."
+        }
+      ],
+      "seo": {
+        "metaTitle": "Natural Materials & Textures for a Luxury Home | Maison Élégance",
+        "metaDescription": "Natural materials and textures for a luxury home: limewash plaster, travertine, oak, cane and linen, with palettes that age beautifully over time.",
+        "focusKeyword": "natural materials and textures luxury home",
+        "secondaryKeywords": [
+          "limewash plaster wall ideas",
+          "travertine decor ideas",
+          "natural materials decor",
+          "oak and cane furniture"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "Natural Materials and Textures for a Luxury Home That Ages Beautifully",
+        "pinDescription": "Limewash plaster, travertine, oak, cane and linen in soft editorial light — save these natural materials and textures ideas for a luxury home.",
+        "altText": "Natural materials interior corner with limewash plaster walls, oak bench with folded linen, travertine side table and handmade ceramics in sunlight",
+        "targetBoard": "Natural Materials & Textures",
+        "keywords": [
+          "limewash plaster wall ideas",
+          "travertine decor ideas",
+          "natural materials decor",
+          "oak and cane furniture",
+          "natural materials and textures luxury home"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/207514983209107456/original",
+        "destinationPath": "/articles/natural-materials-and-textures-luxury-home",
+        "utmCampaign": "day3-natural-materials",
+        "utmContent": "natural-materials-and-textures-luxury-home",
         "status": "ready"
       }
     }
