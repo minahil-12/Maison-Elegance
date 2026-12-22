@@ -85,7 +85,7 @@ const LUXURY_FOR_LESS_TOPICS = [
     title: "Interior Decorating Mistakes",
     summary:
       "Correct undersized rugs, high-hung artwork, and disjointed finishes with timeless proportion rules.",
-    href: "/categories/interior-styling-tips",
+    href: "/categories/architectural-interior-details",
   },
 ];
 
@@ -94,7 +94,12 @@ export default function HomePage() {
   const { siteSettings, categories, colourPalettes, galleries } = db;
   const publishedArticles = getPublishedArticles(db);
 
-  const roomCategories = categories.filter((c) => c.featuredInRoomGrid);
+  const roomCategories = categories.filter(
+    (c) =>
+      c.featuredInRoomGrid &&
+      c.indexable &&
+      publishedArticles.some((a) => a.categorySlug === c.slug)
+  );
   const maisonEditArticles = publishedArticles
     .filter((a) => a.isMaisonEdit)
     .slice(0, 4);

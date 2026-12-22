@@ -467,7 +467,7 @@
       "heroImage": "",
       "heroImageAlt": "Mediterranean limestone outdoor terrace awaiting editorial photography",
       "heroImageSourceType": "owner_supplied",
-      "featuredInRoomGrid": true,
+      "featuredInRoomGrid": false,
       "navGroup": "primary",
       "relatedCategorySlugs": [
         "luxury-living-rooms",
@@ -762,7 +762,8 @@
         "natural-materials-and-textures",
         "luxury-lighting-and-chandeliers"
       ],
-      "indexable": true
+      "indexable": true,
+      "featuredInRoomGrid": true
     },
     {
       "slug": "luxury-lighting-and-chandeliers",
