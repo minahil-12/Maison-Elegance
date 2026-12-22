@@ -14,7 +14,7 @@ import { SITE_BASE_URL } from "@/lib/pinterest";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "Maison Élégance | The Art of Living Well",
+  title: { absolute: "Maison Élégance | The Art of Living Well" },
   description:
     "Discover timeless luxury interiors, elegant home decor, quiet luxury living rooms, dining room design, and attainable decorating inspiration.",
   alternates: {

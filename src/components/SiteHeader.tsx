@@ -24,12 +24,12 @@ const ROOM_LINKS = [
 ];
 
 const STYLING_LINKS = [
-  { label: "Home Styling", href: "/categories/interior-styling-tips" },
-  { label: "Quiet Luxury", href: "/categories/quiet-luxury-interiors" },
+  { label: "Architectural Details", href: "/categories/architectural-interior-details" },
+  { label: "Natural Materials", href: "/categories/natural-materials-and-textures" },
   { label: "Neutral Decor", href: "/categories/neutral-home-decor" },
   { label: "Coffee Table Styling", href: "/categories/coffee-table-styling" },
-  { label: "Furniture & Objects", href: "/categories/luxury-furniture-and-accessories" },
-  { label: "Seasonal Decor", href: "/categories/seasonal-home-decor" },
+  { label: "Lighting & Chandeliers", href: "/categories/luxury-lighting-and-chandeliers" },
+  { label: "Courtyards & Gardens", href: "/categories/courtyards-and-indoor-gardens" },
 ];
 
 export function SiteHeader({ settings }: SiteHeaderProps) {
@@ -305,13 +305,13 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
             Luxury on a Budget
           </Link>
           <Link
-            href="/categories/outdoor-living"
+            href="/categories/courtyards-and-indoor-gardens"
             className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Outdoor Living
           </Link>
           <Link
-            href="/categories/seasonal-home-decor"
+            href="/categories/fireplace-and-mantel-styling"
             className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Seasonal Decor
@@ -426,14 +426,14 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                     Luxury on a Budget
                   </Link>
                   <Link
-                    href="/categories/outdoor-living"
+                    href="/categories/courtyards-and-indoor-gardens"
                     onClick={() => setMobileOpen(false)}
                     className="block py-3 text-base text-[#242220]"
                   >
                     Outdoor Living
                   </Link>
                   <Link
-                    href="/categories/seasonal-home-decor"
+                    href="/categories/fireplace-and-mantel-styling"
                     onClick={() => setMobileOpen(false)}
                     className="block py-3 text-base text-[#242220]"
                   >

@@ -51,7 +51,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .map((cat) => ({
       url: buildAbsoluteUrl(`/categories/${cat.slug}`),
       // Category pages change when an article in them is published/updated.
-      lastModified: latestPublishedAt,
+      lastModified: new Date(
+        Math.max(
+          ...getPublishedArticlesByCategory(cat.slug, db).map((art) =>
+            new Date(art.updatedAt || art.publishedAt).getTime()
+          )
+        )
+      ),
       changeFrequency: "weekly" as const,
       priority: 0.8,
     }));

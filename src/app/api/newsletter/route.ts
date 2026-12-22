@@ -1,5 +1,4 @@
 import { NextRequest, NextResponse } from "next/server";
-import { appendSubmission } from "@/lib/cms/store";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -60,14 +59,6 @@ export async function POST(req: NextRequest) {
           { status: 502 }
         );
       }
-      appendSubmission({
-        id: `sub-${Date.now()}`,
-        type: "newsletter",
-        email,
-        consent: true,
-        providerStatus: "resend:subscribed",
-        createdAt: new Date().toISOString(),
-      });
       return NextResponse.json({
         ok: true,
         configured: true,
@@ -93,14 +84,6 @@ export async function POST(req: NextRequest) {
           { status: 502 }
         );
       }
-      appendSubmission({
-        id: `sub-${Date.now()}`,
-        type: "newsletter",
-        email,
-        consent: true,
-        providerStatus: "mailerlite:subscribed",
-        createdAt: new Date().toISOString(),
-      });
       return NextResponse.json({
         ok: true,
         configured: true,
@@ -108,43 +91,51 @@ export async function POST(req: NextRequest) {
       });
     }
 
-    if (provider === "convertkit" && process.env.CONVERTKIT_API_KEY && process.env.CONVERTKIT_FORM_ID) {
-      const r = await fetch(
-        `https://api.convertkit.com/v3/forms/${process.env.CONVERTKIT_FORM_ID}/subscribe`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            api_key: process.env.CONVERTKIT_API_KEY,
-            email,
-          }),
-        }
-      );
+    if (
+      (provider === "convertkit" || provider === "kit") &&
+      (process.env.KIT_API_KEY || process.env.CONVERTKIT_API_KEY) &&
+      (process.env.KIT_FORM_ID || process.env.CONVERTKIT_FORM_ID)
+    ) {
+      const kitKey = process.env.KIT_API_KEY || process.env.CONVERTKIT_API_KEY;
+      const kitForm = process.env.KIT_FORM_ID || process.env.CONVERTKIT_FORM_ID;
+      const headers = {
+        "X-Kit-Api-Key": kitKey as string,
+        "Content-Type": "application/json",
+      };
+      const created = await fetch("https://api.kit.com/v4/subscribers", {
+        method: "POST",
+        headers,
+        body: JSON.stringify({ email_address: email, state: "inactive" }),
+      });
+      const r = created.ok
+        ? await fetch(`https://api.kit.com/v4/forms/${kitForm}/subscribers`, {
+            method: "POST",
+            headers,
+            body: JSON.stringify({ email_address: email }),
+          })
+        : created;
       if (!r.ok) {
         return NextResponse.json(
           { ok: false, configured: true, message: "Subscription could not be completed. Please try again later." },
           { status: 502 }
         );
       }
-      appendSubmission({
-        id: `sub-${Date.now()}`,
-        type: "newsletter",
-        email,
-        consent: true,
-        providerStatus: "convertkit:subscribed",
-        createdAt: new Date().toISOString(),
-      });
       return NextResponse.json({
         ok: true,
         configured: true,
-        message: "Thank you for subscribing to Maison Élégance.",
+        message: "Almost there — please check your inbox and confirm your subscription to Maison Élégance.",
       });
     }
 
     if (provider === "webhook" && process.env.NEWSLETTER_WEBHOOK_URL) {
       const r = await fetch(process.env.NEWSLETTER_WEBHOOK_URL, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          ...(process.env.NEWSLETTER_WEBHOOK_SECRET
+            ? { "X-Newsletter-Secret": process.env.NEWSLETTER_WEBHOOK_SECRET }
+            : {}),
+        },
         body: JSON.stringify({ email, consent: true, source: "maison-elegance" }),
       });
       if (!r.ok) {
@@ -153,14 +144,6 @@ export async function POST(req: NextRequest) {
           { status: 502 }
         );
       }
-      appendSubmission({
-        id: `sub-${Date.now()}`,
-        type: "newsletter",
-        email,
-        consent: true,
-        providerStatus: "webhook:subscribed",
-        createdAt: new Date().toISOString(),
-      });
       return NextResponse.json({
         ok: true,
         configured: true,
@@ -189,14 +172,6 @@ export async function POST(req: NextRequest) {
           { status: 502 }
         );
       }
-      appendSubmission({
-        id: `sub-${Date.now()}`,
-        type: "newsletter",
-        email,
-        consent: true,
-        providerStatus: "buttondown:pending-confirmation",
-        createdAt: new Date().toISOString(),
-      });
       return NextResponse.json({
         ok: true,
         configured: true,
@@ -230,14 +205,6 @@ export async function POST(req: NextRequest) {
           { status: 502 }
         );
       }
-      appendSubmission({
-        id: `sub-${Date.now()}`,
-        type: "newsletter",
-        email,
-        consent: true,
-        providerStatus: "mailchimp:pending-confirmation",
-        createdAt: new Date().toISOString(),
-      });
       return NextResponse.json({
         ok: true,
         configured: true,

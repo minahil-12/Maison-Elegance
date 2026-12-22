@@ -97,7 +97,17 @@ export function NewsletterSection({ settings }: NewsletterSectionProps) {
           {settings.newsletterDescription}
         </p>
 
-        <form onSubmit={handleSubmit} className="mx-auto mt-8 max-w-lg text-left">
+        {!settings.newsletterProviderConfigured && (
+          <p className="mx-auto mt-8 max-w-lg border border-[#C2A77D] bg-[#EDE5D8]/70 px-4 py-3 text-xs leading-relaxed text-[#49392E]">
+            Our newsletter is opening shortly. New stories are published
+            here and on Pinterest every week in the meantime.
+          </p>
+        )}
+        <form
+          onSubmit={handleSubmit}
+          className={`mx-auto mt-8 max-w-lg text-left ${settings.newsletterProviderConfigured ? "" : "hidden"}`}
+          aria-hidden={!settings.newsletterProviderConfigured}
+        >
           {/* Honeypot field for spam protection */}
           <input
             type="text"

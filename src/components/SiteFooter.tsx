@@ -148,14 +148,6 @@ export function SiteFooter({ settings }: SiteFooterProps) {
                   Search Archive
                 </Link>
               </li>
-              <li>
-                <Link
-                  href="/admin"
-                  className="text-xs tracking-[0.1em] text-[#947B69] uppercase hover:text-[#242220]"
-                >
-                  Editorial CMS
-                </Link>
-              </li>
             </ul>
           </div>
 
