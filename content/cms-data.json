@@ -328,18 +328,18 @@
       "slug": "luxury-living-rooms",
       "name": "Luxury Living Room Ideas",
       "shortLabel": "Living Rooms",
-      "seoTitle": "Luxury Living Room Ideas & Quiet Luxury Inspiration | Maison Élégance",
+      "seoTitle": "Luxury Living Room Ideas & Inspiration | Maison Élégance",
       "metaDescription": "Explore timeless luxury living room ideas, neutral bouclé seating arrangements, travertine focal points, and architectural lighting curated by Maison Élégance.",
-      "intro": "The finest living rooms balance architectural restraint with tactile comfort—pairing limewashed plaster, natural limestone, and generous upholstery bathed in daylight.",
+      "intro": "The living room is where a house makes its first argument about how it wants to be lived in. This archive gathers our quiet-luxury and cream-and-beige living room guides: proportion and seating plans, layered neutral palettes, stone and bouclé textures, and the styling details that make a large room feel composed rather than merely furnished. Start with the principles, then use the palette guide to choose colours that hold together in daylight and lamplight alike.",
       "heroImage": "/images/editorial/quiet-luxury-neutral-living-room.jpg",
       "heroImageAlt": "Quiet luxury neutral living room with ivory limewash walls, tailored linen sofa, and travertine plinth fireplace",
       "heroImageSourceType": "conceptual_ai",
       "featuredInRoomGrid": true,
       "navGroup": "rooms",
       "relatedCategorySlugs": [
-        "quiet-luxury-interiors",
         "neutral-home-decor",
-        "coffee-table-styling"
+        "coffee-table-styling",
+        "architectural-interior-details"
       ],
       "indexable": true
     },
@@ -347,9 +347,9 @@
       "slug": "elegant-bedrooms",
       "name": "Elegant Bedroom Inspiration",
       "shortLabel": "Bedrooms",
-      "seoTitle": "Elegant Bedroom Inspiration & Five-Star Suite Design | Maison Élégance",
+      "seoTitle": "Elegant Bedroom Inspiration & Suite Design | Maison Élégance",
       "metaDescription": "Discover serene five-star hotel bedroom ideas featuring upholstered bouclé headboards, Belgian linen layering, warm brass sconces, and quiet neutral palettes.",
-      "intro": "A restorative primary suite relies on acoustic softness, layered Belgian linens, low warm-Kelvin lighting, and tailored millwork free of visual clutter.",
+      "intro": "A bedroom should lower the pulse the moment the door closes. Here we collect five-star-hotel bedroom ideas translated for real homes: layered bedding in washed linen and wool, upholstered headboards, bedside lighting at reading height, and the calm neutral palettes that make a room feel like a suite. Pair these guides with our dressing-room archive if storage and morning ritual matter as much as sleep.",
       "heroImage": "/images/editorial/five-star-hotel-luxury-bedroom.jpg",
       "heroImageAlt": "Five-star hotel inspired bedroom with cream channel-tufted headboard and champagne velvet accents",
       "heroImageSourceType": "conceptual_ai",
@@ -358,7 +358,7 @@
       "relatedCategorySlugs": [
         "luxury-dressing-rooms",
         "neutral-home-decor",
-        "quiet-luxury-interiors"
+        "architectural-interior-details"
       ],
       "indexable": true
     },
@@ -366,9 +366,9 @@
       "slug": "luxury-dining-rooms",
       "name": "Luxury Dining Room Ideas",
       "shortLabel": "Dining Rooms",
-      "seoTitle": "Luxury Dining Room Ideas, Chandeliers & Marble Tables | Maison Élégance",
+      "seoTitle": "Luxury Dining Room Ideas & Chandeliers | Maison Élégance",
       "metaDescription": "Explore ten iconic luxury dining room styles—from royal cream and gold to modern black marble, emerald velvet, and warm bronze interiors.",
-      "intro": "Whether anchored by bookmatched marble or intimate walnut panelling, the formal dining room is where proportion, chandelier scale, and hospitality converge.",
+      "intro": "Dining rooms carry ceremony better than any other room in the house. This collection covers marble and stone tables, chandeliers hung at the right height, black-and-gold formality, and seating that keeps guests at the table long after dessert. Whether your taste runs to a mansion-scale salon or an intimate panelled room, begin with the layout and lighting, then let materials set the mood.",
       "heroImage": "/images/editorial/royal-gold-cream-luxury-dining-room.jpg",
       "heroImageAlt": "Royal gold and cream luxury dining room with crystal chandelier and marble dining table",
       "heroImageSourceType": "conceptual_ai",
@@ -376,8 +376,8 @@
       "navGroup": "rooms",
       "relatedCategorySlugs": [
         "interior-colour-palettes",
-        "luxury-furniture-and-accessories",
-        "quiet-luxury-interiors"
+        "architectural-interior-details",
+        "neutral-home-decor"
       ],
       "indexable": true
     },
@@ -385,9 +385,9 @@
       "slug": "modern-luxury-kitchens",
       "name": "Modern Luxury Kitchens",
       "shortLabel": "Kitchens",
-      "seoTitle": "Modern Luxury Kitchens & Architectural Stone Islands | Maison Élégance",
+      "seoTitle": "Modern Luxury Kitchen Design Ideas | Maison Élégance",
       "metaDescription": "Architectural kitchen inspiration featuring Calacatta marble waterfall islands, fluted walnut millwork, and unlacquered brass hardware.",
-      "intro": "Modern luxury kitchens treat stone and joinery as furniture—concealing appliances behind fluted timber while letting monolithic marble islands anchor the room.",
+      "intro": "The modern luxury kitchen is architecture first and cabinetry second: a stone island with real presence, concealed appliances, warm metal details and lighting layered for both cooking and gathering. Our kitchen guides examine marble, quartzite and travertine worktops, handleless fronts in oak and lacquer, and the pantry and breakfast-nook details that make a large kitchen feel effortless to use every day.",
       "heroImage": "",
       "heroImageAlt": "Modern luxury kitchen editorial portfolio awaiting photography",
       "heroImageSourceType": "owner_supplied",
@@ -395,8 +395,8 @@
       "navGroup": "rooms",
       "relatedCategorySlugs": [
         "luxury-dining-rooms",
-        "minimalist-luxury-interiors",
-        "interior-colour-palettes"
+        "interior-colour-palettes",
+        "architectural-interior-details"
       ],
       "indexable": true
     },
@@ -404,9 +404,9 @@
       "slug": "luxury-bathrooms",
       "name": "Luxury Bathroom Inspiration",
       "shortLabel": "Bathrooms",
-      "seoTitle": "Luxury Bathroom Inspiration & Private Spa Sanctuaries | Maison Élégance",
+      "seoTitle": "Luxury Bathroom & Private Spa Ideas | Maison Élégance",
       "metaDescription": "Design a private spa at home with honed travertine slabs, freestanding limestone soaking tubs, indirect cove lighting, and champagne brass fixtures.",
-      "intro": "Inspired by European bathhouses, today's finest bathrooms embrace monolithic stone slabs, concealed linear illumination, and tactile brushed metals.",
+      "intro": "Stone, steam and silence: the private-spa bathroom has become the most saved room in luxury interiors. This archive brings together travertine and marble bathrooms, freestanding tubs placed like sculpture, walk-in showers with bench seating, and the lighting and scent rituals that turn a daily routine into a retreat. Use the flagship gallery for style direction and the private-spa guide for materials and layout decisions.",
       "heroImage": "/images/editorial/spa-inspired-travertine-bathroom.jpg",
       "heroImageAlt": "Spa-inspired travertine bathroom with freestanding limestone soaking tub and warm cove light",
       "heroImageSourceType": "conceptual_ai",
@@ -414,8 +414,8 @@
       "navGroup": "rooms",
       "relatedCategorySlugs": [
         "elegant-bedrooms",
-        "quiet-luxury-interiors",
-        "minimalist-luxury-interiors"
+        "architectural-interior-details",
+        "interior-colour-palettes"
       ],
       "indexable": true
     },
@@ -423,9 +423,9 @@
       "slug": "elegant-home-offices",
       "name": "Elegant Home Offices",
       "shortLabel": "Home Offices",
-      "seoTitle": "Elegant Home Offices & Bespoke Walnut Libraries | Maison Élégance",
+      "seoTitle": "Elegant Home Office Ideas & Libraries | Maison Élégance",
       "metaDescription": "Sophisticated private study and library design featuring walnut millwork, travertine desks, architectural task lamps, and curated shelving.",
-      "intro": "A private study commands quiet focus through rich walnut joinery, balanced daylight, sculptural seating, and warm brass task illumination.",
+      "intro": "A home office earns its place when it feels like a room you would choose, not a desk you tolerate. Here you will find ink-blue and sage-green studies, walnut library walls, marble writing desks and small-nook offices that borrow light from a window seat. We cover desk placement, task lighting, cable concealment and the collected objects that make work feel civilised.",
       "heroImage": "/images/editorial/walnut-library-home-office.jpg",
       "heroImageAlt": "Bespoke walnut library home office with illuminated bookcases and cream bouclé chair",
       "heroImageSourceType": "conceptual_ai",
@@ -433,8 +433,8 @@
       "navGroup": "rooms",
       "relatedCategorySlugs": [
         "luxury-living-rooms",
-        "interior-styling-tips",
-        "quiet-luxury-interiors"
+        "architectural-interior-details",
+        "interior-colour-palettes"
       ],
       "indexable": true
     },
@@ -442,9 +442,9 @@
       "slug": "luxury-dressing-rooms",
       "name": "Luxury Dressing Rooms",
       "shortLabel": "Dressing Rooms",
-      "seoTitle": "Luxury Dressing Rooms & Bespoke Walk-In Closets | Maison Élégance",
+      "seoTitle": "Luxury Dressing Room & Closet Ideas | Maison Élégance",
       "metaDescription": "Explore couture-inspired walk-in closets featuring fluted glass vitrines, warm oak millwork, Calacatta marble islands, and boutique lighting.",
-      "intro": "Designed with the discipline of a Parisian salon, a bespoke dressing room elevates daily rituals with backlit glass vitrines and stone centre islands.",
+      "intro": "The dressing room is the most personal architecture in a house: wardrobes built like panelling, a centre island for folded knitwear, and lighting that tells the truth kindly. Our walk-in closet and dressing-room guides cover boutique-style open shelving, glass-fronted cabinets, seating, mirrors and the champagne-and-brass palette that makes getting dressed feel like an occasion.",
       "heroImage": "/images/editorial/luxury-walk-in-dressing-room.jpg",
       "heroImageAlt": "Luxury walk-in dressing room with warm oak fluted glass vitrines and marble centre island",
       "heroImageSourceType": "conceptual_ai",
@@ -452,8 +452,8 @@
       "navGroup": "rooms",
       "relatedCategorySlugs": [
         "elegant-bedrooms",
-        "luxury-furniture-and-accessories",
-        "interior-styling-tips"
+        "architectural-interior-details",
+        "interior-colour-palettes"
       ],
       "indexable": true
     },
@@ -461,7 +461,7 @@
       "slug": "outdoor-living",
       "name": "Outdoor Living",
       "shortLabel": "Outdoor Living",
-      "seoTitle": "Luxury Outdoor Living, Stone Terraces & Courtyard Lounges | Maison Élégance",
+      "seoTitle": "Luxury Outdoor Living & Terraces | Maison Élégance",
       "metaDescription": "Create an architectural outdoor sanctuary with limestone paving, linen-draped pergolas, teak lounge furniture, and mature olive trees.",
       "intro": "Architectural outdoor terraces extend interior hospitality outside through travertine pavers, deep-seated teak lounges, and sculptural foliage.",
       "heroImage": "",
@@ -471,8 +471,8 @@
       "navGroup": "primary",
       "relatedCategorySlugs": [
         "luxury-living-rooms",
-        "seasonal-home-decor",
-        "quiet-luxury-interiors"
+        "architectural-interior-details",
+        "interior-colour-palettes"
       ],
       "indexable": false
     },
@@ -480,7 +480,7 @@
       "slug": "quiet-luxury-interiors",
       "name": "Quiet Luxury Interiors",
       "shortLabel": "Quiet Luxury",
-      "seoTitle": "Quiet Luxury Interiors & Understated Architectural Elegance | Maison Élégance",
+      "seoTitle": "Quiet Luxury Interior Ideas | Maison Élégance",
       "metaDescription": "Master the quiet luxury aesthetic with timeless proportions, unlacquered metals, natural stone, and serene neutral textiles.",
       "intro": "Quiet luxury rejects fleeting spectacle in favour of provenance—letting limewash, honed stone, and impeccable tailoring speak softly.",
       "heroImage": "/images/editorial/champagne-beige-contemporary-dining-room.jpg",
@@ -489,26 +489,26 @@
       "navGroup": "styling",
       "relatedCategorySlugs": [
         "neutral-home-decor",
-        "minimalist-luxury-interiors",
-        "luxury-living-rooms"
+        "luxury-living-rooms",
+        "architectural-interior-details"
       ],
-      "indexable": true
+      "indexable": false
     },
     {
       "slug": "neutral-home-decor",
       "name": "Neutral Home Decor",
       "shortLabel": "Neutral Decor",
-      "seoTitle": "Neutral Home Decor in Ivory, Cream & Warm Taupe | Maison Élégance",
+      "seoTitle": "Neutral Home Decor: Cream & Warm Taupe | Maison Élégance",
       "metaDescription": "Neutral home decor ideas in cream, beige, and warm white — layered textures, natural stone, and calm luxury living rooms and bedrooms.",
-      "intro": "Monochrome interiors feel captivating when built from contrasting textures: raw travertine against woven linen, brushed bronze, and oiled oak.",
+      "intro": "Cream, ivory, warm taupe and stone: a neutral palette is not the absence of colour but the discipline of it. This archive shows how to layer neutrals without flatness — bouclé against linen, limewash against oak, brushed brass against plaster — in living rooms and beyond. If your rooms feel cold rather than calm, the temperature and texture guidance here is the place to start.",
       "heroImage": "/images/editorial/quiet-luxury-neutral-living-room.jpg",
       "heroImageAlt": "Neutral home decor layered in ivory linen, travertine, and warm oak",
       "heroImageSourceType": "conceptual_ai",
       "navGroup": "styling",
       "relatedCategorySlugs": [
-        "quiet-luxury-interiors",
         "interior-colour-palettes",
-        "coffee-table-styling"
+        "coffee-table-styling",
+        "architectural-interior-details"
       ],
       "indexable": true
     },
@@ -516,17 +516,17 @@
       "slug": "coffee-table-styling",
       "name": "Coffee Table Styling",
       "shortLabel": "Coffee Table Styling",
-      "seoTitle": "Coffee Table Styling Ideas & Editorial Vignettes | Maison Élégance",
+      "seoTitle": "Coffee Table Styling Ideas | Maison Élégance",
       "metaDescription": "Learn the designer formula for balanced coffee table styling using hardcover art monographs, sculptural ceramics, travertine trays, and botanicals.",
-      "intro": "A composed coffee table anchors the conversation zone through asymmetric height, negative space, and tactile natural vessels.",
+      "intro": "A coffee table is a still life you live around. Our styling guides work through height, material contrast and negative space: travertine and marble trays, stacked art books, sculptural vases, candlelight and the one object that starts a conversation. The formulas adapt from a grand salon to a small apartment, and every arrangement leaves room for an actual cup of coffee.",
       "heroImage": "/images/editorial/hero-luxury-mansion-salon.jpg",
       "heroImageAlt": "Curated travertine coffee table in a sunlit luxury living salon",
       "heroImageSourceType": "conceptual_ai",
       "navGroup": "styling",
       "relatedCategorySlugs": [
         "luxury-living-rooms",
-        "interior-styling-tips",
-        "luxury-on-a-budget"
+        "luxury-on-a-budget",
+        "architectural-interior-details"
       ],
       "indexable": true
     },
@@ -544,9 +544,9 @@
       "relatedCategorySlugs": [
         "luxury-dining-rooms",
         "luxury-living-rooms",
-        "interior-styling-tips"
+        "architectural-interior-details"
       ],
-      "indexable": true
+      "indexable": false
     },
     {
       "slug": "interior-colour-palettes",
@@ -554,7 +554,7 @@
       "shortLabel": "Colour Palettes",
       "seoTitle": "Interior Colour Palettes for Luxury Homes | Maison Élégance",
       "metaDescription": "Explore sophisticated interior colour palettes with exact HEX pairings—ivory & champagne, emerald & antique gold, mocha, and obsidian.",
-      "intro": "Colour sets the emotional temperature of an interior before a single piece of furniture is noticed. Explore our signature palettes with exact material pairings.",
+      "intro": "Colour is the fastest way to change how a room feels and the easiest to get subtly wrong. This hub collects our timeless palette guides — cream and beige, emerald and gold, mocha, ink blue and stone — with the material pairings that make each scheme work in real light. Start with the ten-palette overview, then follow the single-colour guides for room-by-room execution.",
       "heroImage": "/images/editorial/emerald-green-antique-gold-dining-room.jpg",
       "heroImageAlt": "Deep emerald green and antique gold luxury interior colour palette dining room",
       "heroImageSourceType": "conceptual_ai",
@@ -562,7 +562,7 @@
       "relatedCategorySlugs": [
         "luxury-dining-rooms",
         "neutral-home-decor",
-        "quiet-luxury-interiors"
+        "architectural-interior-details"
       ],
       "indexable": true
     },
@@ -572,15 +572,15 @@
       "shortLabel": "Luxury on a Budget",
       "seoTitle": "Expensive-Looking Home Decor on a Budget | Maison Élégance",
       "metaDescription": "Practical, high-impact ways to make your home look bespoke on a sensible budget—from high-hung linen drapery to warm architectural lighting.",
-      "intro": "Elevated taste is never solely a question of spend. Strategic drapery proportions, warm Kelvin bulbs, and disciplined editing transform everyday rooms.",
+      "intro": "Expensive-looking is mostly editing, not spending. This archive is about the attainable end of luxury: larger-scale art, better lighting, tailored textiles, stone-look surfaces and the styling rules that make a modest budget read as considered. Each guide separates where to save from the few places — lighting, hardware, one good chair — where spending shows.",
       "heroImage": "/images/editorial/champagne-beige-contemporary-dining-room.jpg",
       "heroImageAlt": "Warm cream and champagne interior showcasing elevated proportion and warm lighting",
       "heroImageSourceType": "conceptual_ai",
       "navGroup": "budget",
       "relatedCategorySlugs": [
-        "interior-styling-tips",
         "neutral-home-decor",
-        "coffee-table-styling"
+        "coffee-table-styling",
+        "architectural-interior-details"
       ],
       "indexable": true
     },
@@ -588,7 +588,7 @@
       "slug": "interior-styling-tips",
       "name": "Interior Styling Tips",
       "shortLabel": "Home Styling",
-      "seoTitle": "Interior Styling Tips & Architectural Rules of Thumb | Maison Élégance",
+      "seoTitle": "Interior Styling Tips & Rules | Maison Élégance",
       "metaDescription": "Designer guidance on rug sizing, curtain hanging height, chandelier diameter formulas, and layering textures like an editorial stylist.",
       "intro": "Proportion is the silent signature of refined interiors—knowing exactly how low to hang a chandelier or how wide to mount drapery rods.",
       "heroImage": "/images/editorial/chocolate-brown-bronze-dining-room.jpg",
@@ -598,15 +598,15 @@
       "relatedCategorySlugs": [
         "luxury-on-a-budget",
         "coffee-table-styling",
-        "quiet-luxury-interiors"
+        "architectural-interior-details"
       ],
-      "indexable": true
+      "indexable": false
     },
     {
       "slug": "minimalist-luxury-interiors",
       "name": "Minimalist Luxury Interiors",
       "shortLabel": "Minimalist Luxury",
-      "seoTitle": "Minimalist Luxury Interiors & Warm Architectural Spaces | Maison Élégance",
+      "seoTitle": "Minimalist Luxury Interior Ideas | Maison Élégance",
       "metaDescription": "Minimalist luxury interiors with quiet palettes, architectural lines, and tactile natural materials — calm, refined rooms without clutter.",
       "intro": "Warm minimalism strips away ornament to spotlight silhouette, shadow, and honest organic stone.",
       "heroImage": "/images/editorial/spa-inspired-travertine-bathroom.jpg",
@@ -614,9 +614,9 @@
       "heroImageSourceType": "conceptual_ai",
       "navGroup": "hidden",
       "relatedCategorySlugs": [
-        "quiet-luxury-interiors",
         "luxury-bathrooms",
-        "modern-luxury-kitchens"
+        "modern-luxury-kitchens",
+        "architectural-interior-details"
       ],
       "indexable": false
     },
@@ -633,8 +633,8 @@
       "navGroup": "primary",
       "relatedCategorySlugs": [
         "luxury-dining-rooms",
-        "outdoor-living",
-        "interior-styling-tips"
+        "architectural-interior-details",
+        "interior-colour-palettes"
       ],
       "indexable": false
     },
@@ -642,17 +642,17 @@
       "slug": "architectural-interior-details",
       "name": "Architectural Interior Details",
       "shortLabel": "Architecture",
-      "seoTitle": "Architectural Interior Details: Arches, Panelling & Mouldings | Maison Élégance",
+      "seoTitle": "Architectural Interior Details & Panelling | Maison Élégance",
       "metaDescription": "Architectural interior details for elegant homes: arches, wall panelling, mouldings, niches, cornices and timeless period features in soft natural light.",
-      "intro": "Arches, panelling, cornices and niches — the quiet architecture that gives a home structure, shadow and timelessness before furniture arrives.",
+      "intro": "Arches, panelling, cornices and niches: the details that make a room feel built rather than decorated. This collection studies architectural interior details room by room — how a moulding profile changes a wall, where an arched doorway earns its curve, and how ceiling detail draws the eye up. It is the foundation archive for the whole site; most other guides assume these bones.",
       "heroImage": "https://cdn.woopsocial.com/IMAGE/207164831956992000/original",
       "heroImageAlt": "Arched doorway in warm ivory limewash plaster framing a travertine plinth with ceramic vessel and olive branches",
       "heroImageSourceType": "conceptual_ai",
       "navGroup": "styling",
       "relatedCategorySlugs": [
         "elegant-hallways-and-staircases",
-        "quiet-luxury-interiors",
-        "interior-colour-palettes"
+        "interior-colour-palettes",
+        "neutral-home-decor"
       ],
       "indexable": true
     },
@@ -660,17 +660,17 @@
       "slug": "elegant-hallways-and-staircases",
       "name": "Elegant Hallways & Staircases",
       "shortLabel": "Hallways",
-      "seoTitle": "Elegant Hallway and Staircase Ideas for a Grand Entrance | Maison Élégance",
+      "seoTitle": "Elegant Hallway & Staircase Ideas | Maison Élégance",
       "metaDescription": "Elegant hallway and staircase ideas: painted panelling, stair runners, brass rails, landing windows and sculptural lighting for a grand yet calm entrance.",
-      "intro": "The entrance sequence — hall, stair and landing — composed as architecture: colour-drenched panelling, stone treads, vintage runners and landing light.",
+      "intro": "The hallway is the first room a guest reads and the one most homes neglect. Here we cover panelled hallways in deep green and warm white, stone staircases with iron or oak balustrades, runner rugs, console styling and the lighting sequence that makes an entrance feel grand. Small hallways are included: proportion and paint do more than square metres.",
       "heroImage": "https://cdn.woopsocial.com/IMAGE/207170320698703872/original",
       "heroImageAlt": "Panelled hallway colour-drenched in deep forest green with brass sconces, wool runner and linen-curtained window",
       "heroImageSourceType": "conceptual_ai",
       "navGroup": "rooms",
       "relatedCategorySlugs": [
         "architectural-interior-details",
-        "quiet-luxury-interiors",
-        "interior-styling-tips"
+        "interior-colour-palettes",
+        "neutral-home-decor"
       ],
       "indexable": true
     },
@@ -678,9 +678,9 @@
       "slug": "home-libraries-and-reading-corners",
       "name": "Home Libraries & Reading Corners",
       "shortLabel": "Libraries",
-      "seoTitle": "Home Library and Reading Corner Ideas | Maison Élégance",
+      "seoTitle": "Home Libraries & Reading Corners | Maison Élégance",
       "metaDescription": "Home library and reading corner ideas: floor-to-ceiling shelves, rolling ladders, bouclé chairs and lamplight for a collected, calm reading room.",
-      "intro": "Shelves, ladders and a chair pulled close to the light — rooms built for reading slowly and collecting beautifully.",
+      "intro": "Books change a room's acoustics, colour and temper all at once. This archive gathers floor-to-ceiling home libraries with rolling ladders, bouclé reading corners by tall windows, and shelves styled page-edges-out for a calm, collected wall. Whether you have a dedicated library or one good chair and a lamp, the lighting and seating guidance here makes reading a place, not a habit.",
       "heroImage": "https://cdn.woopsocial.com/IMAGE/207197320540848128/original",
       "heroImageAlt": "Home library with tall shelves and reading chair in soft light",
       "heroImageSourceType": "conceptual_ai",
@@ -688,7 +688,7 @@
       "relatedCategorySlugs": [
         "architectural-interior-details",
         "elegant-home-offices",
-        "quiet-luxury-interiors"
+        "interior-colour-palettes"
       ],
       "indexable": true
     },
@@ -696,9 +696,9 @@
       "slug": "analog-collections",
       "name": "Analog Collections at Home",
       "shortLabel": "Collections",
-      "seoTitle": "Analog Collections at Home: Vinyl, Books & Objects | Maison Élégance",
+      "seoTitle": "Analog Collections: Vinyl, Books & Objects | Maison Élégance",
       "metaDescription": "Analog collection ideas for the home: vinyl shelves, stacked magazines, film cameras and collected objects styled as calm, elegant decor.",
-      "intro": "Hard copy as decor — records, magazines, cameras and objects arranged with the restraint of a gallery and the warmth of a home.",
+      "intro": "Vinyl records, print magazines, film cameras and objects with a past: analog collections give a new interior instant soul. These guides show how to shelve and display collections so they read as curation rather than clutter — listening corners with proper seating, magazine stacks as side tables, and the negative space that lets each object be seen.",
       "heroImage": "https://cdn.woopsocial.com/IMAGE/207196377745195008/original",
       "heroImageAlt": "Walnut shelves with vinyl records and collected objects in warm light",
       "heroImageSourceType": "conceptual_ai",
@@ -706,7 +706,7 @@
       "relatedCategorySlugs": [
         "home-libraries-and-reading-corners",
         "elegant-home-offices",
-        "interior-styling-tips"
+        "architectural-interior-details"
       ],
       "indexable": true
     },
@@ -716,7 +716,7 @@
       "shortLabel": "Fireplaces",
       "seoTitle": "Fireplace & Mantel Styling Ideas | Maison Élégance",
       "metaDescription": "Fireplace and mantel styling ideas: pale limestone surrounds, colour-drenched chimney breasts, sculptural travertine and designer mantel rules.",
-      "intro": "The hearth as the room's quiet centre — limestone, colour and sculpture, styled with restraint for every season.",
+      "intro": "A fireplace is a room's natural altar, and the mantel is where styling shows. This collection covers limestone and travertine surrounds, colour-drenched fireplaces in deep green, mirror and art placement above the mantel, and seasonal styling that never tips into clutter. If your fireplace is decorative rather than working, the candle and log arrangements here still apply.",
       "heroImage": "https://cdn.woopsocial.com/IMAGE/207508545900380160/original",
       "heroImageAlt": "Cream marble fireplace with a softly burning fire, antique arched mirror and olive branches on the mantel in a warm plaster room at dusk",
       "heroImageSourceType": "conceptual_ai",
@@ -724,7 +724,7 @@
       "relatedCategorySlugs": [
         "architectural-interior-details",
         "elegant-hallways-and-staircases",
-        "quiet-luxury-interiors"
+        "interior-colour-palettes"
       ],
       "indexable": true
     },
@@ -734,15 +734,15 @@
       "shortLabel": "Materials",
       "seoTitle": "Natural Materials & Textures Ideas | Maison Élégance",
       "metaDescription": "Natural materials and textures for a luxury home: limewash plaster, travertine, oak, cane and linen, with palettes that age beautifully.",
-      "intro": "Texture, not colour, makes a room feel expensive — limewash, stone, oak, cane and linen, edited with restraint.",
+      "intro": "Limewash, travertine, oak, cane, wool and honed stone: natural materials age gracefully where synthetics merely wear out. This archive studies texture layering in luxury homes — how to combine rough and smooth, matte and polished, so a neutral room feels rich rather than empty. It pairs naturally with our colour palette and architectural detail guides.",
       "heroImage": "https://cdn.woopsocial.com/IMAGE/207514983209107456/original",
       "heroImageAlt": "Natural materials interior corner with limewash plaster walls, oak bench with folded linen, travertine side table and handmade ceramics in sunlight",
       "heroImageSourceType": "conceptual_ai",
       "navGroup": "styling",
       "relatedCategorySlugs": [
         "architectural-interior-details",
-        "quiet-luxury-interiors",
-        "neutral-home-decor"
+        "neutral-home-decor",
+        "interior-colour-palettes"
       ],
       "indexable": true
     },
@@ -752,7 +752,7 @@
       "shortLabel": "Courtyards",
       "seoTitle": "Courtyard & Indoor Garden Ideas | Maison Élégance",
       "metaDescription": "Courtyard and indoor garden ideas: olive trees in aged terracotta, limestone paving, glass conservatories, stone fountains and planting with restraint.",
-      "intro": "The courtyard as architecture — stone, shade, one tree and quiet water, with glass conservatories bringing the garden in.",
+      "intro": "A courtyard turns the plan of a house inside out, bringing sky, olive trees and fountain sound into the centre of daily life. Here we cover stone-paved courtyards, conservatory indoor gardens, planted loggias and the furniture and lighting that make outdoor rooms usable from breakfast to dusk. Small urban courtyards and lightwells are treated with the same seriousness as grand ones.",
       "heroImage": "https://cdn.woopsocial.com/IMAGE/208930393640927232/original",
       "heroImageAlt": "View through a pale stone arch into an elegant courtyard with a mature olive tree in a raised stone bed, clipped boxwood hedges and limestone paving",
       "heroImageSourceType": "conceptual_ai",
@@ -770,7 +770,7 @@
       "shortLabel": "Lighting",
       "seoTitle": "Luxury Lighting & Chandelier Ideas | Maison Élégance",
       "metaDescription": "Luxury lighting ideas: aged-brass sconces, alabaster and opal glass pendants, lanterns and candlelight, with warm bulbs and layered dimming.",
-      "intro": "Light at eye level is the finish a room feels first — sconces, pendants and lanterns in brass, alabaster and opal glass.",
+      "intro": "Lighting is the jewellery of a room and the layer most often bought last and regretted first. This archive covers brass wall sconces on panelled walls, alabaster pendants, lanterns for halls and courtyards, and chandelier sizing and hanging heights. The through-line is warmth: layered, dimmable light at the height of faces, not ceilings.",
       "heroImage": "https://cdn.woopsocial.com/IMAGE/208930692233428992/original",
       "heroImageAlt": "Sculptural aged-brass and opal glass lantern pendant hanging in an elegant curved stair void with warm plaster walls and a glowing sconce at dusk",
       "heroImageSourceType": "conceptual_ai",
@@ -1315,12 +1315,13 @@
       "heroImageAlt": "Sunlit Calacatta marble luxury bathroom with arched garden window, champagne drapery, fluted crystal-and-brass chandelier, and floating double vanity",
       "heroImageCaption": "Sunlit Calacatta marble primary bath balancing classical arched windows with brushed brass and indirect cove lighting.",
       "heroImageSourceType": "owner_supplied",
-      "readingTimeMinutes": 10,
+      "readingTimeMinutes": 3,
       "publishedAt": "2026-12-10T10:00:00Z",
       "updatedAt": "2026-12-10T10:00:00Z",
       "intro": [
         "The finest contemporary primary bathrooms no longer read as purely utilitarian wet rooms—they are conceived as private wellness sanctuaries where architectural stone, warm indirect light, and unhurried proportion invite daily restoration.",
-        "Whether you gravitate toward luminous Calacatta marble softened by champagne silk drapery, Mediterranean plaster arches in warm travertine, or dramatic obsidian stone lit like an evening atelier, the nine interiors below illustrate how material restraint and layered illumination define timeless bath design."
+        "Whether you gravitate toward luminous Calacatta marble softened by champagne silk drapery, Mediterranean plaster arches in warm travertine, or dramatic obsidian stone lit like an evening atelier, the nine interiors below illustrate how material restraint and layered illumination define timeless bath design.",
+        "Read alongside [12 Luxury Bathroom Ideas for a Private Spa](/articles/12-luxury-bathroom-ideas-private-spa) and [12 Luxury Bedroom Ideas That Feel Like a Five-Star Hotel](/articles/12-luxury-bedroom-ideas-five-star-hotel) for the neighbouring rooms and materials that complete the picture."
       ],
       "sections": [
         {
@@ -1528,7 +1529,8 @@
         "destinationPath": "/articles/luxury-bathroom-ideas-and-elegant-spa-interiors",
         "utmCampaign": "luxury_bathrooms",
         "utmContent": "flagship_9_bathrooms",
-        "status": "ready"
+        "status": "ready",
+        "doNotPin": true
       }
     },
     {
@@ -1548,12 +1550,13 @@
       "heroImageAlt": "Royal gold and cream luxury mansion dining room with French boiserie, crystal chandelier, and marble table",
       "heroImageCaption": "Conceptual interior inspiration: classical French wall panelling paired with champagne velvet and cream marble.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 11,
+      "readingTimeMinutes": 4,
       "publishedAt": "2026-12-01T08:00:00Z",
       "updatedAt": "2026-12-08T10:00:00Z",
       "intro": [
         "A beautifully designed dining room combines architectural character, luxurious materials, thoughtful lighting and elegant furniture. Explore ten extraordinary dining room styles, from royal cream-and-gold interiors to dramatic emerald, burgundy and contemporary natural stone spaces.",
-        "Unlike everyday living areas, the formal dining room invites deliberate atmosphere—it is experienced equally in crisp morning light and under the warm amber glow of evening hospitality. Below, we examine ten distinctive design directions, detailing the stone surfaces, upholstery, and lighting proportions that give each room its quiet authority."
+        "Unlike everyday living areas, the formal dining room invites deliberate atmosphere—it is experienced equally in crisp morning light and under the warm amber glow of evening hospitality. Below, we examine ten distinctive design directions, detailing the stone surfaces, upholstery, and lighting proportions that give each room its quiet authority.",
+        "Read alongside [10 Black and Gold Dining Room Ideas for Dramatic Elegance](/articles/10-black-and-gold-dining-room-ideas) and [15 Quiet Luxury Living Room Ideas for an Elegant Home](/articles/15-quiet-luxury-living-room-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "sections": [
         {
@@ -1755,8 +1758,7 @@
         "secondaryKeywords": [
           "modern luxury dining room",
           "royal dining room design",
-          "marble dining table ideas",
-          "black and gold dining room"
+          "elegant dining room decor"
         ]
       },
       "pinterest": {
@@ -1774,7 +1776,8 @@
         "destinationPath": "/articles/10-breathtaking-luxury-dining-room-ideas",
         "utmCampaign": "luxury_dining_rooms",
         "utmContent": "flagship_10_dining",
-        "status": "ready"
+        "status": "ready",
+        "doNotPin": true
       }
     },
     {
@@ -1790,15 +1793,16 @@
       "featured": true,
       "isMaisonEdit": true,
       "heroImage": "https://cdn.woopsocial.com/IMAGE/205709541969494016/original",
-      "heroImageAlt": "Quiet luxury living room with limewash plaster walls, monolithic travertine fireplace, tailored Belgian linen sofa, sculptural bouclé chairs, large wool rug and alabaster lighting",
+      "heroImageAlt": "Quiet luxury living room with limewash plaster walls, monolithic travertine fireplace, tailored Belgian linen sofa, sculptural bouclé chairs, large wool rug",
       "heroImageCaption": "Limewash, travertine and tailored linen — restraint composed in warm neutrals.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 15,
+      "readingTimeMinutes": 14,
       "publishedAt": "2026-11-28T09:00:00Z",
       "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
         "Quiet luxury is often mistaken for beige minimalism, yet its real subject is proportion. In the living rooms of Axel Vervoordt, Vincent Van Duysen and Rose Uniacke, nothing competes for attention because everything has been considered: walls finished in limewash plaster rather than flat paint, a fireplace cut from a single mass of travertine, seating upholstered in Belgian linen with the discipline of tailoring. Colour stays tonal, materials carry the ornament, and empty space is treated as a finish in its own right.",
-        "The fifteen ideas that follow translate that architecture-led approach into decisions you can specify, measure and brief. Some are structural — panelling, joinery, a stone hearth — while others cost little more than restraint: one oversized artwork, a branch in a stone vessel, a shelf left deliberately half-empty. Taken together they build a room that photographs softly, ages gracefully and feels expensive in the hand and underfoot, long after louder trends have dated."
+        "The fifteen ideas that follow translate that architecture-led approach into decisions you can specify, measure and brief. Some are structural — panelling, joinery, a stone hearth — while others cost little more than restraint: one oversized artwork, a branch in a stone vessel, a shelf left deliberately half-empty. Taken together they build a room that photographs softly, ages gracefully and feels expensive in the hand and underfoot, long after louder trends have dated.",
+        "Read alongside [12 Cream and Beige Living Room Ideas](/articles/12-cream-and-beige-living-room-ideas) and [15 Elegant Coffee Table Styling Ideas](/articles/15-elegant-coffee-table-styling-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "sections": [
         {
@@ -2088,10 +2092,10 @@
         }
       ],
       "relatedArticleSlugs": [
-        "10-breathtaking-luxury-dining-room-ideas",
+        "12-cream-and-beige-living-room-ideas",
+        "15-elegant-coffee-table-styling-ideas",
         "7-affordable-ways-make-home-look-expensive",
-        "12-luxury-bedroom-ideas-five-star-hotel",
-        "12-cream-and-beige-living-room-ideas"
+        "10-timeless-luxury-interior-colour-palettes"
       ],
       "affiliateIds": [],
       "seo": {
@@ -2099,9 +2103,9 @@
         "metaDescription": "Explore 15 quiet luxury living room ideas featuring limewash walls, travertine fireplaces, Belgian linen sofas, and timeless neutral layering.",
         "focusKeyword": "quiet luxury living room",
         "secondaryKeywords": [
-          "luxury living room ideas",
-          "neutral living room decor",
-          "modern cream living room"
+          "quiet luxury decor",
+          "understated luxury interiors",
+          "timeless living room design"
         ]
       },
       "pinterest": {
@@ -2118,7 +2122,8 @@
         "destinationPath": "/articles/15-quiet-luxury-living-room-ideas",
         "utmCampaign": "living_rooms",
         "utmContent": "quiet_luxury_15",
-        "status": "ready"
+        "status": "ready",
+        "doNotPin": true
       },
       "keyTakeaways": [
         "Start with the architecture: limewash or Venetian plaster, restrained panelling and a monolithic travertine hearth give the room its permanent, gallery-like calm.",
@@ -2151,7 +2156,8 @@
       "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
         "The great hotel bedrooms — a suite above the Place Vendôme, a quiet floor at Claridge's, a ryokan-inspired room in Kyoto — share a quality that has little to do with thread count. It is edited calm. Nothing shouts, nothing is left to chance, and everything the eye lands on, from the fold of the top sheet to the weight of the curtain, has been considered twice. The bed is dressed like architecture, the light falls in layers rather than floods, and the palette is restrained enough that texture does the talking.",
-        "None of that requires a concierge. It requires twelve disciplined decisions, made in the right order: bedding first, then the headboard wall, symmetry at the bedside, layered light, true darkness, and finally the small rituals — a tray, a bench, a turned-down duvet — that make a room feel serviced rather than merely furnished. Work through them and an ordinary primary bedroom acquires the particular hush of a five-star suite."
+        "None of that requires a concierge. It requires twelve disciplined decisions, made in the right order: bedding first, then the headboard wall, symmetry at the bedside, layered light, true darkness, and finally the small rituals — a tray, a bench, a turned-down duvet — that make a room feel serviced rather than merely furnished. Work through them and an ordinary primary bedroom acquires the particular hush of a five-star suite.",
+        "Read alongside [8 Luxury Walk-In Closet & Dressing Room Ideas](/articles/8-luxury-walk-in-closet-ideas) and [12 Luxury Bathroom Ideas for a Private Spa](/articles/12-luxury-bathroom-ideas-private-spa) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Dress the bed in layers, not a set: crisp percale sheets, a folded top sheet over the duvet, a quilted coverlet and one throw — hotels build warmth in strata you can shed.",
@@ -2423,7 +2429,8 @@
         "destinationPath": "/articles/12-luxury-bedroom-ideas-five-star-hotel",
         "utmCampaign": "bedrooms",
         "utmContent": "hotel_bedroom_12",
-        "status": "ready"
+        "status": "ready",
+        "doNotPin": true
       }
     },
     {
@@ -2440,7 +2447,7 @@
       "isMaisonEdit": true,
       "isLuxuryForLess": true,
       "heroImage": "https://cdn.woopsocial.com/IMAGE/205707613143302144/original",
-      "heroImageAlt": "Affordable luxury living room with high-hung oatmeal linen curtains, ivory sofa with feather cushions, large rug, oak coffee table, brass floor lamp and oversized matted art",
+      "heroImageAlt": "Affordable luxury living room with high-hung oatmeal linen curtains, ivory sofa with feather cushions, large rug, oak coffee table, brass floor lamp and",
       "heroImageCaption": "Proportion, warm light and edited styling — the affordable formula behind an expensive-looking room.",
       "heroImageSourceType": "conceptual_ai",
       "readingTimeMinutes": 10,
@@ -2448,7 +2455,8 @@
       "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
         "Expensive-looking rooms are rarely the ones with the largest budgets. They are the ones where somebody understood proportion: curtains hung to the ceiling rather than the window frame, a rug large enough to hold the furniture, art scaled to the wall instead of apologising to it, and light that flatters plaster, wood and skin in equal measure. Money can buy those decisions, but it cannot substitute for them — which is why a modest room, edited with discipline, so often outclasses a costly one assembled at random.",
-        "The seven moves that follow are the stylist's shortlist, ordered by impact per pound spent. None requires a renovation, a contractor or a single statement purchase. Most can be done in a weekend, several in an afternoon, and together they address the four things the eye actually reads as luxury: height, warmth, weight and restraint. Start at the top of the list, stop when the room settles, and resist the urge to add one more thing."
+        "The seven moves that follow are the stylist's shortlist, ordered by impact per pound spent. None requires a renovation, a contractor or a single statement purchase. Most can be done in a weekend, several in an afternoon, and together they address the four things the eye actually reads as luxury: height, warmth, weight and restraint. Start at the top of the list, stop when the room settles, and resist the urge to add one more thing.",
+        "Read alongside [15 Quiet Luxury Living Room Ideas for an Elegant Home](/articles/15-quiet-luxury-living-room-ideas) and [15 Elegant Coffee Table Styling Ideas](/articles/15-elegant-coffee-table-styling-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "sections": [
         {
@@ -2587,15 +2595,15 @@
       ],
       "relatedArticleSlugs": [
         "15-quiet-luxury-living-room-ideas",
-        "10-breathtaking-luxury-dining-room-ideas",
-        "12-luxury-bedroom-ideas-five-star-hotel",
+        "15-elegant-coffee-table-styling-ideas",
+        "10-modern-luxury-kitchen-designs",
         "12-cream-and-beige-living-room-ideas"
       ],
       "affiliateIds": [],
       "seo": {
         "metaTitle": "7 Affordable Ways to Make Your Home Look Expensive | Maison Élégance",
         "metaDescription": "Practical, budget-conscious decorating upgrades—high-hung linen curtains, 2700K lighting, hardware swaps, and coffee table styling.",
-        "focusKeyword": "how to make your home look expensive",
+        "focusKeyword": "make your home look expensive",
         "secondaryKeywords": [
           "luxury home decor on a budget",
           "expensive-looking home decor",
@@ -2643,11 +2651,13 @@
       "heroImageAlt": "Spa-inspired travertine luxury bathroom with freestanding limestone soaking tub",
       "heroImageCaption": "Conceptual interior inspiration: travertine slab walls and sculpted stone soaking bath bathed in warm cove light.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 7,
+      "readingTimeMinutes": 5,
       "publishedAt": "2026-11-16T09:00:00Z",
       "updatedAt": "2026-12-12T09:00:00Z",
       "intro": [
-        "The finest luxury bathrooms trade busy mosaic tilework for quiet architectural serenity: large-format honed travertine, tactile linen window shades, and indirect perimeter light."
+        "The finest luxury bathrooms trade busy mosaic tilework for quiet architectural serenity: large-format honed travertine, tactile linen window shades, and indirect perimeter light.",
+        "A private spa is less about adding features than about removing friction: water that arrives at the right temperature, towels within reach, light that flatters at 6 a.m. and midnight alike. The twelve ideas below move from layout and stone selection to scent, sound and storage, so the room works as a daily ritual rather than a showpiece you tiptoe around.",
+        "Read alongside [Luxury Bathroom Ideas & Elegant Spa Interiors: 9 Architectural Sanctuaries](/articles/luxury-bathroom-ideas-and-elegant-spa-interiors) and [12 Luxury Bedroom Ideas That Feel Like a Five-Star Hotel](/articles/12-luxury-bedroom-ideas-five-star-hotel) for the neighbouring rooms and materials that complete the picture."
       ],
       "sections": [
         {
@@ -2841,7 +2851,6 @@
         "altText": "Spa-inspired travertine luxury bathroom",
         "targetBoard": "Spa Bathroom Ideas",
         "keywords": [
-          "luxury bathroom ideas",
           "spa bathroom",
           "travertine bathroom"
         ],
@@ -2849,7 +2858,8 @@
         "destinationPath": "/articles/12-luxury-bathroom-ideas-private-spa",
         "utmCampaign": "bathrooms",
         "utmContent": "spa_bathroom_12",
-        "status": "ready"
+        "status": "ready",
+        "doNotPin": true
       },
       "closingNote": "A private spa bathroom is not built from fixtures but from restraint: one stone, one metal, concealed light, and water presented two ways — still for soaking, falling for steam. Get those four decisions right and the room will calm you before you even run the bath."
     },
@@ -2869,12 +2879,13 @@
       "heroImageAlt": "Black and gold luxury dining room at dusk with matte charcoal boiserie, Nero Marquina marble table, ivory boucle chairs and sculptural brushed brass chandelier",
       "heroImageCaption": "Dusk is this palette's best hour — matte charcoal walls, veined black marble, ivory boucle and brushed brass in warm light.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 14,
+      "readingTimeMinutes": 12,
       "publishedAt": "2026-11-12T09:00:00Z",
       "updatedAt": "2026-12-13T19:00:00Z",
       "intro": [
         "The room changes at about half past six. Daylight, which had been politely showing you every chair leg and skirting board, gives up; the candles take over; and a black and gold dining room stops being a colour scheme and becomes a mood. Faces soften. Crystal starts to sparkle without being asked. The brass on the chandelier, quiet all afternoon, begins to glow like something lit from inside. Done well, this is the most flattering room in the house — which is precisely why it is worth getting right, and so easy to get theatrical in the wrong way.",
-        "The difference is rarely money. It is finish and proportion. Glossy black and mirror-polished gold shout; chalky matte charcoal and brushed satin brass murmur, and murmuring is what you want across a dinner table. The ten ideas that follow build the room the way a good host builds an evening — dark architecture first, light layered with intent, ivory and stone to keep everyone human, and gold used the way jewellery is used: a few exact pieces, never the whole outfit."
+        "The difference is rarely money. It is finish and proportion. Glossy black and mirror-polished gold shout; chalky matte charcoal and brushed satin brass murmur, and murmuring is what you want across a dinner table. The ten ideas that follow build the room the way a good host builds an evening — dark architecture first, light layered with intent, ivory and stone to keep everyone human, and gold used the way jewellery is used: a few exact pieces, never the whole outfit.",
+        "Read alongside [10 Breathtaking Luxury Dining Room Ideas for an Elegant Mansion](/articles/10-breathtaking-luxury-dining-room-ideas) and [15 Quiet Luxury Living Room Ideas for an Elegant Home](/articles/15-quiet-luxury-living-room-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Keep the black thirsty-matte and the gold brushed: chalky charcoal walls and satin brass read architectural, gloss and chrome read like a nightclub.",
@@ -3089,9 +3100,9 @@
         "metaDescription": "Explore 10 black and gold dining room design ideas featuring Nero Marquina marble, matte charcoal boiserie, and brushed brass chandeliers.",
         "focusKeyword": "black and gold dining room",
         "secondaryKeywords": [
-          "modern luxury dining room",
+          "black and gold decor",
           "luxury dining room chandelier",
-          "marble dining table ideas"
+          "gold dining room accents"
         ]
       },
       "pinterest": {
@@ -3108,7 +3119,8 @@
         "destinationPath": "/articles/10-black-and-gold-dining-room-ideas",
         "utmCampaign": "luxury_dining_rooms",
         "utmContent": "black_gold_10",
-        "status": "ready"
+        "status": "ready",
+        "doNotPin": true
       },
       "designerTipsSubtitle": "Styling Secrets From the Dining Room",
       "designerTips": [
@@ -3233,12 +3245,13 @@
       "heroImageAlt": "Grand luxury walk-in dressing room with marble island, fluted glass vitrines and arched window light",
       "heroImageCaption": "The private salon — island at the centre, vitrines either side, morning light doing the rest.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 13,
+      "readingTimeMinutes": 9,
       "publishedAt": "2026-11-08T09:00:00Z",
       "updatedAt": "2026-12-13T09:00:00Z",
       "intro": [
         "There is a particular quiet to a dressing room done properly. Not silence, exactly — hangers still click, a drawer still sighs shut — but the absence of friction. You walk in half-awake, coffee cooling somewhere behind you, and the room has already made half the decisions: shirts in a pale-to-dark drift, shoes waiting at eye level, yesterday's earrings exactly where you left them on the stone. That calm is not a personality trait. It is joinery, light and editing, arranged in the right order.",
-        "Most walk-in closets fail in the opposite direction. They are planned like storage units and then decorated like boutiques, which is why they photograph beautifully for a week and irritate for a decade. Rails sit at heights nobody measured. The island — if there is one — becomes a laundry landing strip. Lighting flatters the cabinetry and punishes the face. The eight ideas that follow work the other way round: ritual first, architecture second, decoration last. Borrow one and your mornings improve; borrow the sequence and the room starts to feel less like a cupboard with ambitions and more like the private salon hotels promise and rarely deliver."
+        "Most walk-in closets fail in the opposite direction. They are planned like storage units and then decorated like boutiques, which is why they photograph beautifully for a week and irritate for a decade. Rails sit at heights nobody measured. The island — if there is one — becomes a laundry landing strip. Lighting flatters the cabinetry and punishes the face. The eight ideas that follow work the other way round: ritual first, architecture second, decoration last. Borrow one and your mornings improve; borrow the sequence and the room starts to feel less like a cupboard with ambitions and more like the private salon hotels promise and rarely deliver.",
+        "Read alongside [12 Luxury Bedroom Ideas That Feel Like a Five-Star Hotel](/articles/12-luxury-bedroom-ideas-five-star-hotel) and [12 Luxury Bathroom Ideas for a Private Spa](/articles/12-luxury-bathroom-ideas-private-spa) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Plan the room around the first ten minutes of your day — where you stand, sit, reach and check — before choosing a single finish.",
@@ -3547,7 +3560,7 @@
       "id": "art-08",
       "slug": "10-modern-luxury-kitchen-designs",
       "title": "10 Modern Luxury Kitchen Designs to Inspire Your Dream Home",
-      "excerpt": "Architectural stone islands, fluted walnut joinery, concealed sculleries, and unlacquered brass hardware.",
+      "excerpt": "Ten modern luxury kitchen designs built around stone islands, concealed appliances, warm metals and layered lighting for cooking and gathering alike.",
       "categorySlug": "modern-luxury-kitchens",
       "categoryName": "Modern Luxury Kitchens",
       "authorId": "editorial-team",
@@ -3556,11 +3569,13 @@
       "heroImage": "",
       "heroImageAlt": "Modern luxury kitchen editorial draft — upload kitchen image in CMS",
       "heroImageSourceType": "owner_supplied",
-      "readingTimeMinutes": 8,
+      "readingTimeMinutes": 4,
       "publishedAt": "2026-12-11T09:00:00Z",
       "updatedAt": "2026-12-11T09:00:00Z",
       "intro": [
-        "Today's finest modern luxury kitchens function as architectural living spaces—replacing wall-to-wall upper cabinetry with sculptural stone islands, warm timber panelling, and bespoke metal range hoods."
+        "Today's finest modern luxury kitchens function as architectural living spaces—replacing wall-to-wall upper cabinetry with sculptural stone islands, warm timber panelling, and bespoke metal range hoods.",
+        "What separates these kitchens from merely expensive ones is restraint: one hero material, usually stone, allowed to run from island to splashback; cabinetry that reads as architecture; and lighting planned in layers for prep, dining and late-evening glow. As you read, notice how each scheme handles the working triangle without letting appliances dominate the room — the luxury is in what you do not see.",
+        "Read alongside [10 Breathtaking Luxury Dining Room Ideas for an Elegant Mansion](/articles/10-breathtaking-luxury-dining-room-ideas) and [Natural Materials and Textures for a Luxury Home That Ages Beautifully](/articles/natural-materials-and-textures-luxury-home) for the neighbouring rooms and materials that complete the picture."
       ],
       "sections": [
         {
@@ -3644,6 +3659,7 @@
       ],
       "relatedArticleSlugs": [
         "10-breathtaking-luxury-dining-room-ideas",
+        "natural-materials-and-textures-luxury-home",
         "12-cream-and-beige-living-room-ideas",
         "15-quiet-luxury-living-room-ideas"
       ],
@@ -3679,7 +3695,7 @@
       "id": "art-09",
       "slug": "12-cream-and-beige-living-room-ideas",
       "title": "12 Cream and Beige Living Room Ideas",
-      "excerpt": "How to layer oatmeal linen, ivory bouclé, travertine, and warm oak for depth without bright colour.",
+      "excerpt": "Cream and beige living rooms layered with bouclé, linen, limewash and warm oak — twelve calm, expensive-looking schemes that never feel cold or flat.",
       "categorySlug": "neutral-home-decor",
       "categoryName": "Neutral Home Decor",
       "authorId": "editorial-team",
@@ -3688,11 +3704,13 @@
       "heroImage": "/images/editorial/quiet-luxury-neutral-living-room.jpg",
       "heroImageAlt": "Cream and beige neutral living room",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 7,
+      "readingTimeMinutes": 5,
       "publishedAt": "2026-12-12T09:00:00Z",
       "updatedAt": "2026-12-12T09:00:00Z",
       "intro": [
-        "A cream and beige living room succeeds through tactile contrast—pairing nubby wool rugs against smooth limestone, pleated linen drapery, and oiled walnut side tables."
+        "A cream and beige living room succeeds through tactile contrast—pairing nubby wool rugs against smooth limestone, pleated linen drapery, and oiled walnut side tables.",
+        "The secret of a cream room that feels rich rather than washed out is temperature and texture: warm undertones in the paint, at least four materials in the same tonal family, and one darker anchor — walnut, bronze or charcoal — to give the eye somewhere to rest. Each scheme below shows a different balance of those ingredients, from all-ivory minimalism to layered taupe traditionalism.",
+        "Read alongside [15 Quiet Luxury Living Room Ideas for an Elegant Home](/articles/15-quiet-luxury-living-room-ideas) and [15 Elegant Coffee Table Styling Ideas](/articles/15-elegant-coffee-table-styling-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "sections": [
         {
@@ -3793,6 +3811,7 @@
       ],
       "relatedArticleSlugs": [
         "15-quiet-luxury-living-room-ideas",
+        "15-elegant-coffee-table-styling-ideas",
         "10-modern-luxury-kitchen-designs",
         "7-affordable-ways-make-home-look-expensive"
       ],
@@ -3810,7 +3829,7 @@
         "pinTitle": "12 Cream and Beige Living Room Ideas",
         "pinDescription": "Layered cream and beige living room inspiration featuring bouclé, travertine, and warm oak tones.",
         "altText": "Cream and beige living room decor",
-        "targetBoard": "Neutral Home Decor",
+        "targetBoard": "Neutral and Warm Luxury Interiors",
         "keywords": [
           "cream living room",
           "beige living room",
@@ -3820,7 +3839,8 @@
         "destinationPath": "/articles/12-cream-and-beige-living-room-ideas",
         "utmCampaign": "living_rooms",
         "utmContent": "cream_beige_12",
-        "status": "ready"
+        "status": "ready",
+        "doNotPin": true
       },
       "closingNote": "A cream and beige living room is never really about the absence of colour — it is about everything colour usually hides: texture, light, proportion, and the quiet confidence of natural materials. Start with one tactile anchor, layer in stone and warm wood, and let the room deepen a shade at a time."
     },
@@ -3828,7 +3848,7 @@
       "id": "art-10",
       "slug": "10-emerald-green-interior-design-ideas",
       "title": "10 Emerald Green Interior Design Ideas",
-      "excerpt": "From lacquered dining room boiserie to velvet salon armchairs paired with antique brass and walnut.",
+      "excerpt": "Emerald green interiors paired with brass, marble and warm neutrals — ten rich, jewel-toned rooms that feel tailored rather than theatrical.",
       "categorySlug": "interior-colour-palettes",
       "categoryName": "Interior Colour Palettes",
       "authorId": "editorial-team",
@@ -3837,11 +3857,13 @@
       "heroImage": "/images/editorial/emerald-green-antique-gold-dining-room.jpg",
       "heroImageAlt": "Emerald green luxury interior with antique brass accents",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 7,
+      "readingTimeMinutes": 4,
       "publishedAt": "2026-12-14T09:00:00Z",
       "updatedAt": "2026-12-14T09:00:00Z",
       "intro": [
-        "Emerald green lends architectural richness to formal dining rooms, libraries, and powder rooms—especially when balanced by warm cream ceilings and antique gold metals."
+        "Emerald green lends architectural richness to formal dining rooms, libraries, and powder rooms—especially when balanced by warm cream ceilings and antique gold metals.",
+        "Emerald works because it behaves like a neutral in low light and a jewel in daylight, which is why it suits rooms used from morning to midnight. The schemes below pair it with warm metals, pale stone and cream upholstery to keep the depth without the darkness. If a whole room feels brave, start with one colour-drenched wall, a velvet chair or lacquered cabinetry and let the rest of the palette stay quiet.",
+        "Read alongside [10 Timeless Luxury Interior Colour Palettes](/articles/10-timeless-luxury-interior-colour-palettes) and [10 Black and Gold Dining Room Ideas for Dramatic Elegance](/articles/10-black-and-gold-dining-room-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Lacquered emerald panelling with antique brass gives a room instant depth — keep the brass antique, not shiny, so the green stays rich rather than loud.",
@@ -3933,9 +3955,10 @@
         }
       ],
       "relatedArticleSlugs": [
-        "10-breathtaking-luxury-dining-room-ideas",
+        "10-timeless-luxury-interior-colour-palettes",
         "10-black-and-gold-dining-room-ideas",
-        "15-quiet-luxury-living-room-ideas"
+        "15-quiet-luxury-living-room-ideas",
+        "elegant-fireplace-and-mantel-styling-ideas"
       ],
       "affiliateIds": [],
       "seo": {
@@ -3969,7 +3992,7 @@
       "id": "art-11",
       "slug": "15-elegant-coffee-table-styling-ideas",
       "title": "15 Elegant Coffee Table Styling Ideas",
-      "excerpt": "Editorial balance using hardcover monographs, travertine trays, ceramic vessels, and seasonal stems.",
+      "excerpt": "Fifteen coffee table styling formulas using trays, art books, stone, glass and candlelight — editorial arrangements that still leave room for coffee.",
       "categorySlug": "coffee-table-styling",
       "categoryName": "Coffee Table Styling",
       "authorId": "editorial-team",
@@ -3982,7 +4005,9 @@
       "publishedAt": "2026-12-15T09:00:00Z",
       "updatedAt": "2026-12-15T09:00:00Z",
       "intro": [
-        "A composed coffee table anchors a conversation zone with sculptural height, tactile contrast, and breathing room."
+        "A composed coffee table anchors a conversation zone with sculptural height, tactile contrast, and breathing room.",
+        "Every arrangement here follows the same quiet grammar: something tall, something flat, something sculptural, and breathing room between them. Trays corral the small things, books build the plinths, and one organic element — branches, stone, a bowl of figs — keeps the composition from feeling staged. Adapt the formulas to your table's material and your room's palette rather than copying them object for object.",
+        "Read alongside [15 Quiet Luxury Living Room Ideas for an Elegant Home](/articles/15-quiet-luxury-living-room-ideas) and [12 Cream and Beige Living Room Ideas](/articles/12-cream-and-beige-living-room-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "sections": [
         {
@@ -4161,10 +4186,11 @@
       "heroImageSourceType": "conceptual_ai",
       "readingTimeMinutes": 13,
       "publishedAt": "2026-12-16T09:00:00Z",
-      "updatedAt": "2026-12-16T06:28:06Z",
+      "updatedAt": "2026-12-16T09:00:00Z",
       "intro": [
         "There is a particular kind of room you remember years later, and it is rarely the one with the most furniture. It is the one where the colour felt inevitable — where the walls, the upholstery, the stone under your hand and the metal catching the last of the afternoon light all seemed to have been chosen by the same quiet instinct. That instinct is not mysterious. It is palette discipline, practised slowly.",
-        "Trends will keep arriving, dressed as certainty. What survives them is not a single colour but a set of relationships: a warm ground that flatters skin and wood, a deeper tone that gives the eye somewhere to rest, and a small, deliberate accent — a jewel, a metal, a leather — that makes the whole composition feel intended rather than assembled. The ten palettes that follow are the ones interior designers return to decade after decade, from Parisian apartments to five-star hotel suites, precisely because they bend without breaking. Each can be quiet or dramatic, traditional or modern, depending on proportion and material. Choose the one whose mood you want to live inside, then let texture, not novelty, do the work of keeping it interesting."
+        "Trends will keep arriving, dressed as certainty. What survives them is not a single colour but a set of relationships: a warm ground that flatters skin and wood, a deeper tone that gives the eye somewhere to rest, and a small, deliberate accent — a jewel, a metal, a leather — that makes the whole composition feel intended rather than assembled. The ten palettes that follow are the ones interior designers return to decade after decade, from Parisian apartments to five-star hotel suites, precisely because they bend without breaking. Each can be quiet or dramatic, traditional or modern, depending on proportion and material. Choose the one whose mood you want to live inside, then let texture, not novelty, do the work of keeping it interesting.",
+        "Read alongside [12 Cream and Beige Living Room Ideas](/articles/12-cream-and-beige-living-room-ideas) and [15 Quiet Luxury Living Room Ideas for an Elegant Home](/articles/15-quiet-luxury-living-room-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "sections": [
         {
@@ -4547,7 +4573,8 @@
         "destinationPath": "/articles/12-beautiful-marble-dining-table-ideas",
         "utmCampaign": "furniture",
         "utmContent": "marble_tables_12",
-        "status": "ready"
+        "status": "ready",
+        "doNotPin": true
       }
     },
     {
@@ -4974,12 +5001,13 @@
       "heroImageAlt": "Arched doorway in warm ivory limewash plaster framing a travertine plinth with ceramic vessel and olive branches",
       "heroImageCaption": "An arch, a plinth, olive branches: architecture doing the decorating.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 6,
+      "readingTimeMinutes": 7,
       "publishedAt": "2026-12-17T16:00:00Z",
       "updatedAt": "2026-12-17T16:00:00Z",
       "intro": [
         "Walk into a house that feels expensive and you will rarely be able to name why. The furniture is good, certainly, but the feeling arrives before you register a single chair. It comes from the architecture: the thickness of a wall revealed at a doorway, shadow pooling in panelling, a cornice finishing the ceiling like punctuation. These are the details that separate a decorated room from a designed home.",
-        "The encouraging news is that most of them can be added, restored or simply emphasised in an ordinary house. This guide works through the eight details that deliver the most timelessness per effort — what each one does, how to colour and light it, and where people most often get it wrong."
+        "The encouraging news is that most of them can be added, restored or simply emphasised in an ordinary house. This guide works through the eight details that deliver the most timelessness per effort — what each one does, how to colour and light it, and where people most often get it wrong.",
+        "Read alongside [12 Elegant Hallway and Staircase Ideas for a Grand Entrance](/articles/12-elegant-hallway-and-staircase-ideas) and [10 Timeless Luxury Interior Colour Palettes](/articles/10-timeless-luxury-interior-colour-palettes) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Architecture outlasts furniture: invest in arches, panelling and plasterwork first.",
@@ -5279,7 +5307,8 @@
       "updatedAt": "2026-12-17T16:00:00Z",
       "intro": [
         "The hallway is the only room every guest experiences and the one most houses apologise for. Yet it sets the emotional temperature of everything beyond it. A colour-drenched panelled hall with a worn wool runner and brass sconces promises a house with a point of view; a magnolia corridor with a floating rug promises nothing at all.",
-        "Staircases raise the stakes further — architecture you touch, climb and see from half the rooms in the house. These eight ideas treat hall, stair and landing as one composed sequence, from stone treads and sculptural rails to the landing desk that turns circulation into a room."
+        "Staircases raise the stakes further — architecture you touch, climb and see from half the rooms in the house. These eight ideas treat hall, stair and landing as one composed sequence, from stone treads and sculptural rails to the landing desk that turns circulation into a room.",
+        "Read alongside [Architectural Interior Details That Make a Home Feel Timeless](/articles/architectural-interior-details-timeless-home) and [10 Timeless Luxury Interior Colour Palettes](/articles/10-timeless-luxury-interior-colour-palettes) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Treat hall, stair and landing as one composed sequence, not leftover space.",
@@ -5441,6 +5470,58 @@
           "practicalAdvice": "Choose materials that age gracefully in public",
           "pinterestCaption": "Boot-room bench with brass hooks and stone floor",
           "utmContent": "hall-bench"
+        },
+        {
+          "id": "section-9",
+          "heading": "Console Table Styling That Earns Its Place",
+          "subheading": "A narrow stone or oak console, one tall mirror and a single sculptural lamp turn a passage into a room.",
+          "body": [
+            "Choose a console no deeper than 35 centimetres so the walkway stays generous, and let its material echo the staircase: honed travertine with stone steps, dark oak with a timber balustrade. Above it, hang a mirror whose top edge aligns with the door frames, then style in threes — a lamp for evening warmth, a shallow bowl for keys, and one tall branch or vase to give the arrangement height.",
+            "Resist filling the surface. A hallway console works hardest when half of it is empty, because that negative space is what reads as calm the moment the front door opens."
+          ],
+          "colourPaletteDetails": "Warm white and deep green with brushed brass",
+          "furnitureAndMaterials": "Travertine or oak console, linen lampshade, aged mirror",
+          "lightingRecommendations": "Table lamp at 2700K, switched with the hall lights",
+          "practicalAdvice": "Leave 90 centimetres of clear walkway; style only one end of the console."
+        },
+        {
+          "id": "section-10",
+          "heading": "Runner Rugs: Pattern, Pile and Proportion",
+          "subheading": "A runner softens stone and timber, quiets footsteps and draws the eye toward the staircase.",
+          "body": [
+            "Size is the whole game: leave a border of floor visible on both sides, roughly ten centimetres, and run the runner from just inside the door to the foot of the stairs without breaking at thresholds. Low, dense pile in wool survives traffic and door swings; a faded vintage pattern in rust, indigo or sage hides the evidence of daily life far better than a plain cream weave.",
+            "On the stairs themselves, a fitted runner with brass stair rods adds ceremony and grip in equal measure — choose the same family of pattern, not necessarily the same rug, so hall and staircase read as one composition."
+          ],
+          "colourPaletteDetails": "Faded rust and indigo on a warm ivory ground",
+          "furnitureAndMaterials": "Wool runner, brass stair rods, underlay for grip",
+          "lightingRecommendations": "Low-level wall washers to graze the pattern",
+          "practicalAdvice": "Measure door swing clearance before choosing pile height."
+        },
+        {
+          "id": "section-11",
+          "heading": "Under-Stair Storage Without the Cupboard Look",
+          "subheading": "Panelled doors, a reading bench or a wine niche: the void under the stairs is prime architecture.",
+          "body": [
+            "Treat the under-stair wall as panelling first and storage second. Flush doors with the same moulding profile as the hallway, opened by push-latches, disappear entirely; inside, deep drawers beat shelves for shoes, coats and the vacuum. Where headroom allows, a bench seat with drawers beneath gives guests somewhere to sit with boots, and a small arched niche with a single object turns dead space into the hallway's signature detail.",
+            "Keep the palette continuous with the walls. The moment under-stair joinery is painted a contrasting colour, it stops being architecture and becomes furniture competing with the staircase."
+          ],
+          "colourPaletteDetails": "Colour-drenched to match hallway panelling",
+          "furnitureAndMaterials": "Painted joinery, oak bench top, leather cushion",
+          "lightingRecommendations": "Concealed LED strip inside the niche",
+          "practicalAdvice": "Ventilate shoe storage; add a discreet grille in the plinth."
+        },
+        {
+          "id": "section-12",
+          "heading": "The Landing as a Room, Not a Corridor",
+          "subheading": "A chair, a bookcase and borrowed light make the top of the stairs a destination.",
+          "body": [
+            "Landings are usually the best-lit square metres in the house and the least furnished. A single reading chair angled to the window, a low bookcase under the sill and a floor lamp turn the top of the stairs into a morning coffee spot. If the landing overlooks the hall, a gallery of framed prints on the stair wall — hung following the rake of the stairs, centres aligned — gives the ascent a narrative.",
+            "Finish with the same runner or flooring as the hall below so the two levels feel like one tall room, and repeat one material from downstairs, brass or oak, to tie the composition together."
+          ],
+          "colourPaletteDetails": "Soft ivory with ink-blue or sage accents",
+          "furnitureAndMaterials": "Bouclé or linen chair, oak bookcase, wool throw",
+          "lightingRecommendations": "Floor lamp with linen shade beside the chair",
+          "practicalAdvice": "Hang gallery frames 15 centimetres above the handrail line."
         }
       ],
       "closingNote": "Nobody remembers a house by its corridor paint, but everybody remembers how arriving felt. A hallway that greets you with deep colour, worn wool, warm brass and light falling down a stone stair is making a promise the rest of the house then gets to keep. Compose the sequence — door, hall, stair, landing — as one piece of architecture, and the grand entrance stops being a style and becomes simply how your house behaves, every single day.",
@@ -5574,12 +5655,13 @@
       "heroImageAlt": "Pale sage-green floor-to-ceiling bookshelves with plain cloth-bound books and ceramics, cognac leather armchair and brass arc lamp beside an arched window",
       "heroImageCaption": "Sage shelves, worn leather, arched light: a library that lowers the heart rate on entry.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 6,
+      "readingTimeMinutes": 7,
       "publishedAt": "2026-12-17T18:30:00Z",
       "updatedAt": "2026-12-17T18:30:00Z",
       "intro": [
         "There is a particular silence that only a room full of books can make. It is not empty silence; it is upholstered, papered, faintly woody, and it changes how people behave the moment they cross the threshold. Voices drop. Phones stay in pockets a little longer. A chair that might have been merely comfortable becomes, in the company of shelves, an invitation to stay for one more chapter. That is the real luxury of a home library — not the joinery, however beautiful, but the permission it gives a household to slow down on purpose.",
-        "You do not need a spare room, a ladder, or a first edition to earn that feeling. A single wall painted the colour of deep water, a window seat flanked by shelves, a doorway framed in books, even one ochre chair beneath three oak ledges can hold the same quiet. What follows are six ways to build it, from the full colour-drenched library to the smallest corner, each with the palette, materials and lighting that make the difference between storage for books and a room that reads you back."
+        "You do not need a spare room, a ladder, or a first edition to earn that feeling. A single wall painted the colour of deep water, a window seat flanked by shelves, a doorway framed in books, even one ochre chair beneath three oak ledges can hold the same quiet. What follows are six ways to build it, from the full colour-drenched library to the smallest corner, each with the palette, materials and lighting that make the difference between storage for books and a room that reads you back.",
+        "Read alongside [Analog Collections at Home: Vinyl, Print, Film and the Collected Interior](/articles/analog-collections-at-home) and [Elegant Home Office Ideas](/articles/elegant-home-office-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Paint shelves and walls one colour — deep teal for cocooning, pale sage or dusty blue-grey for calm — so books become the pattern.",
@@ -5675,7 +5757,7 @@
             "Resist the two great temptations: colour-coding into a rainbow, which turns a library into a sweetshop, and filling every centimetre, which turns it into storage. Leave a hand's width of emptiness on most shelves; it is the negative space that tells the eye the collection is alive and still growing. Group by affection rather than alphabet if you like — the shelf of books you press on visitors, the shelf that raised you. A library styled this way stops being a backdrop and becomes a portrait."
           ],
           "imageUrl": "https://cdn.woopsocial.com/IMAGE/207197181990404096/original",
-          "imageAlt": "Close detail of walnut library shelf with plain cloth-bound books in cream, sage and terracotta, horizontal stack with stoneware bowl, travertine bookend and framed landscape",
+          "imageAlt": "Close detail of walnut library shelf with plain cloth-bound books in cream, sage and terracotta, horizontal stack with stoneware bowl, travertine bookend",
           "imageCaption": "Upright run, horizontal stack, one good object, then air: the shelf rhythm.",
           "imageSourceType": "conceptual_ai",
           "colourPaletteDetails": "Walnut, cream, sage, terracotta and charcoal cloth bindings, stoneware, travertine",
@@ -5837,12 +5919,13 @@
       "heroImageAlt": "Sunlit collected-home corner with pale oak credenza, turntable and plain vinyl sleeves, boucle armchair and travertine side table with print magazines",
       "heroImageCaption": "The collected corner: a record on, print within reach, nowhere else to be.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 7,
+      "readingTimeMinutes": 8,
       "publishedAt": "2026-12-17T18:30:00Z",
       "updatedAt": "2026-12-17T18:30:00Z",
       "intro": [
         "There is a sound a room makes when it is not asking anything of you. A needle settles into a groove. Pages turn at the speed of thought rather than the speed of a feed. Somewhere a chess piece is set down on wood, and nobody reaches for a phone to check what it meant. The analog revival is often described as nostalgia, but in the homes doing it best it looks like something else entirely: editing. Fewer, better objects, each one chosen, each one used, arranged with the same care a gallery gives a wall.",
-        "That is the difference between a collection and a pile. A pile accumulates; a collection is composed — of vinyl you actually play, magazines you actually finish, cameras that still take photographs, paper that still receives ink. This guide is about building that kind of interior: where each analog ritual earns its surface, how to store the overflow without hiding the joy, and how to keep the whole thing feeling like a home rather than a very tasteful storage unit."
+        "That is the difference between a collection and a pile. A pile accumulates; a collection is composed — of vinyl you actually play, magazines you actually finish, cameras that still take photographs, paper that still receives ink. This guide is about building that kind of interior: where each analog ritual earns its surface, how to store the overflow without hiding the joy, and how to keep the whole thing feeling like a home rather than a very tasteful storage unit.",
+        "Read alongside [Home Library and Reading Corner Ideas for Slow, Beautiful Rooms](/articles/home-library-and-reading-corner-ideas) and [Elegant Home Office Ideas](/articles/elegant-home-office-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Collect around a ritual, not a shelf: one listening corner, one reading stack, one desk — use decides what stays.",
@@ -6127,12 +6210,13 @@
       "heroImageAlt": "Elegant home office in warm ivory limewash plaster with arched garden window, aged oak desk and sage upholstered chair",
       "heroImageCaption": "Warm plaster, an arched window, aged oak: the study as a place to seek out.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 6,
+      "readingTimeMinutes": 7,
       "publishedAt": "2026-12-17T18:30:00Z",
       "updatedAt": "2026-12-17T18:30:00Z",
       "intro": [
         "The home office has quietly become the room by which a house is judged. Not the kitchen, not the sitting room — the study, where a door closes, a lamp pools warm light over oak, and work is given the dignity of a setting. The elegant version is not about square metres or a designer chair. It is about daylight placed correctly, colour that calms rather than performs, storage with a public face, and materials — plaster, walnut, leather, brass — that improve with every year of use.",
-        "These six ideas move from the window inward: how to orient a desk, when to drench a room in sage, where oxblood leather earns its drama, how an alcove becomes a complete office, what a library wall should hide, and how to light the room for the hours after five. Whether your office is a panelled study or a nook under the eaves, the principles are the same — and none of them requires starting again."
+        "These six ideas move from the window inward: how to orient a desk, when to drench a room in sage, where oxblood leather earns its drama, how an alcove becomes a complete office, what a library wall should hide, and how to light the room for the hours after five. Whether your office is a panelled study or a nook under the eaves, the principles are the same — and none of them requires starting again.",
+        "Read alongside [Home Library and Reading Corner Ideas for Slow, Beautiful Rooms](/articles/home-library-and-reading-corner-ideas) and [Analog Collections at Home: Vinyl, Print, Film and the Collected Interior](/articles/analog-collections-at-home) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Place the desk side-on to the window; daylight should fall across the page, not into your eyes.",
@@ -6391,12 +6475,13 @@
       "heroImageAlt": "Cream marble fireplace with a softly burning fire, antique arched mirror and olive branches on the mantel in a warm plaster room at dusk",
       "heroImageCaption": "Firelight, marble and olive branches: the hearth as the room's quiet centre.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 6,
+      "readingTimeMinutes": 7,
       "publishedAt": "2026-12-18T14:30:00Z",
       "updatedAt": "2026-12-18T14:30:00Z",
       "intro": [
         "There is a moment, on a winter evening, when a room reorganises itself around the fire. Chairs angle inward, conversation lowers, and the mantel — with its mirror, its ceramics, its candle burned halfway down — becomes the still point everything else is measured against. That is not nostalgia; it is design. The fireplace is the one architectural feature that offers light, warmth, sculpture and a shelf for the objects a household loves, all in a single gesture.",
-        "This guide treats the hearth with the seriousness it deserves: three enduring looks, from pale limestone calm to colour-drenched drama to sculptural travertine, the mantel-styling rules designers actually use, and how to keep the whole composition timeless long after winter ends. Whether your fireplace burns logs, gas or nothing at all, it can be the most elegant wall in the house."
+        "This guide treats the hearth with the seriousness it deserves: three enduring looks, from pale limestone calm to colour-drenched drama to sculptural travertine, the mantel-styling rules designers actually use, and how to keep the whole composition timeless long after winter ends. Whether your fireplace burns logs, gas or nothing at all, it can be the most elegant wall in the house.",
+        "Read alongside [Natural Materials and Textures for a Luxury Home That Ages Beautifully](/articles/natural-materials-and-textures-luxury-home) and [Architectural Interior Details That Make a Home Feel Timeless](/articles/architectural-interior-details-timeless-home) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Style the fireplace first; the room arranges itself around the hearth.",
@@ -6639,12 +6724,13 @@
       "heroImageAlt": "Natural materials interior corner with limewash plaster walls, oak bench with folded linen, travertine side table and handmade ceramics in sunlight",
       "heroImageCaption": "Limewash, oak, travertine and linen: texture doing the decorating.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 6,
+      "readingTimeMinutes": 7,
       "publishedAt": "2026-12-18T14:30:00Z",
       "updatedAt": "2026-12-18T14:30:00Z",
       "intro": [
         "Luxury is often mistaken for shine. In the rooms that stay with you — the ones photographed in soft morning light, the ones guests photograph without being asked — the opposite is true. The walls have movement, the stone has grain, the wood shows its years, the linen creases where a hand has rested. Nothing gleams, and everything glows. That glow is texture: natural materials giving light something to land on, and giving a room the depth that flat finishes, however expensive, can never manufacture.",
-        "This guide is a tour of the five materials that do that work — limewash plaster, travertine and limestone, oak with cane and rattan, and linen — and, just as importantly, how to combine them into a palette that improves with age. Because the real promise of natural materials is not how they look on the first day. It is how they look on the thousandth."
+        "This guide is a tour of the five materials that do that work — limewash plaster, travertine and limestone, oak with cane and rattan, and linen — and, just as importantly, how to combine them into a palette that improves with age. Because the real promise of natural materials is not how they look on the first day. It is how they look on the thousandth.",
+        "Read alongside [Elegant Fireplace and Mantel Styling Ideas for a Timeless Hearth](/articles/elegant-fireplace-and-mantel-styling-ideas) and [Architectural Interior Details That Make a Home Feel Timeless](/articles/architectural-interior-details-timeless-home) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Texture, not colour, is what makes a room feel expensive.",
@@ -6845,7 +6931,7 @@
       "seo": {
         "metaTitle": "Natural Materials & Textures for a Luxury Home | Maison Élégance",
         "metaDescription": "Natural materials and textures for a luxury home: limewash plaster, travertine, oak, cane and linen, with palettes that age beautifully over time.",
-        "focusKeyword": "natural materials and textures luxury home",
+        "focusKeyword": "natural materials and textures",
         "secondaryKeywords": [
           "limewash plaster wall ideas",
           "travertine decor ideas",
@@ -6887,12 +6973,13 @@
       "heroImageAlt": "View through a pale stone arch into an elegant courtyard with a mature olive tree in a raised stone bed, clipped boxwood hedges and limestone paving",
       "heroImageCaption": "Through the arch: one olive tree, clipped hedges, pale stone and held light.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 6,
+      "readingTimeMinutes": 7,
       "publishedAt": "2026-12-22T12:30:00Z",
       "updatedAt": "2026-12-22T12:30:00Z",
       "intro": [
         "Step through an arched opening into a courtyard and the world changes key. The street noise drops, the light softens against limewashed walls, and a single olive tree throws moving shadow across pale stone. Nothing about the scene is complicated — walls, paving, shade, one tree, clipped green — yet it holds you the way few gardens do. That is the courtyard's particular magic: it is a room whose ceiling is sky, composed with the same discipline as any interior and furnished with living things.",
-        "This guide treats courtyards and indoor gardens as architecture first. The outdoor room and its stone bench, the olive done properly, the glass conservatory corner, water kept quiet, planting edited to three species a view, and structure that carries the space through winter. Whether you have a walled yard, a lightwell or a glass roof, the principles are the same — and they begin long before the first plant is bought."
+        "This guide treats courtyards and indoor gardens as architecture first. The outdoor room and its stone bench, the olive done properly, the glass conservatory corner, water kept quiet, planting edited to three species a view, and structure that carries the space through winter. Whether you have a walled yard, a lightwell or a glass roof, the principles are the same — and they begin long before the first plant is bought.",
+        "Read alongside [Luxury Lighting Ideas: Sconces, Pendants and Lanterns That Glow](/articles/luxury-lighting-ideas-sconces-pendants-and-lanterns) and [Natural Materials and Textures for a Luxury Home That Ages Beautifully](/articles/natural-materials-and-textures-luxury-home) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Treat the courtyard as architecture first: walls, stone and shade make the room.",
@@ -7135,12 +7222,13 @@
       "heroImageAlt": "Sculptural aged-brass and opal glass lantern pendant hanging in an elegant curved stair void with warm plaster walls and a glowing sconce at dusk",
       "heroImageCaption": "A lantern in the stair void: lighting as architecture, not afterthought.",
       "heroImageSourceType": "conceptual_ai",
-      "readingTimeMinutes": 6,
+      "readingTimeMinutes": 7,
       "publishedAt": "2026-12-22T12:30:00Z",
       "updatedAt": "2026-12-22T12:30:00Z",
       "intro": [
         "There is an hour, just after dusk, when a house tells the truth about itself. The daylight that flattered everything has gone, and what remains is the light the house makes for itself: sconces pooling on panelling, a pendant glowing in the stair void, candlelight moving on stone. Rooms that feel expensive at that hour were not decorated more; they were lit better. Fittings, bulbs and dimmers — the least photographed decisions in any interior — turn out to be the ones you feel first.",
-        "This guide is about that evening layer. Wall sconces and the flattering height, pendants set free from the table to become sculpture, lanterns and the candlelight no fitting has beaten, colour temperature in plain English, and how to mix brass, marble and alabaster without the room coming apart. None of it requires rewiring the house. Most of it requires only choosing fewer, better things and dimming them."
+        "This guide is about that evening layer. Wall sconces and the flattering height, pendants set free from the table to become sculpture, lanterns and the candlelight no fitting has beaten, colour temperature in plain English, and how to mix brass, marble and alabaster without the room coming apart. None of it requires rewiring the house. Most of it requires only choosing fewer, better things and dimming them.",
+        "Read alongside [Elegant Courtyard and Indoor Garden Ideas with Stone, Olive Trees and Glass](/articles/elegant-courtyard-and-indoor-garden-ideas) and [Elegant Fireplace and Mantel Styling Ideas for a Timeless Hearth](/articles/elegant-fireplace-and-mantel-styling-ideas) for the neighbouring rooms and materials that complete the picture."
       ],
       "keyTakeaways": [
         "Light at eye level flatters; overhead light alone flattens a room.",
@@ -7341,7 +7429,7 @@
       "seo": {
         "metaTitle": "Luxury Lighting Ideas: Sconces & Pendants | Maison Élégance",
         "metaDescription": "Luxury lighting ideas for sconces, pendants and lanterns: aged brass, alabaster and opal glass, warm colour temperature, dimming and mixing metals well.",
-        "focusKeyword": "luxury lighting ideas sconces pendants lanterns",
+        "focusKeyword": "luxury lighting ideas",
         "secondaryKeywords": [
           "brass wall sconce ideas",
           "alabaster pendant light",

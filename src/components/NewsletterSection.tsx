@@ -117,6 +117,8 @@ export function NewsletterSection({ settings }: NewsletterSectionProps) {
             <input
               id="newsletter-email"
               type="email"
+              autoComplete="email"
+              inputMode="email"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
@@ -155,6 +157,7 @@ export function NewsletterSection({ settings }: NewsletterSectionProps) {
           {status.message && (
             <p
               role="status"
+              aria-live="polite"
               className={`mt-4 border px-4 py-3 text-xs leading-relaxed ${
                 status.type === "success"
                   ? "border-[#C2A77D] bg-[#EDE5D8] text-[#242220]"

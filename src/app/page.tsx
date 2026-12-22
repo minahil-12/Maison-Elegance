@@ -11,7 +11,7 @@ import { PinterestIcon } from "@/components/PinterestIcon";
 import { AdSlot } from "@/components/AdSlot";
 import { SITE_BASE_URL } from "@/lib/pinterest";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Maison Élégance | The Art of Living Well",

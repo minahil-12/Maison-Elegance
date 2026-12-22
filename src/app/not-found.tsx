@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Page Not Found",
+  description:
+    "The page you requested could not be found on Maison Élégance. Explore our luxury interior design archive instead.",
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   return (

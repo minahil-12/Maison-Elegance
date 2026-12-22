@@ -32,6 +32,9 @@ export interface PinterestPinMeta {
   utmCampaign: string;
   utmContent: string;
   status: "ready" | "queued" | "published";
+  // True for repeat/banned topics (living room, bedroom, bathroom,
+  // dining table, Christmas): article stays live, never pin it.
+  doNotPin?: boolean;
   pinUrl?: string;
 }
 
