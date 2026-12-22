@@ -782,6 +782,43 @@
         "courtyards-and-indoor-gardens"
       ],
       "indexable": true
+    },
+    {
+      "slug": "entertaining-details",
+      "name": "Entertaining Details",
+      "shortLabel": "Entertaining",
+      "seoTitle": "Entertaining Details Ideas | Maison Élégance",
+      "metaDescription": "Entertaining details ideas: tray styling, taper candlelight, silver serving pieces, linen and glass — elegant, seasonless hosting without a theme.",
+      "intro": "The details guests remember are rarely the grand gestures. They are the tray staged against a dark wall, candles burning at three heights, silver that gives a simple dessert ceremony, linen with a real weave. Here we build the small, permanent repertoire behind elegant entertaining — objects collected slowly, styled with restraint, and refreshed each season only by what is alive: branches, fruit and candlelight.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/208953791347687424/original",
+      "heroImageAlt": "Hammered silver ice bucket with a chilled bottle beside coupe glasses, folded linen and a bowl of olives on a limestone surface in warm light",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "styling",
+      "relatedCategorySlugs": [
+        "luxury-lighting-and-chandeliers",
+        "fireplace-and-mantel-styling",
+        "luxury-home-exteriors"
+      ],
+      "indexable": true
+    },
+    {
+      "slug": "luxury-home-exteriors",
+      "name": "Luxury Home Exteriors",
+      "shortLabel": "Exteriors",
+      "seoTitle": "Luxury Home Exterior Ideas | Maison Élégance",
+      "metaDescription": "Luxury home exterior ideas: limestone façades, painted front doors, brass lanterns, clipped boxwood in terracotta and composed dusk light.",
+      "intro": "A façade is judged from the pavement and again at dusk, when its windows either glow with intention or stare at the street. Here we cover the composed exterior in full: limestone and classical proportion, the painted front door as focal point, lanterns that light arrival without glare, boxwood and terracotta as living architecture, and structure that holds through winter so the house looks settled in every season.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/208954044440379392/original",
+      "heroImageAlt": "Cream stucco townhouse façade with tall sash windows, deep blue panelled front door, stone steps, iron railings and clipped boxwood in planters",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "rooms",
+      "relatedCategorySlugs": [
+        "courtyards-and-indoor-gardens",
+        "architectural-interior-details",
+        "entertaining-details"
+      ],
+      "indexable": true,
+      "featuredInRoomGrid": true
     }
   ],
   "colourPalettes": [
@@ -7454,6 +7491,504 @@
         "destinationPath": "/articles/luxury-lighting-ideas-sconces-pendants-and-lanterns",
         "utmCampaign": "day4-lighting",
         "utmContent": "luxury-lighting-ideas-sconces-pendants-and-lanterns",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-31",
+      "slug": "elegant-entertaining-details-ideas",
+      "title": "Elegant Entertaining Details Ideas: Trays, Candlelight and Silver",
+      "subtitle": "Crystal on a tray, candles at three heights and one serving piece with ceremony — the small repertoire behind every memorable evening.",
+      "excerpt": "Elegant entertaining details ideas: tray styling, taper candlelight, silver serving pieces, linen and glass — a seasonless repertoire that needs no theme.",
+      "categorySlug": "entertaining-details",
+      "categoryName": "Entertaining Details",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/208953791347687424/original",
+      "heroImageAlt": "Hammered silver ice bucket with a chilled bottle beside coupe glasses, folded linen and a bowl of olives on a limestone surface in warm light",
+      "heroImageCaption": "A hammered bucket, coupes and olives: the repertoire, ready in minutes.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 7,
+      "publishedAt": "2026-12-22T14:45:00Z",
+      "updatedAt": "2026-12-22T14:45:00Z",
+      "intro": [
+        "There is a moment, about twenty minutes into a good evening, when the room settles. Glasses have been filled, candlelight has taken over from the lamps, and nobody is performing any more. What created that ease was rarely anything grand. It was a tray that staged the drinks properly, candles burning at three heights, a silver dish that turned dessert into a small ceremony. Entertaining details are the quiet infrastructure of hospitality — and the elegant host's secret is that there are only a few of them, repeated with confidence.",
+        "This guide builds that repertoire: the tray as a stage, candlelight done properly, serving pieces with height and patina, the material discipline of linen, glass and one metal family, and a seasonless way of styling that changes its ingredients with the market while the objects stay permanent. No themes, no novelty, nothing that dates — just the details guests actually remember.",
+        "Read alongside [Luxury Home Exterior Ideas: Façades and Front Doors](/articles/luxury-home-exterior-ideas-facades-and-front-doors) and [Luxury Lighting Ideas: Sconces, Pendants and Lanterns That Glow](/articles/luxury-lighting-ideas-sconces-pendants-and-lanterns)."
+      ],
+      "keyTakeaways": [
+        "Guests remember tactile details — glass, candlelight, silver — long after the menu.",
+        "A tray turns drinks into a composition; leave a third of it empty.",
+        "Three candles at three heights beat any single flame or lamp.",
+        "Height reads across a room: one compote, one pedestal, one platter.",
+        "One metal family, real linen, plain glass, one contrasting material.",
+        "Keep objects permanent and let fruit and branches carry the season."
+      ],
+      "sections": [
+        {
+          "id": "ent-remembered",
+          "heading": "The Details Guests Actually Remember",
+          "subheading": "A tray, candlelight and one beautiful piece outlast any theme",
+          "body": [
+            "Ask a guest a month later what they remember about an evening and they will rarely describe the menu in order. They will remember the weight of a glass in the hand, candlelight moving on plaster, a silver dish that made an ordinary dessert feel like an occasion. Entertaining, at its most elegant, is a sequence of small physical impressions — and those impressions are designed, whether the host realises it or not. The houses that do it best spend less on novelty and more on a handful of permanent, beautiful objects that work every single time.",
+            "That is the argument of this guide: build a small repertoire rather than a new production for every gathering. A tray that stages drinks properly. Candles at three heights. One serving piece with ceremony. Linen with a real weave, glass with a fine rim, a single metal family repeated until it reads as intention. None of it is themed, none of it dates, and all of it can be assembled in twenty minutes on a Tuesday. Elegance, in entertaining as in interiors, is mostly editing."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208953826122661888/original",
+          "imageAlt": "Stack of handmade ceramic plates with folded natural linen napkin, silver spoon and a pear in a ceramic bowl on a limestone surface against limewash plaster",
+          "imageCaption": "The remembered details are tactile: linen, handmade ceramic, stone, one piece of fruit.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limewash ivory, limestone cream, linen oatmeal, pear green",
+          "furnitureAndMaterials": "Handmade ceramic plates, natural linen, limestone surface",
+          "lightingRecommendations": "Soft window light by day; candlelight after dusk",
+          "practicalAdvice": "Choose a small repertoire of permanent pieces and repeat it; familiarity reads as confidence.",
+          "pinterestCaption": "Elegant entertaining details: handmade ceramics, linen and limestone in soft light",
+          "utmContent": "ent-remembered"
+        },
+        {
+          "id": "ent-tray",
+          "heading": "The Tray as a Stage",
+          "subheading": "Crystal, aged metal and a dark wall behind",
+          "body": [
+            "Every good evening needs a stage, and the tray is it. Grouped on a tray, a decanter, two tumblers and a small jug stop being objects on a surface and become a composition — a still life that tells guests where to gather and what kind of evening this will be. The tray also does quiet practical work: it protects stone from rings and drips, it can be carried to wherever the conversation settles, and it keeps the inevitable clutter of bottles and openers out of the frame.",
+            "Style it with restraint. One metal family — aged brass or darkened steel — one material for glass, and something living or ceramic to soften the geometry: a stoneware vase with eucalyptus, a small bowl of olives. Set the tray against the darkest wall you have; deep green or ink-blue panelling makes crystal sparkle and brass glow in a way a pale wall never will. Leave a third of the tray empty. That breathing room is the difference between a bar and a stage."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208953860595646464/original",
+          "imageAlt": "Wooden tray with smoked glass tumblers and a ceramic jug on a marble counter against deep green panelled wall with a stoneware vase of eucalyptus",
+          "imageCaption": "A tray turns drinks into a composition; a dark panelled wall makes glass and metal glow.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Deep green, aged brass, smoked glass, marble cream",
+          "furnitureAndMaterials": "Wood and metal tray, smoked tumblers, ceramic jug, stoneware vase",
+          "lightingRecommendations": "Warm evening light raking across the panelling",
+          "practicalAdvice": "Leave a third of the tray empty and keep to one metal family.",
+          "pinterestCaption": "Tray styling ideas: smoked glass and ceramic against deep green panelling",
+          "utmContent": "ent-tray"
+        },
+        {
+          "id": "ent-candlelight",
+          "heading": "Candlelight at Three Heights",
+          "subheading": "The simplest luxury detail there is",
+          "body": [
+            "If you buy one thing for entertaining, buy candlesticks of different heights. Three flames at three levels do what no lamp can: they move, they flatter every face at the table, and they turn plaster, stone and linen into a warm, breathing backdrop. A single candle is a gesture; a trio at staggered heights is architecture. Group them where people linger — a console, a mantel, the end of a counter — rather than scattering singles around the room.",
+            "Choose ivory or beeswax tapers, the colour of old paper, and holders in one dark or aged metal so the flames carry the composition. Add one edible still life beside them — pomegranates, figs, a bowl of citrus — and a length of rumpled linen to catch the light. Then dim everything else. Candlelight only works when it is allowed to be the brightest thing in the room; a ceiling light left on will flatten it into decoration."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208953891591553024/original",
+          "imageAlt": "Three lit ivory taper candles in dark metal holders at varied heights beside a bowl of pomegranates and rumpled linen on a stone console at dusk",
+          "imageCaption": "Three heights of flame, everything else dimmed: candlelight as architecture.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory candle, dark bronze, pomegranate red, warm plaster",
+          "furnitureAndMaterials": "Taper candles, dark metal holders, ceramic bowl, natural linen",
+          "lightingRecommendations": "Candlelight only; dim or switch off overhead light",
+          "practicalAdvice": "Stagger heights generously and let candles be the brightest source in view.",
+          "pinterestCaption": "Taper candle styling at three heights with pomegranates and linen",
+          "utmContent": "ent-candlelight"
+        },
+        {
+          "id": "ent-ceremony",
+          "heading": "Serving Pieces with Ceremony",
+          "subheading": "Silver, marble and the theatre of arrival",
+          "body": [
+            "There is a reason grand houses kept silver: not to signal wealth, but to create a moment. A domed cloche lifted at the table, a footed compote piled with pears and grapes, a marble pedestal that raises a simple cake to the height of an offering — these are small pieces of theatre, and guests respond to them instinctively. The food can be humble. The arrival should not be.",
+            "You need very few such pieces, and they need not be antique or expensive. One footed dish, one pedestal stand, one generous platter with a rim. Choose shapes with height, because height is what reads across a room, and finishes that patina rather than shine: aged silver, honed marble, handmade ceramic with a visible maker's hand. Pile fruit rather than arranging it, let an olive branch fall where it falls, and stack the plates nearby in a calm, exact pile. Ceremony, done well, looks effortless."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208953929373843456/original",
+          "imageAlt": "Silver footed compote piled with pears and grapes beside stacked ceramic plates and linen on a travertine pedestal table in leaf-shadowed light",
+          "imageCaption": "Height is what reads across a room: a footed compote turns fruit into ceremony.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Aged silver, travertine cream, pear and grape, olive green",
+          "furnitureAndMaterials": "Silver compote, travertine pedestal, handmade plates, linen",
+          "lightingRecommendations": "Leaf-shadowed daylight; candles after dusk",
+          "practicalAdvice": "Buy for height and patina, not shine; one compote, one pedestal, one platter is enough.",
+          "pinterestCaption": "Silver compote serving ideas with pears, grapes and travertine",
+          "utmContent": "ent-ceremony"
+        },
+        {
+          "id": "ent-materials",
+          "heading": "Linen, Glass and One Metal Family",
+          "subheading": "Mixing materials without clutter",
+          "body": [
+            "The entertaining cupboard fails in the same way rooms fail: too many finishes competing at the same volume. Bright chrome beside rose gold beside matte black beside cut crystal beside rustic wood — each piece fine alone, together a noise. The fix is the designer's oldest rule. Choose one metal family and repeat it until it becomes a signature; let linen and glass, which belong to no period, do the softening; and allow exactly one contrasting material to play against them.",
+            "In practice that might mean aged brass everywhere metal appears, natural linen in two weights, thin-rimmed plain glass rather than novelty shapes, and stone — a limestone surface, a marble board — as the single contrast. Notice how the quietest compositions use the fewest colours: ivory, oatmeal, stone grey, the green of a leaf. When everything is calm, a single spoon, a folded napkin, a pair of ribbed tumblers becomes a still life. Restraint is not the absence of luxury; it is the signal of it."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208953964241092608/original",
+          "imageAlt": "Two ribbed glass tumblers with folded grey linen napkin and aged brass spoon on a pale limestone surface against warm plaster",
+          "imageCaption": "One metal, real linen, plain glass, stone: restraint is the luxury signal.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limestone cream, linen grey, aged brass, warm plaster",
+          "furnitureAndMaterials": "Ribbed glass, natural linen, aged brass cutlery, limestone",
+          "lightingRecommendations": "Diffused daylight raking across the stone",
+          "practicalAdvice": "Repeat one metal family everywhere; allow only one contrasting material.",
+          "pinterestCaption": "Linen, ribbed glass and aged brass: calm entertaining materials",
+          "utmContent": "ent-materials"
+        },
+        {
+          "id": "ent-seasonless",
+          "heading": "Entertaining Without a Theme",
+          "subheading": "Styling that works in every month",
+          "body": [
+            "Themed entertaining is exhausting and, worse, it dates. The alternative is a seasonless repertoire that changes only its ingredients: lemons and olive branches in spring, figs and pomegranates in autumn, citrus and candlelight in winter, always the same trays, linen, glass and silver underneath. A hammered ice bucket, coupe glasses, a bowl of olives, a carafe of something cold with lemon — the grammar stays constant while the vocabulary follows the market.",
+            "This is also how the great houses have always done it. The objects are permanent, inherited or slowly collected; the freshness comes from what is alive that week — a branch, a bowl of fruit, flowers cut short and massed in stoneware. Build your collection that way, one honest piece at a time, and entertaining stops being a production you mount and becomes a ritual you keep. Guests feel the difference immediately, even if they never name it."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208954002023383040/original",
+          "imageAlt": "Stoneware vase of olive branches with a brass tray of lemons, glass carafe and linen on a travertine console in soft daylight",
+          "imageCaption": "Permanent objects, seasonal ingredients: olive branches and lemons on travertine.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Travertine cream, olive green, lemon yellow, aged brass",
+          "furnitureAndMaterials": "Stoneware vase, brass tray, glass carafe, travertine console",
+          "lightingRecommendations": "Soft morning daylight through leaves",
+          "practicalAdvice": "Keep the objects permanent and let branches and fruit carry the season.",
+          "pinterestCaption": "Seasonless entertaining styling with olive branches, lemons and brass",
+          "utmContent": "ent-seasonless"
+        }
+      ],
+      "closingNote": "Entertaining well is not a production mounted for guests; it is a ritual a house keeps, and guests are welcomed into it. Build the small repertoire — tray, candles, silver, linen, glass — collect it slowly and honestly, and every gathering becomes easier than the last. The details will do the remembering for you.",
+      "relatedArticleSlugs": [
+        "luxury-home-exterior-ideas-facades-and-front-doors",
+        "luxury-lighting-ideas-sconces-pendants-and-lanterns",
+        "elegant-fireplace-and-mantel-styling-ideas",
+        "natural-materials-and-textures-luxury-home"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Host's Console",
+      "designerTips": [
+        "Set the tray against your darkest wall; crystal and brass need shadow to sparkle.",
+        "Dim everything else before lighting candles — flame must be the brightest source in view.",
+        "Pile fruit, never arrange it; abundance looks generous, arrangement looks anxious.",
+        "Warm the plates, chill the glasses: temperature is a detail guests feel, not see.",
+        "Buy one honest piece a season rather than a set at once; collections age better than purchases."
+      ],
+      "palettePairings": [
+        {
+          "name": "Ink blue, brass and limestone",
+          "palette": "Ink blue or deep green, aged brass, limestone cream, crystal",
+          "materials": "Panelled wall, brass tray, limestone console, cut crystal",
+          "note": "Evening drama; glass and metal glow against shadow.",
+          "swatches": [
+            "#22303E",
+            "#B08D57",
+            "#E8DFD0",
+            "#F4F1EA"
+          ]
+        },
+        {
+          "name": "Limewash, linen and fig",
+          "palette": "Warm limewash, linen oatmeal, fig purple, candle ivory",
+          "materials": "Limewash plaster, natural linen, ceramic, taper candles",
+          "note": "Soft and edible; candlelight does the colouring.",
+          "swatches": [
+            "#EFE6D8",
+            "#D8CBB6",
+            "#5B3A4E",
+            "#F6EBD9"
+          ]
+        },
+        {
+          "name": "Plaster, marble and silver",
+          "palette": "Warm plaster, marble white, aged silver, olive green",
+          "materials": "Plaster wall, marble pedestal, silver compote, handmade ceramic",
+          "note": "Old-world ceremony in daylight.",
+          "swatches": [
+            "#E9DFCE",
+            "#F4F1EA",
+            "#C9C9C4",
+            "#7D8B6F"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How many pieces should go on an entertaining tray?",
+          "answer": "Fewer than instinct suggests: a decanter or bottle, two to four glasses, one small jug or bowl, and something living or ceramic to soften the geometry. Leave roughly a third of the tray empty so the composition can breathe, and keep to one metal family."
+        },
+        {
+          "question": "What candle heights work best for entertaining?",
+          "answer": "Three tapers at clearly staggered heights — for example holders of roughly 15, 22 and 30 centimetres — grouped where people linger. Ivory or beeswax candles in dark or aged-metal holders read most elegantly, and overhead lights should be dimmed so flame is the brightest source."
+        },
+        {
+          "question": "How do I care for brass and silver serving pieces?",
+          "answer": "Let them patina gently rather than polishing to a mirror; aged finishes sit better with stone, linen and plaster. Wash silver in warm soapy water, dry immediately, and store with the air kept off it. Brass needs only an occasional wipe — fingerprints and softening are part of its character."
+        },
+        {
+          "question": "Can elegant entertaining work without a theme or seasonal decor?",
+          "answer": "Yes — it works better. Keep a permanent repertoire of tray, candles, silver, linen and glass, and change only the living ingredients: olive branches and lemons in spring, figs and pomegranates in autumn, citrus and candlelight in winter."
+        }
+      ],
+      "seo": {
+        "metaTitle": "Elegant Entertaining Details Ideas | Maison Élégance",
+        "metaDescription": "Elegant entertaining details ideas: tray styling, taper candlelight, silver serving pieces, linen and glass — a seasonless repertoire, no theme needed.",
+        "focusKeyword": "elegant entertaining details ideas",
+        "secondaryKeywords": [
+          "tray styling ideas",
+          "taper candle styling",
+          "silver serving pieces",
+          "entertaining table details"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "Elegant Entertaining Details Ideas: Trays, Candlelight and Silver",
+        "pinDescription": "Crystal on a tray, candles at three heights and silver with ceremony — save these elegant entertaining details for a seasonless repertoire that needs no theme.",
+        "altText": "Hammered silver ice bucket with a chilled bottle beside coupe glasses, folded linen and a bowl of olives on a limestone surface in warm light",
+        "targetBoard": "Entertaining Details",
+        "keywords": [
+          "tray styling ideas",
+          "taper candle styling",
+          "silver serving pieces",
+          "entertaining details",
+          "elegant entertaining ideas"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/208953791347687424/original",
+        "destinationPath": "/articles/elegant-entertaining-details-ideas",
+        "utmCampaign": "day5-entertaining",
+        "utmContent": "elegant-entertaining-details-ideas",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-32",
+      "slug": "luxury-home-exterior-ideas-facades-and-front-doors",
+      "title": "Luxury Home Exterior Ideas: Façades and Front Doors",
+      "subtitle": "Limestone proportion, a painted door, lanterns at eye level and clipped boxwood — the composed façade, in every season.",
+      "excerpt": "Luxury home exterior ideas for façades and front doors: limestone proportion, painted timber doors, brass lanterns, boxwood in terracotta and dusk light.",
+      "categorySlug": "luxury-home-exteriors",
+      "categoryName": "Luxury Home Exteriors",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/208954044440379392/original",
+      "heroImageAlt": "Cream stucco townhouse façade with tall sash windows, deep blue panelled front door, stone steps, iron railings and clipped boxwood in planters",
+      "heroImageCaption": "Cream stucco, sash rhythm and one deep blue door: composition, not decoration.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 7,
+      "publishedAt": "2026-12-22T14:45:00Z",
+      "updatedAt": "2026-12-22T14:45:00Z",
+      "intro": [
+        "A house is judged twice: once from the pavement, in the three seconds before the door opens, and once at dusk, when its windows either glow with intention or stare blankly at the street. The façades that pass both tests share a discipline that has little to do with size or budget. Proportion first, one saturated note of colour, light placed like a welcome, planting clipped into architecture — and materials that weather into character rather than apology.",
+        "This guide works through that composition: the façade at blue hour, limestone and classical proportion, the painted front door, lanterns and the lighting of arrival, boxwood and terracotta as living architecture, and designing for the hardest season so the house looks composed all year. Whether yours is a townhouse, a villa or a modest house with good bones, the principles scale.",
+        "Read alongside [Elegant Entertaining Details Ideas: Trays, Candlelight and Silver](/articles/elegant-entertaining-details-ideas) and [Elegant Courtyard and Indoor Garden Ideas with Stone, Olive Trees and Glass](/articles/elegant-courtyard-and-indoor-garden-ideas)."
+      ],
+      "keyTakeaways": [
+        "Proportion and warm windows matter more than ornament.",
+        "Limestone at the threshold — doorcase, steps, lanterns — does most of the work.",
+        "One deep painted door is the façade's focal point; choose it against the stone.",
+        "Lanterns in pairs at eye level, warm and shielded, never floodlights.",
+        "Clipped boxwood repeated in large terracotta is planting as architecture.",
+        "Design for winter structure first; summer adds abundance to sound bones."
+      ],
+      "sections": [
+        {
+          "id": "ext-dusk",
+          "heading": "A Façade That Glows at Dusk",
+          "subheading": "Proportion and warm windows before ornament",
+          "body": [
+            "Walk down any beautiful street at blue hour and notice what stops you. It is rarely ornament. It is proportion — tall windows in a calm rhythm, a door placed with confidence, stone steps worn by a century of arrivals — and above all, light: warm windows glowing against brick or limestone as the sky deepens. A façade that glows at dusk has usually been composed, not decorated, and its ingredients are available to far more houses than their owners think.",
+            "Start with the rhythm you have. Sash or casement windows, repeated evenly, already give a façade its music; the work is to stop interrupting it. Paint window frames one deep, quiet colour, keep the front garden or forecourt gravelled and clipped rather than busy, and let a pair of lanterns flank the door at eye level. Then warm the light inside the front rooms — 2700K bulbs, lamps near windows rather than ceiling glare — because the façade at dusk is half architecture, half the life glowing through it."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208954079563481088/original",
+          "imageAlt": "Red brick Georgian townhouse façade at dusk with glowing sash windows, black front door, stone steps, iron railings and clipped boxwood",
+          "imageCaption": "Blue hour is the façade's finest hour: proportion, rhythm and warm windows.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "London brick red, warm window amber, black door, boxwood green",
+          "furnitureAndMaterials": "Brick, stone steps, iron railings, clipped boxwood, gravel",
+          "lightingRecommendations": "Warm interior light and door lanterns at blue hour",
+          "practicalAdvice": "Warm front-room bulbs and flank the door with lanterns at eye level.",
+          "pinterestCaption": "Luxury townhouse exterior at dusk with glowing sash windows",
+          "utmContent": "ext-dusk"
+        },
+        {
+          "id": "ext-limestone",
+          "heading": "Limestone and Classical Proportion",
+          "subheading": "Columns, porticos and stone that ages gracefully",
+          "body": [
+            "Limestone is the material classical architecture chose for a reason: it is warm where marble is cold, matte where render is flat, and it improves with weather, taking a soft patina that makes a new façade look settled within a few seasons. A limestone front — even a limestone doorcase and steps against brick — instantly raises the register of a house, because the eye reads mass, craft and permanence before it reads style.",
+            "The classical details that matter most are the structural ones. A portico or columned porch gives the entrance shadow and ceremony; tall windows with deep reveals give walls thickness; a plain entablature or cornice finishes the composition the way punctuation finishes a sentence. Keep planting to clipped green geometry in aged terracotta, gravel underfoot, and let the stone carry the colour story. If a full stone façade is beyond reach, spend on the threshold: doorcase, steps and lanterns in real stone and brass will do most of the work."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208954118625034240/original",
+          "imageAlt": "Classical limestone façade with columned portico, tall sash windows, dark green front door, stone steps and boxwood in terracotta pots",
+          "imageCaption": "Mass, shadow and patina: limestone gives a façade permanence.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limestone cream, deep green door, terracotta, boxwood green",
+          "furnitureAndMaterials": "Limestone portico and steps, sash windows, terracotta pots",
+          "lightingRecommendations": "Morning sun raking across the stone columns",
+          "practicalAdvice": "If stone everywhere is impossible, spend on doorcase, steps and lanterns.",
+          "pinterestCaption": "Limestone house exterior with classical portico and green door",
+          "utmContent": "ext-limestone"
+        },
+        {
+          "id": "ext-door",
+          "heading": "The Painted Front Door",
+          "subheading": "Deep colour, panelled timber, brass hardware",
+          "body": [
+            "No single decision changes a house's character faster than the colour of its front door. A panelled timber door painted deep oxblood, forest green, ink blue or near-black becomes the focal point of the whole façade — the one saturated note in a composition of stone, brick and green. It is also the most forgiving luxury there is: a weekend of preparation and three coats of good gloss or eggshell, and the house looks intentional from the pavement.",
+            "Choose colour against your materials, not against a chart. Oxblood and deep red flatter pale limestone and warm brick; forest green belongs with stone and clipped planting; ink blue sharpens cream render; black suits almost everything and asks for brass to warm it. Keep hardware in one aged metal — centre knob, letter plate, knocker — and let it patina. Frame the door with what it deserves: a stone surround if you can, a standard bay or boxwood ball in terracotta if you cannot, and a fanlight above to borrow the evening light."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208954153941073920/original",
+          "imageAlt": "Deep oxblood-red panelled front door with brass knob and letter plate in a limestone surround with fanlight, stone steps and a bay tree in terracotta",
+          "imageCaption": "One saturated note: the painted door as the façade's focal point.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Oxblood red, limestone cream, aged brass, bay green",
+          "furnitureAndMaterials": "Panelled timber door, brass hardware, limestone surround, terracotta",
+          "lightingRecommendations": "Soft daylight; lantern glow after dusk",
+          "practicalAdvice": "Choose door colour against stone and brick, and keep hardware in one aged metal.",
+          "pinterestCaption": "Oxblood front door ideas with limestone surround and brass",
+          "utmContent": "ext-door"
+        },
+        {
+          "id": "ext-lanterns",
+          "heading": "Lanterns and Exterior Light",
+          "subheading": "Lighting the approach without glare",
+          "body": [
+            "Exterior lighting fails in two directions: the security floodlight that turns a façade into a car park, and the single bare bulb that makes arrival feel like an afterthought. The elegant middle is old and simple — a pair of lanterns flanking the door, warm and shielded, washing the stone and steps in amber light while the rest of the façade rests in dusk. It is the lighting equivalent of a lowered voice.",
+            "Mount lanterns at roughly eye level, either side of the door or the arch that frames it, and choose fittings in aged brass or blackened metal with clear or seeded glass. Bulbs should be warm, 2700K or below, and dim enough to look like candlelight rather than signage. Light the steps by spill, not by spotlights, and resist uplighting the whole house; a façade with one glowing threshold and quiet upper windows looks grander than one lit like a monument. Arrival is a ritual — light it like one."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208954189361971200/original",
+          "imageAlt": "Arched limestone entrance at dusk with dark timber front door flanked by two glowing brass wall lanterns, stone steps and boxwood balls",
+          "imageCaption": "A pair of lanterns, warm and shielded: arrival lit like a ritual.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limestone cream, lantern amber, dark timber, boxwood green",
+          "furnitureAndMaterials": "Brass wall lanterns, limestone arch, stone steps, boxwood",
+          "lightingRecommendations": "Warm lantern light washing stone at dusk",
+          "practicalAdvice": "Mount lanterns at eye level in pairs; warm bulbs, no floodlights.",
+          "pinterestCaption": "Brass lantern entrance lighting for a limestone façade",
+          "utmContent": "ext-lanterns"
+        },
+        {
+          "id": "ext-planting",
+          "heading": "Boxwood, Terracotta and Clipped Forms",
+          "subheading": "Planting as architecture at the entrance",
+          "body": [
+            "The planting that suits a classical façade is not gardening in the cottage sense; it is architecture that happens to be alive. Clipped boxwood balls and cones, repeated in aged terracotta, give an entrance rhythm and shadow in every month, including the ones when nothing flowers. Repetition is the whole trick: the same form, the same pot, marched up the steps or flanking the door, reads as design where a mixture of specimens reads as shopping.",
+            "Scale matters more than species. Pots should be large enough to look inevitable — small pots look temporary however beautiful the plant — and forms should be clipped tight enough to hold their geometry from the street. Terracotta ages beautifully against limestone and brick, its colour warming both. Keep the palette to green, stone and clay, add one flowering moment if you must, and let gravel or pale stone paving stay empty around the composition. An entrance, like a room, needs somewhere for the eye to rest."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208954227077152768/original",
+          "imageAlt": "Stone entrance steps flanked by clipped boxwood cones and balls in large aged terracotta pots leading to a dark front door with iron railings",
+          "imageCaption": "Repetition is the trick: clipped forms in terracotta, marched up the steps.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Terracotta, boxwood green, limestone cream, black iron",
+          "furnitureAndMaterials": "Aged terracotta pots, clipped boxwood, stone steps, iron railings",
+          "lightingRecommendations": "Bright daylight with crisp shadows on stone",
+          "practicalAdvice": "Use large pots and repeat one form; small pots always look temporary.",
+          "pinterestCaption": "Boxwood and terracotta entrance planting on stone steps",
+          "utmContent": "ext-planting"
+        },
+        {
+          "id": "ext-seasons",
+          "heading": "Exteriors Through the Seasons",
+          "subheading": "Structure in winter, shade in summer",
+          "body": [
+            "A façade designed only for June will disappoint for ten months of the year. The enduring exteriors are composed for the hardest season first: when leaves are down and light is low, what remains is structure — stone, proportion, clipped evergreen, the architecture of a bare tree against the sky, gravel pale under a winter sun. If the house looks composed then, summer merely adds abundance to an already sound composition.",
+            "Plan for that arc. Evergreen structure at the door and along the path, deciduous trees placed for summer shade and winter light, climbers that frame rather than smother the windows, and materials — limestone, brick, terracotta, brass — that weather into character instead of peeling into apology. Resist seasonal decoration entirely; a house with good bones needs no costume. The green door, the lantern lit at four in December, boxwood holding its geometry in frost: that is the whole wardrobe, and it is enough."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208954262913286144/original",
+          "imageAlt": "Limestone house façade in winter with deep green front door, bare sculptural tree, clipped boxwood, gravel forecourt and low golden sunlight",
+          "imageCaption": "Composed for the hardest season: stone, evergreen structure and low winter light.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limestone cream, deep green, winter gold, gravel grey",
+          "furnitureAndMaterials": "Limestone façade, gravel forecourt, boxwood, mature tree",
+          "lightingRecommendations": "Low winter sunlight raking across stone",
+          "practicalAdvice": "Design for winter structure first; summer abundance will follow.",
+          "pinterestCaption": "Limestone façade through the seasons with green front door",
+          "utmContent": "ext-seasons"
+        }
+      ],
+      "closingNote": "A luxury exterior is not a costume put on a house; it is the house itself, composed — stone, proportion, one painted door, lanterns lit at dusk, green geometry holding through winter. Get those decisions right and the façade will look after itself for decades, gathering patina the way good interiors gather ease.",
+      "relatedArticleSlugs": [
+        "elegant-entertaining-details-ideas",
+        "elegant-courtyard-and-indoor-garden-ideas",
+        "12-elegant-hallway-and-staircase-ideas",
+        "architectural-interior-details-timeless-home"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Street",
+      "designerTips": [
+        "Photograph your façade at dusk before spending anything; the picture shows what to fix first.",
+        "Paint the door last, after stone, brick and planting are settled — colour is chosen against materials.",
+        "Two lanterns beat one and beat four; symmetry at the threshold reads as ceremony.",
+        "Pots must look inevitable: if you can carry it easily, it is too small for the entrance.",
+        "Let brass and terracotta weather; a façade that ages gracefully never looks tired."
+      ],
+      "palettePairings": [
+        {
+          "name": "Limestone, terracotta and boxwood",
+          "palette": "Limestone cream, aged terracotta, boxwood green, gravel grey",
+          "materials": "Limestone steps, terracotta pots, clipped boxwood, gravel",
+          "note": "Classical and sunlit; the Mediterranean register.",
+          "swatches": [
+            "#E8DFD0",
+            "#B4663F",
+            "#3E5C3A",
+            "#B8B2A6"
+          ]
+        },
+        {
+          "name": "Forest green, brass and stone",
+          "palette": "Forest green, aged brass, limestone cream, warm amber",
+          "materials": "Panelled timber door, brass hardware and lanterns, stone surround",
+          "note": "The enduring painted-door combination.",
+          "swatches": [
+            "#22392E",
+            "#B08D57",
+            "#EDE4D3",
+            "#E3A857"
+          ]
+        },
+        {
+          "name": "Brick, black and warm light",
+          "palette": "London brick red, near-black door, window amber, iron black",
+          "materials": "Brick façade, sash windows, iron railings, stone steps",
+          "note": "Townhouse dusk; glow against masonry.",
+          "swatches": [
+            "#9A5B47",
+            "#1E1E1E",
+            "#E8B36A",
+            "#2E2E2E"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "What front-door colours suit a stone façade?",
+          "answer": "Deep, saturated colours with a traditional register: forest green, oxblood red, ink blue and near-black all flatter pale limestone. Choose against your stone's undertone — warm stone loves green and oxblood, cooler stone sharpens with ink blue — and finish with aged-brass hardware."
+        },
+        {
+          "question": "At what height should exterior lanterns be mounted?",
+          "answer": "Roughly at eye level, around 160 to 180 centimetres from the step, flanking the door or its arch in a pair. Warm bulbs at 2700K or below, shielded by glass, wash the stone without glare and light the steps by spill rather than spotlight."
+        },
+        {
+          "question": "How do I keep boxwood looking architectural in pots?",
+          "answer": "Use the largest aged-terracotta pots the entrance can hold, repeat one clipped form — balls or cones — rather than mixing specimens, and clip tight enough to hold geometry from the street. Water deeply and infrequently, and feed in spring; structure, not flowers, is the point."
+        },
+        {
+          "question": "What makes a house exterior look luxurious without a full renovation?",
+          "answer": "The threshold: a deep painted door with brass hardware, lanterns in a pair, stone or stone-effect steps kept clean, clipped boxwood in large terracotta, gravel or pale paving left empty, and warm light in the front windows at dusk. Proportion and restraint read as luxury long before expense does."
+        }
+      ],
+      "seo": {
+        "metaTitle": "Luxury Home Exterior Ideas: Façades & Doors | Maison Élégance",
+        "metaDescription": "Luxury home exterior ideas for façades and front doors: limestone proportion, painted timber doors, brass lanterns, boxwood in terracotta, dusk light.",
+        "focusKeyword": "luxury home exterior ideas",
+        "secondaryKeywords": [
+          "limestone house exterior",
+          "painted front door ideas",
+          "brass lantern entrance",
+          "boxwood entrance planting"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "Luxury Home Exterior Ideas: Façades and Front Doors",
+        "pinDescription": "Limestone proportion, a deep painted door, brass lanterns and clipped boxwood — save these luxury home exterior ideas for a façade composed in every season.",
+        "altText": "Cream stucco townhouse façade with tall sash windows, deep blue panelled front door, stone steps, iron railings and clipped boxwood in planters",
+        "targetBoard": "Luxury Home Exteriors",
+        "keywords": [
+          "limestone house exterior",
+          "painted front door ideas",
+          "brass lantern entrance",
+          "boxwood entrance planting",
+          "luxury home exterior ideas"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/208954044440379392/original",
+        "destinationPath": "/articles/luxury-home-exterior-ideas-facades-and-front-doors",
+        "utmCampaign": "day5-exteriors",
+        "utmContent": "luxury-home-exterior-ideas-facades-and-front-doors",
         "status": "ready"
       }
     }
