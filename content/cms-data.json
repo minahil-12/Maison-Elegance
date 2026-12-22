@@ -745,6 +745,42 @@
         "neutral-home-decor"
       ],
       "indexable": true
+    },
+    {
+      "slug": "courtyards-and-indoor-gardens",
+      "name": "Courtyards & Indoor Gardens",
+      "shortLabel": "Courtyards",
+      "seoTitle": "Courtyard & Indoor Garden Ideas | Maison Élégance",
+      "metaDescription": "Courtyard and indoor garden ideas: olive trees in aged terracotta, limestone paving, glass conservatories, stone fountains and planting with restraint.",
+      "intro": "The courtyard as architecture — stone, shade, one tree and quiet water, with glass conservatories bringing the garden in.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/208930393640927232/original",
+      "heroImageAlt": "View through a pale stone arch into an elegant courtyard with a mature olive tree in a raised stone bed, clipped boxwood hedges and limestone paving",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "rooms",
+      "relatedCategorySlugs": [
+        "architectural-interior-details",
+        "natural-materials-and-textures",
+        "luxury-lighting-and-chandeliers"
+      ],
+      "indexable": true
+    },
+    {
+      "slug": "luxury-lighting-and-chandeliers",
+      "name": "Luxury Lighting & Chandeliers",
+      "shortLabel": "Lighting",
+      "seoTitle": "Luxury Lighting & Chandelier Ideas | Maison Élégance",
+      "metaDescription": "Luxury lighting ideas: aged-brass sconces, alabaster and opal glass pendants, lanterns and candlelight, with warm bulbs and layered dimming.",
+      "intro": "Light at eye level is the finish a room feels first — sconces, pendants and lanterns in brass, alabaster and opal glass.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/208930692233428992/original",
+      "heroImageAlt": "Sculptural aged-brass and opal glass lantern pendant hanging in an elegant curved stair void with warm plaster walls and a glowing sconce at dusk",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "styling",
+      "relatedCategorySlugs": [
+        "architectural-interior-details",
+        "fireplace-and-mantel-styling",
+        "courtyards-and-indoor-gardens"
+      ],
+      "indexable": true
     }
   ],
   "colourPalettes": [
@@ -6833,6 +6869,502 @@
         "destinationPath": "/articles/natural-materials-and-textures-luxury-home",
         "utmCampaign": "day3-natural-materials",
         "utmContent": "natural-materials-and-textures-luxury-home",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-29",
+      "slug": "elegant-courtyard-and-indoor-garden-ideas",
+      "title": "Elegant Courtyard and Indoor Garden Ideas with Stone, Olive Trees and Glass",
+      "subtitle": "Limestone paving, aged terracotta, a quiet fountain and a glass-roofed conservatory — the courtyard as architecture, not landscaping.",
+      "excerpt": "Elegant courtyard and indoor garden ideas: olive trees in aged terracotta, limestone paving, glass conservatories, stone fountains and planting with restraint.",
+      "categorySlug": "courtyards-and-indoor-gardens",
+      "categoryName": "Courtyards & Indoor Gardens",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/208930393640927232/original",
+      "heroImageAlt": "View through a pale stone arch into an elegant courtyard with a mature olive tree in a raised stone bed, clipped boxwood hedges and limestone paving",
+      "heroImageCaption": "Through the arch: one olive tree, clipped hedges, pale stone and held light.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 6,
+      "publishedAt": "2026-12-22T12:30:00Z",
+      "updatedAt": "2026-12-22T12:30:00Z",
+      "intro": [
+        "Step through an arched opening into a courtyard and the world changes key. The street noise drops, the light softens against limewashed walls, and a single olive tree throws moving shadow across pale stone. Nothing about the scene is complicated — walls, paving, shade, one tree, clipped green — yet it holds you the way few gardens do. That is the courtyard's particular magic: it is a room whose ceiling is sky, composed with the same discipline as any interior and furnished with living things.",
+        "This guide treats courtyards and indoor gardens as architecture first. The outdoor room and its stone bench, the olive done properly, the glass conservatory corner, water kept quiet, planting edited to three species a view, and structure that carries the space through winter. Whether you have a walled yard, a lightwell or a glass roof, the principles are the same — and they begin long before the first plant is bought."
+      ],
+      "keyTakeaways": [
+        "Treat the courtyard as architecture first: walls, stone and shade make the room.",
+        "One mature olive in aged terracotta outclasses a collection of rival specimens.",
+        "A conservatory feels elegant when the glass grid composes the planting.",
+        "Fountains should trickle, not splash — heard from the doorway, not over conversation.",
+        "Planting restraint: three species per view, repeated clipped forms, empty wall as frame.",
+        "Design for winter structure and the courtyard has no off-season."
+      ],
+      "sections": [
+        {
+          "id": "court-outdoor-room",
+          "heading": "The Courtyard as an Outdoor Room",
+          "subheading": "Enclosure, shade and stone before planting",
+          "body": [
+            "A courtyard succeeds for the opposite reason a garden does. A garden opens outward; a courtyard turns inward, holding its sky in a frame of walls. That enclosure is the luxury. It creates the hush you feel stepping through an arched opening into pale stone and leaf shadow, the sense that the weather has been edited and the light arranged. Designers therefore treat a courtyard as architecture first and planting second: walls, paving, shade and a single tree establish the room, and everything green is furnishing within it.",
+            "Start with the surfaces. Honed limestone or aged stone paving, laid generously and left matte, reflects a soft, even light upward that flatters both plaster and foliage. Limewashed walls in warm ivory do the same work vertically. Then give the room a ceiling of sorts — a timber pergola, a vine trained on wires, the canopy of one well-placed tree — because dappled shade is what turns a sun trap into somewhere you can actually sit at noon. A built-in stone bench along one wall, dressed with natural linen, completes the illusion: this is a room that happens to have no roof."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930430739546112/original",
+          "imageAlt": "Elegant courtyard outdoor room with a built-in limestone bench and linen cushions under a timber pergola, terracotta pots and limewash walls in dappled shade",
+          "imageCaption": "Architecture first, planting second: walls, stone and shade make the room.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limestone cream, limewash ivory, terracotta, olive and boxwood green",
+          "furnitureAndMaterials": "Limestone bench and paving, linen cushions, timber pergola, terracotta pots",
+          "lightingRecommendations": "Dappled pergola shade by day; lanterns and window light at dusk",
+          "practicalAdvice": "Plan shade before seating; a courtyard you cannot sit in at noon is scenery, not a room",
+          "pinterestCaption": "Courtyard outdoor room with stone bench and pergola shade",
+          "utmContent": "court-outdoor-room"
+        },
+        {
+          "id": "court-olive",
+          "heading": "One Tree, Done Properly: The Olive Courtyard",
+          "subheading": "A mature olive, aged terracotta, nothing competing",
+          "body": [
+            "Every elegant courtyard has a protagonist, and more often than not it is an olive tree. Silvery-green, sculptural, slow to change and generous with shadow, a mature olive gives a small enclosed space instant age — the feeling that the house and its courtyard have grown old together. The mistake is to surround it with rivals. One tree, given the best position and the largest pot, with clipped greenery kept low around it, will always read as more luxurious than a collection of specimens jostling for attention.",
+            "The pot matters as much as the tree. Aged terracotta, generously scaled — wider than feels necessary — with a weathered, slightly uneven surface, turns planting into architecture. Group smaller pots of rosemary, clipped boxwood or a young citrus nearby in descending sizes, keep the ground plane quiet with pale gravel or limestone, and let the limewash wall behind act as a plain backdrop for the olive's moving shadow. Water deeply and infrequently, ensure drainage is impeccable, and the tree will repay you for decades."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930473584361472/original",
+          "imageAlt": "Aged terracotta pots in graduated sizes with small olive trees and clipped rosemary on pale gravel against a limewash wall in morning light",
+          "imageCaption": "One tree given the best position will outclass a collection of rivals.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Terracotta, silvery olive green, limewash cream, pale gravel",
+          "furnitureAndMaterials": "Aged terracotta pots, stone urn, gravel, clipped rosemary and boxwood",
+          "lightingRecommendations": "Morning light through olive leaves; long shadows on limewash",
+          "practicalAdvice": "Buy the largest pot you can move; scale is what makes planting architectural",
+          "pinterestCaption": "Olive trees in aged terracotta pots",
+          "utmContent": "court-olive"
+        },
+        {
+          "id": "court-conservatory",
+          "heading": "Bringing the Garden In: The Conservatory Corner",
+          "subheading": "Glass, steel and terracotta under cover",
+          "body": [
+            "The indoor garden earns its elegance by borrowing the courtyard's discipline and adding a roof of glass. A conservatory corner — dark steel glazing bars, a limestone floor, terracotta pots grouped rather than scattered — feels architectural rather than cluttered because the structure does the composing. The eye reads the grid of the glass first, then the fig tree, the citrus, the stone bench, each object given air by the geometry around it. It is the difference between a room with plants in it and a garden that happens to be indoors.",
+            "Choose plants for form as much as foliage: a fig with a sculptural trunk, an olive kept open and airy, one citrus for scent and glossy leaves. Repeat terracotta and stone so the containers read as a family, keep the floor plane largely clear, and add a single honed stone bench or plinth as a place for a bowl, a book, a cup of coffee. Manage the practicalities honestly — ventilation for summer heat, shade where glass magnifies sun, drainage that protects the floor — and the conservatory becomes the room the whole house gravitates to, in every month."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930515586121728/original",
+          "imageAlt": "Glass-roofed conservatory indoor garden with dark steel glazing, fig and citrus trees in terracotta pots, limestone floor and stone plinth in soft daylight",
+          "imageCaption": "The grid of the glass composes the garden; the plants simply furnish it.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Steel charcoal, terracotta, limestone cream, fig and citrus green",
+          "furnitureAndMaterials": "Steel and glass roof, terracotta pots, limestone floor, stone plinth",
+          "lightingRecommendations": "Diffused daylight through glass; shade cloth where sun magnifies",
+          "practicalAdvice": "Ventilate for summer heat and plan drainage before the first pot arrives",
+          "pinterestCaption": "Conservatory indoor garden with terracotta and stone",
+          "utmContent": "court-conservatory"
+        },
+        {
+          "id": "court-fountain",
+          "heading": "Water, Quietly: Fountains and Stone Basins",
+          "subheading": "A trickle, not a splash",
+          "body": [
+            "Water is the courtyard's voice, and like every elegant voice it should be low. A small aged-stone basin with a gentle central ripple, or a wall fountain trickling into a stone trough, changes the acoustics of an enclosed space completely: traffic softens, conversation drops, and the whole courtyard feels cooler than the thermometer insists. The key word is trickle. A fountain you can hear from the doorway but not over conversation is doing its job; anything louder belongs in a hotel lobby.",
+            "Position decides the effect. A round basin at the centre of a gravel courtyard, ringed with clipped boxwood balls, becomes the still point every path and sightline acknowledges. A wall fountain suits narrower spaces, framed by ivy and clipped greenery against warm plaster. Choose aged or honed stone over anything polished or resin-cast, keep the waterline simple, and maintain the pump and filter as a small ritual. In dappled shade, with leaf shadows moving across old stone, a quiet fountain is the most old-world detail a courtyard can hold."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930554542817280/original",
+          "imageAlt": "Round aged-stone basin fountain in a gravel courtyard with clipped boxwood balls, ivy-covered walls and an arched opening in dappled shade",
+          "imageCaption": "A fountain you hear from the doorway but not over conversation is doing its job.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Aged stone, gravel sand, boxwood green, ivy, limewash cream",
+          "furnitureAndMaterials": "Stone basin fountain, gravel, clipped boxwood, terracotta pots",
+          "lightingRecommendations": "Dappled shade; water catching light at the centre",
+          "practicalAdvice": "Choose a trickle over a splash and maintain pump and filter monthly",
+          "pinterestCaption": "Aged stone courtyard basin fountain",
+          "utmContent": "court-fountain"
+        },
+        {
+          "id": "court-planting",
+          "heading": "Planting with Restraint",
+          "subheading": "Clipped forms, repetition, pots as architecture",
+          "body": [
+            "Restraint is the planting style that never dates, and it is built on repetition. A row of clipped topiary cones and spheres in matching terracotta, spaced evenly against a limewash wall, reads as architecture — rhythm, shadow, silhouette — where a mixed border of twenty species reads as effort. Designers limit themselves to three species in any one view, repeat each form at least three times, and let the pots themselves become part of the composition: aged terracotta, stone, perhaps one weathered urn as punctuation.",
+            "This discipline is also practical. Clipped evergreen forms — boxwood, yew, rosemary, bay — hold their shape through winter, ask for one or two trims a year, and look intentional in every light. Vary height rather than species: tall cones, mid-height spheres, a low hedge line. Leave stretches of wall and paving empty so the planting has somewhere to be seen against. In a courtyard, negative space is not wasted space; it is the frame that makes the green look expensive."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930595097542656/original",
+          "imageAlt": "Row of clipped topiary cones and spheres in aged terracotta pots against a limewash wall with olive branch shadows in afternoon light",
+          "imageCaption": "Three species per view, repeated forms, and empty wall as the frame.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Boxwood green, terracotta, limewash cream, limestone pale",
+          "furnitureAndMaterials": "Clipped topiary, aged terracotta pots, limestone paving",
+          "lightingRecommendations": "Afternoon light raking across clipped forms and plaster",
+          "practicalAdvice": "Limit each view to three species and repeat every form three times",
+          "pinterestCaption": "Clipped topiary in terracotta against limewash",
+          "utmContent": "court-planting"
+        },
+        {
+          "id": "court-seasons",
+          "heading": "Courtyards Through the Seasons",
+          "subheading": "Structure that holds when the leaves do not",
+          "body": [
+            "The true test of a courtyard is not June. It is a still evening in the colder months, when the deciduous planting is bare and the space must rely on its bones: evergreen hedges holding their geometry, a sculptural olive or bare-branched tree drawing lines against the sky, stone paving catching warm light from arched windows, and a pair of brass lanterns turning the steps into an invitation. A courtyard designed with structure first does not have an off-season; it simply changes its lighting.",
+            "Plan for that arc from the beginning. Keep at least half the planting evergreen and clipped, choose one tree for its winter silhouette as much as its summer shade, and think about where morning and evening light fall in each season before fixing benches and pots. In high summer the same space becomes a shade room, all leaf shadow and cool stone; in spring, fresh growth against old walls. Elegance, in a courtyard as in a house, is what remains when decoration is taken away — and structure always remains."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930642459623424/original",
+          "imageAlt": "Elegant stone courtyard at dusk with clipped evergreen hedges, a sculptural olive tree, warm arched windows and brass lanterns on limestone steps",
+          "imageCaption": "Design for the winter silhouette and the courtyard has no off-season.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Deep dusk blue, limestone, evergreen, warm window amber, brass",
+          "furnitureAndMaterials": "Limestone paving and steps, clipped hedges, olive tree, brass lanterns",
+          "lightingRecommendations": "Warm window light and candle lanterns against blue dusk",
+          "practicalAdvice": "Keep half the planting evergreen so winter structure holds",
+          "pinterestCaption": "Stone courtyard at dusk with lanterns",
+          "utmContent": "court-seasons"
+        }
+      ],
+      "closingNote": "A courtyard is proof that luxury is often a matter of editing rather than adding: four walls, pale stone, one tree given room to be sculptural, water kept to a murmur, and planting repeated until it becomes rhythm. Build the architecture honestly, furnish it with living things chosen for form, and light it gently at dusk. The result is the rarest of rooms — one that changes with every hour and season, and never needs redecorating.",
+      "relatedArticleSlugs": [
+        "luxury-lighting-ideas-sconces-pendants-and-lanterns",
+        "natural-materials-and-textures-luxury-home",
+        "architectural-interior-details-timeless-home",
+        "elegant-fireplace-and-mantel-styling-ideas"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Courtyard",
+      "designerTips": [
+        "Plan shade before seating. A pergola, trained vine or tree canopy is what turns a sun trap into a room you can use at noon.",
+        "Buy the largest terracotta pot you can move. Generous scale is what turns planting into architecture; small pots always look temporary.",
+        "Keep the ground plane quiet. Pale limestone or gravel, left matte, bounces soft light upward and lets planting do the talking.",
+        "Repeat forms, not species. Three clipped spheres will look designed where nine different shrubs look accumulated.",
+        "Light it for dusk. A pair of brass lanterns and warm window light give a courtyard its second, evening life."
+      ],
+      "palettePairings": [
+        {
+          "name": "Limestone, limewash and olive",
+          "palette": "Limestone cream, limewash ivory, silvery olive green, terracotta",
+          "materials": "Honed limestone, limewash plaster, aged terracotta, olive tree",
+          "note": "Sunlit and serene; the classic Mediterranean courtyard.",
+          "swatches": [
+            "#E8DFD0",
+            "#F1E9DA",
+            "#7D8B6F",
+            "#B0714F"
+          ]
+        },
+        {
+          "name": "Steel, glass and terracotta",
+          "palette": "Steel charcoal, terracotta, limestone cream, fig green",
+          "materials": "Dark steel glazing, terracotta pots, limestone floor, stone bench",
+          "note": "Architectural indoor garden; structure composes the green.",
+          "swatches": [
+            "#33383B",
+            "#B0714F",
+            "#E8DFD0",
+            "#5F7355"
+          ]
+        },
+        {
+          "name": "Aged stone, ivy and boxwood",
+          "palette": "Aged stone, ivy green, boxwood, gravel sand",
+          "materials": "Stone fountain and basin, gravel, clipped boxwood, ivy",
+          "note": "Shaded and old-world; water as a quiet voice.",
+          "swatches": [
+            "#C9BBA3",
+            "#4C5F43",
+            "#5F7355",
+            "#D8CBB6"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can an olive tree thrive in a pot in a courtyard?",
+          "answer": "Yes, with three conditions: the largest aged terracotta pot you can accommodate, impeccable drainage so roots never sit in water, and deep but infrequent watering. A mature olive in a generous pot, given the sunniest position and kept clear of competing planting, will hold its sculptural form for decades."
+        },
+        {
+          "question": "How do I stop a conservatory overheating in summer?",
+          "answer": "Ventilation first — opening roof vents or louvres that let hot air escape — then shade where the glass magnifies sun, whether a blind, shade cloth or the canopy of the planting itself. Grouping terracotta and stone, which hold coolness, and keeping the floor plane clear also helps the space feel calm rather than tropical."
+        },
+        {
+          "question": "How much maintenance does a courtyard fountain need?",
+          "answer": "Less than most people fear: keep the pump and filter clear, top up evaporation, and choose a gentle trickle rather than a splash so water stays in the basin. Aged or honed stone needs no sealing ritual outdoors; its weathering is part of the look."
+        },
+        {
+          "question": "What plants suit an elegant, low-maintenance courtyard?",
+          "answer": "Clipped evergreen forms — boxwood, yew, rosemary, bay — plus one protagonist tree such as an olive or fig. Limit each view to three species, repeat each form at least three times, and let aged terracotta and stone containers supply the architecture."
+        }
+      ],
+      "seo": {
+        "metaTitle": "Elegant Courtyard & Indoor Garden Ideas | Maison Élégance",
+        "metaDescription": "Elegant courtyard and indoor garden ideas: olive trees in terracotta, limestone paving, glass conservatories, stone fountains and planting with restraint.",
+        "focusKeyword": "elegant courtyard and indoor garden ideas",
+        "secondaryKeywords": [
+          "stone courtyard ideas",
+          "olive tree courtyard",
+          "conservatory indoor garden",
+          "courtyard fountain ideas"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "Elegant Courtyard and Indoor Garden Ideas with Stone and Olive Trees",
+        "pinDescription": "Limestone, aged terracotta, a quiet fountain and a glass conservatory — save these elegant courtyard and indoor garden ideas for timeless inspiration.",
+        "altText": "View through a pale stone arch into an elegant courtyard with a mature olive tree in a raised stone bed, clipped boxwood hedges and limestone paving",
+        "targetBoard": "Courtyards & Indoor Gardens",
+        "keywords": [
+          "stone courtyard ideas",
+          "olive tree courtyard",
+          "conservatory indoor garden",
+          "courtyard fountain ideas",
+          "elegant courtyard and indoor garden ideas"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930393640927232/original",
+        "destinationPath": "/articles/elegant-courtyard-and-indoor-garden-ideas",
+        "utmCampaign": "day4-courtyard",
+        "utmContent": "elegant-courtyard-and-indoor-garden-ideas",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-30",
+      "slug": "luxury-lighting-ideas-sconces-pendants-and-lanterns",
+      "title": "Luxury Lighting Ideas: Sconces, Pendants and Lanterns That Glow",
+      "subtitle": "Aged brass, alabaster and opal glass at dusk — why light at eye level is the finish a room feels first.",
+      "excerpt": "Luxury lighting ideas for sconces, pendants and lanterns: aged brass, alabaster and opal glass, warm colour temperature, dimming and mixing metals well.",
+      "categorySlug": "luxury-lighting-and-chandeliers",
+      "categoryName": "Luxury Lighting & Chandeliers",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/208930692233428992/original",
+      "heroImageAlt": "Sculptural aged-brass and opal glass lantern pendant hanging in an elegant curved stair void with warm plaster walls and a glowing sconce at dusk",
+      "heroImageCaption": "A lantern in the stair void: lighting as architecture, not afterthought.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 6,
+      "publishedAt": "2026-12-22T12:30:00Z",
+      "updatedAt": "2026-12-22T12:30:00Z",
+      "intro": [
+        "There is an hour, just after dusk, when a house tells the truth about itself. The daylight that flattered everything has gone, and what remains is the light the house makes for itself: sconces pooling on panelling, a pendant glowing in the stair void, candlelight moving on stone. Rooms that feel expensive at that hour were not decorated more; they were lit better. Fittings, bulbs and dimmers — the least photographed decisions in any interior — turn out to be the ones you feel first.",
+        "This guide is about that evening layer. Wall sconces and the flattering height, pendants set free from the table to become sculpture, lanterns and the candlelight no fitting has beaten, colour temperature in plain English, and how to mix brass, marble and alabaster without the room coming apart. None of it requires rewiring the house. Most of it requires only choosing fewer, better things and dimming them."
+      ],
+      "keyTakeaways": [
+        "Light at eye level flatters; overhead light alone flattens a room.",
+        "Sconces belong at eye level, in pairs, on their own dimmer circuit.",
+        "Pendants over consoles and stair voids are sculpture that happens to glow.",
+        "Lanterns grouped in threes beat any single fitting for candlelit mood.",
+        "Warm bulbs at 2700K or below are the cheapest luxury upgrade there is.",
+        "One metal family per view; repeat every material at least twice."
+      ],
+      "sections": [
+        {
+          "id": "light-dusk",
+          "heading": "Light Is the Finish You Feel First",
+          "subheading": "Why fittings matter as much as furniture",
+          "body": [
+            "You notice a room's lighting before you notice its furniture, even if you would not put it that way. It is the difference between a panelled wall that glows at dusk and one that merely sits there, between plaster that holds shadow like sculpture and plaster that looks flat and new. Fittings are the jewellery of architecture: small, deliberate, and capable of changing how every material in the room — marble, brass, linen, stone — is perceived after dark. A luxury home is, in large part, a well-lit one.",
+            "The principle is layering. Overhead light alone flattens; light at eye level flatters. Sconces wash walls, pendants mark the places that matter, lanterns and candles supply the flicker that electric light still imitates imperfectly. None of these layers should be doing all the work, and all of them should be dimmable, because the most elegant light level in any room is almost always lower than the one it was installed at. The sections that follow take each fitting in turn."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930731890573312/original",
+          "imageAlt": "Single aged-brass wall sconce with pleated linen shade glowing against a deep ink-blue panelled wall above a marble console at dusk",
+          "imageCaption": "Light at eye level flatters; overhead light alone flattens.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Deep ink blue, aged brass, linen cream, marble pale",
+          "furnitureAndMaterials": "Brass sconce, linen shade, panelling, marble console",
+          "lightingRecommendations": "Warm sconce glow pooling on panelling at dusk",
+          "practicalAdvice": "Dim every layer; the elegant level is lower than the installed one",
+          "pinterestCaption": "Brass sconce on deep panelled wall at dusk",
+          "utmContent": "light-dusk"
+        },
+        {
+          "id": "light-sconces",
+          "heading": "Wall Sconces: The Evening Layer",
+          "subheading": "Pairs, panelling and the flattering height",
+          "body": [
+            "If pendants are a room's punctuation, sconces are its handwriting — the layer you read at eye level, evening after evening. A pair of aged-brass sconces flanking an arched mirror or a panelled wall does three things at once: it lights faces kindly, it gives the wall a rhythm of light and shadow, and it marks the console below as a composed still life rather than a surface that collects keys. Candle-style sconces suit traditional panelling; linen-shaded versions soften contemporary plaster. Either way, brass that will patina beats chrome that will date.",
+            "Height is the detail most often fudged. Sconces belong roughly at eye level — around 160 to 170 centimetres from the floor in most rooms — so the light washes the wall rather than glaring down from above or uplighting chins from below. Space pairs generously around the object they flank, keep shades in natural linen or opal glass so the bulb itself never shows, and put them on their own dimmer circuit. Lit alone at dusk, with everything else off, a good pair of sconces can carry an entire room's mood."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930768653647872/original",
+          "imageAlt": "Pair of aged-brass candle-style wall sconces flanking a tall arched antique mirror above a pale stone console with olive branches in a ceramic vase",
+          "imageCaption": "Sconces are the layer you read at eye level, evening after evening.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limewash cream, aged brass, stone pale, olive green",
+          "furnitureAndMaterials": "Brass candle sconces, arched mirror, stone console, ceramic vase",
+          "lightingRecommendations": "Symmetrical sconce glow reflected in antique mirror",
+          "practicalAdvice": "Mount sconces at eye level, about 160 to 170 centimetres up",
+          "pinterestCaption": "Brass sconces flanking an arched mirror",
+          "utmContent": "light-sconces"
+        },
+        {
+          "id": "light-pendants",
+          "heading": "Pendants Beyond the Table",
+          "subheading": "Clusters over consoles and stair voids",
+          "body": [
+            "Pendant lights have escaped the dining table, and the house is better for it. A cluster of opal glass globes at staggered heights over a travertine console, alabaster lanterns suspended in a stair void, a single sculptural pendant marking an arched niche — these are the moments that turn circulation space into architecture. Hung where no one needs task light, a pendant is free to be pure form: glowing stone, blown glass, aged brass, composed against plaster like a mobile that happens to illuminate.",
+            "Grouping is the technique. Odd numbers, varied drops, one material family: three globes descending in a gentle diagonal will always look designed where a single central fitting looks default. Mind the drop — over a console, the lowest pendant should clear the objects below it and sit within the sightline from the doorway, so it is seen against the wall rather than lost against the ceiling. In a stair void, hang lower than instinct suggests; the pendant should belong to the space people move through, not the ceiling they never look at."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930806402383872/original",
+          "imageAlt": "Three opal glass globe pendants at staggered heights over a honed travertine console in an arched plaster niche at dusk",
+          "imageCaption": "Hung where no task light is needed, a pendant is free to be pure form.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Opal glass warm white, travertine sand, plaster cream, olive green",
+          "furnitureAndMaterials": "Opal glass pendants, travertine console, stone bowl, folded linen",
+          "lightingRecommendations": "Staggered globe glow against arched plaster niche",
+          "practicalAdvice": "Group pendants in odd numbers with varied drops, one material family",
+          "pinterestCaption": "Opal globe pendants over a travertine console",
+          "utmContent": "light-pendants"
+        },
+        {
+          "id": "light-lanterns",
+          "heading": "Lanterns and Candlelight",
+          "subheading": "Glass, brass and placement without clutter",
+          "body": [
+            "No electric fitting has yet beaten a candle in a glass lantern for the quality of light it throws on stone. The flame moves, the glass multiplies it, and a grouping of brass lanterns in three heights on worn limestone steps can make an ordinary threshold feel like the entrance to somewhere worth arriving at. Lanterns are also the most forgiving fitting in the house: indoors or out, on a console or a courtyard step, they ask for no wiring and no permission, only placement.",
+            "Placement is where elegance is won or lost. Group lanterns in odd numbers, vary the height, and give the group a reason to be where it is — flanking a doorway, marking a change of level, anchoring one end of a console. One lantern alone looks forgotten; a line of identical lanterns looks like a runway. Keep glass clean, choose real candles where it is safe and good flameless ones where it is not, and let the brass darken naturally. Candlelight, used with restraint, is still the most luxurious light there is."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930846550261760/original",
+          "imageAlt": "Grouping of brass and glass candle lanterns in three heights on worn limestone steps beside a plaster wall at dusk with olive shadows",
+          "imageCaption": "One lantern looks forgotten; a line of them looks like a runway. Group in threes.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Aged brass, candle amber, limestone, plaster cream, olive green",
+          "furnitureAndMaterials": "Brass and glass lanterns, limestone steps, real candles",
+          "lightingRecommendations": "Candle flames multiplied through glass at dusk",
+          "practicalAdvice": "Group lanterns in odd numbers where they mark a threshold",
+          "pinterestCaption": "Brass candle lanterns on limestone steps",
+          "utmContent": "light-lanterns"
+        },
+        {
+          "id": "light-dimming",
+          "heading": "Colour Temperature and Dimming, in Plain English",
+          "subheading": "Warm light, layered circuits, no showroom glare",
+          "body": [
+            "Most lighting disappointment is not about fittings at all; it is about bulbs. Light that is too cool — the blue-white of offices and showrooms — makes plaster look grey, brass look cheap and faces look tired, however beautiful the fitting holding it. Warm light, in the range sold as 2700K or below, is what candlelight and late-afternoon sun have in common, and it is the single cheapest upgrade a room can receive. If a space feels harsh after dark, change the bulbs before you change anything else.",
+            "Dimming is the second half of the secret. Put sconces, pendants and picture lights on separate dimmer circuits so the room can be composed for the hour: brighter and even for a morning, low and pooled for an evening. A slim brass picture light over artwork, dimmed to a wash, plus one shaded sconce at half strength, will make a plaster wall look like it belongs in a magazine. Avoid exposed bare bulbs at eye level, avoid mixing warm and cool bulbs in one view, and remember that darkness, in the right places, is a design material too."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930884798119936/original",
+          "imageAlt": "Slim aged-brass picture light over abstract earth-toned artwork and a dimmed linen-shaded sconce on a warm plaster wall",
+          "imageCaption": "Change the bulbs before you change anything else: warm light, always.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm plaster, aged brass, earth-toned art, linen cream",
+          "furnitureAndMaterials": "Brass picture light, linen sconce, abstract artwork, stone console",
+          "lightingRecommendations": "Dimmed picture-light wash and low sconce glow",
+          "practicalAdvice": "Choose bulbs at 2700K or warmer and dim each layer separately",
+          "pinterestCaption": "Brass picture light and dimmed sconce",
+          "utmContent": "light-dimming"
+        },
+        {
+          "id": "light-metals",
+          "heading": "Mixing Metals and Materials",
+          "subheading": "One metal family per view",
+          "body": [
+            "Brass with marble, alabaster with plaster, opal glass with travertine — the materials of luxury lighting are few, and that is their strength. A room where every fitting belongs to one metal family, aged brass say, repeated in sconce, picture light and lantern, feels collected over time. Introduce a second metal as an accent if you must, but never a third in the same view, and never a bright, lacquered finish that refuses to age alongside the rest. Patina is the thread that ties fittings bought years apart into one story.",
+            "Pair materials by temperature. Warm brass loves cool marble, because each makes the other look more itself; translucent alabaster glows against matte limewash for the same reason. Repeat each material at least twice — the marble console under the brass sconce, the stone bowl beside the alabaster lamp — so nothing looks accidental. Edited this way, a handful of honest materials will outlast every lighting trend, and the house will glow, quite literally, with consistency."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930921619914752/original",
+          "imageAlt": "Glowing alabaster table lamp on a veined marble console with an aged-brass sconce above and olive branches in a ceramic vase at dusk",
+          "imageCaption": "Warm brass loves cool marble; each makes the other look more itself.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Alabaster warm white, marble veined, aged brass, limewash cream",
+          "furnitureAndMaterials": "Alabaster lamp, marble console, brass sconce, ceramic vase",
+          "lightingRecommendations": "Translucent alabaster glow against matte plaster",
+          "practicalAdvice": "One metal family per view, each material repeated at least twice",
+          "pinterestCaption": "Alabaster lamp and brass sconce with marble",
+          "utmContent": "light-metals"
+        }
+      ],
+      "closingNote": "Lighting is the one finish that touches every other finish, which is why it repays attention out of all proportion to its cost. Choose fittings in honest materials, warm the bulbs, layer the circuits and dim with confidence. Do that, and dusk stops being the hour the house goes flat and becomes the hour it glows — sconce by sconce, pendant by pendant, lantern by lantern.",
+      "relatedArticleSlugs": [
+        "elegant-courtyard-and-indoor-garden-ideas",
+        "elegant-fireplace-and-mantel-styling-ideas",
+        "natural-materials-and-textures-luxury-home",
+        "architectural-interior-details-timeless-home"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Lighting Designer",
+      "designerTips": [
+        "Dim everything, then dim it again. The most elegant light level is almost always lower than the installed one.",
+        "Never show the bulb. Linen shades, opal glass and alabaster exist to turn a point of glare into a pool of glow.",
+        "Hang pendants lower than instinct suggests in stair voids and over consoles; they should belong to the space people move through.",
+        "Put each layer on its own circuit — sconces, pendants, picture lights — so the room can be composed for the hour.",
+        "Let brass patina. A fitting that ages alongside marble and plaster will tie a room together for decades."
+      ],
+      "palettePairings": [
+        {
+          "name": "Deep green, brass and marble",
+          "palette": "Deep green or ink blue, aged brass, white marble, linen cream",
+          "materials": "Panelled walls, brass sconces, marble console, linen shades",
+          "note": "Moody and cocooning; sconces read as jewellery at dusk.",
+          "swatches": [
+            "#22392E",
+            "#B08D57",
+            "#F4F1EA",
+            "#EFE6D8"
+          ]
+        },
+        {
+          "name": "Plaster, alabaster and stone",
+          "palette": "Warm plaster, alabaster warm white, travertine sand, olive green",
+          "materials": "Limewash plaster, alabaster pendants, travertine console",
+          "note": "Calm and sculptural; translucent stone against matte walls.",
+          "swatches": [
+            "#F1E9DA",
+            "#F6EBD9",
+            "#D9C7AC",
+            "#7D8B6F"
+          ]
+        },
+        {
+          "name": "Brass, glass and limestone",
+          "palette": "Aged brass, candle amber, limestone, dusk blue",
+          "materials": "Brass and glass lanterns, limestone steps, real candles",
+          "note": "Old-world thresholds; candlelight on stone.",
+          "swatches": [
+            "#B08D57",
+            "#E3A857",
+            "#E8DFD0",
+            "#2E3A4A"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "At what height should wall sconces be mounted?",
+          "answer": "Roughly at eye level — around 160 to 170 centimetres from the floor in most rooms — so light washes the wall and flatters faces rather than glaring down or uplighting from below. Space pairs generously around the mirror, artwork or panelling they flank, and put them on their own dimmer."
+        },
+        {
+          "question": "How low should a pendant hang over a console?",
+          "answer": "Low enough to sit within the sightline from the doorway and be seen against the wall, while clearing the objects styled below it. Grouped pendants work best in odd numbers with varied drops, in one material family such as opal glass or alabaster."
+        },
+        {
+          "question": "Warm or cool bulbs: which is more luxurious?",
+          "answer": "Warm, without hesitation. Bulbs at 2700K or below share their quality with candlelight and late sun, flattering plaster, brass and skin. Cool blue-white light makes the same room look grey and harsh, however beautiful the fitting. Never mix warm and cool bulbs in one view."
+        },
+        {
+          "question": "Can I mix brass with other metals in lighting?",
+          "answer": "Yes, with discipline: one dominant metal family per view — aged brass, say — with at most one accent metal, and every material repeated at least twice. Avoid bright lacquered finishes that refuse to patina alongside the rest."
+        }
+      ],
+      "seo": {
+        "metaTitle": "Luxury Lighting Ideas: Sconces & Pendants | Maison Élégance",
+        "metaDescription": "Luxury lighting ideas for sconces, pendants and lanterns: aged brass, alabaster and opal glass, warm colour temperature, dimming and mixing metals well.",
+        "focusKeyword": "luxury lighting ideas sconces pendants lanterns",
+        "secondaryKeywords": [
+          "brass wall sconce ideas",
+          "alabaster pendant light",
+          "lantern lighting ideas",
+          "warm lighting ideas"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "Luxury Lighting Ideas: Sconces, Pendants and Lanterns That Glow",
+        "pinDescription": "Aged brass, alabaster and opal glass at dusk — save these luxury lighting ideas for sconces, pendants and lanterns that make a room glow.",
+        "altText": "Sculptural aged-brass and opal glass lantern pendant hanging in an elegant curved stair void with warm plaster walls and a glowing sconce at dusk",
+        "targetBoard": "Luxury Lighting & Chandeliers",
+        "keywords": [
+          "brass wall sconce ideas",
+          "alabaster pendant light",
+          "lantern lighting ideas",
+          "warm lighting ideas",
+          "luxury lighting ideas sconces pendants lanterns"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/208930692233428992/original",
+        "destinationPath": "/articles/luxury-lighting-ideas-sconces-pendants-and-lanterns",
+        "utmCampaign": "day4-lighting",
+        "utmContent": "luxury-lighting-ideas-sconces-pendants-and-lanterns",
         "status": "ready"
       }
     }
