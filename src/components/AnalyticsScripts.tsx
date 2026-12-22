@@ -15,8 +15,8 @@ function subscribeConsent(callback: () => void) {
 }
 
 export function AnalyticsScripts({ settings }: { settings: SiteSettings }) {
-  const ga4Id = /^G-[A-Z0-9]+$/i.test(ga4Id || "")
-    ? ga4Id
+  const ga4Id: string = /^G-[A-Z0-9]+$/i.test(settings.ga4MeasurementId || "")
+    ? settings.ga4MeasurementId
     : "";
   const consented = useSyncExternalStore(
     subscribeConsent,
