@@ -20,7 +20,7 @@ function ensureContentDir() {
 }
 
 function mergeEnvIntoSettings(settings: SiteSettings): SiteSettings {
-  const provider = process.env.NEWSLETTER_PROVIDER?.trim();
+  const provider = process.env.NEWSLETTER_PROVIDER?.trim().toLowerCase();
   const hasProvider = Boolean(
     (provider === "resend" &&
       process.env.RESEND_API_KEY &&
@@ -30,9 +30,9 @@ function mergeEnvIntoSettings(settings: SiteSettings): SiteSettings {
       (provider === "mailchimp" &&
         process.env.MAILCHIMP_API_KEY &&
         process.env.MAILCHIMP_AUDIENCE_ID) ||
-      (provider === "convertkit" &&
-        process.env.CONVERTKIT_API_KEY &&
-        process.env.CONVERTKIT_FORM_ID) ||
+      ((provider === "convertkit" || provider === "kit") &&
+        (process.env.KIT_API_KEY || process.env.CONVERTKIT_API_KEY) &&
+        (process.env.KIT_FORM_ID || process.env.CONVERTKIT_FORM_ID)) ||
       (provider === "webhook" && process.env.NEWSLETTER_WEBHOOK_URL)
   );
 
@@ -124,7 +124,9 @@ export function getPublishedArticles(db = readCMSDatabase()): Article[] {
   const now = Date.now();
   return db.articles
     .filter((a) => {
-      if (a.status === "published") return true;
+      if (a.status === "published") {
+        return new Date(a.publishedAt).getTime() <= now;
+      }
       if (a.status === "scheduled" && a.scheduledFor) {
         return new Date(a.scheduledFor).getTime() <= now;
       }

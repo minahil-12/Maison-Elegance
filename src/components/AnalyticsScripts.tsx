@@ -15,6 +15,9 @@ function subscribeConsent(callback: () => void) {
 }
 
 export function AnalyticsScripts({ settings }: { settings: SiteSettings }) {
+  const ga4Id = /^G-[A-Z0-9]+$/i.test(ga4Id || "")
+    ? ga4Id
+    : "";
   const consented = useSyncExternalStore(
     subscribeConsent,
     () => hasAnalyticsConsent(),
@@ -32,14 +35,14 @@ export function AnalyticsScripts({ settings }: { settings: SiteSettings }) {
         />
       )}
 
-      {consented && settings.ga4MeasurementId && (
+      {consented && ga4Id && (
         <>
           <Script
-            src={`https://www.googletagmanager.com/gtag/js?id=${settings.ga4MeasurementId}`}
+            src={`https://www.googletagmanager.com/gtag/js?id=${ga4Id}`}
             strategy="afterInteractive"
           />
           <Script id="ga4-init" strategy="afterInteractive">
-            {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${settings.ga4MeasurementId}', { anonymize_ip: true });`}
+            {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${ga4Id}', { anonymize_ip: true });`}
           </Script>
         </>
       )}
