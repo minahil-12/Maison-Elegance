@@ -123,7 +123,7 @@ export default async function ArticlePage({
   const relatedArticles = [
     ...article.relatedArticleSlugs
       .map((slug) => publishedList.find((a) => a.slug === slug))
-      .filter((a) => a && a.slug !== article.slug),
+      .filter((a): a is NonNullable<typeof a> => Boolean(a) && a!.slug !== article.slug),
     ...publishedList.filter(
       (a) =>
         a.slug !== article.slug &&
