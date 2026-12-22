@@ -77,10 +77,6 @@ async function checkPage(url) {
     if (seenTitles.has(title)) warn("duplicate-title", url, `Same title as ${seenTitles.get(title)}`);
     else seenTitles.set(title, url);
   }
-  if (desc) {
-    if (seenDescriptions.has(desc)) warn("duplicate-meta-description", url, `Same description as ${seenDescriptions.get(desc)}`);
-    else seenDescriptions.set(desc, url);
-  }
   if (/NEWSLETTER_PROVIDER|not yet connected to a live email provider/.test(html))
     crit("developer-message-visible", url, "Newsletter developer/configuration message in page HTML");
   const cacheControl = res.headers.get("cache-control") || "";
@@ -94,6 +90,10 @@ async function checkPage(url) {
   }
 
   const desc = decodeEntities(meta(html, "description"));
+  if (desc) {
+    if (seenDescriptions.has(desc)) warn("duplicate-meta-description", url, `Same description as ${seenDescriptions.get(desc)}`);
+    else seenDescriptions.set(desc, url);
+  }
   if (!desc) warn("missing-meta-description", url, "No meta description");
   else if (desc.length > 160) warn("meta-description-too-long", url, `${desc.length} chars`);
   else if (desc.length < 90) warn("meta-description-short", url, `${desc.length} chars`);

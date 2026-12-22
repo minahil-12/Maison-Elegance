@@ -3,7 +3,7 @@ import { readCMSDatabase } from "@/lib/cms/store";
 import { ContactForm } from "@/components/ContactForm";
 import { buildStaticPageMetadata } from "@/lib/seo";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Contact",
