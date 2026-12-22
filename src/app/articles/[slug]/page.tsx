@@ -20,6 +20,25 @@ import { buildAbsoluteUrl } from "@/lib/pinterest";
 
 export const dynamic = "force-dynamic";
 
+// Render [anchor text](/articles/slug) inline links stored in CMS copy,
+// so articles can link contextually to each other in body text.
+function renderInlineLinks(text: string) {
+  const parts = text.split(/(\[[^\]]+\]\(\/(?:articles|categories)\/[a-z0-9-]+\))/g);
+  return parts.map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\((\/(?:articles|categories)\/[a-z0-9-]+)\)$/);
+    if (!m) return part;
+    return (
+      <Link
+        key={i}
+        href={m[2]}
+        className="text-[#49392E] underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+      >
+        {m[1]}
+      </Link>
+    );
+  });
+}
+
 interface ArticlePageProps {
   params: Promise<{ slug: string }>;
   searchParams: Promise<{ preview?: string }>;
@@ -101,14 +120,17 @@ export default async function ArticlePage({
 
   const author = db.authors.find((a) => a.id === article.authorId);
   const publishedList = getPublishedArticles(db);
-  const relatedArticles = publishedList
-    .filter(
+  const relatedArticles = [
+    ...article.relatedArticleSlugs
+      .map((slug) => publishedList.find((a) => a.slug === slug))
+      .filter((a) => a && a.slug !== article.slug),
+    ...publishedList.filter(
       (a) =>
         a.slug !== article.slug &&
-        (article.relatedArticleSlugs.includes(a.slug) ||
-          a.categorySlug === article.categorySlug)
-    )
-    .slice(0, 3);
+        a.categorySlug === article.categorySlug &&
+        !article.relatedArticleSlugs.includes(a.slug)
+    ),
+  ].slice(0, 4);
 
   const affiliates = db.affiliates.filter(
     (aff) => aff.enabled && article.affiliateIds.includes(aff.id)
@@ -307,7 +329,7 @@ export default async function ArticlePage({
               {/* Article Introduction */}
               <div className="space-y-5 text-base leading-[1.85] text-[#242220]/90 sm:text-[17px]">
                 {article.intro.map((para, idx) => (
-                  <p key={idx}>{para}</p>
+                  <p key={idx}>{renderInlineLinks(para)}</p>
                 ))}
               </div>
 
@@ -383,7 +405,7 @@ export default async function ArticlePage({
 
                     <div className="mt-5 space-y-4 text-base leading-[1.85] text-[#242220]/90 sm:text-[17px]">
                       {section.body.map((p, pIdx) => (
-                        <p key={pIdx}>{p}</p>
+                        <p key={pIdx}>{renderInlineLinks(p)}</p>
                       ))}
                     </div>
 
@@ -691,7 +713,7 @@ export default async function ArticlePage({
             <h2 className="mt-2 font-headline text-3xl text-[#242220]">
               Related Articles
             </h2>
-            <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
+            <div className="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
               {relatedArticles.map((rel) => (
                 <article key={rel.id}>
                   <Link href={`/articles/${rel.slug}`} className="block">

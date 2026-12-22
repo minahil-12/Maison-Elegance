@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { appendSubmission, readCMSDatabase } from "@/lib/cms/store";
+import { appendSubmission } from "@/lib/cms/store";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -20,6 +20,12 @@ export async function POST(req: NextRequest) {
     }
 
     const email = (body.email || "").trim().toLowerCase();
+    if (email.length > 254) {
+      return NextResponse.json(
+        { ok: false, message: "Please provide a valid email address." },
+        { status: 400 }
+      );
+    }
     if (!EMAIL_RE.test(email)) {
       return NextResponse.json(
         { ok: false, message: "Please provide a valid email address." },
@@ -83,7 +89,7 @@ export async function POST(req: NextRequest) {
       });
       if (!r.ok) {
         return NextResponse.json(
-          { ok: false, configured: true, message: "MailerLite subscription failed. Please try again later." },
+          { ok: false, configured: true, message: "Subscription could not be completed. Please try again later." },
           { status: 502 }
         );
       }
@@ -116,7 +122,7 @@ export async function POST(req: NextRequest) {
       );
       if (!r.ok) {
         return NextResponse.json(
-          { ok: false, configured: true, message: "ConvertKit subscription failed. Please try again later." },
+          { ok: false, configured: true, message: "Subscription could not be completed. Please try again later." },
           { status: 502 }
         );
       }
@@ -162,13 +168,91 @@ export async function POST(req: NextRequest) {
       });
     }
 
-    // No email provider configured yet — NEVER return a fake success message!
-    const { siteSettings } = readCMSDatabase();
+    if (provider === "buttondown" && process.env.BUTTONDOWN_API_KEY) {
+      // No `type` field: Buttondown applies double opt-in by default, so
+      // the subscriber stays unactivated until they confirm by email.
+      const r = await fetch("https://api.buttondown.com/v1/subscribers", {
+        method: "POST",
+        headers: {
+          Authorization: `Token ${process.env.BUTTONDOWN_API_KEY}`,
+          "Content-Type": "application/json",
+          "X-Buttondown-Collision-Behavior": "add",
+        },
+        body: JSON.stringify({
+          email_address: email,
+          metadata: { source: "maison-elegance-website" },
+        }),
+      });
+      if (!r.ok) {
+        return NextResponse.json(
+          { ok: false, configured: true, message: "Subscription could not be completed. Please try again later." },
+          { status: 502 }
+        );
+      }
+      appendSubmission({
+        id: `sub-${Date.now()}`,
+        type: "newsletter",
+        email,
+        consent: true,
+        providerStatus: "buttondown:pending-confirmation",
+        createdAt: new Date().toISOString(),
+      });
+      return NextResponse.json({
+        ok: true,
+        configured: true,
+        message: "Almost there — please check your inbox and confirm your subscription to Maison Élégance.",
+      });
+    }
+
+    if (
+      provider === "mailchimp" &&
+      process.env.MAILCHIMP_API_KEY &&
+      process.env.MAILCHIMP_AUDIENCE_ID
+    ) {
+      const dc =
+        process.env.MAILCHIMP_SERVER_PREFIX?.trim() ||
+        process.env.MAILCHIMP_API_KEY.split("-").pop();
+      const r = await fetch(
+        `https://${dc}.api.mailchimp.com/3.0/lists/${process.env.MAILCHIMP_AUDIENCE_ID}/members`,
+        {
+          method: "POST",
+          headers: {
+            Authorization: `Basic ${Buffer.from(`maison:${process.env.MAILCHIMP_API_KEY}`).toString("base64")}`,
+            "Content-Type": "application/json",
+          },
+          // "pending" = double opt-in confirmation email.
+          body: JSON.stringify({ email_address: email, status: "pending" }),
+        }
+      );
+      if (!r.ok && r.status !== 400) {
+        return NextResponse.json(
+          { ok: false, configured: true, message: "Subscription could not be completed. Please try again later." },
+          { status: 502 }
+        );
+      }
+      appendSubmission({
+        id: `sub-${Date.now()}`,
+        type: "newsletter",
+        email,
+        consent: true,
+        providerStatus: "mailchimp:pending-confirmation",
+        createdAt: new Date().toISOString(),
+      });
+      return NextResponse.json({
+        ok: true,
+        configured: true,
+        message: "Almost there — please check your inbox and confirm your subscription to Maison Élégance.",
+      });
+    }
+
+    // No email provider configured yet — never fake success, and never
+    // show developer/configuration details to readers.
     return NextResponse.json(
       {
         ok: false,
         configured: false,
-        message: `Newsletter email delivery is not yet connected to a live email provider. Please configure NEWSLETTER_PROVIDER in your environment settings or write to ${siteSettings.contactEmail}.`,
+        message:
+          "Our newsletter is opening shortly. Please check back soon — in the meantime, new stories are published here and on Pinterest every week.",
       },
       { status: 503 }
     );

@@ -22,9 +22,17 @@ function ensureContentDir() {
 function mergeEnvIntoSettings(settings: SiteSettings): SiteSettings {
   const provider = process.env.NEWSLETTER_PROVIDER?.trim();
   const hasProvider = Boolean(
-    (provider === "resend" && process.env.RESEND_API_KEY) ||
+    (provider === "resend" &&
+      process.env.RESEND_API_KEY &&
+      process.env.RESEND_AUDIENCE_ID) ||
       (provider === "mailerlite" && process.env.MAILERLITE_API_KEY) ||
-      (provider === "convertkit" && process.env.CONVERTKIT_API_KEY) ||
+      (provider === "buttondown" && process.env.BUTTONDOWN_API_KEY) ||
+      (provider === "mailchimp" &&
+        process.env.MAILCHIMP_API_KEY &&
+        process.env.MAILCHIMP_AUDIENCE_ID) ||
+      (provider === "convertkit" &&
+        process.env.CONVERTKIT_API_KEY &&
+        process.env.CONVERTKIT_FORM_ID) ||
       (provider === "webhook" && process.env.NEWSLETTER_WEBHOOK_URL)
   );
 

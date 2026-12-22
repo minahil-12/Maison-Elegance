@@ -4,7 +4,8 @@ import { buildStaticPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Editorial Policy",
-  description: "Editorial Policy detailing how Maison Élégance researches, writes, illustrates, and reviews interior design articles.",
+  description:
+    "Our Editorial Policy explains how Maison Élégance researches, writes, illustrates and reviews luxury interior design articles, and how corrections are handled.",
   path: "/editorial-policy",
 });
 

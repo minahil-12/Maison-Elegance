@@ -116,3 +116,37 @@ It exits non-zero on critical issues only.
 Pinterest: fill `pinterestDomainVerification` in the CMS, redeploy,
 then claim the domain in Pinterest settings. The layout emits
 `p:domain_verify` when it is set.
+
+
+## Full SEO pass (22 Dec 2026)
+
+- Newsletter: the public form no longer shows developer/configuration
+  text when no provider is configured; it shows a graceful
+  "opening shortly" message and never fakes success. Providers now
+  supported via env: MailerLite (recommended free start), Buttondown
+  and Mailchimp (both double opt-in), Resend, ConvertKit, webhook.
+  See `.env.example`. Activation needs only the provider API key
+  (plus audience/group/form id where listed) in Vercel env.
+- Performance: homepage, category pages and sitemap use ISR
+  (`revalidate = 3600`, category `generateStaticParams`) instead of
+  `force-dynamic` no-store HTML. Article pages stay dynamic because
+  of the admin `?preview=1` check.
+- Categories: empty categories are `indexable: false` until populated;
+  related-category links only point at populated indexable categories;
+  category intros expanded to hub copy; category titles shortened and
+  de-duplicated against article titles; `CollectionPage`/`ItemList`
+  JSON-LD added.
+- Articles: in-body contextual internal links (`[anchor](/articles/…)`
+  in CMS copy, rendered by the article page), related rail respects
+  CMS order and shows four, hallway article expanded 8 → 12 sections
+  to match its title, thin-article intros expanded, keyword
+  cannibalisation secondaries removed, reading times recalculated.
+- Pinterest safety: repeat/banned-topic articles carry
+  `pinterest.doNotPin: true` in CMS. Articles stay live; never pin them.
+- Audit script: decodes HTML entities before measuring titles, and
+  now flags duplicate titles/descriptions, visible developer
+  messages, and no-store HTML.
+- Still owner-side: GA4 measurement ID (site code already supports
+  it via CMS/env), Search Console sitemap submission confirmation,
+  newsletter provider account/API key, fresh section images for
+  kitchen/coffee/cream/emerald/dining articles.

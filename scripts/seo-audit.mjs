@@ -38,6 +38,13 @@ async function fetchText(url) {
   return { status: res.status, text: await res.text(), headers: res.headers };
 }
 
+const seenTitles = new Map();
+const seenDescriptions = new Map();
+function decodeEntities(s) {
+  return (s || "")
+    .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'");
+}
 function tag(html, name) {
   const m = html.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`, "i"));
   return m ? m[1].trim() : null;
@@ -65,15 +72,28 @@ async function checkPage(url) {
   if (res.status !== 200) { crit("non-200-status", url, `HTTP ${res.status}`); return; }
   const html = res.text;
 
-  const title = tag(html, "title");
+  const title = decodeEntities(tag(html, "title"));
+  if (title) {
+    if (seenTitles.has(title)) warn("duplicate-title", url, `Same title as ${seenTitles.get(title)}`);
+    else seenTitles.set(title, url);
+  }
+  if (desc) {
+    if (seenDescriptions.has(desc)) warn("duplicate-meta-description", url, `Same description as ${seenDescriptions.get(desc)}`);
+    else seenDescriptions.set(desc, url);
+  }
+  if (/NEWSLETTER_PROVIDER|not yet connected to a live email provider/.test(html))
+    crit("developer-message-visible", url, "Newsletter developer/configuration message in page HTML");
+  const cacheControl = res.headers.get("cache-control") || "";
+  if (/no-store/.test(cacheControl))
+    warn("html-no-store", url, `Cache-Control: ${cacheControl} (page is force-dynamic; prefer ISR)`);
   if (!title) { crit("missing-title", url, "No <title> tag"); }
   else {
     if (title.includes("Maison Élégance | Maison Élégance")) crit("duplicate-brand-suffix-in-title", url, title);
-    else if (title.length > 70) warn("title-too-long", url, `${title.length} chars: ${title}`);
+    else if (title.length > 65) warn("title-too-long", url, `${title.length} chars: ${title}`);
     else if (title.length < 20) warn("title-too-short", url, `${title.length} chars: ${title}`);
   }
 
-  const desc = meta(html, "description");
+  const desc = decodeEntities(meta(html, "description"));
   if (!desc) warn("missing-meta-description", url, "No meta description");
   else if (desc.length > 160) warn("meta-description-too-long", url, `${desc.length} chars`);
   else if (desc.length < 90) warn("meta-description-short", url, `${desc.length} chars`);

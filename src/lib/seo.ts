@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import type { Article, Author, SiteSettings } from "./cms/types";
+import type { Article, Author, Category, SiteSettings } from "./cms/types";
 import { buildAbsoluteUrl, SITE_BASE_URL } from "./pinterest";
 
 /**
@@ -62,7 +62,8 @@ export function buildOrganizationJsonLd(settings: SiteSettings) {
     description: settings.description,
     url: SITE_BASE_URL,
     logo: buildAbsoluteUrl("/images/brand/maison-elegance-logo.jpg"),
-    sameAs: [settings.pinterestProfileUrl],
+    sameAs: settings.pinterestProfileUrl ? [settings.pinterestProfileUrl] : [],
+    inLanguage: "en",
     contactPoint: {
       "@type": "ContactPoint",
       email: settings.contactEmail,
@@ -78,6 +79,7 @@ export function buildWebSiteJsonLd(settings: SiteSettings) {
     name: settings.brandName,
     description: settings.tagline,
     url: SITE_BASE_URL,
+    inLanguage: "en",
     potentialAction: {
       "@type": "SearchAction",
       target: `${SITE_BASE_URL}/search?q={search_term_string}`,
@@ -128,6 +130,16 @@ export function buildArticleJsonLd(
     datePublished: article.publishedAt,
     dateModified: article.updatedAt || article.publishedAt,
     articleSection: article.categoryName,
+    inLanguage: "en",
+    isAccessibleForFree: true,
+    wordCount: [
+      ...article.intro,
+      ...article.sections.flatMap((s) => s.body),
+      article.closingNote || "",
+    ]
+      .join(" ")
+      .split(/\s+/)
+      .filter(Boolean).length,
     keywords: [
       article.seo.focusKeyword,
       ...article.seo.secondaryKeywords,
@@ -145,6 +157,33 @@ export function buildArticleJsonLd(
         "@type": "ImageObject",
         url: buildAbsoluteUrl("/images/brand/maison-elegance-logo.jpg"),
       },
+    },
+  };
+}
+
+export function buildCollectionPageJsonLd(
+  category: Category,
+  articles: Article[]
+) {
+  const canonical = buildAbsoluteUrl(`/categories/${category.slug}`);
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": canonical,
+    url: canonical,
+    name: category.name,
+    description: category.metaDescription,
+    inLanguage: "en",
+    isPartOf: { "@type": "WebSite", url: SITE_BASE_URL },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: articles.length,
+      itemListElement: articles.map((article, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        url: buildAbsoluteUrl(`/articles/${article.slug}`),
+        name: article.title,
+      })),
     },
   };
 }

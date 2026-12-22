@@ -6,7 +6,7 @@ import {
 } from "@/lib/cms/store";
 import { buildAbsoluteUrl } from "@/lib/pinterest";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const db = readCMSDatabase();

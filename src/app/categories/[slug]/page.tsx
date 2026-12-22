@@ -12,10 +12,18 @@ import { NewsletterSection } from "@/components/NewsletterSection";
 import { InteractiveColourPalettes } from "@/components/InteractiveColourPalettes";
 import { PinterestIcon } from "@/components/PinterestIcon";
 import { ViewTracker } from "@/components/ViewTracker";
-import { buildBreadcrumbJsonLd, stripBrandSuffix } from "@/lib/seo";
+import {
+  buildBreadcrumbJsonLd,
+  buildCollectionPageJsonLd,
+  stripBrandSuffix,
+} from "@/lib/seo";
 import { buildAbsoluteUrl } from "@/lib/pinterest";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
+
+export function generateStaticParams() {
+  return readCMSDatabase().categories.map((cat) => ({ slug: cat.slug }));
+}
 
 interface CategoryPageProps {
   params: Promise<{ slug: string }>;
@@ -78,8 +86,11 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   }
 
   const articles = getPublishedArticlesByCategory(slug, db);
-  const relatedCategories = db.categories.filter((c) =>
-    category.relatedCategorySlugs.includes(c.slug)
+  const relatedCategories = db.categories.filter(
+    (c) =>
+      category.relatedCategorySlugs.includes(c.slug) &&
+      c.indexable &&
+      getPublishedArticlesByCategory(c.slug, db).length > 0
   );
   const diningGallery =
     slug === "luxury-dining-rooms"
@@ -90,6 +101,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
     { name: "Home", path: "/" },
     { name: category.name, path: `/categories/${category.slug}` },
   ]);
+  const collectionJsonLd = buildCollectionPageJsonLd(category, articles);
 
   return (
     <div className="bg-[#F8F5EE]">
@@ -318,6 +330,10 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
       />
     </div>
   );

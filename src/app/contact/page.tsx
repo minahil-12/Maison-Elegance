@@ -7,7 +7,8 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Contact",
-  description: "Contact the Maison Élégance editorial desk for press inquiries, partnerships, and reader correspondence.",
+  description:
+    "Contact the Maison Élégance editorial desk for press inquiries, brand partnerships, corrections and reader correspondence about our interior design stories.",
   path: "/contact",
 });
 
