@@ -60,6 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ),
       changeFrequency: "weekly" as const,
       priority: 0.8,
+      ...(cat.heroImage ? { images: [buildAbsoluteUrl(cat.heroImage)] } : {}),
     }));
 
   const articleRoutes = publishedArticles.map((art) => ({
@@ -67,6 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(art.updatedAt || art.publishedAt),
     changeFrequency: "weekly" as const,
     priority: 0.9,
+    ...(art.heroImage ? { images: [buildAbsoluteUrl(art.heroImage)] } : {}),
   }));
 
   return [...staticRoutes, ...categoryRoutes, ...articleRoutes];

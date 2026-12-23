@@ -3,10 +3,29 @@
 import { useState } from "react";
 import Link from "next/link";
 import { EditorialImage } from "./EditorialImage";
-import type { Article } from "@/lib/cms/types";
+import type { ImageSourceType } from "@/lib/cms/types";
+
+// Slim card DTO: passing full Article objects to this client component
+// serialised every article body/FAQ/Pinterest field into the homepage
+// HTML (~500KB). Only the fields the cards render cross the boundary.
+export interface ArticleCardData {
+  id: string;
+  slug: string;
+  title: string;
+  excerpt: string;
+  categorySlug: string;
+  categoryName: string;
+  publishedAt: string;
+  heroImage?: string;
+  heroImageAlt: string;
+  heroImageSourceType?: ImageSourceType;
+  pinDescription: string;
+  utmCampaign?: string;
+  utmContent?: string;
+}
 
 interface LatestArticlesGridProps {
-  articles: Article[];
+  articles: ArticleCardData[];
   pageSize?: number;
 }
 
@@ -108,9 +127,9 @@ export function LatestArticlesGrid({
                     alt={article.heroImageAlt}
                     sourceType={article.heroImageSourceType}
                     destinationPath={`/articles/${article.slug}`}
-                    pinterestDescription={article.pinterest.pinDescription}
-                    utmCampaign={article.pinterest.utmCampaign}
-                    utmContent={article.pinterest.utmContent}
+                    pinterestDescription={article.pinDescription}
+                    utmCampaign={article.utmCampaign}
+                    utmContent={article.utmContent}
                     aspectClass="aspect-[2/3]"
                   />
                 </Link>

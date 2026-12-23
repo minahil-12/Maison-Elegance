@@ -18,7 +18,7 @@ export function SiteFooter({ settings }: SiteFooterProps) {
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-12">
           {/* Brand Column */}
-          <div className="md:col-span-4">
+          <div className="md:col-span-3">
             <div className="flex items-center gap-3">
               <BrandLogo
                 monogramUrl={settings.monogramUrl}
@@ -50,7 +50,7 @@ export function SiteFooter({ settings }: SiteFooterProps) {
           </div>
 
           {/* Categories Column */}
-          <div className="md:col-span-3">
+          <div className="md:col-span-2">
             <p className="editorial-label text-[#947B69]">Interiors</p>
             <ul className="mt-4 space-y-2.5 text-sm">
               <li>
@@ -112,6 +112,127 @@ export function SiteFooter({ settings }: SiteFooterProps) {
             </ul>
           </div>
 
+
+          {/* Explore Column: every populated indexable category is linked
+              sitewide so new hubs are discoverable, not orphaned. */}
+          <div className="md:col-span-3">
+            <p className="editorial-label text-[#947B69]">Explore Interiors</p>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              <li>
+                <Link
+                  href="/categories/elegant-home-offices"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Elegant Home Offices
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/luxury-dressing-rooms"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Dressing Rooms
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/neutral-home-decor"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Neutral Home Decor
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/coffee-table-styling"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Coffee Table Styling
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/architectural-interior-details"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Architectural Details
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/elegant-hallways-and-staircases"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Hallways & Staircases
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/home-libraries-and-reading-corners"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Libraries & Reading Corners
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/analog-collections"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Analog Collections
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/fireplace-and-mantel-styling"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Fireplace & Mantel Styling
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/natural-materials-and-textures"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Natural Materials & Textures
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/courtyards-and-indoor-gardens"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Courtyards & Indoor Gardens
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/luxury-lighting-and-chandeliers"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Lighting & Chandeliers
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/entertaining-details"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Entertaining Details
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories/luxury-home-exteriors"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Luxury Home Exteriors
+                </Link>
+              </li>
+            </ul>
+          </div>
+
           {/* Publication Column */}
           <div className="md:col-span-2">
             <p className="editorial-label text-[#947B69]">Publication</p>
@@ -152,7 +273,7 @@ export function SiteFooter({ settings }: SiteFooterProps) {
           </div>
 
           {/* Governance & Legal Column */}
-          <div className="md:col-span-3">
+          <div className="md:col-span-2">
             <p className="editorial-label text-[#947B69]">
               Legal & Disclosures
             </p>

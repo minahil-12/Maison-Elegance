@@ -18,11 +18,11 @@ export const metadata: Metadata = {
   description:
     "Discover timeless luxury interiors, elegant home decor, quiet luxury living rooms, dining room design, and attainable decorating inspiration.",
   alternates: {
-    canonical: SITE_BASE_URL,
+    canonical: `${SITE_BASE_URL}/`,
   },
   openGraph: {
     type: "website",
-    url: SITE_BASE_URL,
+    url: `${SITE_BASE_URL}/`,
     title: "Maison Élégance | The Art of Living Well",
     description:
       "Discover timeless luxury interiors, elegant home decor, quiet luxury living rooms, dining room design, and attainable decorating inspiration.",
@@ -510,7 +510,24 @@ export default function HomePage() {
       {/* =====================================================================
           SECTION 9: LATEST ARTICLES
       ====================================================================== */}
-      <LatestArticlesGrid articles={publishedArticles} pageSize={6} />
+      <LatestArticlesGrid
+        articles={publishedArticles.map((a) => ({
+          id: a.id,
+          slug: a.slug,
+          title: a.title,
+          excerpt: a.excerpt,
+          categorySlug: a.categorySlug,
+          categoryName: a.categoryName,
+          publishedAt: a.publishedAt,
+          heroImage: a.heroImage,
+          heroImageAlt: a.heroImageAlt,
+          heroImageSourceType: a.heroImageSourceType,
+          pinDescription: a.pinterest.pinDescription,
+          utmCampaign: a.pinterest.utmCampaign,
+          utmContent: a.pinterest.utmContent,
+        }))}
+        pageSize={6}
+      />
 
       {/* =====================================================================
           SECTION 10: PINTEREST COMMUNITY

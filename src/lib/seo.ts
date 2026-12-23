@@ -113,9 +113,11 @@ export function buildArticleJsonLd(
   settings: SiteSettings
 ) {
   const canonical = buildAbsoluteUrl(`/articles/${article.slug}`);
-  const image = article.heroImage
-    ? buildAbsoluteUrl(article.heroImage)
-    : undefined;
+  // Fall back to the site editorial image so BlogPosting always carries
+  // an image (e.g. the kitchen article, whose hero is not yet uploaded).
+  const image = buildAbsoluteUrl(
+    article.heroImage || "/images/editorial/hero-luxury-mansion-salon.jpg"
+  );
 
   return {
     "@context": "https://schema.org",
@@ -126,7 +128,7 @@ export function buildArticleJsonLd(
     },
     headline: article.title,
     description: article.seo.metaDescription || article.excerpt,
-    ...(image ? { image: [image] } : {}),
+    image: [image],
     datePublished: article.publishedAt,
     dateModified: article.updatedAt || article.publishedAt,
     articleSection: article.categoryName,
