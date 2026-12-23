@@ -55,23 +55,23 @@ export async function generateMetadata({
       title: category.seoTitle,
       description: category.metaDescription,
       url: canonical,
-      ...(category.heroImage
-        ? {
-            images: [
-              {
-                // No width/height: hero dimensions vary by category.
-                url: category.heroImage,
-                alt: category.heroImageAlt,
-              },
-            ],
-          }
-        : {}),
+      images: [
+        {
+          // No width/height: hero dimensions vary by category.
+          url:
+            category.heroImage ||
+            "/images/editorial/hero-luxury-mansion-salon.jpg",
+          alt: category.heroImageAlt,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: category.seoTitle,
       description: category.metaDescription,
-      ...(category.heroImage ? { images: [category.heroImage] } : {}),
+      images: [
+        category.heroImage || "/images/editorial/hero-luxury-mansion-salon.jpg",
+      ],
     },
   };
 }

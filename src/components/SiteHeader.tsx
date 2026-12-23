@@ -21,6 +21,10 @@ const ROOM_LINKS = [
   { label: "Bathrooms", href: "/categories/luxury-bathrooms" },
   { label: "Home Offices", href: "/categories/elegant-home-offices" },
   { label: "Dressing Rooms", href: "/categories/luxury-dressing-rooms" },
+  { label: "Hallways & Staircases", href: "/categories/elegant-hallways-and-staircases" },
+  { label: "Libraries & Reading Corners", href: "/categories/home-libraries-and-reading-corners" },
+  { label: "Entertaining Details", href: "/categories/entertaining-details" },
+  { label: "Home Exteriors", href: "/categories/luxury-home-exteriors" },
 ];
 
 const STYLING_LINKS = [
@@ -30,6 +34,8 @@ const STYLING_LINKS = [
   { label: "Coffee Table Styling", href: "/categories/coffee-table-styling" },
   { label: "Lighting & Chandeliers", href: "/categories/luxury-lighting-and-chandeliers" },
   { label: "Courtyards & Gardens", href: "/categories/courtyards-and-indoor-gardens" },
+  { label: "Fireplace & Mantel Styling", href: "/categories/fireplace-and-mantel-styling" },
+  { label: "Analog Collections", href: "/categories/analog-collections" },
 ];
 
 export function SiteHeader({ settings }: SiteHeaderProps) {

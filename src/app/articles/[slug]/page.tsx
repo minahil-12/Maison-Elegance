@@ -59,7 +59,10 @@ export async function generateMetadata({
   const author = db.authors.find((a) => a.id === article.authorId);
   const canonical =
     article.seo.canonicalUrl || buildAbsoluteUrl(`/articles/${article.slug}`);
-  const ogImage = article.seo.ogImage || article.heroImage;
+  const ogImage =
+    article.seo.ogImage ||
+    article.heroImage ||
+    "/images/editorial/hero-luxury-mansion-salon.jpg";
 
   return {
     // CMS metaTitle already ends with "| Maison Élégance"; the layout

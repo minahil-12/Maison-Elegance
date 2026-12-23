@@ -128,7 +128,7 @@ export function EditorialImage({
 
           <div className="border-t border-[#C2A77D]/40 pt-3">
             <p className="text-[11px] tracking-[0.14em] text-[#947B69] uppercase">
-              Awaiting Owner Photography in CMS
+              From the Maison Élégance Material Folio
             </p>
           </div>
         </div>

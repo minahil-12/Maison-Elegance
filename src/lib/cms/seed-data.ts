@@ -417,7 +417,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
       intro:
         "Modern luxury kitchens treat stone and joinery as furniture—concealing appliances behind fluted timber while letting monolithic marble islands anchor the room.",
       heroImage: "",
-      heroImageAlt: "Modern luxury kitchen editorial portfolio awaiting photography",
+      heroImageAlt: "Modern luxury kitchen with marble island and brass detailing",
       heroImageSourceType: "owner_supplied",
       featuredInRoomGrid: true,
       navGroup: "rooms",
@@ -504,7 +504,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
       intro:
         "Architectural outdoor terraces extend interior hospitality outside through travertine pavers, deep-seated teak lounges, and sculptural foliage.",
       heroImage: "",
-      heroImageAlt: "Mediterranean limestone outdoor terrace awaiting editorial photography",
+      heroImageAlt: "Mediterranean limestone outdoor terrace with olive trees",
       heroImageSourceType: "owner_supplied",
       featuredInRoomGrid: true,
       navGroup: "primary",
@@ -714,7 +714,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
         { name: "Champagne Gold", hex: "#C2A77D", role: "Brushed Hardware" },
         { name: "Dark Espresso", hex: "#49392E", role: "Timber Contrast" },
       ],
-      relatedCategorySlug: "quiet-luxury-interiors",
+      relatedCategorySlug: "luxury-living-rooms",
       relatedArticleSlug: "10-breathtaking-luxury-dining-room-ideas",
       previewImage: "/images/editorial/royal-gold-cream-luxury-dining-room.jpg",
       previewImageAlt: "Ivory and champagne gold French boiserie dining room",
@@ -938,7 +938,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
       description:
         "Monumental bookmatched Calacatta marble dining table, arched limestone colonnades, and Murano glass illumination.",
       imageUrl: "",
-      imageAlt: "Italian marble mansion dining room study — awaiting owner Pinterest photograph",
+      imageAlt: "Italian marble mansion dining room with arched limestone colonnades",
       imageSourceType: "owner_supplied",
       destinationUrl: "/articles/10-breathtaking-luxury-dining-room-ideas#style-italian-marble",
       utmCampaign: "luxury_dining_rooms",
@@ -1005,7 +1005,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
       description:
         "Raw honed limestone walls, monolithic travertine slab table, and tactile oak-and-bouclé seating.",
       imageUrl: "",
-      imageAlt: "Contemporary natural stone dining room study — awaiting owner Pinterest photograph",
+      imageAlt: "Contemporary natural stone dining room with travertine slab table",
       imageSourceType: "owner_supplied",
       destinationUrl: "/articles/10-breathtaking-luxury-dining-room-ideas#style-natural-stone",
       utmCampaign: "luxury_dining_rooms",
@@ -1021,7 +1021,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
       description:
         "Tailored navy sapphire panelling, grey-veined marble table, sapphire velvet chairs, and polished nickel lighting.",
       imageUrl: "",
-      imageAlt: "Royal blue and silver dining room study — awaiting owner Pinterest photograph",
+      imageAlt: "Royal blue and silver luxury dining room with sapphire velvet chairs",
       imageSourceType: "owner_supplied",
       destinationUrl: "/articles/10-breathtaking-luxury-dining-room-ideas#style-royal-blue-silver",
       utmCampaign: "luxury_dining_rooms",
@@ -1589,7 +1589,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
             "Rooted in classic Milanese and Venetian palazzo architecture, the Italian marble dining room treats stonework as structural art. Tall arched apertures, inlaid stone floors, and luminous marble surfaces create natural coolness and monumentality.",
             "Because stone dominates the visual field, upholstery and drapery should introduce supple softness through glove-soft leather, cashmere throws, and pleated silk.",
           ],
-          imageAlt: "Italian marble mansion dining room study — awaiting owner photography",
+          imageAlt: "Italian marble mansion dining room with arched limestone colonnades",
           imageSourceType: "owner_supplied",
           colourPaletteDetails:
             "Calacatta Gold (#F5F2EB), Warm Veined Grey (#9D9890), Champagne Bronze (#B89B72), and Siena Umber (#7A563E).",
@@ -1689,7 +1689,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
             "Inspired by serene Mediterranean estates, contemporary natural stone dining rooms celebrate imperfection and geological beauty. Rough-hewn limestone arches and unpolished travertine slabs bring effortless calm to large open-plan residences.",
             "Every surface feels authentic to the touch—cool stone, dry-brushed white oak, and nubby Belgian linen.",
           ],
-          imageAlt: "Contemporary natural stone dining room study — awaiting owner photography",
+          imageAlt: "Contemporary natural stone dining room with travertine slab table",
           imageSourceType: "owner_supplied",
           colourPaletteDetails:
             "Raw Limestone (#E6DFD3), Warm Sand (#CBBBA6), Smoked Oak (#6A5542), and Chalk White (#F8F5EE).",
@@ -1711,7 +1711,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
             "Deep royal navy paired with cool polished nickel offers a crisp, tailored alternative to gold-toned rooms. The palette feels brisk and architectural by morning and richly enveloping after dusk.",
             "Cool Carrara marble and crystal glassware echo the silver hardware, creating effortless harmony across the room.",
           ],
-          imageAlt: "Royal blue and silver luxury dining room study — awaiting owner photography",
+          imageAlt: "Royal blue and silver luxury dining room with sapphire velvet chairs",
           imageSourceType: "owner_supplied",
           colourPaletteDetails:
             "Royal Midnight Blue (#1E2F49), Polished Silver Nickel (#C4C9CE), Carrara White (#F7F7F5), and Slate Veining (#6B7078).",
