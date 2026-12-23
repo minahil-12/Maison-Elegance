@@ -819,6 +819,43 @@
       ],
       "indexable": true,
       "featuredInRoomGrid": true
+    },
+    {
+      "slug": "wall-panelling-and-colour-drenching",
+      "name": "Wall Panelling & Colour Drenching",
+      "shortLabel": "Panelling",
+      "seoTitle": "Wall Panelling & Colour Drenching Ideas | Maison Élégance",
+      "metaDescription": "Wall panelling and colour drenching ideas: oxblood, putty and clay rose schemes, panel proportions, cornice, skirting and shades chosen by light.",
+      "intro": "A panelled room in one true colour needs nothing else. Here we cover colour drenching properly: why panelling gives a single shade its rhythm, the colour registers from oxblood to putty to clay rose, the proportions that keep moulding architectural, and how north and south light change every decision. Bold colour, disciplined geometry, rooms that glow at dusk.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/209339877123162112/original",
+      "heroImageAlt": "Deep green colour-drenched panelled wall with arched niche, ceramic vase and brass sconce above herringbone oak floor",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "styling",
+      "relatedCategorySlugs": [
+        "architectural-interior-details",
+        "interior-colour-palettes",
+        "window-and-door-design"
+      ],
+      "indexable": true
+    },
+    {
+      "slug": "window-and-door-design",
+      "name": "Window & Door Design",
+      "shortLabel": "Windows & Doors",
+      "seoTitle": "Window & Door Design Ideas | Maison Élégance",
+      "metaDescription": "Window and door design ideas: steel-framed glass doors, painted timber shutters, limewash reveals, stone sills, brass hardware and privacy with light.",
+      "intro": "Openings are architecture. Steel-framed doors framing the garden, painted shutters striping the light, reveals deep enough for a clay pot, thresholds you step over without thinking — here we design windows and doors with the same care as furniture, from aligned sightlines to the millimetres of architrave and brass hardware.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/209340186826375168/original",
+      "heroImageAlt": "Tall arched steel-framed window in limewash wall with deep stone sill, ceramic vase and garden view",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "rooms",
+      "relatedCategorySlugs": [
+        "architectural-interior-details",
+        "luxury-home-exteriors",
+        "wall-panelling-and-colour-drenching"
+      ],
+      "indexable": true,
+      "featuredInRoomGrid": true
     }
   ],
   "colourPalettes": [
@@ -7989,6 +8026,502 @@
         "destinationPath": "/articles/luxury-home-exterior-ideas-facades-and-front-doors",
         "utmCampaign": "day5-exteriors",
         "utmContent": "luxury-home-exterior-ideas-facades-and-front-doors",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-33",
+      "slug": "colour-drenched-wall-panelling-ideas",
+      "title": "6 Colour-Drenched Wall Panelling Ideas to Copy",
+      "subtitle": "Oxblood, putty and clay rose taken across panelling, cornice and ceiling — with the proportions and light rules that make drenching work.",
+      "excerpt": "Colour-drenched wall panelling ideas: oxblood, putty and clay rose schemes, panel proportions, cornice and skirting, and choosing a shade by light.",
+      "categorySlug": "wall-panelling-and-colour-drenching",
+      "categoryName": "Wall Panelling & Colour Drenching",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/209339877123162112/original",
+      "heroImageAlt": "Deep green colour-drenched panelled wall with arched niche, ceramic vase and brass sconce above herringbone oak floor",
+      "heroImageCaption": "Deep green drenching: panelling, niche and skirting in one tone, brass for warmth.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 7,
+      "publishedAt": "2026-12-23T16:10:29Z",
+      "updatedAt": "2026-12-23T16:10:29Z",
+      "intro": [
+        "There is a moment in a colour-drenched panelled room when the walls stop being background. Oxblood, deep green or clay rose taken across panelling, cornice, skirting and ceiling turns the architecture itself into the decoration — no pattern, no gallery wall, nothing to dust but the moulding. It is the boldest quiet move in interior design, and the one most often done almost right.",
+        "These six ideas cover the full decision: why panelling makes drenching work, three colour registers from oxblood to putty to clay rose, the panel proportions that keep it architectural, and how to choose a shade by the light your room actually gets. Save the scheme that matches your light, then read the proportions section before you paint — that order saves repainting."
+      ],
+      "keyTakeaways": [
+        "Panelling gives colour drenching rhythm; without it, one colour flattens a room.",
+        "Oxblood needs art, leather and warm metal; putty needs one dark line; clay rose needs the ceiling included.",
+        "Panel margins of at least 100mm and deep skirting make panelling look architectural.",
+        "North light flatters warm shades; south light can carry deep green and ink.",
+        "Test one full panel bay through a whole day, including lamplight, before committing.",
+        "Sheen differences show first — sample wall, trim and ceiling together."
+      ],
+      "sections": [
+        {
+          "id": "pan-one-colour",
+          "heading": "One Colour, Every Surface",
+          "subheading": "Why panelling makes colour drenching architectural, not theatrical",
+          "body": [
+            "Colour drenching is often described as painting everything the same colour, but the successful rooms are more precise than that. Walls, panelling, cornice, skirting and sometimes the ceiling share one tone, while materials are allowed to change underneath it: matte plaster, satin woodwork, linen, stone, aged metal. The eye reads a single envelope; the hand and the light discover the differences. Panelling gives that envelope a rhythm, so a deep colour feels built into the room rather than applied to it.",
+            "Start with the architecture you already have. Picture-frame moulding, a dado line, an arched niche or even a simple skirting profile becomes visible in shadow when the colour is continuous. Without panelling, drenching can flatten a room into a painted box. With it, every reveal catches light at a slightly different angle. That is the secret behind the calm in these rooms: the colour is bold, but the geometry is disciplined."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209339918038597632/original",
+          "imageAlt": "Warm ivory colour-drenched panelled wall and ceiling with linen curtains, boucle chair and ceramic vase in soft daylight",
+          "imageCaption": "One warm tone across walls and ceiling; texture, not contrast, does the decorating.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm ivory, oatmeal linen, pale oak, ceramic cream",
+          "furnitureAndMaterials": "Panel moulding, boucle upholstery, linen curtains, ceramic vase",
+          "lightingRecommendations": "Diffused daylight; avoid a hard downlight that breaks the envelope",
+          "practicalAdvice": "Paint a large sample across wall, trim and ceiling before committing; sheen differences show first.",
+          "pinterestCaption": "Colour-drenched wall panelling in warm ivory with linen and boucle",
+          "utmContent": "pan-one-colour"
+        },
+        {
+          "id": "pan-oxblood",
+          "heading": "Oxblood and the Picture Light",
+          "subheading": "Dark drenching needs art, leather and one warm metal",
+          "body": [
+            "Oxblood is the colour of old libraries and theatre curtains, and on panelling it behaves like both. The moulding holds the red in compartments, so it reads as depth rather than darkness. A large painting — abstract, landscape or portrait — should sit inside one panel bay, lit by a brass picture light or floor lamp with a warm shade. The light does not merely illuminate the art; it creates a second, smaller room of glow inside the larger one.",
+            "Balance the saturation with materials that have their own warmth: cognac leather, dark oak, a patterned rug whose reds are already faded by age. Avoid bright white upholstery here; it will look like a mistake against the walls. Cream, tobacco, olive and blackened bronze all belong. Done well, an oxblood panelled room is not gloomy at noon and is unforgettable at dusk."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209339975655751680/original",
+          "imageAlt": "Oxblood colour-drenched panelled wall with large abstract painting, cognac leather chair and brass floor lamp",
+          "imageCaption": "Oxblood panelling, cognac leather and brass: saturation balanced by warmth.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Oxblood, cognac, aged brass, faded rug reds",
+          "furnitureAndMaterials": "Leather chair, dark oak, brass lamp, wool rug",
+          "lightingRecommendations": "Warm picture light or shaded floor lamp; keep ceiling light off in the evening",
+          "practicalAdvice": "Hang art within a panel bay, not across moulding lines.",
+          "pinterestCaption": "Oxblood colour-drenched panelling with leather chair and brass light",
+          "utmContent": "pan-oxblood"
+        },
+        {
+          "id": "pan-putty",
+          "heading": "Putty Panels, One Dark Line",
+          "subheading": "Neutral panelling with contrast only where the floor begins",
+          "body": [
+            "Not every panelled room needs a saturated colour. Putty, greige and warm stone tones make panelling feel tailored rather than traditional, especially when the moulding itself carries a fine dark outline or the skirting is painted near-black. That single dark line at the floor grounds the pale walls, sharpens the architecture and stops the room dissolving into beige.",
+            "Pair putty panelling with materials that have grain and weight: a limestone or travertine console, chevron or herringbone oak, blackened steel, a round mirror to soften all those rectangles. Keep accessories sculptural and few — a dark vase, branches, a stack of cloth-bound books without visible lettering. The restraint is the luxury. This is the version of panelling that suits a modern house that still wants bones."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209340023617617920/original",
+          "imageAlt": "Putty panelled wall with dark trim and skirting, round mirror, stone console and dark vase with olive branches",
+          "imageCaption": "Putty panelling sharpened by one dark line at the skirting.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Putty, near-black, limestone, olive green",
+          "furnitureAndMaterials": "Stone console, round mirror, dark ceramic vase, oak floor",
+          "lightingRecommendations": "Even daylight; a slim picture light over the mirror after dark",
+          "practicalAdvice": "Repeat the dark tone only three times: skirting, frame, one object.",
+          "pinterestCaption": "Neutral wall panelling ideas with putty panels and black skirting",
+          "utmContent": "pan-putty"
+        },
+        {
+          "id": "pan-clay",
+          "heading": "Clay Rose in Afternoon Light",
+          "subheading": "Warm mid-tones that include the ceiling",
+          "body": [
+            "Clay rose sits between terracotta and blush, and it is one of the most forgiving drenching colours because it flatters both stone and skin. Taken across panelled walls, the door, cornice and ceiling, it turns a room into a warm vessel. Afternoon sun deepens it; morning light makes it dusty and calm. Linen in a slightly paler tone keeps the envelope from closing in.",
+            "The mistake is to stop at the walls and leave a white ceiling floating above. With a mid-tone, the ceiling is part of the colour story — paint it the same shade, or one step lighter if the room is low. Add travertine, bronze, woven wool and a single sculptural branch. Clay rose does not need pattern; it needs texture and shadow."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209340066542125056/original",
+          "imageAlt": "Clay rose colour-drenched panelled walls, door and ceiling with upholstered bench and ceramic vase",
+          "imageCaption": "Clay rose across walls, door and ceiling: warm, enveloping, calmer than white.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Clay rose, travertine, bronze, pale linen",
+          "furnitureAndMaterials": "Upholstered bench, travertine, bronze, wool rug",
+          "lightingRecommendations": "Afternoon sun is the test; check the colour at 4pm before choosing",
+          "practicalAdvice": "Include the door and ceiling, or the drench looks unfinished.",
+          "pinterestCaption": "Clay rose colour drenching ideas for panelled walls and ceiling",
+          "utmContent": "pan-clay"
+        },
+        {
+          "id": "pan-proportions",
+          "heading": "Proportions: Panel Height, Cornice, Skirting",
+          "subheading": "The measurements that make panelling look architectural",
+          "body": [
+            "Panelling fails on proportion more often than on colour. Panels that are too small look like applied decoration; panels that run uninterrupted from skirting to cornice make even a modest room feel taller. As a starting point, keep the lower rail or dado around 900mm if you want a traditional split, or run full-height picture-frame panels with generous margins — at least 100mm from corners, ceiling and skirting — so the wall breathes around each rectangle.",
+            "Cornice and skirting are not afterthoughts. A deeper skirting, 150mm or more, gives drenching a base; a simple cove cornice softens the meeting with the ceiling. Align panel widths with door architraves and window reveals where you can, and let one bay be narrower rather than forcing symmetry everywhere. Architecture is mostly alignment. When the lines agree, the colour can be almost anything."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209340107881185280/original",
+          "imageAlt": "Close view of cream wall panel moulding with cornice above and deep skirting below in soft light",
+          "imageCaption": "Panel margins, cornice and deep skirting: proportion before colour.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Cream, warm white, pale oak",
+          "furnitureAndMaterials": "Timber moulding, plaster cornice, deep skirting",
+          "lightingRecommendations": "Raking light reveals moulding shadow; test with a lamp at dusk",
+          "practicalAdvice": "Leave at least 100mm margins around full-height panels.",
+          "pinterestCaption": "Wall panelling proportions: panel height, cornice and skirting",
+          "utmContent": "pan-proportions"
+        },
+        {
+          "id": "pan-light",
+          "heading": "Choosing a Drenching Colour by Light",
+          "subheading": "North rooms, south rooms and testing at scale",
+          "body": [
+            "The same green can look mossy in a north-facing room and almost black in a south-facing one at noon. Light direction decides how much saturation a drench can carry. North light is cool and even, so warm colours — clay, oxblood, putty with a pink undertone — hold their richness. South light is generous and warm; deep greens, ink blues and charcoal-plum gain depth without turning cold.",
+            "Test at scale, on the actual panelling, across a full day. Paint one complete panel bay, including skirting and a strip of ceiling, and live with it through morning, afternoon and lamplight. Small swatches lie because drenching multiplies colour by surface area. The right shade is the one that still looks intentional at 9pm under warm bulbs — that is when panelled rooms earn their keep."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209340145709613056/original",
+          "imageAlt": "Sage green panelled wall with plain colour sample boards in green tones on a timber table in soft north light",
+          "imageCaption": "Testing drenching colours at scale against real panelling and real light.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Sage, moss, eucalyptus, warm timber",
+          "furnitureAndMaterials": "Panel moulding, timber table, ceramic vase, linen curtain",
+          "lightingRecommendations": "Judge colour in daylight and lamplight; both must work",
+          "practicalAdvice": "Paint one full panel bay, not a swatch card, before deciding.",
+          "pinterestCaption": "How to choose a colour drenching shade by room light",
+          "utmContent": "pan-light"
+        }
+      ],
+      "closingNote": "Colour drenching asks for commitment and repays it every evening, when lamplight moves across moulding and the room feels held rather than decorated. Choose by light, proportion the panels properly, include the ceiling and the door, and let texture do the rest. A panelled room in one true colour needs nothing else — which is exactly the point.",
+      "relatedArticleSlugs": [
+        "elegant-window-and-door-design-ideas",
+        "architectural-interior-details-timeless-home",
+        "12-elegant-hallway-and-staircase-ideas",
+        "10-timeless-luxury-interior-colour-palettes"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Panelled Wall",
+      "designerTips": [
+        "Paint the door the same colour as the walls; a white door punctures a drenched room.",
+        "Use eggshell on panelling and matt on walls in the same shade for depth without contrast.",
+        "Hang art inside panel bays, never across moulding lines.",
+        "Repeat the drench colour once in upholstery or a rug border to tie the room together.",
+        "Dim ceiling lights and let picture lights and lamps model the moulding."
+      ],
+      "palettePairings": [
+        {
+          "name": "Oxblood, cognac and brass",
+          "palette": "Oxblood, cognac leather, aged brass, faded rug reds",
+          "materials": "Panel moulding, leather, dark oak, brass picture light",
+          "note": "Evening drama; art and leather warm the saturation.",
+          "swatches": [
+            "#4A1420",
+            "#9A5B33",
+            "#B08D57",
+            "#7A3B2E"
+          ]
+        },
+        {
+          "name": "Putty, near-black and limestone",
+          "palette": "Putty, near-black, limestone cream, olive",
+          "materials": "Stone console, round mirror, chevron oak, dark ceramic",
+          "note": "Tailored neutral; one dark line grounds pale panelling.",
+          "swatches": [
+            "#CFC4B4",
+            "#1E1E1E",
+            "#E8DFD0",
+            "#6B7250"
+          ]
+        },
+        {
+          "name": "Clay rose, travertine and bronze",
+          "palette": "Clay rose, travertine, bronze, pale linen",
+          "materials": "Panelled walls and ceiling, travertine plinth, wool, linen",
+          "note": "Warm mid-tone vessel; include door and ceiling.",
+          "swatches": [
+            "#B87A68",
+            "#D9C6AE",
+            "#8C6A4A",
+            "#EFE6DA"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "What is colour drenching with wall panelling?",
+          "answer": "Colour drenching means painting walls, panelling, cornice, skirting and often the ceiling in one colour. Panelling matters because the moulding catches light and shadow, giving the single colour rhythm and depth instead of flatness."
+        },
+        {
+          "question": "Should the ceiling be the same colour in a drenched room?",
+          "answer": "With mid and deep tones, yes — or one step lighter in a low room. Leaving a white ceiling above clay rose or oxblood walls makes the drench look unfinished."
+        },
+        {
+          "question": "What panel proportions look most architectural?",
+          "answer": "Full-height picture-frame panels with margins of at least 100mm from corners, ceiling and skirting, plus deep skirting around 150mm. Align panel widths with door architraves where possible."
+        },
+        {
+          "question": "Which drenching colours suit north-facing rooms?",
+          "answer": "Warm shades hold richness in cool north light: clay rose, oxblood and putty with a pink undertone. Deep greens and ink blues perform best with generous south light."
+        }
+      ],
+      "seo": {
+        "metaTitle": "6 Colour-Drenched Wall Panelling Ideas | Maison Élégance",
+        "metaDescription": "6 colour-drenched wall panelling ideas to copy: oxblood, putty and clay rose schemes, panel proportions, and choosing a drenching shade by light.",
+        "focusKeyword": "colour-drenched wall panelling ideas",
+        "secondaryKeywords": [
+          "wall panelling ideas",
+          "colour drenching ideas",
+          "oxblood panelled wall",
+          "putty wall panelling"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "6 Colour-Drenched Wall Panelling Ideas to Copy",
+        "pinDescription": "Oxblood, putty or clay rose — which drenching colour suits your light? Save these 6 colour-drenched wall panelling ideas and tap through for proportions and shade rules.",
+        "altText": "Deep green colour-drenched panelled wall with arched niche, ceramic vase and brass sconce above herringbone oak floor",
+        "targetBoard": "Colour-Drenched Wall Panelling Ideas",
+        "keywords": [
+          "colour drenching",
+          "wall panelling ideas",
+          "oxblood panelling",
+          "clay rose walls",
+          "panelled wall"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/209339877123162112/original",
+        "destinationPath": "/articles/colour-drenched-wall-panelling-ideas",
+        "utmCampaign": "day6-panelling",
+        "utmContent": "colour-drenched-wall-panelling-ideas",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-34",
+      "slug": "elegant-window-and-door-design-ideas",
+      "title": "6 Elegant Window and Door Design Ideas to Copy",
+      "subtitle": "Steel-framed glass doors, painted shutters, limewash reveals and privacy without darkness — openings designed as architecture.",
+      "excerpt": "Elegant window and door design ideas: steel-framed glass doors, painted timber shutters, architraves and reveals, limewash and stone, privacy with light.",
+      "categorySlug": "window-and-door-design",
+      "categoryName": "Window & Door Design",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/209340186826375168/original",
+      "heroImageAlt": "Tall arched steel-framed window in limewash wall with deep stone sill, ceramic vase and garden view",
+      "heroImageCaption": "An arched steel window in limewash: the opening as architecture.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 7,
+      "publishedAt": "2026-12-23T16:10:29Z",
+      "updatedAt": "2026-12-23T16:10:29Z",
+      "intro": [
+        "The most elegant rooms are often decided at their openings. A steel-framed door that frames the garden like a painting, shutters that stripe the afternoon light, a reveal deep enough to hold a clay pot — these are the details visitors remember and photographs cannot fake. Windows and doors are not holes in the design; they are the design.",
+        "These six ideas move from the big gesture to the millimetre: aligned openings, steel and glass to the garden, painted timber shutters, architraves and reveals, the materials that warm glass, and privacy that keeps the daylight. Start with the idea your house is missing, then check the trim section — that is where elegance is won or lost."
+      ],
+      "keyTakeaways": [
+        "Align door and window sightlines; sequence makes a house feel larger.",
+        "Steel-framed doors need a simple tall grid and serious brass hardware.",
+        "Paint shutters one step lighter than the wall, never stark white by default.",
+        "Architrave width and reveal depth decide whether an opening looks built or cut.",
+        "Repeat one sill or frame material at every opening for quiet consistency.",
+        "Screen the middle band for privacy and leave the top of the window clear."
+      ],
+      "sections": [
+        {
+          "id": "win-openings",
+          "heading": "Openings as Architecture",
+          "subheading": "Why doors and windows carry a room",
+          "body": [
+            "We tend to decorate walls and treat openings as holes in them. The most composed houses do the opposite: the doorway, the window reveal and the threshold are designed first, and furniture arranges itself around the light and the view. A tall opening with a proper architrave gives a room a vertical rhythm no artwork can match, and a deep reveal turns daylight into a gradient rather than a glare.",
+            "Look at the sequence, not the single opening. From hall to sitting room to garden, each frame should promise the next: limewash, then timber, then green. When openings align — door opposite window, window opposite garden path — the house feels larger than its plan. That alignment is free architecture, and it is why some small houses feel grand."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209340240718987264/original",
+          "imageAlt": "Tall doorway with classical architrave in limewash wall opening to a sitting room and arched garden window beyond",
+          "imageCaption": "Openings in sequence: doorway, sitting room, garden — each frame promises the next.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limewash ivory, pale oak, garden green",
+          "furnitureAndMaterials": "Plaster architrave, timber door, oak floor",
+          "lightingRecommendations": "Daylight through aligned openings; no competing ceiling light",
+          "practicalAdvice": "Align door and window sightlines before choosing furniture.",
+          "pinterestCaption": "Elegant doorway and window design ideas with limewash architraves",
+          "utmContent": "win-openings"
+        },
+        {
+          "id": "win-steel",
+          "heading": "Steel-Framed Glass Doors to the Garden",
+          "subheading": "Sightlines, thresholds and brass hardware",
+          "body": [
+            "Steel-framed glass doors work because the frame is honest: slim blackened bars, large panes, a threshold you can step over without thinking. They suit limewash and stone precisely because the contrast is graphic — soft plaster against a drawn line. Keep the grid simple. Too many small panes turn a garden door into a greenhouse; tall vertical divisions echo the panelling and door heights inside.",
+            "Hardware is where the luxury shows. Aged brass or bronze handles, a proper lever rather than a knob on a heavy leaf, and hinges that disappear. Set the threshold flush with the interior stone if levels allow, and let the exterior step be one generous slab. The door should feel like a picture frame you can walk through, not a barrier you negotiate."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209340339129942016/original",
+          "imageAlt": "Black steel-framed glass doors from inside a limewash room with limestone floor opening to a green garden",
+          "imageCaption": "Steel and glass against limewash: a drawn line around the garden.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Blackened steel, limewash, limestone, garden green",
+          "furnitureAndMaterials": "Steel doors, limestone floor, linen curtains",
+          "lightingRecommendations": "Garden daylight; sheer linen for glare without losing the view",
+          "practicalAdvice": "Keep the glazing grid tall and simple; spend on hardware.",
+          "pinterestCaption": "Steel-framed glass door ideas opening to a garden",
+          "utmContent": "win-steel"
+        },
+        {
+          "id": "win-shutters",
+          "heading": "Painted Timber Shutters",
+          "subheading": "Light filtering, deep sills and no curtains",
+          "body": [
+            "Shutters are the most architectural window treatment because they belong to the wall, not to the furnishing. Painted in a soft sage, putty or the same colour as the panelling, louvred or panelled shutters filter light in stripes, give privacy without darkness and fold back into the reveal when the view is the point. In a deep stone sill, they look as if they were always there.",
+            "Choose the shutter style by the room's register. Louvres suit bedrooms and sitting corners where light control matters hour by hour; solid raised panels suit formal rooms and colour-drenched schemes, painted to match. Avoid stark white unless the whole room is white — a tone taken from the wall colour, one step lighter, always looks more expensive."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209341486494384128/original",
+          "imageAlt": "Painted sage timber shutters half-open beside a deep stone sill and boucle sitting chair in striped light",
+          "imageCaption": "Painted shutters filter light instead of blocking it.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Sage grey, limewash, stone, boucle cream",
+          "furnitureAndMaterials": "Timber shutters, stone sill, boucle chair, wool throw",
+          "lightingRecommendations": "Striped daylight through louvres; adjust by hour",
+          "practicalAdvice": "Paint shutters one step lighter than the wall, not stark white.",
+          "pinterestCaption": "Painted timber shutter ideas with deep stone sills",
+          "utmContent": "win-shutters"
+        },
+        {
+          "id": "win-trim",
+          "heading": "Frames, Architraves and Reveals",
+          "subheading": "The trim details most people skip",
+          "body": [
+            "An elegant window is mostly trim. The architrave width, the depth of the reveal, the way the sill returns into the wall — these millimetres decide whether an opening looks built or cut. Generous architraves, 90mm and wider, give tall windows their ceremony. A splayed reveal, angled rather than square, throws more daylight into the room and softens the transition from bright glass to shaded wall.",
+            "Hardware and paint finish finish the job. Brass casement stays and fasteners, painted in the same colour as the frame or left to patina, read as jewellery at close range. Keep the reveal colour continuous with the wall in a drenched scheme, or limewash it pale to bounce light. Either is right; indecision — white reveal, cream wall, grey frame — is what looks cheap."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209341675615551488/original",
+          "imageAlt": "Arched window with limewash reveal, pale painted frame and brass casement hardware looking to olive trees",
+          "imageCaption": "Reveal, architrave and brass hardware: the trim is the design.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limewash, pale stone, aged brass, olive green",
+          "furnitureAndMaterials": "Plaster reveal, timber frame, brass hardware",
+          "lightingRecommendations": "Splayed reveals bounce daylight deeper into the room",
+          "practicalAdvice": "Decide one reveal colour story and repeat it at every opening.",
+          "pinterestCaption": "Window architrave and reveal design details in limewash",
+          "utmContent": "win-trim"
+        },
+        {
+          "id": "win-materials",
+          "heading": "Limewash, Stone and Timber Around Glass",
+          "subheading": "Materials that sit well with openings",
+          "body": [
+            "Glass is the coldest material in a room, so everything touching it should be warm. Limewash plaster with its cloudy movement, a honed stone sill that holds a clay pot, oiled timber frames that show grain — these soften the edge between inside and out. The palette is quiet on purpose: the view provides the colour, the materials provide the temperature.",
+            "Repeat one material at every opening to make the house feel considered. Stone sills throughout, or timber frames throughout, or limewash reveals throughout. Mixing all three everywhere is fine; mixing them randomly, room by room, is not. Consistency at the openings is what visitors register as quality without knowing why."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209341720616239104/original",
+          "imageAlt": "Timber-framed window in limewash wall with deep stone sill, clay pot and garden view in afternoon light",
+          "imageCaption": "Limewash, stone and timber warm the edge of the glass.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Limewash grey, oiled timber, stone, leaf green",
+          "furnitureAndMaterials": "Timber frame, stone sill, clay pot, plaster wall",
+          "lightingRecommendations": "Afternoon sun across the sill; materials glow in sequence",
+          "practicalAdvice": "Repeat one sill or frame material at every opening.",
+          "pinterestCaption": "Limewash stone and timber window design ideas",
+          "utmContent": "win-materials"
+        },
+        {
+          "id": "win-privacy",
+          "heading": "Privacy Without Darkness",
+          "subheading": "Shutters, planting and sheer linen done well",
+          "body": [
+            "Privacy is usually solved by blocking the window, which solves the light too. Better tools layer: sheer linen that glows rather than hides, shutters angled to the street, planting outside that screens at eye level while the sky stays visible. A clipped hedge or olive tree outside a tall window is privacy with a view attached.",
+            "Think in heights. Most overlooking happens at standing eye level, so screen the middle band and leave the top of the window clear for sky. Café-height shutters, a sheer that stops at the transom, or planting that reaches sill height all protect the room while daylight pours over the top. Elegance, here as everywhere, is editing what is seen rather than shutting it out."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/209341795618783232/original",
+          "imageAlt": "Tall window with sheer linen curtain, stone sill and green planting outside in soft daylight",
+          "imageCaption": "Sheer linen and planting: privacy that keeps the daylight.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Sheer ivory, stone, leaf green, boucle cream",
+          "furnitureAndMaterials": "Linen sheer, stone sill, ceramic vessels, planting",
+          "lightingRecommendations": "Filtered daylight; sheer glows instead of hiding",
+          "practicalAdvice": "Screen the middle band, leave the top of the window clear.",
+          "pinterestCaption": "Window privacy ideas with sheer linen and planting",
+          "utmContent": "win-privacy"
+        }
+      ],
+      "closingNote": "A house is judged at its thresholds: the door you push, the window you look through, the light that falls across the sill at four in the afternoon. Design those moments with the same care as the furniture and the rooms will take care of themselves. Openings are architecture — treat them that way.",
+      "relatedArticleSlugs": [
+        "colour-drenched-wall-panelling-ideas",
+        "luxury-home-exterior-ideas-facades-and-front-doors",
+        "elegant-courtyard-and-indoor-garden-ideas",
+        "architectural-interior-details-timeless-home"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Threshold",
+      "designerTips": [
+        "Photograph each opening at 4pm; the picture shows glare, privacy and trim problems at once.",
+        "Spend on door hardware before decorative objects; hands notice quality daily.",
+        "Keep one reveal colour story at every opening in the house.",
+        "A deep sill is a shelf: one clay pot and branches beat a row of ornaments.",
+        "Sheer linen should glow, not grey — choose warm ivory over blue-white."
+      ],
+      "palettePairings": [
+        {
+          "name": "Steel, limewash and limestone",
+          "palette": "Blackened steel, limewash ivory, limestone, garden green",
+          "materials": "Steel doors, plaster, stone threshold, linen sheer",
+          "note": "Graphic line against soft plaster; garden provides colour.",
+          "swatches": [
+            "#222222",
+            "#EFE8DC",
+            "#D8CBB6",
+            "#5C7350"
+          ]
+        },
+        {
+          "name": "Sage shutters and stone",
+          "palette": "Sage grey, limewash, stone, boucle cream",
+          "materials": "Painted timber shutters, stone sill, wool throw",
+          "note": "Light filtering with architectural calm.",
+          "swatches": [
+            "#9AA48F",
+            "#EFE8DC",
+            "#CBBFA9",
+            "#F2EDE3"
+          ]
+        },
+        {
+          "name": "Timber, clay and leaf green",
+          "palette": "Oiled timber, clay, limewash grey, leaf green",
+          "materials": "Timber frame, clay pot, stone sill, planting",
+          "note": "Warm materials around cold glass.",
+          "swatches": [
+            "#8A6844",
+            "#B07A5B",
+            "#D8D2C6",
+            "#4F6B45"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Are steel-framed glass doors suitable for traditional interiors?",
+          "answer": "Yes, when the grid is tall and simple and the surrounding materials are soft — limewash, stone and linen. Slim blackened steel against plaster reads as a drawn line, not an industrial intrusion."
+        },
+        {
+          "question": "What colour should painted timber shutters be?",
+          "answer": "One step lighter than the wall colour, or the same colour as panelling in a drenched scheme. Stark white shutters in a warm room usually look like an afterthought."
+        },
+        {
+          "question": "How do I get window privacy without losing light?",
+          "answer": "Screen the middle band at eye level with shutters, sheer linen or planting, and leave the top of the window clear for sky. Layered screening protects the room while daylight pours over the top."
+        },
+        {
+          "question": "Why do window reveals and architraves matter so much?",
+          "answer": "They decide whether an opening looks built or cut. Generous architraves and splayed reveals add ceremony and throw more daylight into the room; inconsistent trim colours make even expensive windows look cheap."
+        }
+      ],
+      "seo": {
+        "metaTitle": "6 Elegant Window & Door Design Ideas | Maison Élégance",
+        "metaDescription": "6 elegant window and door design ideas to copy: steel-framed glass doors, painted shutters, limewash reveals, stone sills and privacy with light.",
+        "focusKeyword": "elegant window and door design ideas",
+        "secondaryKeywords": [
+          "steel framed glass doors",
+          "painted timber shutters",
+          "window architrave ideas",
+          "limewash window reveal"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "6 Elegant Window and Door Design Ideas to Copy",
+        "pinDescription": "Steel doors, painted shutters or limewash reveals — which opening does your house need? Save these 6 elegant window and door ideas and tap through for trim and privacy rules.",
+        "altText": "Tall arched steel-framed window in limewash wall with deep stone sill, ceramic vase and garden view",
+        "targetBoard": "Elegant Window & Door Design",
+        "keywords": [
+          "window design ideas",
+          "steel framed doors",
+          "timber shutters",
+          "limewash reveal",
+          "elegant doors"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/209340186826375168/original",
+        "destinationPath": "/articles/elegant-window-and-door-design-ideas",
+        "utmCampaign": "day6-window-door",
+        "utmContent": "elegant-window-and-door-design-ideas",
         "status": "ready"
       }
     }
