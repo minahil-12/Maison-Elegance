@@ -36,7 +36,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/terms-of-use",
     "/affiliate-disclosure",
   ].map((path) => ({
-    url: buildAbsoluteUrl(path || "/"),
+    // Home loc matches the canonical exactly (Next strips the
+    // trailing slash from the homepage canonical tag).
+    url: buildAbsoluteUrl(path),
     lastModified: latestPublishedAt,
     changeFrequency: "monthly" as const,
     priority: path === "" ? 1 : 0.5,
