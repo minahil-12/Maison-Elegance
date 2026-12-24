@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Search } from "lucide-react";
-import { readCMSDatabase, searchPublishedContent } from "@/lib/cms/store";
+import {
+  getPublishedArticlesByCategory,
+  readCMSDatabase,
+  searchPublishedContent,
+} from "@/lib/cms/store";
 import { EditorialImage } from "@/components/EditorialImage";
 import { buildAbsoluteUrl } from "@/lib/pinterest";
 
@@ -36,6 +40,15 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
   const { q = "", category = "" } = await searchParams;
   const db = readCMSDatabase();
   const results = searchPublishedContent(q, category || undefined, db);
+  // Only surface populated, indexable categories: empty categories are
+  // deliberately noindex and must not be linked from search.
+  const visibleCategories = db.categories.filter(
+    (cat) =>
+      cat.indexable && getPublishedArticlesByCategory(cat.slug, db).length > 0
+  );
+  const visibleResultCategories = results.categories.filter((cat) =>
+    visibleCategories.some((visible) => visible.slug === cat.slug)
+  );
 
   return (
     <div className="bg-[#F8F5EE] py-14 sm:py-20">
@@ -69,7 +82,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
               className="border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3.5 text-sm text-[#49392E] focus:border-[#C2A77D] focus:outline-none"
             >
               <option value="">All Categories</option>
-              {db.categories.map((cat) => (
+              {visibleCategories.map((cat) => (
                 <option key={cat.slug} value={cat.slug}>
                   {cat.name}
                 </option>
@@ -91,9 +104,9 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
             {q ? ` for “${q}”` : ""}
           </p>
 
-          {results.categories.length > 0 && (
+          {visibleResultCategories.length > 0 && (
             <div className="mt-6 flex flex-wrap gap-2">
-              {results.categories.map((cat) => (
+              {visibleResultCategories.map((cat) => (
                 <Link
                   key={cat.slug}
                   href={`/categories/${cat.slug}`}

@@ -32,9 +32,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact",
     "/editorial-policy",
     "/privacy-policy",
-    "/cookie-policy",
-    "/terms-of-use",
-    "/affiliate-disclosure",
   ].map((path) => ({
     // Home loc matches the canonical exactly (Next strips the
     // trailing slash from the homepage canonical tag).
