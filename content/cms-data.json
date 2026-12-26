@@ -1716,7 +1716,96 @@
         "utmContent": "flagship_9_bathrooms",
         "status": "ready",
         "doNotPin": true
-      }
+      },
+      "quickAnswer": "The best luxury bathroom ideas treat stone, light and proportion as architecture: bookmatched Calacatta or honed travertine, a sculptural soaking tub with clear floor around it, and indirect 2700K lighting that flatters skin. Keep the palette to two stones, one warm metal and linen or walnut for softness.",
+      "comparisonTable": {
+        "title": "Nine sanctuaries, five moods: choosing your stone",
+        "columns": [
+          "Sanctuary mood",
+          "Stone and finish",
+          "Light that suits it",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Sunlit Calacatta grandeur",
+            "Polished Calacatta marble, bold grey-gold veining; champagne brass",
+            "Daylight plus 2700K sconces at mirror height",
+            "Large primary bathrooms that can carry drama"
+          ],
+          [
+            "Cream marble and walnut serenity",
+            "Bookmatched cream marble, honed; warm walnut vanity",
+            "Concealed cove light, 2700K, dimmable",
+            "Calm, hotel-like rooms used morning and night"
+          ],
+          [
+            "Mediterranean travertine arch",
+            "Honed travertine, unfilled pores softened; plaster arches",
+            "Sheer linen-filtered daylight; warm indirect uplight",
+            "Organic, sun-washed rooms with curved architecture"
+          ],
+          [
+            "Backlit honey onyx statement",
+            "Translucent golden onyx panels, backlit evenly",
+            "Backlight on a separate dimmer from task light",
+            "A single focal wall behind tub or vanity"
+          ],
+          [
+            "Obsidian and Emperador nocturne",
+            "Dark Emperador or black marble, honed to avoid glare",
+            "Amber 2400–2700K accents; low-level night light",
+            "Evening soaks and moody, cocooning ensuites"
+          ]
+        ]
+      },
+      "getTheLook": {
+        "title": "Get the look: architectural spa bathroom",
+        "items": [
+          {
+            "label": "Give the tub air",
+            "text": "Centre a 170 × 75cm freestanding soaking tub where possible and keep at least 60cm of clear floor on its long sides; sculpture needs negative space, not a tiled plinth."
+          },
+          {
+            "label": "Vanity at dressing height",
+            "text": "Set the finished vanity top at 85–90cm with integrated or vessel basins, and leave 75–90cm of width per person so two people never negotiate elbows."
+          },
+          {
+            "label": "Mirror light, not ceiling glare",
+            "text": "Flank mirrors with sconces centred near 165cm from the floor, 2700K and CRI 90+, on a dimmer; add concealed cove light for the evening soak."
+          },
+          {
+            "label": "Two stones, one metal",
+            "text": "Pair one veined hero stone (Calacatta or onyx) with one quiet honed stone (travertine or limestone), then repeat a single metal — brushed champagne brass — throughout."
+          },
+          {
+            "label": "Warmth underfoot",
+            "text": "Heated stone floors held around 24–27°C and a towel warmer within arm's reach of the tub turn a beautiful room into a daily ritual."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "What makes a bathroom feel like a luxury spa rather than just expensive?",
+          "answer": "Proportion and restraint. Large-format stone with few grout lines, a tub given clear floor around it, indirect warm light and somewhere soft — linen, walnut, heavy towels — do more than adding features. If every surface shouts, nothing feels restful."
+        },
+        {
+          "question": "Is marble practical in a primary bathroom?",
+          "answer": "Yes, with honest expectations. Marble is calcite-based, so acids etch it and it needs sealing; honed finishes hide etching far better than polished. Use it generously on walls and vanities, and consider a harder stone or porcelain for shower floors where grip matters."
+        },
+        {
+          "question": "What colour temperature should bathroom lighting be?",
+          "answer": "Around 2700K for ambient and mirror light flatters skin and warm stone; 3000K can suit crisp white marble if you prefer a cleaner morning light. Whatever you choose, keep one temperature throughout and put it on dimmers."
+        },
+        {
+          "question": "How much space does a freestanding soaking tub need?",
+          "answer": "A typical sculptural tub is about 170 × 75cm. Allow at least 60cm of clear floor beside it for access and cleaning, and check the filled weight — tub, water and bather can exceed 400kg — with your builder before ordering."
+        },
+        {
+          "question": "Can a small bathroom still feel like a spa sanctuary?",
+          "answer": "Absolutely. Run one honed stone from floor to ceiling to erase visual breaks, float the vanity to show more floor, use a frameless glass screen, and light indirectly. Small rooms reward editing: one beautiful material beats five competing ones."
+        }
+      ]
     },
     {
       "id": "art-01",
@@ -1963,7 +2052,96 @@
         "utmContent": "flagship_10_dining",
         "status": "ready",
         "doNotPin": true
-      }
+      },
+      "quickAnswer": "Luxury dining room ideas succeed on ceremony and scale: a table with 90–120cm clearance to walls, a chandelier roughly half to two-thirds its width hung 75–90cm above it, and dimmable 2700K light. Cream and gold feels regal; emerald, burgundy or chocolate bronze makes evenings feel more intimate.",
+      "comparisonTable": {
+        "title": "Ten dining styles, five directions compared",
+        "columns": [
+          "Direction",
+          "Palette and materials",
+          "Lighting character",
+          "Suits hosts who…"
+        ],
+        "rows": [
+          [
+            "Royal gold and cream",
+            "Cream panelling, gilt detail, marble or pale stone",
+            "Crystal chandelier, warm 2700K, candlelight",
+            "Love formal, celebratory dinners"
+          ],
+          [
+            "Emerald and antique gold",
+            "Deep green walls, brass, walnut, velvet",
+            "Low, pooled light; sconces on dimmers",
+            "Entertain in the evening and want intimacy"
+          ],
+          [
+            "Chocolate brown and bronze",
+            "Mocha-brown walls, bronze, cognac leather",
+            "Amber 2400–2700K glow, shaded pendants",
+            "Prefer moody, contemporary warmth"
+          ],
+          [
+            "Pearl white and crystal",
+            "Pearl whites, glass, polished stone, silver",
+            "Bright but layered; avoid cool white bulbs",
+            "Host lunches and love a luminous room"
+          ],
+          [
+            "Royal blue and silver",
+            "Ink blue, silver leaf, grey marble",
+            "Crisp 2700–3000K with candle warmth",
+            "Want classic drama with a cooler edge"
+          ]
+        ]
+      },
+      "getTheLook": {
+        "title": "Get the look: dining room scale and ceremony",
+        "items": [
+          {
+            "label": "Clearance first",
+            "text": "Allow 90cm minimum, ideally 120cm, between table edge and wall or sideboard so chairs pull out and guests circulate without turning sideways."
+          },
+          {
+            "label": "Chandelier proportion",
+            "text": "Choose a fitting about one-half to two-thirds the table's width, hung 75–90cm above the tabletop — low enough to pool light, high enough to see across."
+          },
+          {
+            "label": "Rug that holds the room",
+            "text": "Size the rug so it extends 60–75cm beyond the table on all sides; chair legs should stay on it even when pulled out."
+          },
+          {
+            "label": "Seat width and comfort",
+            "text": "Allow about 60cm of table edge per guest, chairs with a seat height near 46cm, and arms only at the ends unless the table is generously wide."
+          },
+          {
+            "label": "Evening light",
+            "text": "Dimmable 2700K overhead light plus candles or shaded sconces at seated eye level; faces should glow, the ceiling should not."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "How big should a chandelier be over a dining table?",
+          "answer": "About one-half to two-thirds the width of the table, hung 75–90cm above its surface. For long tables, two smaller pendants spaced evenly often look better and light every seat more evenly than one oversized fitting."
+        },
+        {
+          "question": "What colour temperature is best for a dining room?",
+          "answer": "2700K, on a dimmer, is the flattering standard for food, skin and warm materials. Cooler light makes cream rooms grey and dinners feel like meetings; add candles or shaded sconces for the last layer."
+        },
+        {
+          "question": "How much clearance does a dining table need?",
+          "answer": "At least 90cm from table edge to wall so chairs can pull out, and closer to 120cm where people need to walk behind seated guests. Measure with chairs occupied, not pushed in — that is the room you actually host in."
+        },
+        {
+          "question": "Do dark dining rooms like emerald or burgundy feel smaller?",
+          "answer": "They feel more intimate, which dining rooms reward. Colour-drenching walls, ceiling and trim in one deep tone removes visual breaks, and warm low light makes the room glow rather than shrink. Save pale palettes for lunch-heavy rooms."
+        },
+        {
+          "question": "What rug size works under a dining table?",
+          "answer": "One that extends 60–75cm beyond the table on every side, so chair legs stay on the rug when pulled out. Flatweave or low pile in wool survives chairs and spills far better than deep pile."
+        }
+      ]
     },
     {
       "id": "art-02",
@@ -3046,7 +3224,96 @@
         "status": "ready",
         "doNotPin": true
       },
-      "closingNote": "A private spa bathroom is not built from fixtures but from restraint: one stone, one metal, concealed light, and water presented two ways — still for soaking, falling for steam. Get those four decisions right and the room will calm you before you even run the bath."
+      "closingNote": "A private spa bathroom is not built from fixtures but from restraint: one stone, one metal, concealed light, and water presented two ways — still for soaking, falling for steam. Get those four decisions right and the room will calm you before you even run the bath.",
+      "quickAnswer": "A private spa bathroom feels luxurious when friction disappears: a 170cm soaking tub, a steam shower with a 45cm stone bench, heated floors, carved niches and concealed 2700K cove light. Large-format honed travertine, floating walnut and brushed champagne brass keep those twelve ideas calm rather than busy.",
+      "comparisonTable": {
+        "title": "Private spa features compared: impact versus space",
+        "columns": [
+          "Feature",
+          "Spa effect",
+          "Space it needs",
+          "Watch out for"
+        ],
+        "rows": [
+          [
+            "Freestanding limestone soaking tub",
+            "The sculptural centrepiece; slow, deep soaks",
+            "About 170 × 75cm plus 60cm clear beside it",
+            "Filled weight and floor loading; filler reach"
+          ],
+          [
+            "Steam shower with stone bench",
+            "Daily reset; eases muscles and sinuses",
+            "Ideally 120 × 90cm minimum, fully sealed",
+            "Vapour-proofing, sloped ceiling, generator access"
+          ],
+          [
+            "Heated stone floors",
+            "Barefoot comfort from the first step",
+            "Any footprint; best under stone or tile",
+            "Warm-up time; pair with a programmable thermostat"
+          ],
+          [
+            "Concealed LED cove lighting",
+            "Evening glow without visible fittings",
+            "A shadow gap or niche depth of 5–10cm",
+            "Keep to 2700K and dimmable, or it reads clinical"
+          ],
+          [
+            "Floating walnut vanity",
+            "Visual lightness; easier floor cleaning",
+            "75–90cm width per basin; wall reinforcement",
+            "Integrated stone basins need precise templating"
+          ]
+        ]
+      },
+      "getTheLook": {
+        "title": "Get the look: the private spa, measured",
+        "items": [
+          {
+            "label": "Soaking tub",
+            "text": "Choose a 170 × 75cm stone or stone-composite tub with a floor- or wall-mounted filler you can reach from inside; a hand shower makes rinsing hair and cleaning far easier."
+          },
+          {
+            "label": "Steam shower",
+            "text": "Plan at least 120 × 90cm, a bench about 45cm high and 35–40cm deep, a 25–30cm rainfall head, and a ceiling sloped so condensate runs to a wall, not onto you."
+          },
+          {
+            "label": "Carved niches",
+            "text": "Recess niches 30–40cm high and about 10cm deep within easy reach of shower and tub; align their base with a grout line so they read as architecture."
+          },
+          {
+            "label": "Light in layers",
+            "text": "Concealed 2700K cove light for soaking, sconces near 165cm at the mirror for grooming, and a low night light so midnight visits never mean full brightness."
+          },
+          {
+            "label": "Textiles with weight",
+            "text": "Heavy cotton towels (600gsm or above), a wool bath mat and robes on hooks — not a rail — finish the room the way hotels do: everything within reach."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "What is the single most effective private spa upgrade?",
+          "answer": "Heated floors, surprisingly. They change how the room feels every single morning, cost less than a steam system, and make stone — the material that gives spa bathrooms their calm — comfortable barefoot. Lighting on dimmers is a close second."
+        },
+        {
+          "question": "Do I need a steam shower to call it a spa bathroom?",
+          "answer": "No. A deep soaking tub, a generous rainfall shower with a bench, warm floors and layered light deliver most of the ritual. Steam is wonderful if you will use it weekly; otherwise the money is better spent on stone and joinery."
+        },
+        {
+          "question": "Why honed travertine rather than polished marble?",
+          "answer": "Honed travertine is matte, grippy and forgiving: it hides water marks and etching that polished stone advertises, and its warm, porous texture is exactly the quiet backdrop a spa needs. Seal it, and embrace gentle patina."
+        },
+        {
+          "question": "How do I stop a spa bathroom feeling cold and minimal?",
+          "answer": "Add one warm organic material per view — walnut, linen shades, a wool mat, one humidity-loving plant — and keep light at 2700K. Minimal becomes serene when temperature, texture and scent are considered, not just surfaces."
+        },
+        {
+          "question": "What maintenance does brushed champagne brass need?",
+          "answer": "Very little if it is unlacquered: wipe with a soft cloth and let it patina unevenly where hands touch it. Avoid abrasive or acidic cleaners, which strip the finish you paid for."
+        }
+      ]
     },
     {
       "id": "art-06",
@@ -3874,7 +4141,96 @@
         "utmContent": "modern_kitchens_10",
         "status": "ready"
       },
-      "closingNote": "Lasting kitchen luxury begins with circulation space, honest stone, and warm layered lighting: leave generous clearance around every island, choose one stone and let it lead, and light the worktop, the room, and the evening separately."
+      "closingNote": "Lasting kitchen luxury begins with circulation space, honest stone, and warm layered lighting: leave generous clearance around every island, choose one stone and let it lead, and light the worktop, the room, and the evening separately.",
+      "quickAnswer": "Modern luxury kitchen designs pair one hero stone — bookmatched marble or quiet quartz running from island to splashback — with concealed appliances, fluted walnut and layered light. Allow 105–120cm around the island, 30–38cm knee overhang for seating, and 3000K, CRI 90+ task lighting softened by 2700K pendants.",
+      "comparisonTable": {
+        "title": "Luxury kitchen layouts compared",
+        "columns": [
+          "Layout",
+          "Works best for",
+          "Space it asks for",
+          "The trade-off"
+        ],
+        "rows": [
+          [
+            "Waterfall stone island",
+            "Sculptural focal point; casual seating",
+            "Island at least 240cm long; 105–120cm clearances",
+            "Stone cost and weight; knee space must be planned"
+          ],
+          [
+            "Double-island layout",
+            "Entertaining cooks; prep plus serving zones",
+            "A genuinely large room, roughly 5m+ wide",
+            "Can feel like a showroom if finishes are cold"
+          ],
+          [
+            "Butler's pantry",
+            "Keeping the main kitchen serene while hosting",
+            "A separate room or deep alcove off the kitchen",
+            "Budget and plumbing for a second sink zone"
+          ],
+          [
+            "Concealed scullery / fluted walnut",
+            "Architecture-first calm; appliances hidden",
+            "Full-height joinery walls, pocket or pivot doors",
+            "Integrated appliances cost more and need ventilation planning"
+          ],
+          [
+            "Bright kitchen with brass accents",
+            "Daylight lovers; classic-meets-modern taste",
+            "Generous windows; pale stone and cabinetry",
+            "Pale surfaces show every crumb between cleans"
+          ]
+        ]
+      },
+      "getTheLook": {
+        "title": "Get the look: the modern luxury kitchen, measured",
+        "items": [
+          {
+            "label": "Island clearances",
+            "text": "Keep 105–120cm between island and opposing cabinets — about 107cm (42 inches) for one cook, 122cm (48 inches) where two cook together — so doors and dishwashers open freely."
+          },
+          {
+            "label": "Seating overhang",
+            "text": "Allow 30–38cm of knee overhang and about 60cm width per stool; support stone overhangs beyond 30cm with concealed brackets, not hope."
+          },
+          {
+            "label": "Pendant height",
+            "text": "Hang island pendants 75–90cm above the worktop, spaced evenly along its length, on a dimmer separate from task lighting."
+          },
+          {
+            "label": "Worktop and lighting spec",
+            "text": "Finished worktop height around 90–92cm; under-cabinet task light at 3000K, CRI 90+, so food and stone colours read true, with 2700K ambient light for evenings."
+          },
+          {
+            "label": "One hero material",
+            "text": "Run a single stone from island to splashback — bookmatched Calacatta Viola for drama, quiet quartz for calm — and let walnut and brass play supporting roles."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "What makes a kitchen look luxurious rather than just expensive?",
+          "answer": "Restraint and continuity: one hero stone carried from island to splashback, cabinetry that reads as architecture, appliances concealed, and lighting in layers. Expensive kitchens add features; luxurious ones remove visual noise."
+        },
+        {
+          "question": "How much clearance should there be around a kitchen island?",
+          "answer": "105–120cm is the comfortable range. Industry guidance is about 107cm (42 inches) for a single cook's work aisle and 122cm (48 inches) for two cooks. Less than 90cm and appliance doors start fighting each other."
+        },
+        {
+          "question": "Marble or quartz for a luxury island?",
+          "answer": "Marble — especially bookmatched Calacatta Viola — offers veining no quartz fully imitates, but it etches with acids and needs sealing. Quartz is near-maintenance-free and calmer visually. Choose marble for sculpture, quartz for serenity, quartzite if you want natural stone with better stain resistance."
+        },
+        {
+          "question": "What lighting temperature works best in a kitchen?",
+          "answer": "3000K with CRI 90+ for task zones, so food and stone colours stay honest, layered with 2700K pendants and ambient light for evenings. One temperature everywhere either feels clinical or makes prep work harder."
+        },
+        {
+          "question": "Is a butler's pantry worth it?",
+          "answer": "If you entertain often, yes: it hides prep mess, small appliances and washing-up so the main kitchen stays composed for guests. If space is tight, a concealed scullery wall of fluted walnut achieves much of the same calm."
+        }
+      ]
     },
     {
       "id": "art-09",
@@ -4027,7 +4383,96 @@
         "status": "ready",
         "doNotPin": true
       },
-      "closingNote": "A cream and beige living room is never really about the absence of colour — it is about everything colour usually hides: texture, light, proportion, and the quiet confidence of natural materials. Start with one tactile anchor, layer in stone and warm wood, and let the room deepen a shade at a time."
+      "closingNote": "A cream and beige living room is never really about the absence of colour — it is about everything colour usually hides: texture, light, proportion, and the quiet confidence of natural materials. Start with one tactile anchor, layer in stone and warm wood, and let the room deepen a shade at a time.",
+      "quickAnswer": "A cream and beige living room looks expensive through texture, not matching: warm ivory limewash, bouclé, Belgian linen, travertine and pale oak, anchored by walnut or bronze. Layer at least four tactile finishes, hang drapery high, and light it at 2700K so creams stay honeyed, never grey or washed out.",
+      "comparisonTable": {
+        "title": "Cream and beige textures: what each material does",
+        "columns": [
+          "Material",
+          "Tone and texture",
+          "Its role in the room",
+          "Care and watch-outs"
+        ],
+        "rows": [
+          [
+            "Ivory bouclé upholstery",
+            "Warm ivory, nubby looped wool-blend",
+            "Softens the seating; the room's tactile hero",
+            "Vacuum with upholstery nozzle; keep from direct sun"
+          ],
+          [
+            "Belgian linen drapery",
+            "Natural beige, slubbed and matte",
+            "Filters light; adds height when hung high",
+            "Expect gentle creasing — that is its charm"
+          ],
+          [
+            "Warm ivory limewash",
+            "Cloudy ivory around #F5EFE6, chalky depth",
+            "Walls that glow rather than glare",
+            "Apply in cross-hatch coats; touch-ups blend well"
+          ],
+          [
+            "Travertine and limestone",
+            "Pale stone, cool and smooth",
+            "Contrast against soft textiles; tables, plinths",
+            "Seal; coasters for acidic drinks"
+          ],
+          [
+            "Pale oak with walnut anchor",
+            "Honeyed oak plus one darker walnut piece",
+            "Warmth and grounding so neutrals don't float",
+            "Oil or wax periodically; avoid orange-toned stains"
+          ]
+        ]
+      },
+      "getTheLook": {
+        "title": "Get the look: cream and beige without the flatness",
+        "items": [
+          {
+            "label": "Four textures minimum",
+            "text": "Combine bouclé, linen, limewash and stone in one tonal family — cream around #F5EFE6 to beige around #D8C3A5 — so the eye reads richness, not one flat colour."
+          },
+          {
+            "label": "Drapery hung high",
+            "text": "Mount pleated linen 15–20cm above the window frame (or at ceiling line) and let it just kiss the floor; width should be about twice the window for soft, full folds."
+          },
+          {
+            "label": "Rug a shade deeper",
+            "text": "Choose a nubby wool rug one shade deeper than the sofa, sized so front legs of all seating sit on it — typically 200 × 300cm or larger in a main living room."
+          },
+          {
+            "label": "Cushion gradient",
+            "text": "Layer 55cm cushions behind 50cm ones in a gradient from ivory to camel, mixing linen, wool and one velvet, rather than a matching set."
+          },
+          {
+            "label": "Honeyed light",
+            "text": "Light at 2700K with brass and alabaster fittings on dimmers; cooler bulbs turn cream grey, which is where neutral rooms go to feel cheap."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "How do I stop a cream and beige living room looking flat?",
+          "answer": "Texture and one dark anchor. Layer at least four tactile finishes — bouclé, linen, limewash, stone, wool — in the same warm tonal family, then ground it with walnut, bronze or charcoal so the neutrals have something to glow against."
+        },
+        {
+          "question": "What paint colour works best for cream walls?",
+          "answer": "A warm ivory with yellow-red undertones, around #F5EFE6, ideally in limewash for cloudy depth. Bright blue-white paint is the usual culprit when cream rooms feel cold or clinical."
+        },
+        {
+          "question": "Is bouclé practical for a family sofa?",
+          "answer": "More than it looks: the looped weave hides crumbs and creasing, and wool-blend bouclé is naturally resilient. Choose a tight loop, vacuum weekly with an upholstery nozzle, and keep a washable throw where the dog actually sits."
+        },
+        {
+          "question": "How high should curtains hang in a neutral living room?",
+          "answer": "As high as the room allows — 15–20cm above the frame or at the ceiling line — with hems just kissing the floor and roughly double fullness. In pale linen this single change adds more perceived height than any furniture swap."
+        },
+        {
+          "question": "What lighting temperature suits cream and beige rooms?",
+          "answer": "2700K, dimmable, in brass or alabaster fittings. It keeps creams honeyed in the evening; 4000K 'daylight' bulbs drain warm neutrals to grey and undo the whole palette."
+        }
+      ]
     },
     {
       "id": "art-10",
@@ -4701,7 +5146,74 @@
           "question": "How do I test a colour properly before committing?",
           "answer": "Paint two coats on a 60 × 60 cm sample board, move it around the room over 48 hours, and check it in morning light, midday light and under your evening lamps. Compare it against your flooring and largest upholstery piece, not against a white swatch card. If it holds in all three lights, it will hold for years."
         }
-      ]
+      ],
+      "quickAnswer": "Timeless luxury interior colour palettes are built on warm undertones, not trends: layered cream and ivory, greige, emerald, ink navy, burgundy, cognac and mocha brown, lifted by unlacquered brass. Use roughly 60% ground, 30% supporting tone and 10% accent, then test large samples in morning and 2700–3000K evening light.",
+      "comparisonTable": {
+        "title": "Five timeless palettes at a glance",
+        "columns": [
+          "Palette",
+          "Representative ground tone",
+          "Pairs beautifully with",
+          "Mood and best room"
+        ],
+        "rows": [
+          [
+            "Cream, ivory and warm white",
+            "Warm ivory around #F3EAD8",
+            "Walnut, travertine, unlacquered brass, bouclé",
+            "Serene and luminous; living rooms, bedrooms"
+          ],
+          [
+            "Greige and mushroom",
+            "Warm greige around #B8A99A",
+            "Pale oak, linen, honed limestone, bronze",
+            "Quiet luxury; open-plan spaces needing calm"
+          ],
+          [
+            "Emerald and deep forest green",
+            "Deep emerald around #0F3D2E",
+            "Brass, cognac leather, cream marble",
+            "Jewel depth; studies, dining rooms, libraries"
+          ],
+          [
+            "Navy and ink blue",
+            "Ink navy around #1B2A4A",
+            "Warm white, tan leather, aged brass",
+            "Classic and cocooning; bedrooms, reading rooms"
+          ],
+          [
+            "Burgundy, cognac and mocha brown",
+            "Mocha brown around #6F4E37; burgundy #5C1F24",
+            "Cream upholstery, walnut, champagne bronze",
+            "Rich evening warmth; dining and sitting rooms"
+          ]
+        ]
+      },
+      "getTheLook": {
+        "title": "Get the look: palette discipline in practice",
+        "items": [
+          {
+            "label": "Start with undertone",
+            "text": "Hold paint chips against your flooring and largest upholstery piece; warm grounds (cream #F3EAD8, greige #B8A99A) should share the same yellow-red warmth as your wood and stone."
+          },
+          {
+            "label": "Use 60-30-10 loosely",
+            "text": "About 60% ground on walls and large surfaces, 30% supporting tone in upholstery and drapery, 10% accent in metal, art or one chair — proportion guidance, not paint-by-numbers."
+          },
+          {
+            "label": "Test at real scale",
+            "text": "Paint two coats on a 60 × 60cm board and live with it for 48 hours, checking morning daylight, midday and evening lamps at 2700–3000K before committing."
+          },
+          {
+            "label": "One metal family",
+            "text": "Unlacquered brass or antique gold for warm palettes; champagne bronze bridges warm and cool rooms. Repeat it in lighting, hardware and frames so the accent reads intentional."
+          },
+          {
+            "label": "Mocha as the bridge",
+            "text": "Mocha brown (around #6F4E37) sits between burgundy and cognac: use it in leather, walnut-stained wood or velvet to deepen cream rooms without the starkness of black."
+          }
+        ]
+      }
     },
     {
       "id": "art-13",
