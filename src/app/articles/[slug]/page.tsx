@@ -48,7 +48,7 @@ function renderInlineLinks(text: string) {
  */
 function renderBoldLeadIn(text: string) {
   const trimmed = text.trim();
-  const labelled = trimmed.match(/^(.{2,60}?)(\s*:\s+|\s*—\s*)(.+)$/s);
+  const labelled = trimmed.match(/^(.{2,60}?)(\s*:\s+|\s*—\s*)([\s\S]+)$/);
   if (labelled && labelled[1].trim().split(/\s+/).length <= 8) {
     const separator = labelled[2].includes(":") ? ": " : " — ";
     return (
