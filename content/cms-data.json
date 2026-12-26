@@ -930,6 +930,42 @@
         "analog-collections"
       ],
       "indexable": true
+    },
+    {
+      "slug": "curtain-and-drapery-ideas",
+      "name": "Curtain & Drapery Ideas",
+      "shortLabel": "Curtains",
+      "seoTitle": "Curtain & Drapery Ideas | Maison Élégance",
+      "metaDescription": "Elegant curtain and drapery ideas: pinch-pleat linen, velvet tiebacks, Roman shades, sheers, silk, pattern and hardware rules that look expensive.",
+      "intro": "Drapery is where a room gains its softness, its height and much of its expense. Here we treat curtains as architecture in cloth: pinch-pleat linen hung floor to ceiling, velvet swept to a tieback in one clean curve, tailored Roman shades, sheers that give privacy without stealing light, silk controlled with interlining, pattern kept calm, and hardware chosen like jewellery. Nine ideas, with the fullness ratios, hanging heights and hem lengths that separate tailored from merely hung.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/210354495530467328/original",
+      "heroImageAlt": "Tall arched window with warm taupe linen wave-fold curtains and sheer voile above a curved travertine bench with ceramic vase of olive branches",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "styling",
+      "relatedCategorySlugs": [
+        "window-and-door-design",
+        "wall-panelling-and-colour-drenching",
+        "elegant-rug-ideas"
+      ],
+      "indexable": true
+    },
+    {
+      "slug": "elegant-rug-ideas",
+      "name": "Elegant Rug Ideas",
+      "shortLabel": "Elegant Rugs",
+      "seoTitle": "Elegant Rug Ideas | Maison Élégance",
+      "metaDescription": "Elegant rug ideas that make a room: faded vintage Persians, layered jute and wool, pile and fibre choices, pattern scale, sizing rules, pads and care.",
+      "intro": "A rug is architecture laid flat — it draws the boundary of the seating, sets the palette and decides whether a room feels hushed or hard. Here we work from the floor up: why size comes before pattern, the faded vintage Persian and how to tell hand-knotted from printed, layering jute under wool with the border-width rule, choosing pile and fibre for real traffic, pattern scale and colour, the sizing measurements most people undershoot, and the pads, rotation and care that let a good rug wear in rather than wear out.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/210355063720247296/original",
+      "heroImageAlt": "Ivory and muted sage Oushak-style wool rug with large-scale floral motifs under a curved cream boucle sofa and travertine plinth table, ivory panelling and brass floor lamp behind",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "styling",
+      "relatedCategorySlugs": [
+        "natural-materials-and-textures",
+        "interior-colour-palettes",
+        "curtain-and-drapery-ideas"
+      ],
+      "indexable": true
     }
   ],
   "colourPalettes": [
@@ -9796,6 +9832,664 @@
         "destinationPath": "/articles/gallery-wall-ideas",
         "utmCampaign": "day8-gallery",
         "utmContent": "gallery-wall-ideas",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-day9-curtain",
+      "slug": "elegant-curtain-and-drapery-ideas",
+      "title": "9 Elegant Curtain Ideas That Look Expensive",
+      "subtitle": "Pinch-pleat linen, velvet tiebacks, tailored Roman shades, sheers and silk — nine curtain ideas with the fullness, height and hem rules that make them look expensive.",
+      "excerpt": "9 elegant curtain ideas that look expensive: pinch-pleat linen, velvet with a tieback, Roman shades, sheers, silk, pattern, hardware and measuring rules.",
+      "categorySlug": "curtain-and-drapery-ideas",
+      "categoryName": "Curtain & Drapery Ideas",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/210354495530467328/original",
+      "heroImageAlt": "Tall arched window with warm taupe linen wave-fold curtains and sheer voile above a curved travertine bench with ceramic vase of olive branches",
+      "heroImageCaption": "Taupe linen, sheer voile and an arched window: drapery treated as architecture in cloth.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 9,
+      "publishedAt": "2026-12-26T11:17:10Z",
+      "updatedAt": "2026-12-26T11:17:10Z",
+      "intro": [
+        "Curtains look expensive for three reasons, and none of them is the price of the fabric: enough cloth, hung high enough, finished at the right length. Generous fullness — two to two-and-a-half times the width of the rod — gives folds that fall in deep, regular columns instead of a flat sheet. A rod mounted close to the ceiling, or at least 15 to 20 centimetres above the frame, lends the window height it may not have. And a hem that just kisses the floor, or puddles by a deliberate two to five centimetres, reads as tailored where a hem hovering ten centimetres short reads as a mistake. Get those three decisions right and even plain linen looks bespoke.",
+        "These nine elegant curtain ideas move from principle to particulars: why drapery decides a room, pinch-pleat linen floor to ceiling, velvet swept to a tieback, the tailored Roman shade, sheers done properly, silk and its convincing understudies, pattern without noise, hardware chosen like jewellery, and the measuring check that prevents every expensive error. Save the look your window is asking for, then read its measurements before ordering a metre of cloth — that order is what separates a copied photograph from curtains that actually fall beautifully."
+      ],
+      "keyTakeaways": [
+        "Fullness is the luxury: two to two-and-a-half times the rod width for curtains, up to three times for sheers.",
+        "Hang high and wide — rod near the ceiling, extending 20 to 30 centimetres beyond the frame each side.",
+        "Hems should kiss the floor or puddle a deliberate 2 to 5 centimetres; never hover short.",
+        "Lining and interlining give fabric its weight, protect it from sun and make folds fall in columns.",
+        "Tiebacks sit about one-third of the drop up from the hem, so velvet falls in one elegant curve.",
+        "Test fabric in morning and evening light on the real window before committing to a full drop."
+      ],
+      "sections": [
+        {
+          "id": "cur-why-drapery",
+          "heading": "1. Why Drapery Decides a Room",
+          "subheading": "Fabric, fullness and hanging height — in that order",
+          "body": [
+            "Drapery is the largest expanse of cloth in most rooms, which is why it quietly decides whether the space feels finished. Walls give colour, furniture gives shape, but curtains give softness and verticality: they draw the eye upward, frame the light and absorb the echo that makes hard rooms feel stark. A window dressed with skimpy, low-hung panels shrinks the architecture around it. The same window with full, ceiling-height drapery makes the ceiling seem higher, the glass wider and the whole room calmer — before a single cushion is chosen.",
+            "Three decisions do the work. Fabric first: a matte, natural-looking weave — linen, wool, cotton velvet — reads expensive because it holds light softly rather than shining back at it. Fullness second: flat fabric equal to the rod width looks mean; two to two-and-a-half times that width falls in the deep folds of a tailored curtain. Height third: mount the rod as close to the ceiling as the architecture allows and extend it 20 to 30 centimetres beyond each side of the frame, so open curtains stack against wall, not glass. If the window itself is part of the project, our guide to [elegant window and door design](/articles/elegant-window-and-door-design-ideas) covers the frames and glazing these curtains deserve."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210354615420452864/original",
+          "imageAlt": "Three unlabelled drapery fabrics draped over a dark bronze rod: oatmeal linen, deep teal velvet and champagne silk beside a ceramic vessel on travertine",
+          "imageCaption": "Linen, velvet and silk judged by weight and sheen: fabric is the first decision.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Oatmeal linen, deep teal, champagne, dark bronze, travertine",
+          "furnitureAndMaterials": "Linen, velvet and silk fabric lengths, bronze rod, ceramic vessel, travertine ledge",
+          "lightingRecommendations": "Judge fabric in raking daylight; weave and sheen show themselves at an angle",
+          "practicalAdvice": "Budget for 2 to 2.5 times fullness and hang the rod high and wide.",
+          "pinterestCaption": "Elegant curtain fabric ideas in linen velvet and silk",
+          "utmContent": "cur-why-drapery"
+        },
+        {
+          "id": "cur-pinch-pleat-linen",
+          "heading": "2. Pinch-Pleat Linen, Floor to Ceiling",
+          "subheading": "The serene classic, and the puddle rule that keeps it tailored",
+          "body": [
+            "Pinch-pleat linen is the curtain equivalent of a well-cut white shirt: structured at the top, relaxed everywhere else. Groups of two or three pleats are stitched into the heading at regular intervals — roughly every 10 to 13 centimetres of finished width — so the fabric falls in even columns rather than gathering randomly. In oatmeal or ivory Belgian-style linen, lined with cotton sateen and layered over a sheer voile, it suits almost any architecture, from a bay window with a window seat to a tall arched opening. The linen's natural slub keeps the formality human.",
+            "Length is where this look is won or lost. For a tailored finish, the hem should kiss the floor: finishing within a centimetre of the boards, so the pleats land rather than hover. A gentle puddle — two to five centimetres of extra length breaking softly on the floor — suits romantic, low-traffic rooms; ten to fifteen centimetres is a deliberate, dressy pool that needs steaming and patience, and anything beyond that simply looks unmeasured. Hang the rod high, extend it beyond the frame, and let a slim dark-bronze or aged-brass rod with simple finials do the jewellery work quietly."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210354652053504000/original",
+          "imageAlt": "Oatmeal linen pinch-pleat curtains on a slim dark bronze rod in a bay window with sheer voile, boucle window seat and oak floor",
+          "imageCaption": "Pinch-pleat linen in a bay: pleats in even columns, hems kissing the oak floor.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Oatmeal linen, ivory voile, dark bronze, warm oak, cream boucle",
+          "furnitureAndMaterials": "Linen curtains, sheer voile, bronze rod, boucle window seat, oak floorboards",
+          "lightingRecommendations": "Soft daylight through voile keeps linen serene rather than stark",
+          "practicalAdvice": "Puddle 2 to 5 centimetres for tailored romance; kiss the floor elsewhere.",
+          "pinterestCaption": "Pinch pleat linen curtain ideas floor to ceiling",
+          "utmContent": "cur-pinch-pleat-linen"
+        },
+        {
+          "id": "cur-velvet-tieback",
+          "heading": "3. Velvet With a Tieback",
+          "subheading": "Weight, lining and the single-curve drape",
+          "body": [
+            "Velvet is drapery at its most theatrical, and its secret is weight. Cotton or viscose velvet in a deep, saturated colour — burgundy-plum, forest, ink — absorbs light instead of reflecting it, so folds read as shadow and highlight rather than shine. That depth only appears when the curtain is properly made: lined, ideally interlined with a soft cotton blanket layer, so each fold has the body to fall in a column and hold a curve. Unlined velvet, by contrast, collapses against the glass and shows every seam of light through its pile.",
+            "The tieback creates the silhouette. Place the holdback roughly one-third of the drop up from the hem — about 80 to 100 centimetres from the floor on a standard ceiling — and set it 10 to 15 centimetres out from the frame, so the swept fabric clears the glass. Swept to that point, velvet falls in one long diagonal curve from rod to holdback, then drops straight to the floor; too high and it looks pinched, too low and the curve sags. Pair deep velvet with the panelled walls in our [colour-drenched wall panelling guide](/articles/colour-drenched-wall-panelling-ideas) and the room gains the enveloping quality that makes evening light feel candlelit."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210354754428076032/original",
+          "imageAlt": "Deep burgundy-plum velvet curtain swept to a simple aged-brass holdback over cream sheer, beside ivory panelling and a walnut table with stone bowl",
+          "imageCaption": "Burgundy velvet on a brass holdback: one curve from rod to tieback, then a straight fall.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Burgundy-plum velvet, cream sheer, aged brass, ivory panelling, walnut",
+          "furnitureAndMaterials": "Velvet drapery, sheer voile, brass holdback, walnut table, stone bowl",
+          "lightingRecommendations": "Warm evening light deepens velvet; avoid harsh downlights on the pile",
+          "practicalAdvice": "Interline velvet and place holdbacks one-third of the drop up from the hem.",
+          "pinterestCaption": "Velvet curtain ideas with brass tieback holdback",
+          "utmContent": "cur-velvet-tieback"
+        },
+        {
+          "id": "cur-roman-shade",
+          "heading": "4. The Tailored Roman Shade",
+          "subheading": "Jacquard, stripes and trim measured like tailoring",
+          "body": [
+            "A Roman shade is the tailored jacket of window dressing: flat, precise, folding up into neat horizontal pleats that stack at the top of the window. It suits smaller windows, kitchens and studies where full curtains would overwhelm, and it shows off fabrics that would be lost in deep folds — a botanical jacquard, a wide woven stripe, a small geometric weave. Mounted outside the frame, extending about five centimetres beyond each side and starting 10 to 15 centimetres above it, a Roman shade makes the window itself look larger and lets the fabric, not the mechanism, be the visible event.",
+            "The bespoke details are measurements. Trim tape, if you use it, looks most considered inset five to eight centimetres from the edge rather than stitched exactly on it, where it can wobble. Allow 20 to 30 centimetres of stack height when the shade is raised, so it clears the top of the glass instead of covering a strip of view. Line it — blackout where sleep matters, standard lining elsewhere — and layer it over sheer panels or slim linen curtains when the window needs softness as well as structure. A well-made Roman shade should hang dead flat when down; ripples mean the fabric was cut off-grain."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210354790247432192/original",
+          "imageAlt": "Tailored Roman shade in cream linen with wide muted terracotta stripes raised in neat folds above a walnut sill with ceramic jug and olive sprig",
+          "imageCaption": "A striped Roman shade, raised in even folds: tailoring for the window.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Cream linen, muted terracotta, walnut, garden green, warm ivory",
+          "furnitureAndMaterials": "Striped linen Roman shade, walnut sill, ceramic jug, olive sprig",
+          "lightingRecommendations": "Daylight from below the raised shade keeps stripes fresh, not stark",
+          "practicalAdvice": "Inset trim 5 to 8 centimetres; allow 20 to 30 centimetres of stack height.",
+          "pinterestCaption": "Tailored Roman shade ideas with striped linen",
+          "utmContent": "cur-roman-shade"
+        },
+        {
+          "id": "cur-sheers",
+          "heading": "5. Sheers Done Properly",
+          "subheading": "Privacy without losing the light",
+          "body": [
+            "Sheers are the hardest-working curtains in the house and the most often undersold. A good voile — cotton, linen-blend or fine polyester with a matte finish — filters glare, softens a hard view and gives daytime privacy while keeping the room luminous. The failures are always the same: fabric too shiny, fullness too skimpy, length too short. Sheers need more cloth than opaque curtains, not less: two-and-a-half to three times the rod width, so the folds themselves create the privacy, layer upon translucent layer.",
+            "Choose the weight by the job. A fine voile suits a garden-facing room where the view is the point and only glare needs taming. A heavier linen sheer or a double layer — voile behind, lined curtain in front — suits street-facing windows, where silhouettes matter after dark; remember that any sheer becomes transparent from outside once lamps are lit inside, so bedrooms still need an opaque layer or a lined shade behind. Hang sheers on a slim ceiling track or the inner of a double rod, finish them a centimetre clear of the floor so they float, and the light they deliver will make every other colour in the room look better."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210354831993339904/original",
+          "imageAlt": "Floor-to-ceiling ivory sheer voile curtains with generous folds diffusing daylight over pale oak floor beside a cream linen chaise",
+          "imageCaption": "Ivory voile at three-times fullness: privacy built from folds, light kept.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory voile, pale oak, cream linen, soft garden green",
+          "furnitureAndMaterials": "Sheer voile curtains, ceiling track, linen chaise, oak floorboards",
+          "lightingRecommendations": "Sheers earn their keep in bright rooms; test glare at midday",
+          "practicalAdvice": "Use 2.5 to 3 times fullness for sheers and finish 1 centimetre clear of the floor.",
+          "pinterestCaption": "Sheer curtain ideas for privacy and soft light",
+          "utmContent": "cur-sheers"
+        },
+        {
+          "id": "cur-silk",
+          "heading": "6. Silk and Silk-Look Drapery",
+          "subheading": "Sheen control, interlining and where each belongs",
+          "body": [
+            "Silk drapery is evening dress for a window: a woven sheen that pools light in soft bands down each fold and makes plain colour look luminous. In champagne, oyster or pale gold, interlined so the folds have body, it belongs in halls, studies and sitting rooms that come alive under lamps. Its weaknesses are real, though — silk fades and weakens in strong sun, watermarks if it gets wet, and shows every crease — so it wants a north-facing or shaded window, a protective lining, and a household that will not be dragging it through puddles of condensation.",
+            "The modern understudies are convincing. Silk-look fabrics in polyester, Tencel or viscose blends now reproduce the slub and soft sheen without the fragility, at a fraction of the cost, and they tolerate sun and steam far better. Whichever you choose, sheen is a lighting decision: hold the fabric up at the actual window in morning and evening light, because a champagne that glows at dusk can glare at noon. Interlining is non-negotiable for both — it is the difference between folds that fall like liquid and fabric that hangs like a sheet. Pair silk with the fibres in our [natural materials and textures guide](/articles/natural-materials-and-textures-luxury-home) for a room that feels layered rather than shiny."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210354864989929472/original",
+          "imageAlt": "Champagne silk curtains with soft sheen and deep folds beside a tall window at dusk, brass lamp with linen shade and boucle armchair",
+          "imageCaption": "Champagne silk at dusk: sheen pooled in bands down interlined folds.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Champagne silk, cream boucle, aged brass, travertine, dusk blue",
+          "furnitureAndMaterials": "Silk curtains, boucle armchair, travertine table, brass lamp with linen shade",
+          "lightingRecommendations": "Silk glows under warm lamps; keep it out of harsh direct sun",
+          "practicalAdvice": "Interline silk and silk-look alike; test sheen at the window morning and evening.",
+          "pinterestCaption": "Silk curtain ideas with interlined folds at dusk",
+          "utmContent": "cur-silk"
+        },
+        {
+          "id": "cur-pattern",
+          "heading": "7. Pattern Without Noise",
+          "subheading": "Botanical and stripe scales that stay elegant",
+          "body": [
+            "Patterned curtains fail when the motif is timid: a small, busy repeat that reads as visual static from across the room. Elegant pattern commits. A large-scale botanical — blooms and leaves spanning 60 to 90 centimetres of repeat — behaves like artwork, its shapes legible even where folds break them up. A wide woven stripe, bands of eight centimetres or more in two calm tones, gives rhythm without fuss. Either way, the palette should be drawn from the room: two or three colours already present in walls, rug or upholstery, so the curtains join the scheme instead of auditioning for it.",
+            "Practicalities decide whether pattern looks bespoke. The repeat must be matched across both curtains so motifs align at the centre meeting point, which means ordering extra fabric — allow at least one full repeat per drop. Pattern also needs calm company: plain upholstery, a quiet rug, one metal repeated. If the walls already carry pattern or strong colour, let the curtains be the plain voice instead; our [colour-drenched wall panelling ideas](/articles/colour-drenched-wall-panelling-ideas) show how a single saturated wall colour pairs with unpatterned linen. One patterned voice per room, speaking at full scale, is the whole rule."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210354905729204224/original",
+          "imageAlt": "Large-scale muted indigo and ivory block-print floral curtains framing a tall window with cream sheer, stone plinth and ceramic vase of eucalyptus",
+          "imageCaption": "Indigo block-print florals at full scale: pattern as artwork, company kept calm.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Muted indigo, ivory, cream sheer, warm oak, eucalyptus green",
+          "furnitureAndMaterials": "Printed floral curtains, sheer voile, stone plinth, ceramic vase, oak floor",
+          "lightingRecommendations": "Even daylight keeps large motifs legible through the folds",
+          "practicalAdvice": "Choose 60 to 90 centimetre repeats and match motifs across the pair.",
+          "pinterestCaption": "Patterned curtain ideas in indigo floral print",
+          "utmContent": "cur-pattern"
+        },
+        {
+          "id": "cur-hardware",
+          "heading": "8. Hardware: Rods, Finials and Holdbacks",
+          "subheading": "Metals, diameters and mounting that flatter the cloth",
+          "body": [
+            "Hardware is the jewellery of drapery, and like jewellery it should be chosen deliberately and worn sparingly. Aged brass warms linen and velvet alike; dark bronze gives pale curtains definition; brushed nickel suits cooler, contemporary schemes; matte black is graphic and best in small doses. Whatever the metal, diameter matters: a rod of 25 to 35 millimetres looks substantial across a wide window, while a skinny 16-millimetre rod sags visually and literally. Finials — ball, cylinder, or a simple end cap — should echo something else in the room, a lamp stem or a door handle, and then stop.",
+            "Mounting is where hardware earns its money. Brackets should project 10 to 15 centimetres from the wall so folds clear sills, radiators and skirting without crushing. Rings add a tailored, traditional rhythm and let pinch pleats hang from small hooks at exactly the right height; a wave-fold track gives the clean, hotel-like ripple that suits contemporary rooms. Double rods carry sheer and opaque layers together, the sheer on the inner rod. And plan the stack: open curtains need 25 to 35 centimetres of wall each side to gather against, which is why rods extend beyond the frame. Our [window and door design guide](/articles/elegant-window-and-door-design-ideas) covers how frames and hardware proportions work together."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210354942911709184/original",
+          "imageAlt": "Close detail of aged-brass curtain rod with ball finial, rings and bracket above ivory linen pinch-pleat curtain against ivory panelling",
+          "imageCaption": "Aged brass, rings and a ball finial: hardware as jewellery, worn sparingly.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Aged brass, ivory linen, warm ivory panelling",
+          "furnitureAndMaterials": "Brass rod, ball finial, curtain rings and bracket, linen pinch-pleat curtain",
+          "lightingRecommendations": "Raking side light shows metal finish and pleat structure best",
+          "practicalAdvice": "Choose 25 to 35 millimetre rods; project brackets 10 to 15 centimetres.",
+          "pinterestCaption": "Curtain hardware ideas brass rod rings and finial",
+          "utmContent": "cur-hardware"
+        },
+        {
+          "id": "cur-measuring",
+          "heading": "9. Measuring and the Final Check",
+          "subheading": "Fullness ratios, hem lengths and testing in real light",
+          "body": [
+            "Every expensive curtain mistake is a measuring mistake made earlier. Work in this order: decide the rod position first — height near the ceiling, width extending 20 to 30 centimetres beyond the frame each side — then measure the drop from the underside of the rings or track to the floor, not from the rod itself, and deduct for the heading style your maker specifies. Multiply the rod width by your fullness ratio, two to two-and-a-half for opaque curtains and up to three for sheers, and add pattern repeats and hem allowances before ordering. A metal tape, a second pair of eyes and measurements written in centimetres prevent nearly all of it.",
+            "Then test before you commit. Drape the largest fabric sample you can get over the actual window for a full day: linen that was serene at breakfast can turn grey by four, and a velvet that seemed daring in the shop is often perfect at home, where light is warmer. Check the fabric against the floor and the rug it will hang beside — our [elegant rug ideas](/articles/elegant-rug-ideas) help the two largest textiles in a room agree — and confirm the hem plan: kiss the floor, puddle two to five centimetres, or float a centimetre clear for sheers. Steam or dress the folds once hung, training them with soft ties for a few days, and the curtains will keep the columns you paid for."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210354984556953600/original",
+          "imageAlt": "Unlabelled drapery fabric swatches in ivory linen, sage velvet and champagne silk draped over a limestone window sill with a brass curtain ring",
+          "imageCaption": "Swatches on the real sill, judged in morning and evening light before ordering.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory linen, sage velvet, champagne silk, limestone, aged brass",
+          "furnitureAndMaterials": "Fabric swatches, limestone sill, brass curtain ring, garden view",
+          "lightingRecommendations": "Test samples at breakfast, noon and under lamps before committing",
+          "practicalAdvice": "Measure from ring underside to floor; order fullness, repeats and hems included.",
+          "pinterestCaption": "How to measure curtains fullness and hem length",
+          "utmContent": "cur-measuring"
+        }
+      ],
+      "closingNote": "Curtains are where a room gains its height, its softness and much of its expense — and almost all of it is decided by measurements rather than money. Enough cloth, hung high and wide, lined for weight, finished at a deliberate length, and tested in your own light: do those five things and the fabric you choose, linen or velvet, silk or sheer, will look like it was made for the window. Because, in every way that matters, it was.",
+      "relatedArticleSlugs": [
+        "elegant-window-and-door-design-ideas",
+        "colour-drenched-wall-panelling-ideas",
+        "natural-materials-and-textures-luxury-home",
+        "elegant-rug-ideas"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Workroom",
+      "designerTips": [
+        "Steam curtains once hung, then tie the folds softly for three days to train permanent columns.",
+        "Paint the wall behind sheer curtains a shade lighter; the voile will glow instead of greying.",
+        "Match curtain lining colour across a whole floor so windows read consistently from outside.",
+        "Let one metal lead: rod, holdbacks and lamp stems in the same finish, then stop.",
+        "Keep a labelled offcut of every fabric with its dye lot; future repairs will thank you."
+      ],
+      "palettePairings": [
+        {
+          "name": "Oatmeal linen, bronze and oak",
+          "palette": "Oatmeal, ivory, dark bronze, warm oak",
+          "materials": "Linen pinch pleats, sheer voile, bronze rod, boucle seat",
+          "note": "The serene classic; texture carries the colour.",
+          "swatches": [
+            "#D8C7AE",
+            "#EFE8DC",
+            "#4A3A2E",
+            "#B08A5E"
+          ]
+        },
+        {
+          "name": "Burgundy velvet and brass",
+          "palette": "Burgundy-plum, cream, aged brass, walnut",
+          "materials": "Velvet drapery, sheer voile, brass holdback, walnut table",
+          "note": "Evening drama kept elegant by ivory panelling.",
+          "swatches": [
+            "#5E1224",
+            "#F2EAD9",
+            "#B08D57",
+            "#5A4030"
+          ]
+        },
+        {
+          "name": "Champagne silk and boucle",
+          "palette": "Champagne, cream, travertine, dusk blue",
+          "materials": "Silk curtains, boucle armchair, travertine, brass lamp",
+          "note": "Sheen and matte texture in balance at dusk.",
+          "swatches": [
+            "#D9BE94",
+            "#EFE6D8",
+            "#CBB99E",
+            "#5B6B7E"
+          ]
+        },
+        {
+          "name": "Indigo floral and ivory",
+          "palette": "Muted indigo, ivory, warm oak, eucalyptus",
+          "materials": "Block-print curtains, sheer voile, stone plinth, ceramic",
+          "note": "Large-scale pattern with calm company.",
+          "swatches": [
+            "#44557A",
+            "#EFE8DC",
+            "#B08A5E",
+            "#8A9A7B"
+          ]
+        }
+      ],
+      "budgetVsLuxury": [
+        {
+          "element": "Pinch-pleat linen",
+          "budget": "Ready-made linen-look panels, two-times fullness, hung high on a slim bronze rod with rings.",
+          "luxury": "Bespoke Belgian linen, interlined, hand-finished pleats and hems measured to kiss the floor."
+        },
+        {
+          "element": "Velvet and tiebacks",
+          "budget": "Cotton-velvet ready-mades with standard lining, simple brass holdbacks at the one-third point.",
+          "luxury": "Silk-viscose velvet, blanket interlining, tassel tiebacks and holdbacks cast to match the rod."
+        },
+        {
+          "element": "Roman shades",
+          "budget": "Made-to-measure striped linen shade, standard lining, mounted outside the frame.",
+          "luxury": "Hand-finished jacquard shade with inset trim tape, blackout interlining and motorised lift."
+        },
+        {
+          "element": "Sheers and silk",
+          "budget": "Matte voile at three-times fullness on a ceiling track; silk-look panels, interlined.",
+          "luxury": "Linen sheers on a double brass rod; genuine silk drapery with protective lining, professionally dressed."
+        },
+        {
+          "element": "Hardware and fitting",
+          "budget": "25-millimetre rod with ball finials, brackets projected clear of the sill, folds trained at home.",
+          "luxury": "Bespoke 35-millimetre rod, finials matched to door furniture, fitter-dressed folds and stack-back planned."
+        }
+      ],
+      "faq": [
+        {
+          "question": "How much fabric do curtains need to look expensive?",
+          "answer": "Fullness is the main signal of quality: two to two-and-a-half times the rod width for opaque curtains, and two-and-a-half to three times for sheers. That volume lets fabric fall in deep, regular folds instead of stretching flat across the glass."
+        },
+        {
+          "question": "How high and wide should a curtain rod be hung?",
+          "answer": "As high as the architecture allows — close to the ceiling, or at least 15 to 20 centimetres above the frame — and extending 20 to 30 centimetres beyond each side of the window, so open curtains stack against the wall and leave the glass clear."
+        },
+        {
+          "question": "Should curtains touch the floor or puddle?",
+          "answer": "A tailored hem kisses the floor within a centimetre. A gentle puddle of two to five centimetres suits romantic, low-traffic rooms; ten to fifteen centimetres is a deliberate dressy pool. Sheers should float about a centimetre clear. Hems hovering well short of the floor always look unmeasured."
+        },
+        {
+          "question": "Where should a curtain tieback or holdback sit?",
+          "answer": "Roughly one-third of the drop up from the hem — about 80 to 100 centimetres from the floor on a standard ceiling — and 10 to 15 centimetres out from the frame, so the fabric falls in one long curve from rod to holdback, then straight to the floor."
+        },
+        {
+          "question": "What curtain fabric looks most expensive?",
+          "answer": "Matte, natural-looking weaves with weight: lined linen, cotton velvet and interlined silk or silk-look fabrics. The expense comes less from the fibre than from fullness, lining and length — generous cloth, hung high, finished deliberately, reads bespoke at many price points."
+        }
+      ],
+      "seo": {
+        "metaTitle": "9 Elegant Curtain Ideas | Maison Élégance",
+        "metaDescription": "9 elegant curtain ideas that look expensive: pinch-pleat linen, velvet tiebacks, Roman shades, sheers, silk, pattern and hardware rules.",
+        "focusKeyword": "elegant curtain ideas",
+        "secondaryKeywords": [
+          "curtain ideas",
+          "pinch pleat linen curtains",
+          "velvet curtains",
+          "Roman shade ideas"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "9 Elegant Curtain Ideas That Look Expensive",
+        "pinDescription": "Pinch-pleat linen, velvet swept to a tieback or a tailored Roman shade — which curtains make a room look expensive? Save these 9 elegant curtain ideas and tap through for fullness, height and hem rules.",
+        "altText": "Tall arched window with warm taupe linen wave-fold curtains and sheer voile above a curved travertine bench with ceramic vase of olive branches",
+        "targetBoard": "Curtain & Drapery Ideas",
+        "keywords": [
+          "elegant curtain ideas",
+          "pinch pleat curtains",
+          "velvet drapery",
+          "Roman shade ideas",
+          "sheer curtains"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/210354495530467328/original",
+        "destinationPath": "/articles/elegant-curtain-and-drapery-ideas",
+        "utmCampaign": "day9-curtain",
+        "utmContent": "elegant-curtain-and-drapery-ideas",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "art-day9-rug",
+      "slug": "elegant-rug-ideas",
+      "title": "7 Elegant Rug Ideas That Make a Room",
+      "subtitle": "Faded vintage Persians, layered jute and wool, pile and fibre choices, pattern scale and the sizing rules — seven elegant rug ideas that make a room feel finished from the floor up.",
+      "excerpt": "7 elegant rug ideas that make a room: faded vintage Persians, layered jute and wool, pile and fibre choices, pattern scale, sizing rules, pads and care.",
+      "categorySlug": "elegant-rug-ideas",
+      "categoryName": "Elegant Rug Ideas",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/210355063720247296/original",
+      "heroImageAlt": "Ivory and muted sage Oushak-style wool rug with large-scale floral motifs under a curved cream boucle sofa and travertine plinth table, ivory panelling and brass floor lamp behind",
+      "heroImageCaption": "The rug as foundation: large enough for the furniture, calm enough for everything above it.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 8,
+      "publishedAt": "2026-12-26T11:17:10Z",
+      "updatedAt": "2026-12-26T11:17:10Z",
+      "intro": [
+        "A faded vintage rug with one corner turned, or jute layered under ivory wool — which of these actually makes a room, and which merely decorates it? The honest answer is that the rug decides the room before anything sits on it: its size draws the boundary of the seating, its pattern sets the palette, and its pile determines whether the space feels hushed or hard. Get the rug right and ordinary furniture looks considered; get it wrong — too small, too busy, wrong fibre — and even beautiful pieces look as though they are waiting for the room to begin.",
+        "These seven elegant rug ideas work from the floor up: why size comes before pattern, the faded vintage Persian and how to tell hand-knotted from printed, layering jute under wool with the border-width rule, choosing pile and fibre for how a space is really used, pattern scale and colour, the sizing measurements most people undershoot, and the pads, rotation and care that keep a good rug handsome. Save the idea your floor is asking for, then check its measurements before you order — a rug is the one purchase where a tape measure matters more than taste."
+      ],
+      "keyTakeaways": [
+        "Size before pattern: a rug should hold at least the front legs of every seat, ideally all of them.",
+        "A faded vintage Persian brings rust, indigo and history; check the back and fringe to spot a printed imitation.",
+        "Layering works when 30 to 45 centimetres of the bottom rug shows as an even border on every side.",
+        "Wool pile for comfort, flatweave for dining chairs and doors, jute and sisal for texture in dry rooms.",
+        "Large-scale, low-contrast pattern calms a room; small busy pattern energises — and dates — it.",
+        "A felt pad, quarterly rotation and shade from harsh sun add years to any rug."
+      ],
+      "sections": [
+        {
+          "id": "rug-foundation",
+          "heading": "1. The Rug Is the Room's Foundation",
+          "subheading": "Size before pattern, always",
+          "body": [
+            "Think of a rug as architecture laid flat. It is the floor plan of the conversation: it tells the sofa where to sit, the armchairs how close to gather, and the eye where one zone ends and another begins. A rug that is too small does the opposite — furniture floats around it like boats around a raft, each piece technically in the room but none of them belonging to each other. This is why experienced designers choose the rug's dimensions before its pattern, and often before the sofa itself.",
+            "The working rule is generous: every seat's front legs on the rug at minimum, all four legs if the room allows, with the rug extending 20 to 30 centimetres beyond the sofa's ends and leaving an even border of floor — roughly 30 to 60 centimetres — between rug edge and wall. In practice that means a 240 by 340 centimetre rug for most sitting arrangements, not the 160 by 230 that shops display and homes regret. If the budget will not stretch to the size in wool, buy the size in a humbler fibre; a large jute rug looks more elegant than a small silk one, every time."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210355109282971648/original",
+          "imageAlt": "Very large warm ivory wool rug with fine tonal border holding all furniture legs, cream boucle armchair and walnut side tables, even margin of honey oak floorboards around it",
+          "imageCaption": "The foundation test: every leg on the rug, an even border of floor beyond it.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm ivory, honey oak, cream boucle, walnut",
+          "furnitureAndMaterials": "Ivory wool rug, boucle armchair, walnut tables, ceramic vessels",
+          "lightingRecommendations": "Soft daylight to read the rug's true tone against the floor",
+          "practicalAdvice": "Front legs on at minimum; extend 20-30cm beyond the sofa ends.",
+          "pinterestCaption": "Large ivory wool rug sizing ideas for elegant rooms",
+          "utmContent": "rug-foundation"
+        },
+        {
+          "id": "rug-vintage-persian",
+          "heading": "2. The Faded Vintage Persian",
+          "subheading": "Rust and indigo, and telling hand-knotted from printed",
+          "body": [
+            "No rug brings instant soul like a faded vintage Persian. Decades of light and footsteps soften its reds to terracotta, its navy to soft indigo, its ivory to bone, until the pattern reads as atmosphere rather than ornament. It is the great reconciler: under linen sofas it adds warmth, beside walnut and brass it adds age, and against plain walls it supplies the colour story the room was missing. A central medallion suits a symmetrical arrangement; an all-over Heriz or Tabriz pattern is more forgiving under furniture that moves.",
+            "Telling the real thing from a printed imitation takes thirty seconds. Turn a corner over: a hand-knotted rug shows the same pattern on the back, slightly less crisp, with individual knots visible; a print is blank or blurred underneath. Check the fringe — on a genuine piece it is the warp threads themselves, knotted and uneven, not a strip sewn on afterwards. Look for gentle irregularity in the pattern and a low, worn pile that changes tone as you walk around it. Fading is a virtue here, damage is not: accept worn pile, refuse moth holes, brittle edges and repairs you can feel with a fingertip."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210355161137152000/original",
+          "imageAlt": "Overhead detail of a faded vintage hand-knotted Persian rug centre medallion in deep indigo, rust and ivory with intricate floral pattern and knotted fringe on dark walnut herringbone floor",
+          "imageCaption": "The faded vintage Persian: pattern softened by decades into atmosphere.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Deep indigo, rust, terracotta, ivory, walnut",
+          "furnitureAndMaterials": "Hand-knotted wool Persian rug, walnut herringbone floor",
+          "lightingRecommendations": "Raking light reveals pile wear and the rug's tonal shift",
+          "practicalAdvice": "Check the back and fringe: pattern through, fringe as warp threads.",
+          "pinterestCaption": "Faded vintage Persian rug ideas in rust and indigo",
+          "utmContent": "rug-vintage-persian"
+        },
+        {
+          "id": "rug-layered",
+          "heading": "3. Layered Jute and Wool",
+          "subheading": "Texture pairing and the border-width rule",
+          "body": [
+            "Layering is the stylist's answer to two problems at once: the beautiful rug that is too small, and the room that feels flat. A large, inexpensive natural-fibre base — jute, sisal or seagrass — supplies the generous footprint, while a smaller wool rug on top supplies pattern, colour and softness exactly where feet land. The contrast is the pleasure: coarse woven texture framing a finer pile, the way a linen mount frames a print. It is also the most forgiving way to use a vintage rug whose size never quite matched the room.",
+            "The border-width rule keeps it intentional: aim for 30 to 45 centimetres of the bottom rug showing on every side, evenly. Less than 20 centimetres looks like an accident; more than 60 and the top rug floats. Keep the two rugs' edges parallel, never at an angle, and put a thin non-slip pad between the layers so the top rug does not creep — a few strips of rug tape at the corners help on flatweaves. Mind the combined thickness at door swings, and remember jute dislikes moisture, so this pairing belongs in dry rooms, not beside a bath or a garden door. For the wider family of woven textures, see our guide to [natural materials and textures](/articles/natural-materials-and-textures-luxury-home)."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210355203533176832/original",
+          "imageAlt": "Layered rugs at floor level, natural sisal flatweave beneath a smaller faded dusty-blue and ivory striped wool kilim with an even sisal border, cream boucle ottoman edge above",
+          "imageCaption": "Layered with intent: an even border of sisal framing the wool above.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Natural sisal, dusty blue, ivory, cream boucle",
+          "furnitureAndMaterials": "Sisal flatweave, striped wool kilim, boucle ottoman",
+          "lightingRecommendations": "Window light across both textures to show the contrast",
+          "practicalAdvice": "Show 30-45cm of the bottom rug evenly; pad between layers.",
+          "pinterestCaption": "Layered jute and wool rug ideas with border rule",
+          "utmContent": "rug-layered"
+        },
+        {
+          "id": "rug-pile-fibre",
+          "heading": "4. Wool, Flatweave, Jute",
+          "subheading": "Choosing pile and fibre for how a space is actually used",
+          "body": [
+            "Fibre is a decision about daily life disguised as a decision about looks. Wool is the aristocrat for good reason: it is naturally resilient, so pile springs back from furniture dents; it resists soiling and releases dirt when vacuumed; and it regulates humidity, feeling warm in winter and cool in summer. A medium pile of 8 to 12 millimetres suits sitting rooms and bedrooms, while a low, dense pile survives halls. Silk and viscose blends glow beautifully and water-mark if you look at them sternly — reserve them for low-traffic rooms and accept professional cleaning.",
+            "Flatweaves — kilims, dhurries, cotton weaves — have no pile to crush, which makes them the correct answer under dining tables, where chairs slide in and out a thousand times, and under doors with minimal clearance. Jute, sisal and seagrass bring unmatched texture at modest prices but are rough underfoot, shed fibres early on, and stain permanently with water, so they belong under furniture rather than beside sinks. The honest test is traffic: count the journeys across the rug each day, and choose the fibre that will still look handsome after ten thousand of them."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210355248093462528/original",
+          "imageAlt": "Three rolled rugs leaning against an ivory limewash wall showing thick cream wool pile, striped terracotta and sage flatweave kilim, and chunky natural jute braid textures",
+          "imageCaption": "Pile and fibre up close: wool for comfort, flatweave for chairs, jute for texture.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Cream wool, terracotta, sage, natural jute, limewash",
+          "furnitureAndMaterials": "Wool pile, flatweave kilim and jute rugs, oak floor",
+          "lightingRecommendations": "Side light raking across fibres to judge texture honestly",
+          "practicalAdvice": "Match fibre to traffic: wool to sit on, flatweave to slide chairs on.",
+          "pinterestCaption": "Wool flatweave and jute rug textures compared",
+          "utmContent": "rug-pile-fibre"
+        },
+        {
+          "id": "rug-pattern-colour",
+          "heading": "5. Pattern Scale and Colour",
+          "subheading": "Anchoring a palette without overwhelming it",
+          "body": [
+            "Pattern scale is the volume control of a room. Large-scale motifs — the oversized, widely spaced florals of an Oushak, a broad stripe, a single bold border — read as calm even when the colours are rich, because the eye rests between the shapes. Small, dense pattern does the opposite: it buzzes, it hides crumbs admirably, and it dates quickly. In a room with patterned curtains or upholstery, choose a rug whose motif is at least twice the scale of the next pattern, or drop to a tonal texture and let the fabrics sing.",
+            "For colour, work from the rug outward or not at all. A rug contains dozens of tones; pull two or three of them up into cushions, throws and art, and the room will look composed rather than matched. Low-contrast palettes — ivory, sage and blush; indigo faded into grey-blue — forgive changing light and changing taste, while a saturated ground demands commitment from everything above it. This is where a rug earns its keep alongside [timeless colour palettes](/articles/10-timeless-luxury-interior-colour-palettes): choose the palette in the rug, and the rest of the room has somewhere to stand. Always view a sample at home, morning and evening; shop lighting lies about reds in particular."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210355287578640384/original",
+          "imageAlt": "Large-scale soft blush, sage and ivory Oushak wool rug with oversized widely spaced floral motifs under a cream linen sofa and round marble side table, pale oak floor at edge",
+          "imageCaption": "Large scale, low contrast: pattern that calms rather than competes.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Blush, sage, ivory, cream linen, pale oak",
+          "furnitureAndMaterials": "Oushak wool rug, linen sofa, marble side table",
+          "lightingRecommendations": "Judge colour morning and evening before committing",
+          "practicalAdvice": "Rug motif at least twice the scale of any other pattern nearby.",
+          "pinterestCaption": "Large scale Oushak rug pattern and colour ideas",
+          "utmContent": "rug-pattern-colour"
+        },
+        {
+          "id": "rug-sizing-rules",
+          "heading": "6. Sizing Rules That Never Look Mean",
+          "subheading": "The measurements most people undershoot",
+          "body": [
+            "Almost every disappointing rug is one size too small, bought to a price rather than a plan. Tape the outline on the floor with painter's tape before ordering and live with it for a day: you will see instantly whether the armchair legs land on or off, and whether the border of floor looks even or apologetic. As a starting grid, sitting rooms want 240 by 340 centimetres or larger; under a dining table, add at least 60 centimetres on every side so chairs stay on the rug when pulled out — 75 centimetres is kinder — which usually means 300 by 400 centimetres for a table seating eight.",
+            "Bedrooms flatter a rug that extends 60 to 90 centimetres beyond each side and the foot of the bed, so bare feet land on wool, not boards; two runners either side achieve the same comfort for less. In halls, leave 10 to 15 centimetres of floor each side of a runner and run it as long as the architecture allows, stopping short of door swings. And when the right size in the right pattern does not exist, layering over a large natural base, or having a carpet remnant bound to measure, beats shrinking the plan. Mean is a size, not a budget."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210355329853030400/original",
+          "imageAlt": "Generously sized warm taupe wool rug with fine ivory border extending well beyond the legs of a cream boucle sofa and oak armchair, even margin of light oak floorboards to panelled wall",
+          "imageCaption": "Generous sizing: legs fully on, border of floor even, nothing mean.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Warm taupe, ivory, cream boucle, light oak",
+          "furnitureAndMaterials": "Taupe wool rug, boucle sofa, oak armchair",
+          "lightingRecommendations": "Even daylight to check the floor margin reads consistently",
+          "practicalAdvice": "Tape the outline first; add 60-75cm around a dining table.",
+          "pinterestCaption": "Rug sizing rules that never look too small",
+          "utmContent": "rug-sizing-rules"
+        },
+        {
+          "id": "rug-care-pads",
+          "heading": "7. Care, Pads and Rotation",
+          "subheading": "Underlay, sun fade, and keeping edges handsome",
+          "body": [
+            "A good pad is the cheapest luxury in this entire guide. A dense felt pad, cut 2 to 3 centimetres smaller than the rug on every side so it never peeks out, adds cushioning that makes a thin rug feel expensive, stops creep on hard floors, absorbs the grit that otherwise saws at the rug's backing, and protects the floor beneath. On carpet, choose a pad made for carpet-to-rug grip; on stone and wood, felt with a natural rubber backing. Skip the thin waffle mesh sold at tills — it crumbles, sticks, and can mark varnished floors.",
+            "Then, small habits, kept. Rotate the rug 180 degrees every six months so light and footsteps wear it evenly; harsh direct sun will fade even good wool, so sheer curtains earn their place here — our companion guide to [elegant curtain and drapery ideas](/articles/elegant-curtain-and-drapery-ideas) covers filtering light without losing it. Vacuum weekly on suction only, never a beater bar on fringe, and comb fringe straight with your fingers rather than vacuuming it into knots. Blot spills immediately, never rub, and have wool professionally cleaned every two to three years. A rug cared for this way does not wear out; it wears in, which is the whole point."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210355374232961024/original",
+          "imageAlt": "Corner of an ivory and soft grey wool rug lifted to reveal a thick cream felt rug pad underneath on warm oak floorboards, woven back and bound edge visible, natural-bristle brush beside",
+          "imageCaption": "The felt pad: cushioning, grip and protection in one hidden layer.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory, soft grey, cream felt, warm oak",
+          "furnitureAndMaterials": "Wool rug, felt pad, natural-bristle brush, oak floor",
+          "lightingRecommendations": "Filter harsh sun with sheers to slow fading",
+          "practicalAdvice": "Pad cut 2-3cm smaller than the rug; rotate every six months.",
+          "pinterestCaption": "Rug pad and care ideas for wool rugs",
+          "utmContent": "rug-care-pads"
+        }
+      ],
+      "closingNote": "A rug is the room's handshake — the first thing feet feel and the last thing the eye leaves. Choose it large, choose its fibre for the life it will actually live, let its colours set the palette, and care for it in small, regular ways. Do that, and the rug will do what the best foundations do: hold everything above it so gracefully that the room simply feels right, and only you will know why.",
+      "relatedArticleSlugs": [
+        "natural-materials-and-textures-luxury-home",
+        "colour-drenched-wall-panelling-ideas",
+        "10-timeless-luxury-interior-colour-palettes",
+        "elegant-curtain-and-drapery-ideas"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Floor Up",
+      "designerTips": [
+        "Tape the rug's outline on the floor and live with it for a day before ordering any size.",
+        "Buy the size in a humbler fibre rather than the fibre in a smaller size.",
+        "Pull cushion and throw colours from the rug's secondary tones, not its ground colour.",
+        "Order the largest sample offered and walk on it barefoot, morning and evening.",
+        "Keep a spare felt pad rolled away; a fresh pad revives a tired rug instantly."
+      ],
+      "palettePairings": [
+        {
+          "name": "Ivory Oushak, sage and boucle",
+          "palette": "Ivory, muted sage, cream boucle, travertine",
+          "materials": "Oushak wool rug, boucle sofa, travertine plinth, brass",
+          "note": "The calm foundation for panelled, light-filled rooms.",
+          "swatches": [
+            "#EFE8DC",
+            "#9AA88F",
+            "#F2EAD9",
+            "#D8CBB6"
+          ]
+        },
+        {
+          "name": "Vintage indigo, rust and walnut",
+          "palette": "Deep indigo, rust, terracotta, walnut",
+          "materials": "Hand-knotted Persian rug, walnut herringbone, aged brass",
+          "note": "Collected warmth under linen and plain walls.",
+          "swatches": [
+            "#2E3A56",
+            "#A85B3C",
+            "#C07A52",
+            "#6B4A33"
+          ]
+        },
+        {
+          "name": "Sisal, dusty blue and stone",
+          "palette": "Natural sisal, dusty blue, ivory, pale stone",
+          "materials": "Sisal flatweave, striped wool kilim, boucle ottoman",
+          "note": "Layered texture with a cool, coastal restraint.",
+          "swatches": [
+            "#C9B18C",
+            "#8FA6B8",
+            "#F5F1E8",
+            "#D8CBB6"
+          ]
+        },
+        {
+          "name": "Blush, sage and pale oak",
+          "palette": "Soft blush, sage, ivory, pale oak",
+          "materials": "Large-scale floral wool rug, linen sofa, marble table",
+          "note": "Low-contrast pattern that forgives changing light.",
+          "swatches": [
+            "#D9B8AC",
+            "#9AA88F",
+            "#EFE8DC",
+            "#C8A87E"
+          ]
+        }
+      ],
+      "budgetVsLuxury": [
+        {
+          "element": "The rug itself",
+          "budget": "Large jute, sisal or bound carpet remnant in the correct size, layered with a smaller wool piece.",
+          "luxury": "Hand-knotted wool Oushak or vintage Persian, chosen in person for tone and wear."
+        },
+        {
+          "element": "Fibre and pile",
+          "budget": "Flatweave kilim or cotton dhurrie; hard-wearing and honest under chairs and doors.",
+          "luxury": "Dense New Zealand wool pile, or wool with silk highlights in low-traffic rooms."
+        },
+        {
+          "element": "Sizing",
+          "budget": "Standard large size plus a natural-fibre base layer to reach the footprint.",
+          "luxury": "Bespoke dimensions woven or cut and bound to the room's exact plan."
+        },
+        {
+          "element": "Pad and fitting",
+          "budget": "Dense felt pad cut 2-3cm smaller than the rug, laid yourself.",
+          "luxury": "Custom-cut pad fitted by the rug dealer, with edges secured and fringe dressed."
+        },
+        {
+          "element": "Care",
+          "budget": "Weekly suction vacuuming, rotation every six months, immediate blotting of spills.",
+          "luxury": "Professional cleaning every two to three years and specialist repair of edges and fringe."
+        }
+      ],
+      "faq": [
+        {
+          "question": "How big should a rug be in a sitting room?",
+          "answer": "Large enough for at least the front legs of every seat, ideally all four, extending 20 to 30 centimetres beyond the sofa's ends with an even 30 to 60 centimetre border of floor to the walls. For most arrangements that means 240 by 340 centimetres or larger; tape the outline on the floor for a day before ordering."
+        },
+        {
+          "question": "How can I tell a hand-knotted vintage rug from a printed imitation?",
+          "answer": "Turn a corner over: a hand-knotted rug shows the same pattern on the back with individual knots visible, while a print is blank or blurred underneath. Genuine fringe is the warp threads themselves, knotted and slightly uneven, not a strip sewn on afterwards."
+        },
+        {
+          "question": "How much of the bottom rug should show when layering?",
+          "answer": "Aim for 30 to 45 centimetres showing on every side, evenly, with the two rugs' edges parallel. Less than 20 centimetres looks accidental and more than 60 makes the top rug float; a thin non-slip pad between the layers stops creep."
+        },
+        {
+          "question": "Wool, flatweave or jute — which fibre should I choose?",
+          "answer": "Wool pile for comfort and resilience where you sit and walk barefoot, flatweave where chairs slide or doors clear by millimetres, and jute or sisal for texture under furniture in dry rooms, since natural fibres stain permanently with water."
+        },
+        {
+          "question": "Do I really need a rug pad, and how do I stop sun fading?",
+          "answer": "Yes — a dense felt pad cut 2 to 3 centimetres smaller than the rug adds cushioning, grip and protection for both rug and floor. Rotate the rug 180 degrees every six months and filter harsh direct sun with sheers so light and wear stay even."
+        }
+      ],
+      "seo": {
+        "metaTitle": "7 Elegant Rug Ideas That Make a Room | Maison Élégance",
+        "metaDescription": "7 elegant rug ideas that make a room: faded vintage Persians, layered jute and wool, pile and fibre choices, pattern scale, sizing rules, pads and care.",
+        "focusKeyword": "elegant rug ideas",
+        "secondaryKeywords": [
+          "vintage Persian rug ideas",
+          "layered rug ideas",
+          "how to choose a rug size",
+          "wool rug ideas"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "7 Elegant Rug Ideas That Make a Room",
+        "pinDescription": "A faded vintage Persian or layered jute and wool — which rug actually makes the room? Save these 7 elegant rug ideas and tap through for sizing, layering and fibre rules.",
+        "altText": "Ivory and muted sage Oushak-style wool rug with large-scale floral motifs under a curved cream boucle sofa and travertine plinth table, ivory panelling and brass floor lamp behind",
+        "targetBoard": "Elegant Rug Ideas",
+        "keywords": [
+          "elegant rug ideas",
+          "vintage Persian rug",
+          "layered rugs",
+          "rug sizing rules",
+          "Oushak rug"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/210355063720247296/original",
+        "destinationPath": "/articles/elegant-rug-ideas",
+        "utmCampaign": "day9-rug",
+        "utmContent": "elegant-rug-ideas",
         "status": "ready"
       }
     }
