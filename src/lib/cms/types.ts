@@ -87,6 +87,48 @@ export interface ArticleFaq {
   answer: string;
 }
 
+/**
+ * AEO (answer-engine optimisation) fields. All optional: articles
+ * without them render exactly as before, so existing CMS records
+ * need no migration. Exact shapes for content backfill:
+ *
+ *   "quickAnswer": "40-60 word direct answer to the article's core question."
+ *   "comparisonTable": {
+ *     "title": "Optional heading",
+ *     "columns": ["Element", "Option A", "Option B"],
+ *     "rows": [["Finish", "Matte", "Gloss"]]
+ *   }
+ *   "getTheLook": {
+ *     "title": "Optional heading",
+ *     "items": [
+ *       { "label": "Linen curtains", "text": "Why/how to use them." },
+ *       { "label": "Brass sconces", "text": "...", "href": "/articles/..." }
+ *     ]
+ *   }
+ *
+ * comparisonTable.rows[i] should have one cell per column; the
+ * template pads/truncates ragged rows defensively. getTheLook
+ * href is optional and should be an internal path ("/articles/…"
+ * or "/categories/…") where possible; absolute https:// URLs are
+ * rendered as external links.
+ */
+export interface ArticleComparisonTable {
+  title?: string;
+  columns: string[];
+  rows: string[][];
+}
+
+export interface GetTheLookItem {
+  label: string;
+  text: string;
+  href?: string;
+}
+
+export interface ArticleGetTheLook {
+  title?: string;
+  items: GetTheLookItem[];
+}
+
 export interface Article {
   id: string;
   slug: string;
@@ -110,11 +152,16 @@ export interface Article {
   updatedAt: string;
   scheduledFor?: string;
   intro: string[];
+  /** 40-60 word direct answer, rendered in the AEO box under the H1
+   *  and targeted by BlogPosting speakable schema (#quick-answer). */
+  quickAnswer?: string;
   keyTakeaways?: string[];
   designerTips?: string[];
   designerTipsSubtitle?: string;
   palettePairings?: PalettePairing[];
   budgetVsLuxury?: BudgetVsLuxuryRow[];
+  comparisonTable?: ArticleComparisonTable;
+  getTheLook?: ArticleGetTheLook;
   faq?: ArticleFaq[];
   sections: ArticleSection[];
   closingNote?: string;

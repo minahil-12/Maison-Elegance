@@ -41,6 +41,126 @@ type AdminTab =
   | "monetisation"
   | "settings";
 
+
+/* ---- AEO / editorial validation (warnings only, never blocks save) ---- */
+
+function countWords(text: string): number {
+  return text.trim().split(/\s+/).filter(Boolean).length;
+}
+
+function countSentences(text: string): number {
+  const cleaned = text
+    .replace(/\[[^\]]+\]\([^)]+\)/g, "link")
+    .replace(/\b(e\.g|i\.e|etc|vs|Mr|Mrs|Ms|Dr|St)\./gi, "$1")
+    .replace(/(\d)\.(\d)/g, "$1$2")
+    .trim();
+  if (!cleaned) return 0;
+  const terminators = cleaned.match(/[.!?]+(?=\s|$|["')\]])/g);
+  return terminators ? terminators.length : 1;
+}
+
+/**
+ * Non-blocking AEO/SEO warnings for the article editor:
+ * quickAnswer 40-60 words, meta title 50-60 chars, meta description
+ * 140-160 chars, FAQ 4-5 items, paragraphs of at most 3 sentences,
+ * plus structural checks on comparisonTable / getTheLook.
+ */
+function getArticleAeoWarnings(article: Article): string[] {
+  const warnings: string[] = [];
+
+  const quickWords = countWords(article.quickAnswer || "");
+  if (!article.quickAnswer?.trim()) {
+    warnings.push(
+      "Quick Answer is missing — add a 40-60 word direct answer for AEO/speakable."
+    );
+  } else if (quickWords < 40 || quickWords > 60) {
+    warnings.push(
+      `Quick Answer is ${quickWords} words — aim for 40-60 words.`
+    );
+  }
+
+  const metaTitleLen = article.seo.metaTitle.trim().length;
+  if (metaTitleLen === 0) {
+    warnings.push("Meta title is empty — aim for 50-60 characters.");
+  } else if (metaTitleLen < 50 || metaTitleLen > 60) {
+    warnings.push(
+      `Meta title is ${metaTitleLen} characters — aim for 50-60.`
+    );
+  }
+  const metaDescLen = article.seo.metaDescription.trim().length;
+  if (metaDescLen === 0) {
+    warnings.push("Meta description is empty — aim for 140-160 characters.");
+  } else if (metaDescLen < 140 || metaDescLen > 160) {
+    warnings.push(
+      `Meta description is ${metaDescLen} characters — aim for 140-160.`
+    );
+  }
+
+  const faqCount = (article.faq || []).filter(
+    (item) => item.question.trim() && item.answer.trim()
+  ).length;
+  if (faqCount < 4 || faqCount > 5) {
+    warnings.push(`FAQ has ${faqCount} complete items — aim for 4-5.`);
+  }
+
+  const table = article.comparisonTable;
+  if (table && (table.columns.length > 0 || table.rows.length > 0)) {
+    if (table.columns.filter((c) => c.trim()).length < 2) {
+      warnings.push("Comparison table needs at least 2 columns.");
+    }
+    if (table.rows.length === 0) {
+      warnings.push("Comparison table has columns but no rows.");
+    }
+    table.rows.forEach((row, i) => {
+      if (row.length !== table.columns.length) {
+        warnings.push(
+          `Comparison table row ${i + 1} has ${row.length} cells for ${table.columns.length} columns.`
+        );
+      } else if (row.some((cell) => !cell.trim())) {
+        warnings.push(`Comparison table row ${i + 1} has an empty cell.`);
+      }
+    });
+  }
+
+  (article.getTheLook?.items || []).forEach((item, i) => {
+    if (!item.label.trim() || !item.text.trim()) {
+      warnings.push(`Get the Look item ${i + 1} needs both a label and text.`);
+    }
+    const href = item.href?.trim();
+    if (href && !href.startsWith("/") && !href.startsWith("https://")) {
+      warnings.push(
+        `Get the Look item ${i + 1} href should be an internal path ("/…") or an https:// URL.`
+      );
+    }
+  });
+
+  const longParagraphs: string[] = [];
+  const checkParagraph = (where: string, text: string) => {
+    const sentences = countSentences(text);
+    if (sentences > 3) {
+      longParagraphs.push(`${where} (${sentences} sentences)`);
+    }
+  };
+  article.intro.forEach((para, i) =>
+    checkParagraph(`Intro paragraph ${i + 1}`, para)
+  );
+  article.sections.forEach((sec) =>
+    sec.body.forEach((para, i) =>
+      checkParagraph(`"${sec.heading}" paragraph ${i + 1}`, para)
+    )
+  );
+  longParagraphs.slice(0, 6).forEach((where) =>
+    warnings.push(`Paragraph over 3 sentences: ${where} — consider splitting.`)
+  );
+  if (longParagraphs.length > 6) {
+    warnings.push(
+      `…and ${longParagraphs.length - 6} more paragraphs over 3 sentences.`
+    );
+  }
+
+  return warnings;
+}
+
 function createBlankArticle(categories: Category[]): Article {
   const firstCat = categories[0];
   const now = new Date().toISOString();
@@ -114,6 +234,9 @@ export function AdminDashboard({
     null
   );
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
+  const aeoWarnings = editingArticle
+    ? getArticleAeoWarnings(editingArticle)
+    : [];
   const [uploading, setUploading] = useState(false);
 
   // Affiliate quick creator state
@@ -455,6 +578,23 @@ export function AdminDashboard({
               </div>
             </div>
 
+            {aeoWarnings.length > 0 && (
+              <div
+                role="status"
+                className="border border-[#C2A77D] bg-[#EDE5D8]/60 p-5"
+              >
+                <p className="editorial-label text-[#947B69]">
+                  AEO / SEO Warnings ({aeoWarnings.length}) — guidance only,
+                  saving is not blocked
+                </p>
+                <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-[#49392E]">
+                  {aeoWarnings.map((warning, idx) => (
+                    <li key={idx}>{warning}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
             {/* Workflow Status & Core Fields */}
             <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
               <div>
@@ -731,6 +871,189 @@ export function AdminDashboard({
               />
             </div>
 
+            {/* AEO: Quick Answer, comparison table, Get the Look.
+                Pipe-separated line formats match the palette/FAQ
+                fields below; cell/label/text values therefore
+                cannot contain "|" when edited here (JSON backfill
+                has no such limit). Clearing a block removes the
+                optional field from the saved article entirely. */}
+            <div className="space-y-5 border border-[#C2A77D]/80 bg-[#EDE5D8]/40 p-5">
+              <p className="editorial-label text-[#947B69]">
+                AEO — Quick Answer, Comparison Table &amp; Get the Look
+                (all optional)
+              </p>
+              <div>
+                <label className="editorial-label block text-[#947B69]">
+                  Quick Answer (40-60 words, shown under the H1;{" "}
+                  {countWords(editingArticle.quickAnswer || "")} words)
+                </label>
+                <textarea
+                  rows={3}
+                  value={editingArticle.quickAnswer || ""}
+                  onChange={(e) =>
+                    setEditingArticle({
+                      ...editingArticle,
+                      quickAnswer: e.target.value || undefined,
+                    })
+                  }
+                  placeholder="Direct 40-60 word answer to the question this article solves."
+                  className="mt-1.5 w-full border border-[#D2C0A8] bg-[#FFFFFF] p-3 text-sm"
+                />
+              </div>
+              <div>
+                <label className="editorial-label block text-[#947B69]">
+                  Comparison Table Title (optional)
+                </label>
+                <input
+                  type="text"
+                  value={editingArticle.comparisonTable?.title || ""}
+                  onChange={(e) => {
+                    const prev = editingArticle.comparisonTable;
+                    const next = {
+                      title: e.target.value || undefined,
+                      columns: prev?.columns || [],
+                      rows: prev?.rows || [],
+                    };
+                    setEditingArticle({
+                      ...editingArticle,
+                      comparisonTable:
+                        next.title || next.columns.length || next.rows.length
+                          ? next
+                          : undefined,
+                    });
+                  }}
+                  placeholder="e.g. Marble vs. Quartz vs. Travertine"
+                  className="mt-1.5 w-full border border-[#D2C0A8] bg-[#FFFFFF] p-3 text-sm"
+                />
+              </div>
+              <div>
+                <label className="editorial-label block text-[#947B69]">
+                  Comparison Columns (pipe-separated, at least 2)
+                </label>
+                <input
+                  type="text"
+                  value={(editingArticle.comparisonTable?.columns || []).join(
+                    " | "
+                  )}
+                  onChange={(e) => {
+                    const prev = editingArticle.comparisonTable;
+                    const next = {
+                      title: prev?.title,
+                      columns: e.target.value
+                        .split("|")
+                        .map((c) => c.trim())
+                        .filter(Boolean),
+                      rows: prev?.rows || [],
+                    };
+                    setEditingArticle({
+                      ...editingArticle,
+                      comparisonTable:
+                        next.title || next.columns.length || next.rows.length
+                          ? next
+                          : undefined,
+                    });
+                  }}
+                  placeholder="Element | Option A | Option B"
+                  className="mt-1.5 w-full border border-[#D2C0A8] bg-[#FFFFFF] p-3 text-sm"
+                />
+              </div>
+              <div>
+                <label className="editorial-label block text-[#947B69]">
+                  Comparison Rows (one row per line, cells pipe-separated,
+                  one cell per column)
+                </label>
+                <textarea
+                  rows={4}
+                  value={(editingArticle.comparisonTable?.rows || [])
+                    .map((row) => row.join(" | "))
+                    .join("\n")}
+                  onChange={(e) => {
+                    const prev = editingArticle.comparisonTable;
+                    const next = {
+                      title: prev?.title,
+                      columns: prev?.columns || [],
+                      rows: e.target.value
+                        .split("\n")
+                        .map((line) => line.trim())
+                        .filter(Boolean)
+                        .map((line) =>
+                          line.split("|").map((cell) => cell.trim())
+                        ),
+                    };
+                    setEditingArticle({
+                      ...editingArticle,
+                      comparisonTable:
+                        next.title || next.columns.length || next.rows.length
+                          ? next
+                          : undefined,
+                    });
+                  }}
+                  placeholder={"Finish | Matte | Gloss\nCare | Seal yearly | Wipe clean"}
+                  className="mt-1.5 w-full border border-[#D2C0A8] bg-[#FFFFFF] p-3 text-sm"
+                />
+              </div>
+              <div>
+                <label className="editorial-label block text-[#947B69]">
+                  Get the Look Title (optional)
+                </label>
+                <input
+                  type="text"
+                  value={editingArticle.getTheLook?.title || ""}
+                  onChange={(e) => {
+                    const prev = editingArticle.getTheLook;
+                    const next = {
+                      title: e.target.value || undefined,
+                      items: prev?.items || [],
+                    };
+                    setEditingArticle({
+                      ...editingArticle,
+                      getTheLook:
+                        next.title || next.items.length ? next : undefined,
+                    });
+                  }}
+                  placeholder="e.g. Recreate This Look"
+                  className="mt-1.5 w-full border border-[#D2C0A8] bg-[#FFFFFF] p-3 text-sm"
+                />
+              </div>
+              <div>
+                <label className="editorial-label block text-[#947B69]">
+                  Get the Look Items (one per line: Label | Text | /optional-internal-link)
+                </label>
+                <textarea
+                  rows={4}
+                  value={(editingArticle.getTheLook?.items || [])
+                    .map(
+                      (item) =>
+                        `${item.label} | ${item.text}${item.href ? ` | ${item.href}` : ""}`
+                    )
+                    .join("\n")}
+                  onChange={(e) => {
+                    const prev = editingArticle.getTheLook;
+                    const items = e.target.value
+                      .split("\n")
+                      .map((line) => line.trim())
+                      .filter(Boolean)
+                      .map((line) => {
+                        const [label = "", text = "", href = ""] = line
+                          .split("|")
+                          .map((part) => part.trim());
+                        return href
+                          ? { label, text, href }
+                          : { label, text };
+                      });
+                    const next = { title: prev?.title, items };
+                    setEditingArticle({
+                      ...editingArticle,
+                      getTheLook:
+                        next.title || next.items.length ? next : undefined,
+                    });
+                  }}
+                  placeholder="Linen curtains | Floor-length, hung high to lift the ceiling. | /articles/..."
+                  className="mt-1.5 w-full border border-[#D2C0A8] bg-[#FFFFFF] p-3 text-sm"
+                />
+              </div>
+            </div>
+
             <div>
               <label className="editorial-label block text-[#947B69]">
                 Key Points / Key Takeaways (one point per line)
@@ -996,7 +1319,7 @@ export function AdminDashboard({
                 <p className="editorial-label text-[#947B69]">SEO Metadata</p>
                 <input
                   type="text"
-                  placeholder="SEO Meta Title"
+                  placeholder="SEO Meta Title (50-60 characters)"
                   value={editingArticle.seo.metaTitle}
                   onChange={(e) =>
                     setEditingArticle({
@@ -1006,9 +1329,13 @@ export function AdminDashboard({
                   }
                   className="w-full border border-[#D2C0A8] bg-[#F8F5EE] px-3 py-2 text-sm"
                 />
+                <p className="text-xs text-[#947B69]">
+                  {editingArticle.seo.metaTitle.trim().length} / 50-60
+                  characters
+                </p>
                 <textarea
                   rows={2}
-                  placeholder="SEO Meta Description"
+                  placeholder="SEO Meta Description (140-160 characters)"
                   value={editingArticle.seo.metaDescription}
                   onChange={(e) =>
                     setEditingArticle({
@@ -1021,6 +1348,10 @@ export function AdminDashboard({
                   }
                   className="w-full border border-[#D2C0A8] bg-[#F8F5EE] p-3 text-sm"
                 />
+                <p className="text-xs text-[#947B69]">
+                  {editingArticle.seo.metaDescription.trim().length} / 140-160
+                  characters
+                </p>
                 <input
                   type="text"
                   placeholder="Primary Focus Keyword"

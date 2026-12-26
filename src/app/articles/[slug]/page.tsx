@@ -39,6 +39,40 @@ function renderInlineLinks(text: string) {
   });
 }
 
+/**
+ * Bold lead-in for list copy (key takeaways, designer tips, palette
+ * notes): bolds the text before the first colon or em dash when it
+ * reads as a label (<= 8 words), otherwise the first four words of
+ * a longer item. Short items are left plain. The remainder still
+ * goes through renderInlineLinks so contextual links keep working.
+ */
+function renderBoldLeadIn(text: string) {
+  const trimmed = text.trim();
+  const labelled = trimmed.match(/^(.{2,60}?)(\s*:\s+|\s*—\s*)(.+)$/s);
+  if (labelled && labelled[1].trim().split(/\s+/).length <= 8) {
+    const separator = labelled[2].includes(":") ? ": " : " — ";
+    return (
+      <>
+        <strong className="font-semibold">
+          {labelled[1].trim()}
+          {separator}
+        </strong>
+        {renderInlineLinks(labelled[3].trim())}
+      </>
+    );
+  }
+  const words = trimmed.split(/\s+/);
+  if (words.length > 7) {
+    return (
+      <>
+        <strong className="font-semibold">{words.slice(0, 4).join(" ")} </strong>
+        {renderInlineLinks(words.slice(4).join(" "))}
+      </>
+    );
+  }
+  return renderInlineLinks(trimmed);
+}
+
 interface ArticlePageProps {
   params: Promise<{ slug: string }>;
   searchParams: Promise<{ preview?: string }>;
@@ -159,6 +193,23 @@ export default async function ArticlePage({
         }
       : null;
 
+  // AEO blocks: normalise defensively so malformed/partial CMS
+  // backfill (empty columns, ragged rows, blank items) renders
+  // nothing rather than a broken table/callout.
+  const comparisonColumns = (article.comparisonTable?.columns || [])
+    .map((c) => c.trim())
+    .filter(Boolean);
+  const comparisonRows = (article.comparisonTable?.rows || [])
+    .map((row) =>
+      comparisonColumns.map((_, i) => (row[i] || "").trim())
+    )
+    .filter((row) => row.some(Boolean));
+  const showComparisonTable =
+    comparisonColumns.length >= 2 && comparisonRows.length > 0;
+  const getTheLookItems = (article.getTheLook?.items || []).filter(
+    (item) => item.label?.trim() && item.text?.trim()
+  );
+
   const pubDate = new Date(article.publishedAt).toLocaleDateString("en-US", {
     month: "long",
     day: "numeric",
@@ -222,6 +273,23 @@ export default async function ArticlePage({
               <p className="mt-4 font-editorial text-xl leading-relaxed text-[#49392E]/90 italic sm:text-2xl">
                 {article.subtitle}
               </p>
+            )}
+
+            {article.quickAnswer?.trim() && (
+              <aside
+                aria-label="Quick answer"
+                className="aeo-quick-answer mt-8 border border-[#C2A77D]/80 bg-[#EDE5D8]/60 p-6 sm:p-7"
+              >
+                <p className="editorial-label text-[#947B69]">Quick Answer</p>
+                {/* id + speakable class are the BlogPosting speakable
+                    cssSelector target (see buildArticleJsonLd). */}
+                <p
+                  id="quick-answer"
+                  className="speakable mt-2.5 text-base leading-[1.75] text-[#242220] sm:text-[17px]"
+                >
+                  {renderInlineLinks(article.quickAnswer.trim())}
+                </p>
+              </aside>
             )}
 
             <div className="mt-8 flex flex-col justify-between gap-4 border-y border-[#D2C0A8]/70 py-4 text-xs text-[#947B69] sm:flex-row sm:items-center">
@@ -352,11 +420,70 @@ export default async function ArticlePage({
                           aria-hidden="true"
                           className="mt-[0.55em] h-1.5 w-1.5 shrink-0 rotate-45 bg-[#C2A77D]"
                         />
-                        <span>{point}</span>
+                        <span>{renderBoldLeadIn(point)}</span>
                       </li>
                     ))}
                   </ul>
                 </aside>
+              )}
+
+              {showComparisonTable && (
+                <section
+                  aria-label={article.comparisonTable?.title || "Comparison table"}
+                  className="mt-10"
+                >
+                  <p className="editorial-label text-[#947B69]">At a Glance</p>
+                  <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
+                    {article.comparisonTable?.title || "Comparison Table"}
+                  </h2>
+                  <div className="mt-6 overflow-x-auto border border-[#D2C0A8]">
+                    <table className="w-full min-w-[560px] border-collapse text-left text-sm leading-relaxed">
+                      <caption className="sr-only">
+                        {article.comparisonTable?.title || "Comparison table"}
+                      </caption>
+                      <thead>
+                        <tr className="bg-[#EDE5D8]/70">
+                          {comparisonColumns.map((col, colIdx) => (
+                            <th
+                              key={colIdx}
+                              scope="col"
+                              className="border-b border-[#D2C0A8] px-5 py-3 text-[11px] font-medium tracking-[0.14em] text-[#947B69] uppercase"
+                            >
+                              {col}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {comparisonRows.map((row, rowIdx) => (
+                          <tr
+                            key={rowIdx}
+                            className="border-b border-[#D2C0A8]/60 last:border-b-0"
+                          >
+                            {row.map((cell, cellIdx) =>
+                              cellIdx === 0 ? (
+                                <th
+                                  key={cellIdx}
+                                  scope="row"
+                                  className="px-5 py-4 align-top font-headline text-base font-normal text-[#242220]"
+                                >
+                                  {renderInlineLinks(cell)}
+                                </th>
+                              ) : (
+                                <td
+                                  key={cellIdx}
+                                  className="px-5 py-4 align-top text-[#49392E]/90"
+                                >
+                                  {renderInlineLinks(cell)}
+                                </td>
+                              )
+                            )}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
               )}
 
               <AdSlot
@@ -490,7 +617,7 @@ export default async function ArticlePage({
                                   {String(tipIdx + 1).padStart(2, "0")}
                                 </span>
                                 <p className="text-sm leading-relaxed text-[#F8F5EE]/90 sm:text-base">
-                                  {tip}
+                                  {renderBoldLeadIn(tip)}
                                 </p>
                               </li>
                             ))}
@@ -524,13 +651,13 @@ export default async function ArticlePage({
                         )}
                         <h3 className="font-headline text-lg text-[#242220]">{pairing.name}</h3>
                         <p className="mt-2 text-sm leading-relaxed text-[#49392E]">
-                          <span className="font-medium">Palette:</span> {pairing.palette}
+                          <strong className="font-semibold">Palette:</strong> {pairing.palette}
                         </p>
                         <p className="mt-1.5 text-sm leading-relaxed text-[#49392E]">
-                          <span className="font-medium">Materials:</span> {pairing.materials}
+                          <strong className="font-semibold">Materials:</strong> {pairing.materials}
                         </p>
                         <p className="mt-2 text-sm leading-relaxed text-[#49392E]/85 italic">
-                          {pairing.note}
+                          {renderBoldLeadIn(pairing.note)}
                         </p>
                       </div>
                     ))}
@@ -583,6 +710,61 @@ export default async function ArticlePage({
                 </div>
               )}
 
+
+              {getTheLookItems.length > 0 && (
+                <aside
+                  aria-label={article.getTheLook?.title || "Get the look"}
+                  className="mt-16 border border-[#C2A77D]/80 bg-[#EDE5D8]/50 p-6 sm:p-8"
+                >
+                  <p className="editorial-label text-[#947B69]">Get the Look</p>
+                  <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
+                    {article.getTheLook?.title || "Recreate This Look"}
+                  </h2>
+                  <ul className="mt-6 space-y-4">
+                    {getTheLookItems.map((item, idx) => (
+                      <li
+                        key={idx}
+                        className="flex gap-3 text-sm leading-relaxed text-[#242220] sm:text-base"
+                      >
+                        <span
+                          aria-hidden="true"
+                          className="mt-[0.55em] h-1.5 w-1.5 shrink-0 rotate-45 bg-[#C2A77D]"
+                        />
+                        <span>
+                          <strong className="font-semibold">
+                            {item.label.trim()}:{" "}
+                          </strong>
+                          {renderInlineLinks(item.text.trim())}
+                          {item.href?.trim() &&
+                            (item.href.trim().startsWith("/") ? (
+                              <>
+                                {" "}
+                                <Link
+                                  href={item.href.trim()}
+                                  className="text-[#49392E] underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+                                >
+                                  See how
+                                </Link>
+                              </>
+                            ) : (
+                              <>
+                                {" "}
+                                <a
+                                  href={item.href.trim()}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="text-[#49392E] underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+                                >
+                                  See how
+                                </a>
+                              </>
+                            ))}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </aside>
+              )}
 
               {article.faq && article.faq.length > 0 && (
                 <section aria-label="Frequently asked questions" className="mt-16">

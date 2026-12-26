@@ -132,9 +132,22 @@ export function buildArticleJsonLd(
     datePublished: article.publishedAt,
     dateModified: article.updatedAt || article.publishedAt,
     articleSection: article.categoryName,
+    // Speakable: point voice/AEO surfaces at the Quick Answer box
+    // rendered by the article template (id="quick-answer"). Only
+    // emitted when the article actually has a quickAnswer, so the
+    // selector never dangles on articles without one.
+    ...(article.quickAnswer?.trim()
+      ? {
+          speakable: {
+            "@type": "SpeakableSpecification",
+            cssSelector: ["#quick-answer"],
+          },
+        }
+      : {}),
     inLanguage: "en",
     isAccessibleForFree: true,
     wordCount: [
+      article.quickAnswer || "",
       ...article.intro,
       ...article.sections.flatMap((s) => s.body),
       article.closingNote || "",
