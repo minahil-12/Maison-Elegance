@@ -63,6 +63,25 @@ function mergeEnvIntoSettings(settings: SiteSettings): SiteSettings {
   };
 }
 
+// Parsed-CMS memo: cms-data.json is ~1 MB and readCMSDatabase is
+// called by layout + page + generateMetadata on every render.
+// Cache the parsed object keyed by file mtime+size; any admin
+// write changes both and invalidates naturally. Callers receive a
+// fresh top-level object each call (as before), so admin code that
+// reassigns db.articles / db.siteSettings cannot poison the cache.
+let cmsParseCache: { key: string; parsed: CMSDatabase } | null = null;
+
+function parseCMSFile(): CMSDatabase {
+  const stat = fs.statSync(CMS_FILE_PATH);
+  const key = `${stat.mtimeMs}:${stat.size}`;
+  if (cmsParseCache?.key === key) return cmsParseCache.parsed;
+  const parsed = JSON.parse(
+    fs.readFileSync(CMS_FILE_PATH, "utf-8")
+  ) as CMSDatabase;
+  cmsParseCache = { key, parsed };
+  return parsed;
+}
+
 export function readCMSDatabase(): CMSDatabase {
   try {
     ensureContentDir();
@@ -78,8 +97,7 @@ export function readCMSDatabase(): CMSDatabase {
       };
     }
 
-    const raw = fs.readFileSync(CMS_FILE_PATH, "utf-8");
-    const parsed = JSON.parse(raw) as CMSDatabase;
+    const parsed = parseCMSFile();
     return {
       ...INITIAL_CMS_DATA,
       ...parsed,
@@ -109,8 +127,13 @@ export function writeCMSDatabase(nextDb: CMSDatabase): {
     const tmpPath = `${CMS_FILE_PATH}.tmp`;
     fs.writeFileSync(tmpPath, JSON.stringify(nextDb, null, 2), "utf-8");
     fs.renameSync(tmpPath, CMS_FILE_PATH);
+    cmsParseCache = null;
     return { ok: true };
   } catch (err) {
+    // Admin mutations happen on the cached object before writing;
+    // if the write fails, drop the cache so the next read reparses
+    // the untouched file instead of serving the failed edit.
+    cmsParseCache = null;
     const message =
       err instanceof Error ? err.message : "Failed to persist CMS data";
     return {

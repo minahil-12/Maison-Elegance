@@ -14,12 +14,12 @@ export default function AffiliateDisclosurePage() {
   return (
     <div className="bg-[#F8F5EE] py-16 sm:py-20">
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
-        <p className="editorial-label text-[#947B69]">Transparency</p>
+        <p className="editorial-label text-[#7A6350]">Transparency</p>
         <h1 className="mt-2 font-headline text-4xl text-[#242220]">
           Affiliate Disclosure
         </h1>
-        <p className="mt-3 text-xs text-[#947B69]">
-          Draft for Owner Review · Last updated December 2026
+        <p className="mt-3 text-xs text-[#7A6350]">
+          Last updated 27 December 2026
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-[1.85] text-[#49392E] sm:text-base">

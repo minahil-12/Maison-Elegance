@@ -3,7 +3,12 @@ import Link from "next/link";
 import { readCMSDatabase } from "@/lib/cms/store";
 import { EditorialImage } from "@/components/EditorialImage";
 import { PinterestIcon } from "@/components/PinterestIcon";
-import { buildStaticPageMetadata } from "@/lib/seo";
+import {
+  buildStaticPageMetadata,
+  EDITORIAL_TEAM_ID,
+  ORGANIZATION_ID,
+  serializeJsonLd,
+} from "@/lib/seo";
 
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "About Us",
@@ -12,13 +17,24 @@ export const metadata: Metadata = buildStaticPageMetadata({
 });
 
 export default function AboutPage() {
-  const { siteSettings } = readCMSDatabase();
+  const db = readCMSDatabase();
+  const { siteSettings } = db;
+  const author = db.authors[0];
+  const editorialTeamJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": EDITORIAL_TEAM_ID,
+    name: author?.name || "Maison Élégance Editorial",
+    description: author?.bio,
+    url: "https://maisonelegance.art/about",
+    parentOrganization: { "@id": ORGANIZATION_ID },
+  };
 
   return (
     <div className="bg-[#F8F5EE] py-16 sm:py-20">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="border-b border-[#D2C0A8] pb-10 text-center">
-          <p className="editorial-label text-[#947B69]">The Publication</p>
+          <p className="editorial-label text-[#7A6350]">The Publication</p>
           <h1 className="mt-3 font-headline text-4xl text-[#242220] sm:text-5xl">
             About Maison Élégance
           </h1>
@@ -98,7 +114,62 @@ export default function AboutPage() {
             </div>
           </div>
         </div>
+
+        {/* Editorial team: the byline destination for every article.
+            Deliberately a team, not an invented person. */}
+        <section
+          id="editorial-team"
+          aria-labelledby="editorial-team-heading"
+          className="mx-auto mt-16 max-w-3xl scroll-mt-32 border-t border-[#D2C0A8] pt-12"
+        >
+          <p className="editorial-label text-[#7A6350]">
+            {author?.role || "Architecture & Interiors Desk"}
+          </p>
+          <h2
+            id="editorial-team-heading"
+            className="mt-2 font-headline text-3xl text-[#242220]"
+          >
+            {author?.name || "Maison Élégance Editorial"}
+          </h2>
+          <div className="mt-5 space-y-5 text-base leading-[1.85] text-[#49392E]">
+            <p>{author?.bio}</p>
+            <p>
+              Every guide is researched against manufacturer guidance,
+              standards bodies, museums and public authorities where a
+              measurement, material or safety claim is made, and those
+              sources are linked from the article itself. Drafts pass
+              through editorial review and owner approval before
+              publication, and corrections are dated on the page.
+            </p>
+            <p>
+              Our interiors photography is labelled honestly: owner-supplied
+              photographs are credited as such, and conceptual
+              visualisations created for design inspiration are identified
+              in their captions. Read our{" "}
+              <Link
+                href="/editorial-policy"
+                className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+              >
+                Editorial Policy
+              </Link>{" "}
+              for the full standard, or write to the desk via our{" "}
+              <Link
+                href="/contact"
+                className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+              >
+                contact page
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
       </div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(editorialTeamJsonLd),
+        }}
+      />
     </div>
   );
 }

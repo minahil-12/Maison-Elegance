@@ -1,12 +1,16 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, DM_Sans, Playfair_Display } from "next/font/google";
 import "./globals.css";
-import { readCMSDatabase } from "@/lib/cms/store";
+import { getPublishedArticles, readCMSDatabase } from "@/lib/cms/store";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { CookieConsentBanner } from "@/components/CookieConsentBanner";
 import { AnalyticsScripts } from "@/components/AnalyticsScripts";
-import { buildOrganizationJsonLd, buildWebSiteJsonLd } from "@/lib/seo";
+import {
+  buildOrganizationJsonLd,
+  buildWebSiteJsonLd,
+  serializeJsonLd,
+} from "@/lib/seo";
 import { SITE_BASE_URL } from "@/lib/pinterest";
 
 const cormorant = Cormorant_Garamond({
@@ -48,6 +52,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     metadataBase: new URL(SITE_BASE_URL),
+    manifest: "/manifest.webmanifest",
     title: {
       default: `${siteSettings.brandName} | ${siteSettings.tagline}`,
       template: `%s | ${siteSettings.brandName}`,
@@ -107,9 +112,28 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const { siteSettings } = readCMSDatabase();
-  const orgJsonLd = buildOrganizationJsonLd(siteSettings);
-  const webSiteJsonLd = buildWebSiteJsonLd(siteSettings);
+  const db = readCMSDatabase();
+  const { siteSettings } = db;
+  // Populated, indexable categories only: nav/footer are generated
+  // from CMS data so a new hub is linked sitewide the day it
+  // publishes, and empty noindex categories stay unlinked.
+  const publishedCategorySlugs = new Set(
+    getPublishedArticles(db).map((a) => a.categorySlug)
+  );
+  const navCategories = db.categories
+    .filter((c) => c.indexable && publishedCategorySlugs.has(c.slug))
+    .map((c) => ({
+      slug: c.slug,
+      label: c.shortLabel || c.name,
+      navGroup: c.navGroup,
+    }));
+  const siteGraphJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      buildOrganizationJsonLd(siteSettings),
+      buildWebSiteJsonLd(siteSettings),
+    ],
+  };
 
   return (
     <html
@@ -124,23 +148,19 @@ export default function RootLayout({
           Skip to content
         </a>
 
-        <SiteHeader settings={siteSettings} />
+        <SiteHeader settings={siteSettings} categories={navCategories} />
 
         <main id="main-content" className="flex-1">
           {children}
         </main>
 
-        <SiteFooter settings={siteSettings} />
+        <SiteFooter settings={siteSettings} categories={navCategories} />
         <CookieConsentBanner />
         <AnalyticsScripts settings={siteSettings} />
 
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(siteGraphJsonLd) }}
         />
       </body>
     </html>

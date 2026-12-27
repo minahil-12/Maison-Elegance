@@ -15,6 +15,9 @@ import { ViewTracker } from "@/components/ViewTracker";
 import {
   buildBreadcrumbJsonLd,
   buildCollectionPageJsonLd,
+  INDEXABLE_ROBOTS,
+  serializeJsonLd,
+  SITE_NAME,
   stripBrandSuffix,
 } from "@/lib/seo";
 import { buildAbsoluteUrl } from "@/lib/pinterest";
@@ -48,19 +51,28 @@ export async function generateMetadata({
     description: category.metaDescription,
     alternates: { canonical },
     robots: shouldIndex
-      ? { index: true, follow: true }
+      ? INDEXABLE_ROBOTS
       : { index: false, follow: true },
     openGraph: {
       type: "website",
+      siteName: SITE_NAME,
+      locale: "en_US",
       title: category.seoTitle,
       description: category.metaDescription,
       url: canonical,
       images: [
         {
-          // No width/height: hero dimensions vary by category.
           url:
             category.heroImage ||
             "/images/editorial/hero-luxury-mansion-salon.jpg",
+          ...(category.heroImage && category.heroImageWidth && category.heroImageHeight
+            ? {
+                width: category.heroImageWidth,
+                height: category.heroImageHeight,
+              }
+            : category.heroImage
+              ? {}
+              : { width: 1344, height: 756 }),
           alt: category.heroImageAlt,
         },
       ],
@@ -113,7 +125,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       {/* Category Hero */}
       <section className="border-b border-[#D2C0A8] bg-[#EDE5D8]/55 py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <nav aria-label="Breadcrumb" className="mb-8 flex items-center gap-2 text-xs text-[#947B69]">
+          <nav aria-label="Breadcrumb" className="mb-8 flex items-center gap-2 text-xs text-[#7A6350]">
             <Link href="/" className="hover:text-[#49392E]">
               Home
             </Link>
@@ -125,7 +137,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <p className="editorial-label text-[#947B69]">
+              <p className="editorial-label text-[#7A6350]">
                 Maison Élégance Archive
               </p>
               <h1 className="mt-3 font-headline text-4xl leading-tight text-[#242220] sm:text-5xl">
@@ -145,7 +157,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                   <span>Explore on Pinterest</span>
                 </a>
                 {!category.indexable && (
-                  <span className="border border-[#C2A77D]/60 bg-[#F8F5EE] px-3 py-2 text-[11px] tracking-[0.12em] text-[#947B69] uppercase">
+                  <span className="border border-[#C2A77D]/60 bg-[#F8F5EE] px-3 py-2 text-[11px] tracking-[0.12em] text-[#7A6350] uppercase">
                     Editorial Portfolio In Curation
                   </span>
                 )}
@@ -175,7 +187,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       {/* Published Articles in Category */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="border-b border-[#D2C0A8] pb-6">
-          <p className="editorial-label text-[#947B69]">Editorial Stories</p>
+          <p className="editorial-label text-[#7A6350]">Editorial Stories</p>
           <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
             Curated Guides & Inspiration
           </h2>
@@ -201,13 +213,13 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                   />
                 </Link>
                 <div className="mt-5 flex flex-1 flex-col">
-                  <p className="editorial-label text-[#947B69]">
+                  <p className="editorial-label text-[#7A6350]">
                     {article.readingTimeMinutes} Min Read
                   </p>
                   <h3 className="mt-2 font-headline text-2xl leading-snug text-[#242220]">
                     <Link
                       href={`/articles/${article.slug}`}
-                      className="transition-colors hover:text-[#947B69]"
+                      className="transition-colors hover:text-[#7A6350]"
                     >
                       {article.title}
                     </Link>
@@ -258,7 +270,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       {diningGallery.length > 0 && (
         <section className="border-t border-[#D2C0A8]/70 bg-[#EDE5D8]/45 py-16">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <p className="editorial-label text-[#947B69]">Visual Index</p>
+            <p className="editorial-label text-[#7A6350]">Visual Index</p>
             <h2 className="mt-2 font-headline text-3xl text-[#242220]">
               Ten Dining Room Styles to Save
             </h2>
@@ -281,7 +293,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                     plateTitle={item.title}
                     plateSubtitle={item.description}
                   />
-                  <h3 className="mt-3 font-headline text-lg text-[#242220] group-hover:text-[#947B69]">
+                  <h3 className="mt-3 font-headline text-lg text-[#242220] group-hover:text-[#7A6350]">
                     {item.title}
                   </h3>
                 </Link>
@@ -300,7 +312,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       {relatedCategories.length > 0 && (
         <section className="border-t border-[#D2C0A8]/70 bg-[#F8F5EE] py-16">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <p className="editorial-label text-[#947B69]">Continue Exploring</p>
+            <p className="editorial-label text-[#7A6350]">Continue Exploring</p>
             <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
               Related Categories
             </h2>
@@ -311,8 +323,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                   href={`/categories/${rel.slug}`}
                   className="group border border-[#D2C0A8] bg-[#FFFFFF] p-6 transition-colors hover:border-[#C2A77D]"
                 >
-                  <p className="editorial-label text-[#947B69]">Category</p>
-                  <h3 className="mt-2 font-headline text-xl text-[#242220] group-hover:text-[#947B69]">
+                  <p className="editorial-label text-[#7A6350]">Category</p>
+                  <h3 className="mt-2 font-headline text-xl text-[#242220] group-hover:text-[#7A6350]">
                     {rel.name}
                   </h3>
                   <p className="mt-2 text-xs leading-relaxed text-[#49392E]/85">
@@ -329,11 +341,11 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbJsonLd) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(collectionJsonLd) }}
       />
     </div>
   );

@@ -57,7 +57,7 @@ export function LatestArticlesGrid({
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 border-b border-[#D2C0A8] pb-8 md:flex-row md:items-end">
           <div>
-            <p className="editorial-label text-[#947B69]">Journal Archive</p>
+            <p className="editorial-label text-[#7A6350]">Journal Archive</p>
             <h2
               id="latest-heading"
               className="mt-2 font-headline text-3xl text-[#242220] sm:text-4xl"
@@ -138,13 +138,13 @@ export function LatestArticlesGrid({
                   <div className="flex items-center justify-between gap-2">
                     <Link
                       href={`/categories/${article.categorySlug}`}
-                      className="editorial-label text-[#947B69] hover:text-[#49392E]"
+                      className="editorial-label text-[#7A6350] hover:text-[#49392E]"
                     >
                       {article.categoryName}
                     </Link>
                     <time
                       dateTime={article.publishedAt}
-                      className="text-[11px] text-[#947B69]"
+                      className="text-[11px] text-[#7A6350]"
                     >
                       {formattedDate}
                     </time>
@@ -153,7 +153,7 @@ export function LatestArticlesGrid({
                   <h3 className="mt-2.5 font-headline text-xl leading-snug text-[#242220] sm:text-2xl">
                     <Link
                       href={`/articles/${article.slug}`}
-                      className="transition-colors hover:text-[#947B69]"
+                      className="transition-colors hover:text-[#7A6350]"
                     >
                       {article.title}
                     </Link>

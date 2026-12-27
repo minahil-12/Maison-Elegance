@@ -5,13 +5,20 @@ import { BrandLogo } from "./BrandLogo";
 import { PinterestIcon } from "./PinterestIcon";
 import { trackEvent } from "@/lib/analytics";
 import type { SiteSettings } from "@/lib/cms/types";
+import type { NavCategory } from "./SiteHeader";
 
 interface SiteFooterProps {
   settings: SiteSettings;
+  categories: NavCategory[];
 }
 
-export function SiteFooter({ settings }: SiteFooterProps) {
+export function SiteFooter({ settings, categories }: SiteFooterProps) {
   const year = new Date().getFullYear();
+  // Generated from CMS data (populated + indexable only): every
+  // live hub is linked sitewide, including the newest ones that a
+  // hardcoded list kept missing.
+  const half = Math.ceil(categories.length / 2);
+  const categoryColumns = [categories.slice(0, half), categories.slice(half)];
 
   return (
     <footer className="border-t border-[#D2C0A8] bg-[#EDE5D8] text-[#49392E]">
@@ -49,193 +56,33 @@ export function SiteFooter({ settings }: SiteFooterProps) {
             </div>
           </div>
 
-          {/* Categories Column */}
-          <div className="md:col-span-2">
-            <p className="editorial-label text-[#947B69]">Interiors</p>
-            <ul className="mt-4 space-y-2.5 text-sm">
-              <li>
-                <Link
-                  href="/categories/luxury-living-rooms"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Luxury Living Rooms
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/elegant-bedrooms"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Elegant Bedrooms
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/luxury-dining-rooms"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Luxury Dining Rooms
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/modern-luxury-kitchens"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Modern Kitchens
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/luxury-bathrooms"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Spa Bathrooms
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/interior-colour-palettes"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Colour Palettes
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/luxury-on-a-budget"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Luxury on a Budget
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-
-          {/* Explore Column: every populated indexable category is linked
-              sitewide so new hubs are discoverable, not orphaned. */}
-          <div className="md:col-span-3">
-            <p className="editorial-label text-[#947B69]">Explore Interiors</p>
-            <ul className="mt-4 space-y-2.5 text-sm">
-              <li>
-                <Link
-                  href="/categories/elegant-home-offices"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Elegant Home Offices
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/luxury-dressing-rooms"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Dressing Rooms
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/neutral-home-decor"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Neutral Home Decor
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/coffee-table-styling"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Coffee Table Styling
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/architectural-interior-details"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Architectural Details
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/elegant-hallways-and-staircases"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Hallways & Staircases
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/home-libraries-and-reading-corners"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Libraries & Reading Corners
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/analog-collections"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Analog Collections
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/fireplace-and-mantel-styling"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Fireplace & Mantel Styling
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/natural-materials-and-textures"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Natural Materials & Textures
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/courtyards-and-indoor-gardens"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Courtyards & Indoor Gardens
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/luxury-lighting-and-chandeliers"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Lighting & Chandeliers
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/entertaining-details"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Entertaining Details
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/categories/luxury-home-exteriors"
-                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
-                >
-                  Luxury Home Exteriors
-                </Link>
-              </li>
-            </ul>
-          </div>
+          {/* Category columns, generated from CMS data */}
+          {categoryColumns.map((column, colIdx) => (
+            <div
+              key={colIdx}
+              className={colIdx === 0 ? "md:col-span-2" : "md:col-span-3"}
+            >
+              <p className="editorial-label text-[#7A6350]">
+                {colIdx === 0 ? "Interiors" : "Explore Interiors"}
+              </p>
+              <ul className="mt-4 space-y-2.5 text-sm">
+                {column.map((cat) => (
+                  <li key={cat.slug}>
+                    <Link
+                      href={`/categories/${cat.slug}`}
+                      className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                    >
+                      {cat.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
 
           {/* Publication Column */}
           <div className="md:col-span-2">
-            <p className="editorial-label text-[#947B69]">Publication</p>
+            <p className="editorial-label text-[#7A6350]">Publication</p>
             <ul className="mt-4 space-y-2.5 text-sm">
               <li>
                 <Link
@@ -263,6 +110,30 @@ export function SiteFooter({ settings }: SiteFooterProps) {
               </li>
               <li>
                 <Link
+                  href="/articles"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  All Articles
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/categories"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  All Categories
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/about#editorial-team"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Editorial Team
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/search"
                   className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
                 >
@@ -274,7 +145,7 @@ export function SiteFooter({ settings }: SiteFooterProps) {
 
           {/* Governance & Legal Column */}
           <div className="md:col-span-2">
-            <p className="editorial-label text-[#947B69]">
+            <p className="editorial-label text-[#7A6350]">
               Legal & Disclosures
             </p>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -316,7 +187,7 @@ export function SiteFooter({ settings }: SiteFooterProps) {
 
         <div className="champagne-rule my-10" />
 
-        <div className="flex flex-col items-start justify-between gap-4 text-xs text-[#947B69] sm:flex-row sm:items-center">
+        <div className="flex flex-col items-start justify-between gap-4 text-xs text-[#7A6350] sm:flex-row sm:items-center">
           <p>
             © {year} {settings.copyrightName}. All rights reserved.
           </p>

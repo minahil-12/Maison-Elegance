@@ -19,7 +19,7 @@ export default function ContactPage() {
     <div className="bg-[#F8F5EE] py-16 sm:py-20">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <div className="border-b border-[#D2C0A8] pb-10 text-center">
-          <p className="editorial-label text-[#947B69]">Correspondence</p>
+          <p className="editorial-label text-[#7A6350]">Correspondence</p>
           <h1 className="mt-3 font-headline text-4xl text-[#242220] sm:text-5xl">
             Contact Maison Élégance
           </h1>

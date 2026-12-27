@@ -63,7 +63,7 @@ export function BrandLogo({
           Maison Élégance
         </span>
         {showTagline && (
-          <span className="mt-0.5 text-[10px] tracking-[0.3em] text-[#947B69] uppercase">
+          <span className="mt-0.5 text-[10px] tracking-[0.3em] text-[#7A6350] uppercase">
             The Art of Living Well
           </span>
         )}

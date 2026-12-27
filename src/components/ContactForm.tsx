@@ -70,7 +70,7 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
         <div>
           <label
             htmlFor="contact-name"
-            className="editorial-label block text-[#947B69]"
+            className="editorial-label block text-[#7A6350]"
           >
             Your Name
           </label>
@@ -86,7 +86,7 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
         <div>
           <label
             htmlFor="contact-email"
-            className="editorial-label block text-[#947B69]"
+            className="editorial-label block text-[#7A6350]"
           >
             Email Address
           </label>
@@ -104,7 +104,7 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
       <div>
         <label
           htmlFor="contact-subject"
-          className="editorial-label block text-[#947B69]"
+          className="editorial-label block text-[#7A6350]"
         >
           Subject
         </label>
@@ -115,14 +115,14 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
           value={subject}
           onChange={(e) => setSubject(e.target.value)}
           placeholder="Editorial inquiry, press, or partnership"
-          className="mt-2 w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3 text-sm text-[#242220] placeholder:text-[#947B69]/60 focus:border-[#C2A77D] focus:outline-none"
+          className="mt-2 w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3 text-sm text-[#242220] placeholder:text-[#7A6350]/60 focus:border-[#C2A77D] focus:outline-none"
         />
       </div>
 
       <div>
         <label
           htmlFor="contact-message"
-          className="editorial-label block text-[#947B69]"
+          className="editorial-label block text-[#7A6350]"
         >
           Message
         </label>
@@ -150,7 +150,7 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
           className={`border px-4 py-3 text-xs leading-relaxed ${
             status.type === "success"
               ? "border-[#C2A77D] bg-[#EDE5D8] text-[#242220]"
-              : "border-[#947B69] bg-[#FFFFFF] text-[#49392E]"
+              : "border-[#7A6350] bg-[#FFFFFF] text-[#49392E]"
           }`}
         >
           {status.text}

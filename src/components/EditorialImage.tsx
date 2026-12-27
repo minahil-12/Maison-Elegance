@@ -97,10 +97,10 @@ export function EditorialImage({
       >
         <div className="flex h-full flex-col justify-between p-6 sm:p-8">
           <div className="flex items-center justify-between border-b border-[#C2A77D]/40 pb-3">
-            <span className="editorial-label text-[#947B69]">
+            <span className="editorial-label text-[#7A6350]">
               Material Folio
             </span>
-            <span className="editorial-label text-[#947B69]">
+            <span className="editorial-label text-[#7A6350]">
               Maison Élégance
             </span>
           </div>
@@ -127,7 +127,7 @@ export function EditorialImage({
           </div>
 
           <div className="border-t border-[#C2A77D]/40 pt-3">
-            <p className="text-[11px] tracking-[0.14em] text-[#947B69] uppercase">
+            <p className="text-[11px] tracking-[0.14em] text-[#7A6350] uppercase">
               From the Maison Élégance Material Folio
             </p>
           </div>
@@ -163,10 +163,10 @@ export function EditorialImage({
       </div>
 
       {showCaption && (caption || sourceType === "conceptual_ai") && (
-        <figcaption className="mt-2.5 flex flex-wrap items-baseline justify-between gap-2 text-xs leading-relaxed text-[#947B69]">
+        <figcaption className="mt-2.5 flex flex-wrap items-baseline justify-between gap-2 text-xs leading-relaxed text-[#7A6350]">
           <span>{caption || alt}</span>
           {sourceType === "conceptual_ai" && (
-            <span className="text-[10px] tracking-[0.12em] uppercase text-[#947B69]/80">
+            <span className="text-[10px] tracking-[0.12em] uppercase text-[#7A6350]/80">
               Conceptual Visualisation
             </span>
           )}

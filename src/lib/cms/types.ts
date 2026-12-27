@@ -145,6 +145,9 @@ export interface Article {
   isLuxuryForLess?: boolean;
   heroImage: string;
   heroImageAlt: string;
+  /** Measured pixel dimensions of heroImage, for og:image tags. */
+  heroImageWidth?: number;
+  heroImageHeight?: number;
   heroImageCaption?: string;
   heroImageSourceType: ImageSourceType;
   readingTimeMinutes: number;
@@ -188,6 +191,8 @@ export interface Category {
   intro: string;
   heroImage: string;
   heroImageAlt: string;
+  heroImageWidth?: number;
+  heroImageHeight?: number;
   heroImageSourceType: ImageSourceType;
   featuredInRoomGrid?: boolean;
   navGroup?:

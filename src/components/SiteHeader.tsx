@@ -9,36 +9,27 @@ import { PinterestIcon } from "./PinterestIcon";
 import { trackEvent } from "@/lib/analytics";
 import type { SiteSettings } from "@/lib/cms/types";
 
-interface SiteHeaderProps {
-  settings: SiteSettings;
+export interface NavCategory {
+  slug: string;
+  label: string;
+  navGroup?: string;
 }
 
-const ROOM_LINKS = [
-  { label: "Living Rooms", href: "/categories/luxury-living-rooms" },
-  { label: "Bedrooms", href: "/categories/elegant-bedrooms" },
-  { label: "Dining Rooms", href: "/categories/luxury-dining-rooms" },
-  { label: "Kitchens", href: "/categories/modern-luxury-kitchens" },
-  { label: "Bathrooms", href: "/categories/luxury-bathrooms" },
-  { label: "Home Offices", href: "/categories/elegant-home-offices" },
-  { label: "Dressing Rooms", href: "/categories/luxury-dressing-rooms" },
-  { label: "Hallways & Staircases", href: "/categories/elegant-hallways-and-staircases" },
-  { label: "Libraries & Reading Corners", href: "/categories/home-libraries-and-reading-corners" },
-  { label: "Entertaining Details", href: "/categories/entertaining-details" },
-  { label: "Home Exteriors", href: "/categories/luxury-home-exteriors" },
-];
+interface SiteHeaderProps {
+  settings: SiteSettings;
+  categories: NavCategory[];
+}
 
-const STYLING_LINKS = [
-  { label: "Architectural Details", href: "/categories/architectural-interior-details" },
-  { label: "Natural Materials", href: "/categories/natural-materials-and-textures" },
-  { label: "Neutral Decor", href: "/categories/neutral-home-decor" },
-  { label: "Coffee Table Styling", href: "/categories/coffee-table-styling" },
-  { label: "Lighting & Chandeliers", href: "/categories/luxury-lighting-and-chandeliers" },
-  { label: "Courtyards & Gardens", href: "/categories/courtyards-and-indoor-gardens" },
-  { label: "Fireplace & Mantel Styling", href: "/categories/fireplace-and-mantel-styling" },
-  { label: "Analog Collections", href: "/categories/analog-collections" },
-];
-
-export function SiteHeader({ settings }: SiteHeaderProps) {
+export function SiteHeader({ settings, categories }: SiteHeaderProps) {
+  // Nav is generated from CMS categories (populated + indexable
+  // only, filtered in the root layout) so new hubs appear here the
+  // day they publish instead of waiting for a hardcoded edit.
+  const roomLinks = categories
+    .filter((c) => c.navGroup === "rooms")
+    .map((c) => ({ label: c.label, href: `/categories/${c.slug}` }));
+  const stylingLinks = categories
+    .filter((c) => c.navGroup !== "rooms")
+    .map((c) => ({ label: c.label, href: `/categories/${c.slug}` }));
   const router = useRouter();
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -105,7 +96,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
       {/* Section 1: Thin Champagne / Ivory Announcement Bar */}
       <div className="border-b border-[#D2C0A8]/50 bg-[#EDE5D8]">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center px-4 py-2 sm:grid-cols-3 sm:px-6 lg:px-8">
-          <span className="hidden text-[10px] tracking-[0.2em] text-[#947B69] uppercase sm:block">
+          <span className="hidden text-[10px] tracking-[0.2em] text-[#7A6350] uppercase sm:block">
             Editorial Interior Magazine
           </span>
           <p className="text-center text-[11px] tracking-[0.22em] text-[#49392E] uppercase">
@@ -121,7 +112,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                   location: "announcement_bar",
                 })
               }
-              className="inline-flex items-center gap-1.5 text-[10px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#947B69]"
+              className="inline-flex items-center gap-1.5 text-[10px] tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:text-[#7A6350]"
             >
               <PinterestIcon className="h-3.5 w-3.5 text-[#C2A77D]" />
               <span>Follow on Pinterest</span>
@@ -153,7 +144,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
             </button>
             <Link
               href="/about"
-              className="hidden text-[10px] tracking-[0.2em] text-[#947B69] uppercase transition-colors hover:text-[#49392E] lg:inline-block"
+              className="hidden text-[10px] tracking-[0.2em] text-[#7A6350] uppercase transition-colors hover:text-[#49392E] lg:inline-block"
             >
               The Art of Living Well
             </Link>
@@ -247,8 +238,8 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
             </button>
             {openDropdown === "rooms" && (
               <div className="absolute top-full left-0 z-50 w-56 pt-3">
-                <div className="border border-[#D2C0A8] bg-[#F8F5EE] py-2 shadow-sm">
-                  {ROOM_LINKS.map((item) => (
+                <div className="max-h-[70vh] overflow-y-auto border border-[#D2C0A8] bg-[#F8F5EE] py-2 shadow-sm">
+                  {roomLinks.map((item) => (
                     <Link
                       key={item.href}
                       href={item.href}
@@ -282,8 +273,8 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
             </button>
             {openDropdown === "styling" && (
               <div className="absolute top-full left-0 z-50 w-60 pt-3">
-                <div className="border border-[#D2C0A8] bg-[#F8F5EE] py-2 shadow-sm">
-                  {STYLING_LINKS.map((item) => (
+                <div className="max-h-[70vh] overflow-y-auto border border-[#D2C0A8] bg-[#F8F5EE] py-2 shadow-sm">
+                  {stylingLinks.map((item) => (
                     <Link
                       key={item.href}
                       href={item.href}
@@ -314,10 +305,10 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
             href="/categories/courtyards-and-indoor-gardens"
             className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
-            Outdoor Living
+            Courtyards
           </Link>
           <Link
-            href="/categories/fireplace-and-mantel-styling"
+            href="/categories/seasonal-home-decor"
             className="whitespace-nowrap text-[10px] tracking-[0.11em] text-[#49392E] uppercase transition-colors hover:text-[#C2A77D] xl:text-[11px] xl:tracking-[0.16em]"
           >
             Seasonal Decor
@@ -332,7 +323,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
             onSubmit={handleSearchSubmit}
             className="mx-auto flex max-w-2xl items-center gap-3 border-b border-[#49392E]/40 pb-2"
           >
-            <Search className="h-4 w-4 text-[#947B69]" />
+            <Search className="h-4 w-4 text-[#7A6350]" />
             <input
               ref={searchInputRef}
               type="search"
@@ -340,7 +331,7 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search dining rooms, quiet luxury, colour palettes..."
               aria-label="Search Maison Élégance"
-              className="w-full bg-transparent text-sm text-[#242220] placeholder:text-[#947B69] focus:outline-none"
+              className="w-full bg-transparent text-sm text-[#242220] placeholder:text-[#7A6350] focus:outline-none"
             />
             <button
               type="submit"
@@ -395,20 +386,20 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
               onSubmit={handleSearchSubmit}
               className="mt-5 flex items-center gap-2 border border-[#D2C0A8] bg-[#FFFFFF] px-3 py-2"
             >
-              <Search className="h-4 w-4 text-[#947B69]" />
+              <Search className="h-4 w-4 text-[#7A6350]" />
               <input
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search interiors..."
                 aria-label="Search Maison Élégance"
-                className="w-full bg-transparent text-base text-[#242220] placeholder:text-[#947B69] focus:outline-none"
+                className="w-full bg-transparent text-base text-[#242220] placeholder:text-[#7A6350] focus:outline-none"
               />
             </form>
 
             <div className="mt-6 space-y-6">
               <div>
-                <p className="editorial-label mb-2 text-[#947B69]">Explore</p>
+                <p className="editorial-label mb-2 text-[#7A6350]">Explore</p>
                 <div className="space-y-1">
                   <Link
                     href="/"
@@ -436,10 +427,10 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
                     onClick={() => setMobileOpen(false)}
                     className="block py-3 text-base text-[#242220]"
                   >
-                    Outdoor Living
+                    Courtyards
                   </Link>
                   <Link
-                    href="/categories/fireplace-and-mantel-styling"
+                    href="/categories/seasonal-home-decor"
                     onClick={() => setMobileOpen(false)}
                     className="block py-3 text-base text-[#242220]"
                   >
@@ -456,11 +447,11 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
               </div>
 
               <div className="border-t border-[#D2C0A8]/60 pt-4">
-                <p className="editorial-label mb-2 text-[#947B69]">
+                <p className="editorial-label mb-2 text-[#7A6350]">
                   By Room
                 </p>
                 <div className="space-y-1">
-                  {ROOM_LINKS.map((item) => (
+                  {roomLinks.map((item) => (
                     <Link
                       key={item.href}
                       href={item.href}
@@ -474,11 +465,11 @@ export function SiteHeader({ settings }: SiteHeaderProps) {
               </div>
 
               <div className="border-t border-[#D2C0A8]/60 pt-4">
-                <p className="editorial-label mb-2 text-[#947B69]">
+                <p className="editorial-label mb-2 text-[#7A6350]">
                   Home Styling
                 </p>
                 <div className="space-y-1">
-                  {STYLING_LINKS.map((item) => (
+                  {stylingLinks.map((item) => (
                     <Link
                       key={item.href}
                       href={item.href}

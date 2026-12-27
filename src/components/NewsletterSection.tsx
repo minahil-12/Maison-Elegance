@@ -84,7 +84,7 @@ export function NewsletterSection({ settings }: NewsletterSectionProps) {
             href=""
           />
         </div>
-        <p className="editorial-label text-[#947B69]">
+        <p className="editorial-label text-[#7A6350]">
           The Maison Dispatch
         </p>
         <h2
@@ -133,7 +133,7 @@ export function NewsletterSection({ settings }: NewsletterSectionProps) {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="Your email address"
-              className="w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3.5 text-sm text-[#242220] placeholder:text-[#947B69] focus:border-[#C2A77D] focus:outline-none"
+              className="w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3.5 text-sm text-[#242220] placeholder:text-[#7A6350] focus:border-[#C2A77D] focus:outline-none"
             />
             <button
               type="submit"
@@ -144,7 +144,7 @@ export function NewsletterSection({ settings }: NewsletterSectionProps) {
             </button>
           </div>
 
-          <label className="mt-4 flex cursor-pointer items-start gap-2.5 text-xs leading-relaxed text-[#947B69]">
+          <label className="mt-4 flex cursor-pointer items-start gap-2.5 text-xs leading-relaxed text-[#7A6350]">
             <input
               type="checkbox"
               checked={consent}
@@ -173,7 +173,7 @@ export function NewsletterSection({ settings }: NewsletterSectionProps) {
                   ? "border-[#C2A77D] bg-[#EDE5D8] text-[#242220]"
                   : status.type === "unconfigured"
                     ? "border-[#C2A77D] bg-[#EDE5D8]/70 text-[#49392E]"
-                    : "border-[#947B69] bg-[#FFFFFF] text-[#49392E]"
+                    : "border-[#7A6350] bg-[#FFFFFF] text-[#49392E]"
               }`}
             >
               {status.message}

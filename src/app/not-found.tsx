@@ -12,7 +12,7 @@ export default function NotFound() {
   return (
     <div className="flex min-h-[65vh] items-center justify-center bg-[#F8F5EE] px-4 py-20 text-center">
       <div className="max-w-lg border border-[#D2C0A8] bg-[#EDE5D8]/50 p-10 sm:p-14">
-        <p className="editorial-label text-[#947B69]">404 · Page Not Found</p>
+        <p className="editorial-label text-[#7A6350]">404 · Page Not Found</p>
         <h1 className="mt-3 font-headline text-4xl text-[#242220] sm:text-5xl">
           This Salon Is Quiet
         </h1>

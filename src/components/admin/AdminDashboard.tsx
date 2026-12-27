@@ -391,7 +391,7 @@ export function AdminDashboard({
             className={`mb-6 border px-5 py-3 text-xs ${
               toast.ok
                 ? "border-[#C2A77D] bg-[#EDE5D8] text-[#242220]"
-                : "border-[#947B69] bg-[#FFFFFF] text-[#49392E]"
+                : "border-[#7A6350] bg-[#FFFFFF] text-[#49392E]"
             }`}
           >
             {toast.text}
@@ -451,7 +451,7 @@ export function AdminDashboard({
                     className={`border px-3.5 py-1.5 text-[11px] tracking-[0.12em] uppercase ${
                       statusFilter === key
                         ? "border-[#49392E] bg-[#EDE5D8] text-[#242220]"
-                        : "border-[#D2C0A8] bg-[#FFFFFF] text-[#947B69]"
+                        : "border-[#D2C0A8] bg-[#FFFFFF] text-[#7A6350]"
                     }`}
                   >
                     {label}
@@ -471,7 +471,7 @@ export function AdminDashboard({
 
             <div className="mt-6 overflow-x-auto border border-[#D2C0A8] bg-[#FFFFFF]">
               <table className="w-full text-left text-sm">
-                <thead className="border-b border-[#D2C0A8] bg-[#EDE5D8]/60 text-[11px] tracking-[0.14em] text-[#947B69] uppercase">
+                <thead className="border-b border-[#D2C0A8] bg-[#EDE5D8]/60 text-[11px] tracking-[0.14em] text-[#7A6350] uppercase">
                   <tr>
                     <th className="px-4 py-3">Article</th>
                     <th className="px-4 py-3">Category</th>
@@ -487,7 +487,7 @@ export function AdminDashboard({
                         <p className="font-medium text-[#242220]">
                           {art.title}
                         </p>
-                        <p className="text-xs text-[#947B69]">/{art.slug}</p>
+                        <p className="text-xs text-[#7A6350]">/{art.slug}</p>
                       </td>
                       <td className="px-4 py-3.5 text-xs text-[#49392E]">
                         {art.categoryName}
@@ -499,19 +499,19 @@ export function AdminDashboard({
                               ? "border-[#49392E] bg-[#49392E] text-[#F8F5EE]"
                               : art.status === "review"
                                 ? "border-[#C2A77D] bg-[#EDE5D8] text-[#49392E]"
-                                : "border-[#D2C0A8] bg-[#F8F5EE] text-[#947B69]"
+                                : "border-[#D2C0A8] bg-[#F8F5EE] text-[#7A6350]"
                           }`}
                         >
                           {art.status}
                         </span>
                       </td>
-                      <td className="px-4 py-3.5 text-xs text-[#947B69]">
+                      <td className="px-4 py-3.5 text-xs text-[#7A6350]">
                         {art.heroImage ? "Attached" : "Needs image"}
                       </td>
                       <td className="px-4 py-3.5 text-right">
                         <div className="inline-flex items-center gap-2">
                           <Link
-                            href={`/articles/${art.slug}?preview=1`}
+                            href={`/preview/articles/${art.slug}`}
                             target="_blank"
                             className="border border-[#D2C0A8] px-3 py-1.5 text-[11px] uppercase hover:border-[#49392E]"
                           >
@@ -539,7 +539,7 @@ export function AdminDashboard({
           <div className="mt-8 space-y-8 border border-[#D2C0A8] bg-[#FFFFFF] p-6 sm:p-8">
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#D2C0A8] pb-4">
               <div>
-                <p className="editorial-label text-[#947B69]">
+                <p className="editorial-label text-[#7A6350]">
                   Article Editor · {editingArticle.status}
                 </p>
                 <h2 className="mt-1 font-headline text-2xl text-[#242220]">
@@ -548,7 +548,7 @@ export function AdminDashboard({
               </div>
               <div className="flex flex-wrap items-center gap-2">
                 <Link
-                  href={`/articles/${editingArticle.slug}?preview=1`}
+                  href={`/preview/articles/${editingArticle.slug}`}
                   target="_blank"
                   className="border border-[#D2C0A8] px-4 py-2 text-[11px] uppercase hover:border-[#49392E]"
                 >
@@ -583,7 +583,7 @@ export function AdminDashboard({
                 role="status"
                 className="border border-[#C2A77D] bg-[#EDE5D8]/60 p-5"
               >
-                <p className="editorial-label text-[#947B69]">
+                <p className="editorial-label text-[#7A6350]">
                   AEO / SEO Warnings ({aeoWarnings.length}) — guidance only,
                   saving is not blocked
                 </p>
@@ -598,7 +598,7 @@ export function AdminDashboard({
             {/* Workflow Status & Core Fields */}
             <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Title
                 </label>
                 <input
@@ -612,7 +612,7 @@ export function AdminDashboard({
               </div>
 
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   URL Slug
                 </label>
                 <input
@@ -631,7 +631,7 @@ export function AdminDashboard({
               </div>
 
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Category
                 </label>
                 <select
@@ -657,7 +657,7 @@ export function AdminDashboard({
               </div>
 
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Workflow Status (Owner Approval Required for Published)
                 </label>
                 <select
@@ -680,7 +680,7 @@ export function AdminDashboard({
 
             {editingArticle.status === "scheduled" && (
               <div className="max-w-xs">
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Schedule Publish Date & Time
                 </label>
                 <input
@@ -742,7 +742,7 @@ export function AdminDashboard({
             </div>
 
             <div>
-              <label className="editorial-label block text-[#947B69]">
+              <label className="editorial-label block text-[#7A6350]">
                 Excerpt
               </label>
               <textarea
@@ -761,7 +761,7 @@ export function AdminDashboard({
             {/* Hero Image & Upload */}
             <div className="grid grid-cols-1 gap-4 border border-[#D2C0A8]/80 bg-[#F8F5EE]/70 p-5 md:grid-cols-2">
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Hero Image Path / URL (2:3 vertical preferred)
                 </label>
                 <div className="mt-1.5 flex gap-2">
@@ -796,7 +796,7 @@ export function AdminDashboard({
                 </div>
               </div>
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Hero Image Alt Text
                 </label>
                 <input
@@ -812,7 +812,7 @@ export function AdminDashboard({
                 />
               </div>
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Image Source Attribution
                 </label>
                 <select
@@ -833,7 +833,7 @@ export function AdminDashboard({
                 </select>
               </div>
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Caption
                 </label>
                 <input
@@ -852,7 +852,7 @@ export function AdminDashboard({
 
             {/* Intro & Sections */}
             <div>
-              <label className="editorial-label block text-[#947B69]">
+              <label className="editorial-label block text-[#7A6350]">
                 Introduction Paragraphs (one paragraph per line)
               </label>
               <textarea
@@ -878,12 +878,12 @@ export function AdminDashboard({
                 has no such limit). Clearing a block removes the
                 optional field from the saved article entirely. */}
             <div className="space-y-5 border border-[#C2A77D]/80 bg-[#EDE5D8]/40 p-5">
-              <p className="editorial-label text-[#947B69]">
+              <p className="editorial-label text-[#7A6350]">
                 AEO — Quick Answer, Comparison Table &amp; Get the Look
                 (all optional)
               </p>
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Quick Answer (40-60 words, shown under the H1;{" "}
                   {countWords(editingArticle.quickAnswer || "")} words)
                 </label>
@@ -901,7 +901,7 @@ export function AdminDashboard({
                 />
               </div>
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Comparison Table Title (optional)
                 </label>
                 <input
@@ -927,7 +927,7 @@ export function AdminDashboard({
                 />
               </div>
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Comparison Columns (pipe-separated, at least 2)
                 </label>
                 <input
@@ -958,7 +958,7 @@ export function AdminDashboard({
                 />
               </div>
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Comparison Rows (one row per line, cells pipe-separated,
                   one cell per column)
                 </label>
@@ -993,7 +993,7 @@ export function AdminDashboard({
                 />
               </div>
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Get the Look Title (optional)
                 </label>
                 <input
@@ -1016,7 +1016,7 @@ export function AdminDashboard({
                 />
               </div>
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   Get the Look Items (one per line: Label | Text | /optional-internal-link)
                 </label>
                 <textarea
@@ -1055,7 +1055,7 @@ export function AdminDashboard({
             </div>
 
             <div>
-              <label className="editorial-label block text-[#947B69]">
+              <label className="editorial-label block text-[#7A6350]">
                 Key Points / Key Takeaways (one point per line)
               </label>
               <textarea
@@ -1075,7 +1075,7 @@ export function AdminDashboard({
             </div>
 
             <div>
-              <label className="editorial-label block text-[#947B69]">
+              <label className="editorial-label block text-[#7A6350]">
                 Designer&apos;s Pro Tips Subtitle (optional, defaults to
                 &ldquo;Styling Secrets From the Studio&rdquo;)
               </label>
@@ -1094,7 +1094,7 @@ export function AdminDashboard({
             </div>
 
             <div>
-              <label className="editorial-label block text-[#947B69]">
+              <label className="editorial-label block text-[#7A6350]">
                 Designer&apos;s Pro Tips (one tip per line, optional)
               </label>
               <textarea
@@ -1114,7 +1114,7 @@ export function AdminDashboard({
             </div>
 
             <div>
-              <label className="editorial-label block text-[#947B69]">
+              <label className="editorial-label block text-[#7A6350]">
                 Palette &amp; Material Pairings (one per line: Name | Palette |
                 Materials | Note | #hex,#hex)
               </label>
@@ -1154,7 +1154,7 @@ export function AdminDashboard({
             </div>
 
             <div>
-              <label className="editorial-label block text-[#947B69]">
+              <label className="editorial-label block text-[#7A6350]">
                 Budget vs. Luxury (one per line: Element | Budget | Luxury)
               </label>
               <textarea
@@ -1182,7 +1182,7 @@ export function AdminDashboard({
             </div>
 
             <div>
-              <label className="editorial-label block text-[#947B69]">
+              <label className="editorial-label block text-[#7A6350]">
                 FAQ (one per line: Question | Answer)
               </label>
               <textarea
@@ -1214,7 +1214,7 @@ export function AdminDashboard({
 
             <div className="space-y-4">
               <div className="flex items-center justify-between">
-                <p className="editorial-label text-[#947B69]">
+                <p className="editorial-label text-[#7A6350]">
                   Article Sections ({editingArticle.sections.length})
                 </p>
                 <button
@@ -1263,7 +1263,7 @@ export function AdminDashboard({
                           ),
                         });
                       }}
-                      className="p-2 text-[#947B69] hover:text-[#242220]"
+                      className="p-2 text-[#7A6350] hover:text-[#242220]"
                       title="Remove section"
                     >
                       <Trash2 className="h-4 w-4" />
@@ -1316,7 +1316,7 @@ export function AdminDashboard({
             {/* SEO & Pinterest Publishing Metadata */}
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
               <div className="space-y-3 border border-[#D2C0A8] p-5">
-                <p className="editorial-label text-[#947B69]">SEO Metadata</p>
+                <p className="editorial-label text-[#7A6350]">SEO Metadata</p>
                 <input
                   type="text"
                   placeholder="SEO Meta Title (50-60 characters)"
@@ -1329,7 +1329,7 @@ export function AdminDashboard({
                   }
                   className="w-full border border-[#D2C0A8] bg-[#F8F5EE] px-3 py-2 text-sm"
                 />
-                <p className="text-xs text-[#947B69]">
+                <p className="text-xs text-[#7A6350]">
                   {editingArticle.seo.metaTitle.trim().length} / 50-60
                   characters
                 </p>
@@ -1348,7 +1348,7 @@ export function AdminDashboard({
                   }
                   className="w-full border border-[#D2C0A8] bg-[#F8F5EE] p-3 text-sm"
                 />
-                <p className="text-xs text-[#947B69]">
+                <p className="text-xs text-[#7A6350]">
                   {editingArticle.seo.metaDescription.trim().length} / 140-160
                   characters
                 </p>
@@ -1481,7 +1481,7 @@ export function AdminDashboard({
                   );
                   if (ok) setEditingArticle(null);
                 }}
-                className="inline-flex items-center gap-1.5 border border-[#947B69] px-4 py-2 text-[11px] text-[#49392E] uppercase hover:bg-[#EDE5D8]"
+                className="inline-flex items-center gap-1.5 border border-[#7A6350] px-4 py-2 text-[11px] text-[#49392E] uppercase hover:bg-[#EDE5D8]"
               >
                 <Trash2 className="h-3.5 w-3.5" />
                 <span>Delete Article</span>
@@ -1511,13 +1511,13 @@ export function AdminDashboard({
           <div className="mt-8 space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-4 border border-[#D2C0A8] bg-[#FFFFFF] p-6">
               <div>
-                <p className="editorial-label text-[#947B69]">
+                <p className="editorial-label text-[#7A6350]">
                   Pinterest Publishing Desk
                 </p>
                 <h2 className="mt-1 font-headline text-2xl text-[#242220]">
                   Pin Metadata & Manual Publishing Export
                 </h2>
-                <p className="mt-1 text-xs text-[#947B69]">
+                <p className="mt-1 text-xs text-[#7A6350]">
                   Pins are never auto-published without authorisation. Copy
                   fields below or export the full CSV schedule with clean UTM
                   tracking URLs.
@@ -1548,7 +1548,7 @@ export function AdminDashboard({
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D2C0A8]/60 pb-3">
                       <div>
-                        <span className="editorial-label text-[#947B69]">
+                        <span className="editorial-label text-[#7A6350]">
                           Board: {art.pinterest.targetBoard} · {art.status}
                         </span>
                         <h3 className="mt-1 font-headline text-xl text-[#242220]">
@@ -1578,7 +1578,7 @@ export function AdminDashboard({
                         {copiedKey === `${art.id}-title` ? (
                           <Check className="h-3 w-3 text-[#C2A77D]" />
                         ) : (
-                          <Copy className="h-3 w-3 text-[#947B69]" />
+                          <Copy className="h-3 w-3 text-[#7A6350]" />
                         )}
                         <span>Copy Pin Title</span>
                       </button>
@@ -1592,7 +1592,7 @@ export function AdminDashboard({
                         {copiedKey === `${art.id}-desc` ? (
                           <Check className="h-3 w-3 text-[#C2A77D]" />
                         ) : (
-                          <Copy className="h-3 w-3 text-[#947B69]" />
+                          <Copy className="h-3 w-3 text-[#7A6350]" />
                         )}
                         <span>Copy Description</span>
                       </button>
@@ -1604,7 +1604,7 @@ export function AdminDashboard({
                         {copiedKey === `${art.id}-url` ? (
                           <Check className="h-3 w-3 text-[#C2A77D]" />
                         ) : (
-                          <Copy className="h-3 w-3 text-[#947B69]" />
+                          <Copy className="h-3 w-3 text-[#7A6350]" />
                         )}
                         <span>Copy UTM Link</span>
                       </button>
@@ -1625,7 +1625,7 @@ export function AdminDashboard({
               <h2 className="font-headline text-2xl text-[#242220]">
                 Categories & Indexing Control ({db.categories.length})
               </h2>
-              <p className="mt-1 text-xs text-[#947B69]">
+              <p className="mt-1 text-xs text-[#7A6350]">
                 Toggle indexability or attach hero photography to any category.
                 Empty categories remain noindex until ready.
               </p>
@@ -1696,7 +1696,7 @@ export function AdminDashboard({
                     key={item.id}
                     className="space-y-2 border border-[#D2C0A8] bg-[#FFFFFF] p-4"
                   >
-                    <p className="editorial-label text-[#947B69]">
+                    <p className="editorial-label text-[#7A6350]">
                       {item.collection} · {item.styleTag}
                     </p>
                     <p className="font-headline text-lg text-[#242220]">
@@ -1743,13 +1743,13 @@ export function AdminDashboard({
           <div className="mt-8 space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-4 border border-[#D2C0A8] bg-[#FFFFFF] p-6">
               <div>
-                <p className="editorial-label text-[#947B69]">
+                <p className="editorial-label text-[#7A6350]">
                   Photography & 2:3 Vertical Pins
                 </p>
                 <h2 className="mt-1 font-headline text-2xl text-[#242220]">
                   Upload Original Owner Images
                 </h2>
-                <p className="mt-1 text-xs text-[#947B69]">
+                <p className="mt-1 text-xs text-[#7A6350]">
                   Recommended Pinterest dimensions: 1000 × 1500 px (2:3 vertical
                   aspect ratio).
                 </p>
@@ -1781,7 +1781,7 @@ export function AdminDashboard({
                   <p className="mt-3 text-xs font-medium text-[#242220]">
                     {asset.alt}
                   </p>
-                  <p className="mt-1 text-[11px] text-[#947B69]">
+                  <p className="mt-1 text-[11px] text-[#7A6350]">
                     {asset.sourceType} · {asset.width}×{asset.height}
                   </p>
                   <button
@@ -1792,7 +1792,7 @@ export function AdminDashboard({
                     {copiedKey === asset.id ? (
                       <Check className="h-3 w-3 text-[#C2A77D]" />
                     ) : (
-                      <Copy className="h-3 w-3 text-[#947B69]" />
+                      <Copy className="h-3 w-3 text-[#7A6350]" />
                     )}
                     <span>Copy Path</span>
                   </button>
@@ -1808,13 +1808,13 @@ export function AdminDashboard({
         {activeTab === "monetisation" && (
           <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
             <div className="space-y-4 border border-[#D2C0A8] bg-[#FFFFFF] p-6">
-              <p className="editorial-label text-[#947B69]">
+              <p className="editorial-label text-[#7A6350]">
                 Display Advertising
               </p>
               <h2 className="font-headline text-2xl text-[#242220]">
                 Google AdSense Placement Controls
               </h2>
-              <p className="text-xs leading-relaxed text-[#947B69]">
+              <p className="text-xs leading-relaxed text-[#7A6350]">
                 All advertisement slots remain disabled and hidden by default.
                 Only enable slots after receiving genuine Google AdSense
                 approval and configuring your Publisher ID.
@@ -1835,7 +1835,7 @@ export function AdminDashboard({
               </label>
 
               <div>
-                <label className="editorial-label block text-[#947B69]">
+                <label className="editorial-label block text-[#7A6350]">
                   AdSense Client ID (ca-pub-...)
                 </label>
                 <input
@@ -1896,7 +1896,7 @@ export function AdminDashboard({
             </div>
 
             <div className="space-y-4 border border-[#D2C0A8] bg-[#FFFFFF] p-6">
-              <p className="editorial-label text-[#947B69]">
+              <p className="editorial-label text-[#7A6350]">
                 Affiliate Curations
               </p>
               <h2 className="font-headline text-2xl text-[#242220]">
@@ -1979,9 +1979,9 @@ export function AdminDashboard({
                         <p className="font-medium text-[#242220]">
                           {item.title}
                         </p>
-                        <p className="text-[#947B69]">{item.retailer}</p>
+                        <p className="text-[#7A6350]">{item.retailer}</p>
                       </div>
-                      <span className="text-[#947B69]">
+                      <span className="text-[#7A6350]">
                         {item.enabled ? "Enabled" : "Disabled"}
                       </span>
                     </div>
@@ -1998,7 +1998,7 @@ export function AdminDashboard({
         {activeTab === "settings" && (
           <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
             <div className="space-y-4 border border-[#D2C0A8] bg-[#FFFFFF] p-6 lg:col-span-7">
-              <p className="editorial-label text-[#947B69]">
+              <p className="editorial-label text-[#7A6350]">
                 Brand & Verification Settings
               </p>
               <h2 className="font-headline text-2xl text-[#242220]">
@@ -2007,7 +2007,7 @@ export function AdminDashboard({
 
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
-                  <label className="editorial-label block text-[#947B69]">
+                  <label className="editorial-label block text-[#7A6350]">
                     Announcement Bar Text
                   </label>
                   <input
@@ -2023,7 +2023,7 @@ export function AdminDashboard({
                   />
                 </div>
                 <div>
-                  <label className="editorial-label block text-[#947B69]">
+                  <label className="editorial-label block text-[#7A6350]">
                     Contact Email
                   </label>
                   <input
@@ -2039,7 +2039,7 @@ export function AdminDashboard({
                   />
                 </div>
                 <div>
-                  <label className="editorial-label block text-[#947B69]">
+                  <label className="editorial-label block text-[#7A6350]">
                     Owner Logo Path (optional)
                   </label>
                   <input
@@ -2056,7 +2056,7 @@ export function AdminDashboard({
                   />
                 </div>
                 <div>
-                  <label className="editorial-label block text-[#947B69]">
+                  <label className="editorial-label block text-[#7A6350]">
                     ME Monogram Path (optional)
                   </label>
                   <input
@@ -2073,7 +2073,7 @@ export function AdminDashboard({
                   />
                 </div>
                 <div>
-                  <label className="editorial-label block text-[#947B69]">
+                  <label className="editorial-label block text-[#7A6350]">
                     Pinterest Verification Tag (p:domain_verify)
                   </label>
                   <input
@@ -2089,7 +2089,7 @@ export function AdminDashboard({
                   />
                 </div>
                 <div>
-                  <label className="editorial-label block text-[#947B69]">
+                  <label className="editorial-label block text-[#7A6350]">
                     Google Site Verification
                   </label>
                   <input
@@ -2105,7 +2105,7 @@ export function AdminDashboard({
                   />
                 </div>
                 <div>
-                  <label className="editorial-label block text-[#947B69]">
+                  <label className="editorial-label block text-[#7A6350]">
                     GA4 Measurement ID (G-...)
                   </label>
                   <input
@@ -2121,7 +2121,7 @@ export function AdminDashboard({
                   />
                 </div>
                 <div>
-                  <label className="editorial-label block text-[#947B69]">
+                  <label className="editorial-label block text-[#7A6350]">
                     Plausible Domain (optional)
                   </label>
                   <input
@@ -2154,7 +2154,7 @@ export function AdminDashboard({
             </div>
 
             <div className="border border-[#D2C0A8] bg-[#FFFFFF] p-6 lg:col-span-5">
-              <p className="editorial-label text-[#947B69]">
+              <p className="editorial-label text-[#7A6350]">
                 Recent Correspondence & Signups
               </p>
               <h2 className="mt-1 font-headline text-2xl text-[#242220]">
@@ -2162,7 +2162,7 @@ export function AdminDashboard({
               </h2>
               <div className="mt-4 max-h-96 space-y-3 overflow-y-auto">
                 {initialSubmissions.length === 0 ? (
-                  <p className="text-xs text-[#947B69]">
+                  <p className="text-xs text-[#7A6350]">
                     No contact inquiries or newsletter signups logged yet.
                   </p>
                 ) : (
@@ -2172,10 +2172,10 @@ export function AdminDashboard({
                       className="border border-[#D2C0A8]/70 bg-[#F8F5EE] p-3 text-xs"
                     >
                       <div className="flex justify-between">
-                        <span className="editorial-label text-[#947B69]">
+                        <span className="editorial-label text-[#7A6350]">
                           {sub.type}
                         </span>
-                        <span className="text-[#947B69]">
+                        <span className="text-[#7A6350]">
                           {new Date(sub.createdAt).toLocaleDateString()}
                         </span>
                       </div>

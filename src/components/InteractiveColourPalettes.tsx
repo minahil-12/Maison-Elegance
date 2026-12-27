@@ -40,7 +40,7 @@ export function InteractiveColourPalettes({
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 border-b border-[#D2C0A8] pb-8 md:flex-row md:items-end">
           <div>
-            <p className="editorial-label text-[#947B69]">
+            <p className="editorial-label text-[#7A6350]">
               Colour & Material Theory
             </p>
             <h2
@@ -114,7 +114,7 @@ export function InteractiveColourPalettes({
           </div>
 
           <div className="lg:col-span-7">
-            <p className="editorial-label text-[#947B69]">{active.mood}</p>
+            <p className="editorial-label text-[#7A6350]">{active.mood}</p>
             <h3 className="mt-2 font-headline text-3xl text-[#242220]">
               {active.name}
             </h3>
@@ -136,7 +136,7 @@ export function InteractiveColourPalettes({
                   <p className="mt-3 text-xs font-medium text-[#242220]">
                     {swatch.name}
                   </p>
-                  <p className="text-[11px] text-[#947B69]">{swatch.role}</p>
+                  <p className="text-[11px] text-[#7A6350]">{swatch.role}</p>
                   <button
                     type="button"
                     onClick={() => copyHex(swatch.hex)}
@@ -147,7 +147,7 @@ export function InteractiveColourPalettes({
                     {copiedHex === swatch.hex ? (
                       <Check className="h-3 w-3 text-[#C2A77D]" />
                     ) : (
-                      <Copy className="h-3 w-3 text-[#947B69]" />
+                      <Copy className="h-3 w-3 text-[#7A6350]" />
                     )}
                   </button>
                 </div>

@@ -20,8 +20,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: `${SITE_BASE_URL}/`,
   },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
     type: "website",
+    siteName: "Maison Élégance",
+    locale: "en_US",
     url: `${SITE_BASE_URL}/`,
     title: "Maison Élégance | The Art of Living Well",
     description:
@@ -180,7 +193,7 @@ export default function HomePage() {
       >
         <div className="flex flex-col justify-between gap-4 border-b border-[#D2C0A8] pb-8 sm:flex-row sm:items-end">
           <div>
-            <p className="editorial-label text-[#947B69]">
+            <p className="editorial-label text-[#7A6350]">
               Architectural Spaces
             </p>
             <h2
@@ -217,7 +230,7 @@ export default function HomePage() {
                 plateSubtitle={cat.intro}
               />
               <div className="mt-4 flex items-center justify-between border-b border-[#D2C0A8]/60 pb-3">
-                <h3 className="font-headline text-xl text-[#242220] transition-colors group-hover:text-[#947B69]">
+                <h3 className="font-headline text-xl text-[#242220] transition-colors group-hover:text-[#7A6350]">
                   {cat.shortLabel === "Living Rooms"
                     ? "Luxury Living Rooms"
                     : cat.shortLabel === "Bedrooms"
@@ -251,7 +264,7 @@ export default function HomePage() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col justify-between gap-4 border-b border-[#D2C0A8] pb-8 sm:flex-row sm:items-end">
               <div>
-                <p className="editorial-label text-[#947B69]">
+                <p className="editorial-label text-[#7A6350]">
                   Featured Dispatches
                 </p>
                 <h2
@@ -288,14 +301,14 @@ export default function HomePage() {
                 <div className="mt-6">
                   <Link
                     href={`/categories/${leadEdit.categorySlug}`}
-                    className="editorial-label text-[#947B69] hover:text-[#49392E]"
+                    className="editorial-label text-[#7A6350] hover:text-[#49392E]"
                   >
                     {leadEdit.categoryName}
                   </Link>
                   <h3 className="mt-2.5 font-headline text-3xl leading-snug text-[#242220] sm:text-4xl">
                     <Link
                       href={`/articles/${leadEdit.slug}`}
-                      className="transition-colors hover:text-[#947B69]"
+                      className="transition-colors hover:text-[#7A6350]"
                     >
                       {leadEdit.title}
                     </Link>
@@ -339,14 +352,14 @@ export default function HomePage() {
                     <div className="col-span-7">
                       <Link
                         href={`/categories/${art.categorySlug}`}
-                        className="editorial-label text-[#947B69] hover:text-[#49392E]"
+                        className="editorial-label text-[#7A6350] hover:text-[#49392E]"
                       >
                         {art.categoryName}
                       </Link>
                       <h3 className="mt-2 font-headline text-xl leading-snug text-[#242220]">
                         <Link
                           href={`/articles/${art.slug}`}
-                          className="transition-colors hover:text-[#947B69]"
+                          className="transition-colors hover:text-[#7A6350]"
                         >
                           {art.title}
                         </Link>
@@ -386,7 +399,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-4 border-b border-[#D2C0A8] pb-8 md:flex-row md:items-end">
             <div>
-              <p className="editorial-label text-[#947B69]">
+              <p className="editorial-label text-[#7A6350]">
                 Signature Portfolio · 10 Styles
               </p>
               <h2
@@ -423,13 +436,13 @@ export default function HomePage() {
                   />
                 </Link>
                 <div className="mt-4">
-                  <p className="editorial-label text-[#947B69]">
+                  <p className="editorial-label text-[#7A6350]">
                     {item.styleTag}
                   </p>
                   <h3 className="mt-1.5 font-headline text-lg leading-snug text-[#242220]">
                     <Link
                       href={item.destinationUrl}
-                      className="transition-colors hover:text-[#947B69]"
+                      className="transition-colors hover:text-[#7A6350]"
                     >
                       {item.title}
                     </Link>
@@ -539,7 +552,7 @@ export default function HomePage() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="editorial-label text-[#947B69]">
+            <p className="editorial-label text-[#7A6350]">
               Curated Visual Archive
             </p>
             <h2
@@ -572,7 +585,7 @@ export default function HomePage() {
                   aspectClass="aspect-[2/3]"
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 15vw"
                 />
-                <p className="mt-2.5 text-[11px] tracking-[0.12em] text-[#947B69] uppercase">
+                <p className="mt-2.5 text-[11px] tracking-[0.12em] text-[#7A6350] uppercase">
                   {pin.styleTag}
                 </p>
               </Link>

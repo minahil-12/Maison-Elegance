@@ -26,7 +26,7 @@ export function AdSlot({ slot, settings, className = "" }: AdSlotProps) {
       data-ad-slot={slot}
       className={`my-8 border-y border-[#D2C0A8]/50 py-4 text-center ${className}`}
     >
-      <p className="editorial-label mb-2 text-[#947B69]">Advertisement</p>
+      <p className="editorial-label mb-2 text-[#7A6350]">Advertisement</p>
       <ins
         className="adsbygoogle block"
         style={{ display: "block" }}

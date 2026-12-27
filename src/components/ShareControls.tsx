@@ -45,7 +45,7 @@ export function ShareControls({
 
   return (
     <div className="flex flex-wrap items-center gap-3">
-      <span className="editorial-label text-[#947B69]">Share</span>
+      <span className="editorial-label text-[#7A6350]">Share</span>
 
       {pinUrl && (
         <a
@@ -77,7 +77,7 @@ export function ShareControls({
           </>
         ) : (
           <>
-            <Link2 className="h-3.5 w-3.5 text-[#947B69]" />
+            <Link2 className="h-3.5 w-3.5 text-[#7A6350]" />
             <span>Copy Link</span>
           </>
         )}
@@ -87,7 +87,7 @@ export function ShareControls({
         href={`mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(canonicalUrl)}`}
         className="inline-flex items-center gap-1.5 border border-[#D2C0A8] bg-[#F8F5EE] px-3.5 py-2 text-[11px] tracking-[0.14em] text-[#49392E] uppercase transition-colors hover:border-[#49392E]"
       >
-        <Mail className="h-3.5 w-3.5 text-[#947B69]" />
+        <Mail className="h-3.5 w-3.5 text-[#7A6350]" />
         <span>Email</span>
       </a>
     </div>

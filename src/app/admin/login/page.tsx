@@ -38,11 +38,11 @@ export default function AdminLoginPage() {
   return (
     <div className="flex min-h-[75vh] items-center justify-center bg-[#F8F5EE] px-4 py-16">
       <div className="w-full max-w-md border border-[#D2C0A8] bg-[#FFFFFF] p-8 sm:p-10">
-        <p className="editorial-label text-[#947B69]">Editorial Desk</p>
+        <p className="editorial-label text-[#7A6350]">Editorial Desk</p>
         <h1 className="mt-2 font-headline text-3xl text-[#242220]">
           Maison Élégance CMS
         </h1>
-        <p className="mt-2 text-xs leading-relaxed text-[#947B69]">
+        <p className="mt-2 text-xs leading-relaxed text-[#7A6350]">
           Sign in to manage articles, review drafts, upload photography, and
           prepare Pinterest publishing metadata.
         </p>
@@ -51,7 +51,7 @@ export default function AdminLoginPage() {
           <div>
             <label
               htmlFor="cms-username"
-              className="editorial-label block text-[#947B69]"
+              className="editorial-label block text-[#7A6350]"
             >
               Username
             </label>
@@ -68,7 +68,7 @@ export default function AdminLoginPage() {
           <div>
             <label
               htmlFor="cms-password"
-              className="editorial-label block text-[#947B69]"
+              className="editorial-label block text-[#7A6350]"
             >
               Password
             </label>
@@ -84,7 +84,7 @@ export default function AdminLoginPage() {
           </div>
 
           {error && (
-            <p className="border border-[#947B69] bg-[#EDE5D8]/60 px-4 py-2.5 text-xs text-[#49392E]">
+            <p className="border border-[#7A6350] bg-[#EDE5D8]/60 px-4 py-2.5 text-xs text-[#49392E]">
               {error}
             </p>
           )}
@@ -101,7 +101,7 @@ export default function AdminLoginPage() {
         <div className="mt-6 border-t border-[#D2C0A8]/60 pt-4 text-center">
           <Link
             href="/"
-            className="text-xs text-[#947B69] underline decoration-[#C2A77D] underline-offset-4 hover:text-[#49392E]"
+            className="text-xs text-[#7A6350] underline decoration-[#C2A77D] underline-offset-4 hover:text-[#49392E]"
           >
             Return to Public Magazine
           </Link>

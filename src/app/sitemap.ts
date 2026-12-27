@@ -28,10 +28,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticRoutes = [
     "",
+    "/articles",
+    "/categories",
     "/about",
     "/contact",
     "/editorial-policy",
     "/privacy-policy",
+    "/affiliate-disclosure",
+    "/cookie-policy",
+    "/terms-of-use",
   ].map((path) => ({
     // Home loc matches the canonical exactly (Next strips the
     // trailing slash from the homepage canonical tag).

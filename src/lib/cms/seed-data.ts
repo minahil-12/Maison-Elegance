@@ -750,7 +750,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
         "Rich espresso walnut panelling balanced with caramel suede, Emperador marble, and cast bronze accents.",
       swatches: [
         { name: "Espresso Walnut", hex: "#3A2B22", role: "Wall Panelling" },
-        { name: "Soft Mocha", hex: "#947B69", role: "Suede Upholstery" },
+        { name: "Soft Mocha", hex: "#7A6350", role: "Suede Upholstery" },
         { name: "Warm Parchment", hex: "#EDE5D8", role: "Ceiling & Trim" },
         { name: "Cast Bronze", hex: "#7A5E45", role: "Chandeliers" },
       ],
@@ -759,7 +759,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
       previewImage: "/images/editorial/chocolate-brown-bronze-dining-room.jpg",
       previewImageAlt: "Chocolate walnut and bronze luxury dining room",
       pinterestCaption:
-        "Chocolate Brown & Mocha luxury interior palette (#3A2B22, #947B69, #EDE5D8, #7A5E45) — Maison Élégance.",
+        "Chocolate Brown & Mocha luxury interior palette (#3A2B22, #7A6350, #EDE5D8, #7A5E45) — Maison Élégance.",
     },
     {
       id: "pal-black-gold",
@@ -1618,7 +1618,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
             "Conceptual interior inspiration: espresso walnut panelling, cast bronze chandelier, and caramel suede seating.",
           imageSourceType: "conceptual_ai",
           colourPaletteDetails:
-            "Dark Espresso (#49392E), Soft Mocha (#947B69), Cast Bronze (#7A5E45), and Warm Cream (#EDE5D8).",
+            "Dark Espresso (#49392E), Soft Mocha (#7A6350), Cast Bronze (#7A5E45), and Warm Cream (#EDE5D8).",
           furnitureAndMaterials:
             "Polished Emperador brown marble dining table, camel suede cantilevered chairs, and woven bronze-thread drapery.",
           lightingRecommendations:

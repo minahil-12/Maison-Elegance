@@ -9,6 +9,33 @@ import { buildAbsoluteUrl, SITE_BASE_URL } from "./pinterest";
  * "… | Maison Élégance | Maison Élégance" in live <title> tags.
  * Use this in generateMetadata() before returning a CMS title.
  */
+/** Stable entity ids so Organization / WebSite / author / article
+ *  nodes link into one graph instead of repeating as strangers. */
+export const ORGANIZATION_ID = `${SITE_BASE_URL}/#organization`;
+export const WEBSITE_ID = `${SITE_BASE_URL}/#website`;
+export const EDITORIAL_TEAM_ID = `${SITE_BASE_URL}/about#editorial-team`;
+export const SITE_NAME = "Maison Élégance";
+
+/** Googlebot directives every indexable page should carry. Child
+ *  generateMetadata() replaces the layout robots object wholesale,
+ *  so each template must include these itself. */
+export const INDEXABLE_ROBOTS = {
+  index: true,
+  follow: true,
+  googleBot: {
+    index: true,
+    follow: true,
+    "max-image-preview": "large" as const,
+    "max-snippet": -1,
+    "max-video-preview": -1,
+  },
+};
+
+/** Escape `<` so CMS copy can never break out of a JSON-LD script. */
+export function serializeJsonLd(data: unknown): string {
+  return JSON.stringify(data).replace(/</g, "\\u003c");
+}
+
 export function stripBrandSuffix(title: string): string {
   return title.replace(/\s*[|\-]\s*Maison Élégance\s*$/u, "").trim();
 }
@@ -38,12 +65,23 @@ export function buildStaticPageMetadata({
     title,
     description,
     alternates: { canonical },
+    robots: INDEXABLE_ROBOTS,
     openGraph: {
       type: "website",
+      siteName: SITE_NAME,
+      locale: "en_US",
       url: canonical,
       title: fullTitle,
       description,
-      images: [{ url: ogImage, alt: fullTitle }],
+      images: [
+        {
+          url: ogImage,
+          // Default salon hero is 1344x756; custom images vary, so
+          // only claim dimensions we know.
+          ...(image ? {} : { width: 1344, height: 756 }),
+          alt: fullTitle,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
@@ -56,12 +94,15 @@ export function buildStaticPageMetadata({
 
 export function buildOrganizationJsonLd(settings: SiteSettings) {
   return {
-    "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": ORGANIZATION_ID,
     name: settings.brandName,
     description: settings.description,
     url: SITE_BASE_URL,
-    logo: buildAbsoluteUrl("/images/brand/maison-elegance-logo.jpg"),
+    logo: {
+      "@type": "ImageObject",
+      url: buildAbsoluteUrl("/images/brand/maison-elegance-logo.jpg"),
+    },
     sameAs: settings.pinterestProfileUrl ? [settings.pinterestProfileUrl] : [],
     inLanguage: "en",
     contactPoint: {
@@ -74,12 +115,13 @@ export function buildOrganizationJsonLd(settings: SiteSettings) {
 
 export function buildWebSiteJsonLd(settings: SiteSettings) {
   return {
-    "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": WEBSITE_ID,
     name: settings.brandName,
     description: settings.tagline,
     url: SITE_BASE_URL,
     inLanguage: "en",
+    publisher: { "@id": ORGANIZATION_ID },
     potentialAction: {
       "@type": "SearchAction",
       target: `${SITE_BASE_URL}/search?q={search_term_string}`,
@@ -119,16 +161,34 @@ export function buildArticleJsonLd(
     article.heroImage || "/images/editorial/hero-luxury-mansion-salon.jpg"
   );
 
+  // Editorial citations stored as inline https links in body copy.
+  const citations = Array.from(
+    new Set(
+      [...article.intro, ...article.sections.flatMap((sec) => sec.body)]
+        .join(" ")
+        .match(/https:\/\/[^)\s]+/g) || []
+    )
+  ).filter((url) => !url.includes("pinterest.com"));
+
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
+    "@id": `${canonical}#article`,
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": canonical,
+      isPartOf: { "@id": WEBSITE_ID },
     },
     headline: article.title,
     description: article.seo.metaDescription || article.excerpt,
-    image: [image],
+    image: [
+      {
+        "@type": "ImageObject",
+        url: image,
+        caption: article.heroImageCaption || article.heroImageAlt,
+      },
+    ],
+    ...(citations.length ? { citation: citations } : {}),
     datePublished: article.publishedAt,
     dateModified: article.updatedAt || article.publishedAt,
     articleSection: article.categoryName,
@@ -161,18 +221,13 @@ export function buildArticleJsonLd(
     ].join(", "),
     author: {
       "@type": "Organization",
+      "@id": EDITORIAL_TEAM_ID,
       name: author?.name || settings.brandName,
-      url: SITE_BASE_URL,
+      url: buildAbsoluteUrl("/about"),
+      description: author?.bio,
+      parentOrganization: { "@id": ORGANIZATION_ID },
     },
-    publisher: {
-      "@type": "Organization",
-      name: settings.brandName,
-      url: SITE_BASE_URL,
-      logo: {
-        "@type": "ImageObject",
-        url: buildAbsoluteUrl("/images/brand/maison-elegance-logo.jpg"),
-      },
-    },
+    publisher: { "@id": ORGANIZATION_ID },
   };
 }
 
@@ -189,7 +244,7 @@ export function buildCollectionPageJsonLd(
     name: category.name,
     description: category.metaDescription,
     inLanguage: "en",
-    isPartOf: { "@type": "WebSite", url: SITE_BASE_URL },
+    isPartOf: { "@id": WEBSITE_ID },
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: articles.length,
