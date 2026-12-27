@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   alternates: { canonical: buildAbsoluteUrl("/search") },
   openGraph: {
     type: "website",
+    siteName: "Maison Élégance",
+    locale: "en_US",
     url: buildAbsoluteUrl("/search"),
     title: "Search Archive | Maison Élégance",
     description:
@@ -54,7 +56,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
     <div className="bg-[#F8F5EE] py-14 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="editorial-label text-[#947B69]">Editorial Archive</p>
+          <p className="editorial-label text-[#7A6350]">Editorial Archive</p>
           <h1 className="mt-2 font-headline text-4xl text-[#242220] sm:text-5xl">
             Search Maison Élégance
           </h1>
@@ -65,14 +67,14 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
             className="mt-8 flex flex-col gap-3 sm:flex-row"
           >
             <div className="relative flex-1">
-              <Search className="pointer-events-none absolute top-1/2 left-4 h-4 w-4 -translate-y-1/2 text-[#947B69]" />
+              <Search className="pointer-events-none absolute top-1/2 left-4 h-4 w-4 -translate-y-1/2 text-[#7A6350]" />
               <input
                 type="search"
                 name="q"
                 defaultValue={q}
                 placeholder="Search dining rooms, quiet luxury, marble, palettes..."
                 aria-label="Search query"
-                className="w-full border border-[#D2C0A8] bg-[#FFFFFF] py-3.5 pr-4 pl-11 text-sm text-[#242220] placeholder:text-[#947B69] focus:border-[#C2A77D] focus:outline-none"
+                className="w-full border border-[#D2C0A8] bg-[#FFFFFF] py-3.5 pr-4 pl-11 text-sm text-[#242220] placeholder:text-[#7A6350] focus:border-[#C2A77D] focus:outline-none"
               />
             </div>
             <select
@@ -98,7 +100,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
         </div>
 
         <div className="mt-14 border-t border-[#D2C0A8] pt-10">
-          <p className="editorial-label text-[#947B69]">
+          <p className="editorial-label text-[#7A6350]">
             {results.articles.length}{" "}
             {results.articles.length === 1 ? "Article" : "Articles"} Found
             {q ? ` for “${q}”` : ""}
@@ -127,7 +129,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
                   className="flex items-center justify-between border border-[#D2C0A8] bg-[#FFFFFF] p-4 hover:border-[#C2A77D]"
                 >
                   <div>
-                    <p className="editorial-label text-[#947B69]">Palette</p>
+                    <p className="editorial-label text-[#7A6350]">Palette</p>
                     <p className="mt-1 font-headline text-lg text-[#242220]">
                       {pal.name}
                     </p>
@@ -165,14 +167,14 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
                   </Link>
                   <Link
                     href={`/categories/${article.categorySlug}`}
-                    className="mt-4 editorial-label text-[#947B69]"
+                    className="mt-4 editorial-label text-[#7A6350]"
                   >
                     {article.categoryName}
                   </Link>
                   <h2 className="mt-2 font-headline text-2xl text-[#242220]">
                     <Link
                       href={`/articles/${article.slug}`}
-                      className="hover:text-[#947B69]"
+                      className="hover:text-[#7A6350]"
                     >
                       {article.title}
                     </Link>

@@ -23,6 +23,11 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async rewrites() {
+    // Bare /favicon.ico requests (some crawlers/tools) get the
+    // brand icon instead of a 404.
+    return [{ source: "/favicon.ico", destination: "/icon.png" }];
+  },
   async headers() {
     return [
       {
@@ -34,6 +39,29 @@ const nextConfig: NextConfig = {
           {
             key: "Permissions-Policy",
             value: "camera=(), microphone=(), geolocation=(), payment=()",
+          },
+          {
+            key: "Cross-Origin-Opener-Policy",
+            value: "same-origin-allow-popups",
+          },
+          {
+            // Report-only while Pinterest embeds, GA4/Plausible and
+            // AdSense hosts are observed in the wild; promote to
+            // Content-Security-Policy once violation-free.
+            key: "Content-Security-Policy-Report-Only",
+            value: [
+              "default-src 'self'",
+              "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://plausible.io https://pagead2.googlesyndication.com https://*.googlesyndication.com",
+              "style-src 'self' 'unsafe-inline'",
+              "img-src 'self' data: blob: https:",
+              "font-src 'self' data:",
+              "connect-src 'self' https://www.google-analytics.com https://plausible.io https://*.googlesyndication.com",
+              "frame-src https://googleads.g.doubleclick.net https://*.googlesyndication.com https://www.pinterest.com",
+              "object-src 'none'",
+              "base-uri 'self'",
+              "form-action 'self'",
+              "frame-ancestors 'self'",
+            ].join("; "),
           },
         ],
       },

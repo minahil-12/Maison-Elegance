@@ -15,12 +15,12 @@ export default function EditorialPolicyPage() {
   return (
     <div className="bg-[#F8F5EE] py-16 sm:py-20">
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
-        <p className="editorial-label text-[#947B69]">Standards</p>
+        <p className="editorial-label text-[#7A6350]">Standards</p>
         <h1 className="mt-2 font-headline text-4xl text-[#242220]">
           Editorial Policy
         </h1>
-        <p className="mt-3 text-xs text-[#947B69]">
-          Draft for Owner Review · Last updated December 2026
+        <p className="mt-3 text-xs text-[#7A6350]">
+          Last updated 27 December 2026
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-[1.85] text-[#49392E] sm:text-base">
@@ -48,7 +48,31 @@ export default function EditorialPolicyPage() {
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">
-            3. Corrections & Updates
+            3. Sources & Citations
+          </h2>
+          <p>
+            Where a guide makes a measurement, material, lighting or safety
+            claim, we check it against a primary source — a manufacturer,
+            standards body, museum, university or public authority — and
+            link that source from the article. External links are editorial
+            citations, not endorsements, and are never paid placements
+            unless clearly labelled as affiliate recommendations.
+          </p>
+
+          <h2 className="font-headline text-2xl text-[#242220]">
+            4. Digital & AI Assistance
+          </h2>
+          <p>
+            We use digital tools, including AI assistance, in research,
+            drafting and the creation of labelled conceptual interior
+            visualisations. Nothing is published on the strength of a tool
+            alone: every article is editorially reviewed and owner-approved
+            before it appears, and the editorial team — not a tool — is
+            accountable for what we publish.
+          </p>
+
+          <h2 className="font-headline text-2xl text-[#242220]">
+            5. Corrections & Updates
           </h2>
           <p>
             Published guides carry both initial publication dates and last

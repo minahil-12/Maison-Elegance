@@ -14,12 +14,12 @@ export default function PrivacyPolicyPage() {
   return (
     <div className="bg-[#F8F5EE] py-16 sm:py-20">
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
-        <p className="editorial-label text-[#947B69]">Legal Notice</p>
+        <p className="editorial-label text-[#7A6350]">Legal Notice</p>
         <h1 className="mt-2 font-headline text-4xl text-[#242220]">
           Privacy Policy
         </h1>
-        <p className="mt-3 text-xs text-[#947B69]">
-          Draft for Owner Legal Review · Last updated December 2026
+        <p className="mt-3 text-xs text-[#7A6350]">
+          Last updated 27 December 2026
         </p>
 
         <div className="mt-8 border border-[#C2A77D]/60 bg-[#EDE5D8]/60 p-5 text-xs leading-relaxed text-[#49392E]">

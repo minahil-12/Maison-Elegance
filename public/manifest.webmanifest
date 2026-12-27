@@ -1,0 +1,21 @@
+{
+  "name": "Maison \u00c9l\u00e9gance",
+  "short_name": "Maison \u00c9l\u00e9gance",
+  "description": "An independent luxury interior design and home decor publication dedicated to timeless architecture, quiet luxury interiors, and attainable elegance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F5EE",
+  "theme_color": "#F8F5EE",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "400x400",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-icon.png",
+      "sizes": "400x400",
+      "type": "image/png"
+    }
+  ]
+}
