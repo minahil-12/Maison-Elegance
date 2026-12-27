@@ -624,19 +624,19 @@
       "slug": "seasonal-home-decor",
       "name": "Seasonal Home Decor",
       "shortLabel": "Seasonal Decor",
-      "seoTitle": "Seasonal Home Decor & Timeless Hosting Inspiration | Maison Élégance",
-      "metaDescription": "Refine your home across the seasons with organic botanical arrangements, beeswax candlelight, and tactile textiles without seasonal clutter.",
-      "intro": "Elevated seasonal decorating leans on natural branches, linen table runners, and warm candlelight rather than novelty ornaments.",
-      "heroImage": "/images/editorial/burgundy-rose-gold-glamour-dining-room.jpg",
-      "heroImageAlt": "Candlelit burgundy and rose gold dining room styled for autumn and winter hosting",
+      "seoTitle": "Seasonal Home Decor Ideas | Maison Élégance",
+      "metaDescription": "Seasonal home decor ideas that stay elegant: spring tulips and sage linen, blossom branches, lighter layers and colour without pastel overload.",
+      "intro": "Seasonal decorating, done elegantly, changes only the lightest layer of a room — flowers, cushion covers, throws and sheers — while walls, rugs and furniture keep their year-round calm. Here we gather our seasonal guides as the year turns: spring tulips and ranunculus in stone, sage and ivory textiles, blossom branches and forced bulbs, wreaths that read gathered rather than festive, and the storage edit that makes each change take an afternoon. Start with spring, and let each season arrive without the house ever looking themed.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/210720074347053056/original",
+      "heroImageAlt": "Sunlit elegant spring sitting room with sage cushions on a cream sofa, apricot tulips and ranunculus in a stone bowl on a travertine table and blossom branches in glass by sheer linen curtains",
       "heroImageSourceType": "conceptual_ai",
-      "navGroup": "primary",
+      "navGroup": "styling",
       "relatedCategorySlugs": [
-        "luxury-dining-rooms",
-        "architectural-interior-details",
-        "interior-colour-palettes"
+        "indoor-plant-styling-ideas",
+        "interior-colour-palettes",
+        "natural-materials-and-textures"
       ],
-      "indexable": false
+      "indexable": true
     },
     {
       "slug": "architectural-interior-details",
@@ -964,6 +964,24 @@
         "natural-materials-and-textures",
         "interior-colour-palettes",
         "curtain-and-drapery-ideas"
+      ],
+      "indexable": true
+    },
+    {
+      "slug": "indoor-plant-styling-ideas",
+      "name": "Indoor Plant Styling Ideas",
+      "shortLabel": "Plant Styling",
+      "seoTitle": "Indoor Plant Styling Ideas | Maison Élégance",
+      "metaDescription": "Indoor plant styling ideas that work: statement olives and figs, layered planters, choosing by light, elegant pots, grouping and care rhythms.",
+      "intro": "Indoor plants style a room when they are treated as furniture with needs: fewer, larger, chosen for the light the room really has, and potted in terracotta, stone or aged metal rather than plastic. Here we work through the statement olive by the glass, layered trailing planters, honest light mapping, pots that elevate, odd-number groupings on plinths, and the weekly rhythm that keeps foliage handsome. Start with one plant at proper scale, and let leaf shadow do the decorating.",
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/210719559177469952/original",
+      "heroImageAlt": "Tall fiddle-leaf fig in an ivory stone planter beside arched windows with sheer linen curtains, small fern on a travertine plinth and leaf shadows on ivory plaster",
+      "heroImageSourceType": "conceptual_ai",
+      "navGroup": "styling",
+      "relatedCategorySlugs": [
+        "seasonal-home-decor",
+        "natural-materials-and-textures",
+        "courtyards-and-indoor-gardens"
       ],
       "indexable": true
     }
@@ -12888,6 +12906,802 @@
           {
             "label": "Check in real light",
             "text": "Order the largest sample and walk on it barefoot morning and evening under 2700K lamps; pile colour shifts more than any paint swatch."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-day10-spring",
+      "slug": "elegant-spring-home-decor-ideas",
+      "title": "9 Elegant Spring Home Decor Ideas That Feel Fresh, Not Pastel",
+      "subtitle": "Tulips and ranunculus in stone, sage and ivory linen, a wreath that is not a holiday decoration, blossom branches, forced bulbs and lighter layers — nine elegant spring home decor ideas with the ratios that keep them grown-up.",
+      "excerpt": "9 elegant spring home decor ideas: tulips in stone, sage and ivory textiles, blossom branches, forced bulbs, lighter layers and spring colour without pastel overload.",
+      "categorySlug": "seasonal-home-decor",
+      "categoryName": "Seasonal Home Decor",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/210720074347053056/original",
+      "heroImageAlt": "Sunlit elegant spring sitting room with sage cushions on a cream sofa, apricot tulips and ranunculus in a stone bowl on a travertine table and blossom branches in glass by sheer linen curtains",
+      "heroImageCaption": "Spring, edited: sage, ivory and apricot, with blossom doing the talking.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 9,
+      "publishedAt": "2026-12-27T11:30:02Z",
+      "updatedAt": "2026-12-27T11:30:02Z",
+      "intro": [
+        "Spring decorating fails in one predictable way: everything turns pastel at once, and a room that felt composed in February feels like a nursery by April. Elegant spring home decor works the opposite way — it keeps the room's existing bones, its ivory walls and walnut and stone, and changes only the lightest layer: flowers, cushion covers, a throw, the weight of the curtains. Freshness comes from contrast, not from repainting the whole scheme in candy colours.",
+        "These nine elegant spring home decor ideas move from principle to particulars: tulips and ranunculus in stone with the stem-height rule, sage and ivory textiles and the ratio that stops pastel overload, a wreath that reads seasonal rather than festive, blossom branches and forced bulbs, lighter layers, spring colour placed deliberately, and the stone and ceramic that make it all look expensive. Save the idea your room is asking for, then check its proportions before buying a single stem."
+      ],
+      "keyTakeaways": [
+        "Change the lightest layer only: flowers, cushion covers, throws and sheers — keep walls, rugs and furniture as they are.",
+        "Spring stems should sit roughly one to one-and-a-half times the vase height above the rim; taller reads top-heavy.",
+        "One spring colour leads, one supports: sage with ivory, or blush with cream — never four pastels at equal strength.",
+        "A seasonal wreath is mostly foliage; flowers are the accent, kept under a third of the circle.",
+        "Lighter layers, not fewer: swap heavy wool for linen and cotton, velvet cushions for washed linen covers.",
+        "Judge every spring change in morning light, when pale colours tell the truth."
+      ],
+      "sections": [
+        {
+          "id": "spring-elegant-way",
+          "heading": "1. Spring, the Elegant Way",
+          "subheading": "Light, freshness and restraint",
+          "body": [
+            "The most elegant spring rooms share a discipline: they subtract before they add. Heavy throws are folded away, dark cushion covers come off, surfaces are cleared of winter's candles and clutter, and only then does anything new arrive. What remains — ivory plaster, pale oak, linen, stone — is already springlike; it simply needed the light let back in. Open the curtains fully, clean the glass, and let the room's own palette do the first half of the work.",
+            "Then add freshness in three places only: something living, something soft, something pale. A vase of blossom or tulips, one or two cushion covers in sage or blush linen, and a lighter throw where the heavy one sat. That triangle is enough to change how the room feels at breakfast. If a spring purchase needs three more purchases to look right, it is the wrong purchase — restraint is what separates seasonal styling from seasonal clutter."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210720130005467136/original",
+          "imageAlt": "Cream armchair with sage cushion and folded throw beside tall open windows, blossom branches in a stoneware vase on a limestone plinth, morning light and leaf shadows",
+          "imageCaption": "Subtract first: cleared surfaces, open curtains, then one living thing.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory, sage, cream boucle, pale oak",
+          "furnitureAndMaterials": "Linen armchair, stoneware vase, limestone plinth",
+          "lightingRecommendations": "Morning daylight; judge pale colours before 10am",
+          "practicalAdvice": "Change three things only: something living, something soft, something pale.",
+          "pinterestCaption": "Elegant spring home decor ideas with blossom branches and sage linen",
+          "utmContent": "spring-elegant-way"
+        },
+        {
+          "id": "spring-tulips-ranunculus",
+          "heading": "2. Tulips and Ranunculus in Stone",
+          "subheading": "Stem height, vase scale and the cream-blush-apricot palette",
+          "body": [
+            "Tulips and ranunculus are spring's most forgiving pairing: tulips bring the clean line, ranunculus the layered, rose-like softness, and together in cream, blush and apricot they flatter almost every neutral room. The vessel matters as much as the flowers. Aged stone, travertine or matte ceramic grounds their sweetness; shiny glass or bright metal makes the same arrangement look like a gift shop. A low, wide bowl suits a table centre; a tall stone vase suits a console.",
+            "Proportion is the rule most arrangements break. Stems should rise roughly one to one-and-a-half times the height of the vase above its rim — a 30 centimetre vase wants 30 to 45 centimetres of stem showing, no more. Cut tulips on a diagonal, keep leaves out of the water, and expect them to keep growing and bending toward light; that movement is part of their charm. Recut stems every two days and the arrangement will hold a week, opening wider and paler as it goes."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210720173286490112/original",
+          "imageAlt": "Apricot and cream tulips with blush ranunculus and eucalyptus arranged low in a shallow aged limestone bowl on travertine with draped natural linen",
+          "imageCaption": "Low and wide in stone: tulips for line, ranunculus for softness.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Apricot, blush, cream, eucalyptus green",
+          "furnitureAndMaterials": "Limestone bowl, travertine, natural linen",
+          "lightingRecommendations": "Soft window light, out of direct sun to slow opening",
+          "practicalAdvice": "Stems one to one-and-a-half times vase height above the rim.",
+          "pinterestCaption": "Tulips and ranunculus spring arrangement in a stone bowl",
+          "utmContent": "spring-tulips-ranunculus"
+        },
+        {
+          "id": "spring-sage-ivory-textiles",
+          "heading": "3. Sage and Ivory Textiles",
+          "subheading": "Swapping cushion colour without tipping into pastel",
+          "body": [
+            "Textiles are the fastest spring change because they cover the most visual ground for the least commitment. Swapping two cushion covers for pale sage linen, and keeping the rest ivory or cream, shifts a whole sofa's temperature. Sage is spring's most elegant colour precisely because it is greyed — it sits beside walnut, brass and stone without shouting, where mint or baby blue would fight them. Washed linen, with its matte slub, keeps the colour sophisticated.",
+            "The ratio is what protects you: roughly two-thirds of the soft furnishings stay in the room's existing neutrals, one-third carries the spring colour. On a sofa with six cushions, that is two sage, four ivory or oatmeal. Add a folded cream wool or cotton throw for texture rather than another colour. If you want a second spring note, let it be flowers, not fabric — living colour can be stronger because it leaves in a week. Our guide to [elegant curtain and drapery ideas](/articles/elegant-curtain-and-drapery-ideas) covers the same lightening logic at the window."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210720223270010880/original",
+          "imageAlt": "Cream boucle armchair with pale sage and ivory linen cushions and a folded butter-yellow wool throw, blossom sprigs in a ceramic vessel on a walnut side table",
+          "imageCaption": "Two sage, four ivory: the two-thirds neutral rule.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Pale sage, ivory, butter yellow, cream boucle",
+          "furnitureAndMaterials": "Washed linen cushions, light wool throw, walnut table",
+          "lightingRecommendations": "Raking daylight shows linen weave at its best",
+          "practicalAdvice": "Spring colour on one-third of soft furnishings, neutrals on the rest.",
+          "pinterestCaption": "Sage and ivory spring cushion ideas in washed linen",
+          "utmContent": "spring-sage-ivory-textiles"
+        },
+        {
+          "id": "spring-wreath",
+          "heading": "4. A Wreath That Isn't a Holiday Decoration",
+          "subheading": "Eucalyptus, olive and cream roses, in proportion",
+          "body": [
+            "A spring wreath earns its place when it looks gathered rather than manufactured: eucalyptus and olive foliage forming a loose, uneven circle, cream garden roses and small white filler flowers clustered rather than evenly spaced. The test is simple — if it could hang unchanged in December, it is a holiday decoration wearing spring colours. Leave out ribbon bows, glitter, eggs and anything pastel-dyed; foliage, texture and restraint are what make it elegant.",
+            "Proportion does the rest. Flowers should cover under a third of the circle, gathered in one or two clusters so the greenery reads as the design and the roses as the accent. A wreath of 45 to 55 centimetres suits most doors and mirrors; smaller reads mean, larger overwhelms the panelling behind it. Hang it where morning light rakes across it — over a mantel mirror, on a panelled door — and let leaf shadow become part of the arrangement. Fresh eucalyptus will dry gracefully in place over three to four weeks."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210720295659503616/original",
+          "imageAlt": "Spring wreath of eucalyptus, olive foliage and cream roses leaning against an arched brass mirror above a travertine mantel, ceramic vases and soft daylight",
+          "imageCaption": "Mostly foliage, roses as accent: under a third of the circle.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Eucalyptus green, olive, cream roses, travertine",
+          "furnitureAndMaterials": "Eucalyptus and olive wreath, aged brass mirror, travertine mantel",
+          "lightingRecommendations": "Morning light raking across foliage",
+          "practicalAdvice": "45 to 55 centimetres for most doors; no ribbon, no glitter.",
+          "pinterestCaption": "Elegant spring wreath with eucalyptus and cream roses",
+          "utmContent": "spring-wreath"
+        },
+        {
+          "id": "spring-blossom-bulbs",
+          "heading": "5. Blossom Branches and Forced Bulbs",
+          "subheading": "Scale, vessels and making cut branches last",
+          "body": [
+            "Nothing announces spring at architectural scale like blossom branches — cherry, quince, forsythia or magnolia cut before the buds open and allowed to bloom indoors over seven to ten days. Height is the point: branches of 90 to 120 centimetres in a tall, heavy vessel turn a corner into a composition. Split the cut ends with a cross-cut, use lukewarm water, and keep them away from radiators; warmth forces buds open too fast and shortens the display.",
+            "Forced bulbs work at the opposite scale and reward close looking: hyacinths and paperwhite narcissus in glass forcing vases, roots visible in the water, scenting a windowsill. Keep the water level just below the bulb's base so roots reach for it, and turn the vases a quarter-turn daily so stems grow straight. Group three vessels of different heights rather than lining up identical ones. Together, branches for drama and bulbs for detail give a room spring at two distances — the combination florists use and homes rarely copy."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210720403448922112/original",
+          "imageAlt": "White hyacinths and yellow narcissus in glass forcing vases with visible roots on a limestone windowsill beside blossom branches in a ceramic jug",
+          "imageCaption": "Branches for drama, bulbs for detail: spring at two distances.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "White hyacinth, pale yellow narcissus, blossom white",
+          "furnitureAndMaterials": "Glass forcing vases, ceramic jug, limestone sill",
+          "lightingRecommendations": "Bright indirect light; away from radiators",
+          "practicalAdvice": "Branches 90 to 120 centimetres; water just below the bulb base.",
+          "pinterestCaption": "Forced spring bulbs and blossom branches on a windowsill",
+          "utmContent": "spring-blossom-bulbs"
+        },
+        {
+          "id": "spring-lighter-layers",
+          "heading": "6. Lighter Layers",
+          "subheading": "Removing visual weight without stripping warmth",
+          "body": [
+            "Spring rooms feel lighter less because of colour than because of weight. The heavy wool throw, the velvet cushion, the lined curtain drawn against the dark — each was right in January and reads as visual heaviness by April. The elegant move is substitution, not removal: a washed linen or cotton throw where the chunky knit sat, linen cushion covers over velvet ones, sheers drawn instead of heavy drapes during the day. Warmth remains; bulk leaves.",
+            "Windows carry most of this effect. A sheer voile filters spring's stronger light to a glow and moves slightly with air, which the eye reads as freshness. If full curtains stay, tie them back fully so glass is uncovered edge to edge — half-drawn drapes are winter's gesture. The same logic applies underfoot and on surfaces: a lighter flatweave over a heavy rug, or bare stone and wood where trays of candles sat. Our [elegant rug ideas](/articles/elegant-rug-ideas) cover layering weights from the floor up."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210720444959948800/original",
+          "imageAlt": "Ivory bench beneath tall windows with sheer voile curtains, folded sage and cream linen throws, woven basket and bright diffused daylight",
+          "imageCaption": "Substitute, don't strip: linen where wool sat, sheers by day.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory, pale sage, cream, honey oak",
+          "furnitureAndMaterials": "Linen throws, sheer voile, seagrass basket",
+          "lightingRecommendations": "Diffused daylight through sheers, 2700K lamps after dark",
+          "practicalAdvice": "Tie heavy drapes fully back; uncover glass edge to edge.",
+          "pinterestCaption": "Lighter spring layers with sheer curtains and linen throws",
+          "utmContent": "spring-lighter-layers"
+        },
+        {
+          "id": "spring-colour",
+          "heading": "7. Spring Colour Without Pastel Overload",
+          "subheading": "Sage, butter and blush — and where each belongs",
+          "body": [
+            "Spring colour succeeds when each shade has a job. Sage is the anchor: greyed, architectural, happy on cushions, a painted wall or a linen throw. Butter yellow is the warmth: one cushion, a small vase of narcissus, the lining of a lampshade — never a whole sofa. Blush is the softness: flowers first, fabric second, and always against cream rather than white, which makes blush look sugary. Apricot belongs to living things — tulips, ranunculus, a bowl of fruit — where it can be vivid because it is temporary.",
+            "Place colour where light lands on it. A sage cushion in shadow reads grey; the same cushion catching morning sun reads spring. Keep the room's largest surfaces — walls, rug, main upholstery — in their year-round neutrals, and let spring colour occupy under a fifth of what the eye takes in. That restraint is what makes the colour visible at all. For the underlying system, our [timeless colour palettes](/articles/10-timeless-luxury-interior-colour-palettes) show how seasonal shades sit inside a permanent scheme."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210720491965513728/original",
+          "imageAlt": "Muted sage limewash wall with cream armchair, butter-yellow and blush cushions, walnut side table with apricot tulips and ivory rug",
+          "imageCaption": "Each shade has a job: sage anchors, butter warms, blush softens.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Sage #A8B09A, butter #E8D9A8, blush #E3C4B8, cream",
+          "furnitureAndMaterials": "Limewash wall, linen armchair, walnut table",
+          "lightingRecommendations": "Morning sun on colour; 2700K warm light at night",
+          "practicalAdvice": "Spring colour under a fifth of the visual field.",
+          "pinterestCaption": "Spring colour palette sage butter and blush interior",
+          "utmContent": "spring-colour"
+        },
+        {
+          "id": "spring-stone-ceramic",
+          "heading": "8. Stone, Ceramic and Natural Texture",
+          "subheading": "The materials that make spring styling look expensive",
+          "body": [
+            "Spring colours are soft, so they need hard, honest materials beside them or the whole scheme floats. Travertine, limestone, handmade ceramic, aged brass and natural linen supply that counterweight: their matte, slightly irregular surfaces make pale flowers and sage fabric look considered rather than cute. This is the same principle behind [natural materials and textures](/articles/natural-materials-and-textures-luxury-home) — texture contrast is what the eye reads as quality.",
+            "Edit surfaces down to fewer, larger pieces. One substantial stone bowl, one ceramic vessel with a branch, one folded linen — grouped with breathing room — reads as a still life; nine small spring ornaments read as a shop display. Keep finishes matte and tones warm: ivory ceramic rather than bright white, unlacquered brass rather than chrome, honed stone rather than polished. In raking spring light these surfaces show their grain and shadow, and that shadow is doing decorative work no colour can."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210720535254925312/original",
+          "imageAlt": "Handmade ivory ceramic vases and bowls on a travertine tray with folded natural linen and eucalyptus against warm plaster in raking light",
+          "imageCaption": "Fewer, larger, matte: stone and ceramic ground soft colour.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory ceramic, travertine, warm plaster, eucalyptus",
+          "furnitureAndMaterials": "Handmade ceramic, travertine tray, natural linen",
+          "lightingRecommendations": "Raking daylight to reveal grain and shadow",
+          "practicalAdvice": "Group three substantial pieces; remove the small ornaments.",
+          "pinterestCaption": "Stone and ceramic spring styling natural textures",
+          "utmContent": "spring-stone-ceramic"
+        },
+        {
+          "id": "spring-seasonal-edit",
+          "heading": "9. The Seasonal Edit",
+          "subheading": "What to store, what to rotate, and the final check",
+          "body": [
+            "Elegant seasonal decorating is mostly a storage system. Winter's cushion covers, heavy throws and candle-heavy arrangements go away clean, folded and labelled, so next year's change takes an afternoon rather than a shopping trip. Spring's kit is small: two to four linen cushion covers in sage or blush, one light throw, a stone bowl, a tall vessel for branches, forcing vases for bulbs. Everything else — walls, furniture, rugs, art — stays exactly where it was.",
+            "Finish with the morning-light check. Stand in the doorway before ten, when spring light is coolest and most honest, and look for the one thing that shouts: usually a colour repeated once too often, or a surface still crowded from winter. Remove that one thing and stop. A room edited this way does not announce spring; it simply feels like the season the house was waiting for — which is the whole point of doing it elegantly."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210720625507958784/original",
+          "imageAlt": "Open pale oak shelves with neatly folded ivory, sage and blush linen throws and cushion covers, woven baskets below and blossom branch in a ceramic vase",
+          "imageCaption": "The kit is small: covers, a throw, a bowl, a vessel, forcing vases.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Ivory, sage, blush linen, pale oak, seagrass",
+          "furnitureAndMaterials": "Folded linen, woven baskets, ceramic vase",
+          "lightingRecommendations": "Morning light for the final honest check",
+          "practicalAdvice": "Store winter layers clean and labelled; edit in one afternoon.",
+          "pinterestCaption": "Seasonal home decor storage folded spring linen",
+          "utmContent": "spring-seasonal-edit"
+        }
+      ],
+      "closingNote": "Spring does not ask a room to become someone else. It asks for light let in, weight taken off, something living on the table and colour placed with intent — sage where it can anchor, blush where it can soften, apricot where it can glow and then gracefully leave. Edit in that order, judge it in morning light, and the house will feel fresh without ever feeling pastel.",
+      "relatedArticleSlugs": [
+        "10-timeless-luxury-interior-colour-palettes",
+        "natural-materials-and-textures-luxury-home",
+        "elegant-curtain-and-drapery-ideas",
+        "indoor-plant-styling-ideas"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets for the Season",
+      "designerTips": [
+        "Buy cushion covers, not cushions: spring colour stored flat takes one drawer, not a cupboard.",
+        "Cut tulip stems shorter than feels right — they grow 2 to 5 centimetres in the vase and bend toward light.",
+        "Keep one winter texture in the room, a wool throw or velvet chair, so spring layers have something to contrast.",
+        "Photograph the room in morning light before and after; the camera spots pastel overload the eye forgives.",
+        "Let flowers carry the strongest colour. Fabric commits for a season; tulips commit for a week."
+      ],
+      "palettePairings": [
+        {
+          "name": "Sage, ivory and stone",
+          "palette": "Sage #A8B09A, ivory #F2EDE3, travertine, walnut",
+          "materials": "Washed linen, travertine, walnut, aged brass",
+          "note": "The anchor scheme: greyed green against warm neutrals.",
+          "swatches": [
+            "#A8B09A",
+            "#F2EDE3",
+            "#D8C9B0",
+            "#6B4A35"
+          ]
+        },
+        {
+          "name": "Cream, blush and apricot",
+          "palette": "Cream #F5EFE4, blush #E3C4B8, apricot #E8B48C, eucalyptus",
+          "materials": "Ranunculus, tulips, limestone, natural linen",
+          "note": "Living colour only — vivid because it is temporary.",
+          "swatches": [
+            "#F5EFE4",
+            "#E3C4B8",
+            "#E8B48C",
+            "#8FA08A"
+          ]
+        },
+        {
+          "name": "Butter, cream and oak",
+          "palette": "Butter #E8D9A8, cream boucle, honey oak, brass",
+          "materials": "Light wool throw, boucle, oak, unlacquered brass",
+          "note": "Warmth in one cushion or throw, never a whole sofa.",
+          "swatches": [
+            "#E8D9A8",
+            "#EFE8DC",
+            "#B98A5E",
+            "#A98A5B"
+          ]
+        },
+        {
+          "name": "Blossom white and plaster",
+          "palette": "Blossom white, warm plaster #E9E0D2, sage, stone",
+          "materials": "Blossom branches, stoneware, sheer voile, limestone",
+          "note": "Architecture-scale freshness for corners and consoles.",
+          "swatches": [
+            "#FFFFFF",
+            "#E9E0D2",
+            "#A8B09A",
+            "#CBBFA8"
+          ]
+        }
+      ],
+      "budgetVsLuxury": [
+        {
+          "element": "Spring flowers",
+          "budget": "Market tulips and blossom branches cut from the garden, in a stone-look ceramic bowl.",
+          "luxury": "Florist ranunculus and garden roses in aged limestone or travertine vessels."
+        },
+        {
+          "element": "Cushion colour",
+          "budget": "Two washed-linen covers in sage over existing cushion pads.",
+          "luxury": "Belgian linen covers with feather pads, plus a cashmere-blend light throw."
+        },
+        {
+          "element": "The wreath",
+          "budget": "Fresh eucalyptus and olive from a florist, wired at home, dried in place.",
+          "luxury": "Florist-made wreath with garden roses, refreshed each spring."
+        },
+        {
+          "element": "Lighter layers",
+          "budget": "Cotton throw and sheer voile panels on existing rods.",
+          "luxury": "Linen sheers with weighted hems and a hand-loomed cotton throw."
+        },
+        {
+          "element": "Forced bulbs",
+          "budget": "Hyacinth bulbs in jam jars with pebbles on the sill.",
+          "luxury": "Glass forcing vases in graduated heights, bulbs from a specialist grower."
+        }
+      ],
+      "faq": [
+        {
+          "question": "How do I decorate for spring without making my home look pastel?",
+          "answer": "Keep walls, rugs and main upholstery in their year-round neutrals and change only the lightest layer: flowers, two cushion covers, a lighter throw. Use greyed colours like sage rather than mint, keep spring colour to about a third of soft furnishings, and let flowers carry the strongest shades."
+        },
+        {
+          "question": "What are the most elegant spring colours for a neutral home?",
+          "answer": "Sage green as the anchor, butter yellow for warmth in small doses, blush against cream for softness, and apricot in flowers and fruit. Each shade should have one job, and together they should occupy under a fifth of what the eye takes in."
+        },
+        {
+          "question": "How tall should tulips be in a vase?",
+          "answer": "Stems should rise roughly one to one-and-a-half times the vase height above the rim — 30 to 45 centimetres of stem for a 30 centimetre vase. Cut on a diagonal, keep leaves out of the water, and recut every two days; tulips keep growing in the vase."
+        },
+        {
+          "question": "How long do blossom branches last indoors?",
+          "answer": "Cut before buds open, blossom branches bloom indoors over seven to ten days and can look good for two weeks. Cross-cut the stem ends, use lukewarm water, keep them away from radiators, and choose branches 90 to 120 centimetres tall for architectural scale."
+        },
+        {
+          "question": "What should I put away when spring decorating?",
+          "answer": "Heavy wool throws, velvet cushion covers and crowded candle arrangements. Store them clean, folded and labelled, and replace them with washed linen covers, a light cotton or linen throw and clear surfaces — substitution rather than removal keeps the room warm but lighter."
+        }
+      ],
+      "seo": {
+        "metaTitle": "9 Elegant Spring Home Decor Ideas | Maison Élégance",
+        "metaDescription": "9 elegant spring home decor ideas: tulips in stone, sage and ivory linen, blossom branches, forced bulbs and colour without pastel overload.",
+        "focusKeyword": "elegant spring home decor ideas",
+        "secondaryKeywords": [
+          "spring home decor ideas",
+          "sage and ivory spring decor",
+          "spring tulip arrangement ideas",
+          "elegant spring wreath ideas",
+          "blossom branch styling",
+          "forced spring bulbs indoors"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "9 Elegant Spring Home Decor Ideas",
+        "pinDescription": "Tulips in stone, sage linen and a wreath that is not a holiday decoration — save these 9 elegant spring home decor ideas and tap through for the ratios that keep spring grown-up.",
+        "altText": "Sunlit elegant spring sitting room with sage cushions, apricot tulips in a stone bowl and blossom branches by sheer linen curtains",
+        "targetBoard": "Elegant Spring Home Decor",
+        "keywords": [
+          "elegant spring home decor ideas",
+          "spring home decor",
+          "sage spring decor",
+          "spring tulips arrangement",
+          "spring wreath ideas"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/210720074347053056/original",
+        "destinationPath": "/articles/elegant-spring-home-decor-ideas",
+        "utmCampaign": "day10-spring",
+        "utmContent": "elegant-spring-home-decor-ideas",
+        "status": "ready"
+      },
+      "quickAnswer": "Elegant spring home decor changes only the lightest layer: tulips and ranunculus in stone, sage and ivory linen on a third of the cushions, blossom branches, forced bulbs and lighter throws, while walls, rugs and furniture stay neutral. Greyed colours, clear surfaces and morning light keep it fresh, never pastel.",
+      "comparisonTable": {
+        "title": "Spring changes by effort and effect",
+        "columns": [
+          "Change",
+          "Effort",
+          "Effect",
+          "Rule"
+        ],
+        "rows": [
+          [
+            "Tulips and ranunculus in stone",
+            "Low",
+            "Immediate freshness",
+            "Stems 1–1.5× vase height"
+          ],
+          [
+            "Sage linen cushion covers",
+            "Low",
+            "Shifts whole sofa",
+            "One-third of soft furnishings"
+          ],
+          [
+            "Blossom branches",
+            "Low",
+            "Architectural scale",
+            "90–120cm, heavy vessel"
+          ],
+          [
+            "Sheers and lighter throws",
+            "Medium",
+            "Removes visual weight",
+            "Substitute, don't strip"
+          ],
+          [
+            "Seasonal wreath",
+            "Medium",
+            "Entry or mantel focus",
+            "Flowers under one-third"
+          ]
+        ]
+      },
+      "getTheLook": {
+        "title": "Get the look: fresh, not pastel",
+        "items": [
+          {
+            "label": "Start with subtraction",
+            "text": "Clear winter surfaces, fold heavy throws away and open curtains fully before adding anything new."
+          },
+          {
+            "label": "One living arrangement",
+            "text": "Tulips and ranunculus in cream, blush and apricot in stone or matte ceramic, stems one to one-and-a-half times the vase height."
+          },
+          {
+            "label": "Sage in linen",
+            "text": "Two washed-linen cushion covers in sage #A8B09A against ivory #F2EDE3; keep two-thirds of textiles neutral."
+          },
+          {
+            "label": "Branches for scale",
+            "text": "Blossom branches 90 to 120 centimetres in a heavy stoneware vessel, cross-cut stems in lukewarm water."
+          },
+          {
+            "label": "Judge in morning light",
+            "text": "Check the room before 10am and remove the one colour repeated once too often; warm 2700K lamps after dark."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-day10-plant",
+      "slug": "indoor-plant-styling-ideas",
+      "title": "7 Indoor Plant Styling Ideas That Actually Work",
+      "subtitle": "One statement plant before five small ones, the indoor olive tree, layered planters, choosing by honest light, pots that elevate, height and grouping — seven indoor plant styling ideas with placement rules.",
+      "excerpt": "7 indoor plant styling ideas that work: plants as sculpture, the indoor olive, layered planters, choosing by light, elegant pots, grouping and care.",
+      "categorySlug": "indoor-plant-styling-ideas",
+      "categoryName": "Indoor Plant Styling Ideas",
+      "authorId": "editorial-team",
+      "status": "published",
+      "featured": false,
+      "heroImage": "https://cdn.woopsocial.com/IMAGE/210719559177469952/original",
+      "heroImageAlt": "Tall fiddle-leaf fig in an ivory stone planter beside arched windows with sheer linen curtains, small fern on a travertine plinth and leaf shadows on ivory plaster",
+      "heroImageCaption": "One tall plant, well placed, does more than five small ones scattered.",
+      "heroImageSourceType": "conceptual_ai",
+      "readingTimeMinutes": 8,
+      "publishedAt": "2026-12-27T11:30:02Z",
+      "updatedAt": "2026-12-27T11:30:02Z",
+      "intro": [
+        "Most indoor plants fail as decoration before they fail as plants. They are bought small, placed where there is a gap rather than where there is light, left in the plastic pot they came in, and multiplied until every surface holds a struggling specimen. Indoor plant styling ideas that actually work reverse every one of those habits: fewer plants, larger, chosen for the light the room really has, in pots that belong to the room's materials.",
+        "These seven indoor plant styling ideas move from principle to particulars: plants as sculpture, the indoor olive tree and its light needs, layering trailing plants in one planter, choosing by honest light, pots that elevate, height and grouping in odd numbers, and the care rhythm that keeps them handsome. Save the idea your room is asking for, then read its placement rules before buying anything green."
+      ],
+      "keyTakeaways": [
+        "One statement plant before five small ones: scale and negative space are what read as styling.",
+        "Choose by light honestly — most elegant plants need bright indirect light, olives need direct sun.",
+        "The pot is half the design: terracotta, stone and aged metal, sized 2 to 5 centimetres wider than the nursery pot.",
+        "Group in odd numbers at varied heights, with air around the foliage.",
+        "Water by soil, not schedule: finger 3 to 5 centimetres deep, water only when dry.",
+        "Replace a failing plant rather than displaying the rescue; styling is not a hospital ward."
+      ],
+      "sections": [
+        {
+          "id": "plant-sculpture",
+          "heading": "1. Plants as Sculpture, Not Filler",
+          "subheading": "One statement plant before five small ones",
+          "body": [
+            "A single large plant, given space, behaves like sculpture: it has silhouette, shadow and presence, and it changes how the whole corner is read. Five small plants on five surfaces behave like clutter, however healthy they are, because the eye cannot settle on any of them. The styling rule is therefore counterintuitive — buy fewer plants than you want, and buy them bigger than feels sensible. A 150 centimetre fig or olive does the work of a piece of furniture.",
+            "Negative space is the other half of the effect. Leave at least 30 to 45 centimetres of clear wall or floor around the foliage so leaf shadow can fall and the shape can be seen. A plant squeezed between a bookcase and a lamp is storage, not styling. Place the statement plant where its shadow lands on plaster in afternoon light, and let everything else in that corner stay quiet. For the rooms plants soften best, see our [courtyard and indoor garden ideas](/articles/elegant-courtyard-and-indoor-garden-ideas)."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210719628211519488/original",
+          "imageAlt": "Sculptural monstera in a matte charcoal stone pot on a limestone plinth against ivory limewash with dramatic leaf shadows and cream boucle armchair nearby",
+          "imageCaption": "Silhouette, shadow, space: one plant behaving like sculpture.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Monstera green, charcoal stone, ivory limewash, cream boucle",
+          "furnitureAndMaterials": "Charcoal stone pot, limestone plinth, boucle armchair",
+          "lightingRecommendations": "Directional daylight for leaf shadow",
+          "practicalAdvice": "30 to 45 centimetres of clear space around foliage.",
+          "pinterestCaption": "Indoor plant styling sculptural monstera on plinth",
+          "utmContent": "plant-sculpture"
+        },
+        {
+          "id": "plant-olive-tree",
+          "heading": "2. The Indoor Olive Tree",
+          "subheading": "Light, terracotta, pruning and leaf-shadow placement",
+          "body": [
+            "The indoor olive is the plant equivalent of a linen suit: silvery-green, architectural, and unforgiving of the wrong conditions. It needs the brightest spot in the house — ideally four to six hours of direct sun through glass — and it will tell you within weeks if it is not getting it, dropping leaves from the inner branches outward. A south or west window, within a metre of the glass, is not a preference; it is the requirement.",
+            "Pot it in aged terracotta or matte ivory ceramic with sharp drainage: olives hate wet feet more than dry spells. Water deeply, then let the top 5 centimetres of soil dry before watering again, and feed lightly in spring and summer only. Prune for shape in late winter, thinning the centre so light reaches inner leaves and the trunk's gnarl stays visible. Placed so afternoon sun throws its shadow across plaster, a well-kept olive gives a room the Mediterranean calm no ornament can."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210719680350912512/original",
+          "imageAlt": "Small olive tree with silvery-green foliage in a matte ivory ceramic pot on a pale oak stand beside a tall bright window with sheer linen curtain and leaf shadows",
+          "imageCaption": "Within a metre of the glass: the olive's non-negotiable.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Silvery olive green, ivory ceramic, pale oak, warm plaster",
+          "furnitureAndMaterials": "Ivory ceramic pot, oak stand, sheer linen",
+          "lightingRecommendations": "Four to six hours direct sun through glass",
+          "practicalAdvice": "Water deeply, then let top 5cm of soil dry.",
+          "pinterestCaption": "Indoor olive tree styling in ivory ceramic pot",
+          "utmContent": "plant-olive-tree"
+        },
+        {
+          "id": "plant-layered-planter",
+          "heading": "3. Layered in One Planter",
+          "subheading": "Trailing plants with an upright centre, fed fairly",
+          "body": [
+            "Layering two or three plants in one wide planter creates the lushness a single specimen rarely achieves: an upright fern or calathea for height, trailing pothos or ivy spilling over the edge for movement. The composition works because the eye reads it as one gesture. Choose a planter at least 35 to 45 centimetres wide so roots have separate territory, and combine plants with matching thirst — fern with pothos, ivy with small-leafed trailers — never a succulent with a fern.",
+            "Feeding both fairly is the part people skip. Each plant keeps its own root ball in its own pocket of soil, separated by a few centimetres, rather than being shaken together. Water at the base of each plant in turn, not over the whole surface, so the trailer does not steal the fern's share. Turn the planter a quarter-turn weekly so trailing stems grow evenly. In aged brass, stone or terracotta on a plinth, one layered planter can carry a whole console."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210719730967773184/original",
+          "imageAlt": "Upright fern with trailing ivy layered in a wide shallow stone bowl on a walnut console against ivory panelling in soft daylight",
+          "imageCaption": "Upright centre, trailing edge: one gesture, two thirsts matched.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Fern green, ivy green, pale stone, walnut",
+          "furnitureAndMaterials": "Stone bowl planter, walnut console, ivory panelling",
+          "lightingRecommendations": "Bright indirect light, no harsh midday sun",
+          "practicalAdvice": "Planter 35 to 45cm wide; water each root ball separately.",
+          "pinterestCaption": "Layered indoor planter fern and trailing ivy",
+          "utmContent": "plant-layered-planter"
+        },
+        {
+          "id": "plant-choosing-by-light",
+          "heading": "4. Choosing by Light, Honestly",
+          "subheading": "Reading a room's actual light before choosing the plant",
+          "body": [
+            "Plant labels describe the light a plant tolerates; styling requires the light in which it looks good. The honest test takes one day: note where direct sun actually lands, for how long, and how far readable daylight reaches from the window. Within a metre of a bright window is high light; one to two metres is medium; beyond that, most plants merely survive, stretching pale and leggy toward the glass. Elegant styling never asks a plant to survive — it places it where it thrives.",
+            "Match the cast to the map. Olives, citrus and succulents take the sunny sill. Figs, monsteras and bird of paradise take bright indirect light a metre or two back. Ferns, calatheas and pothos soften the shadier shelf, where their deep green reads as richness rather than struggle. If a corner has no real light, style it with stone, ceramic and branches instead — our [natural materials guide](/articles/natural-materials-and-textures-luxury-home) covers the non-living alternatives that never drop a leaf."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210719769299517440/original",
+          "imageAlt": "Succulents and olive sprig in sun on a windowsill with fern and calathea in softer shade on a nearby shelf, terracotta and ceramic pots, sheer curtain",
+          "imageCaption": "Sun-lovers on the sill, shade plants back: the honest map.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Succulent green, fern green, terracotta, ivory",
+          "furnitureAndMaterials": "Terracotta and ceramic pots, limestone sill",
+          "lightingRecommendations": "High light within 1m of glass; medium to 2m",
+          "practicalAdvice": "Observe one full day of sun before buying.",
+          "pinterestCaption": "Choosing indoor plants by light windowsill styling",
+          "utmContent": "plant-choosing-by-light"
+        },
+        {
+          "id": "plant-pots",
+          "heading": "5. Pots That Elevate",
+          "subheading": "Terracotta, stone and aged metal; scale and drainage",
+          "body": [
+            "The pot is half the design and most of the failure. A plant in its black plastic nursery pot, dropped into a basket, reads as temporary no matter how beautiful the foliage. Terracotta, honed stone, matte ceramic and aged brass belong to the same material family as the room's travertine, oak and plaster, so the plant joins the architecture instead of visiting it. Keep finishes matte and tones warm; glossy bright pots fight elegant rooms.",
+            "Scale and drainage are the practical half. The decorative pot should be 2 to 5 centimetres wider than the nursery pot, with the soil line hidden below the rim and a saucer or waterproof liner beneath — water rings on oak undo styling faster than any dying leaf. Either pot directly into a drained vessel or keep the nursery pot inside as a cachepot and lift it out to water. Never let plastic show above the rim; that one detail separates styled from stored."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210719821682180096/original",
+          "imageAlt": "Oak shelves with aged terracotta, ivory stone, travertine and aged brass planters in graduated sizes holding green plants, warm plaster wall",
+          "imageCaption": "Matte, warm, graduated: pots from the room's material family.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Terracotta, ivory stone, aged brass, green foliage",
+          "furnitureAndMaterials": "Terracotta, stone, travertine and brass planters, oak shelves",
+          "lightingRecommendations": "Soft daylight across shelf depths",
+          "practicalAdvice": "Pot 2 to 5cm wider than nursery pot; hide the soil line.",
+          "pinterestCaption": "Elegant indoor plant pots terracotta stone brass",
+          "utmContent": "plant-pots"
+        },
+        {
+          "id": "plant-height-grouping",
+          "heading": "6. Height and Grouping",
+          "subheading": "Plinths, odd numbers and negative space",
+          "body": [
+            "Grouped plants look designed when their heights differ deliberately. Three plants — tall, medium, trailing — on plinths or stands of different heights form a composition; three plants of the same height in a row form a queue. Odd numbers help because the eye keeps moving between them rather than pairing them off. Vary pot material within the family too: stone with terracotta, brass with ceramic, never three identical pots unless the repetition is the point.",
+            "Plinths do quiet architectural work: a 40 to 60 centimetre travertine or oak plinth lifts foliage into the light and into the sightline, and gives trailing stems somewhere to fall. Keep air between the plants — foliage should nearly touch, not merge into one hedge. Step back to the doorway and check the group reads as one shape with varied heights, not as separate purchases. The same odd-number logic governs our [coffee table styling ideas](/articles/15-elegant-coffee-table-styling-ideas) at smaller scale."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210719933691068416/original",
+          "imageAlt": "Three indoor plants at different heights on travertine and oak plinths, bird of paradise, fern and trailing plant against ivory limewash with leaf shadows",
+          "imageCaption": "Tall, medium, trailing: odd numbers, varied heights, air between.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Bird of paradise green, fern green, travertine, oak",
+          "furnitureAndMaterials": "Travertine and oak plinths, stone and ceramic pots",
+          "lightingRecommendations": "Afternoon light for layered leaf shadow",
+          "practicalAdvice": "Plinths 40 to 60cm; foliage nearly touching, not merged.",
+          "pinterestCaption": "Indoor plant grouping on plinths different heights",
+          "utmContent": "plant-height-grouping"
+        },
+        {
+          "id": "plant-keeping-handsome",
+          "heading": "7. Keeping Them Handsome",
+          "subheading": "Watering rhythm, dust, rotation and honest replacement",
+          "body": [
+            "Handsome plants are kept by rhythm, not rescue. Water by soil rather than schedule: push a finger 3 to 5 centimetres into the mix and water only when it comes out dry, then water deeply until it drains, and empty the saucer. Most indoor plants die of kindness — frequent small drinks that keep roots permanently wet. A weekly check on the same morning, with a brass can and ten unhurried minutes, beats daily anxious sipping.",
+            "Dust is the invisible styling killer: a film on leaves blocks light and dulls the green that made the plant worth placing. Wipe broad leaves with a damp linen cloth monthly, mist ferns rather than figs, and rotate every plant a quarter-turn weekly so growth stays even. And when a plant has truly failed — bare stems, more brown than green — replace it without guilt. A styled room is not a hospital ward, and one fresh specimen restores the corner instantly."
+          ],
+          "imageUrl": "https://cdn.woopsocial.com/IMAGE/210719977127280640/original",
+          "imageAlt": "Glossy green indoor plant leaves with water droplets in a terracotta pot beside an aged brass watering can and linen cloth on travertine",
+          "imageCaption": "Weekly rhythm, deep drinks, dusted leaves: handsome kept.",
+          "imageSourceType": "conceptual_ai",
+          "colourPaletteDetails": "Glossy green, terracotta, aged brass, natural linen",
+          "furnitureAndMaterials": "Terracotta pot, brass watering can, linen cloth, travertine",
+          "lightingRecommendations": "Soft window light on wet leaves",
+          "practicalAdvice": "Finger test 3 to 5cm deep; water deeply, empty saucer.",
+          "pinterestCaption": "Indoor plant care watering brass can terracotta",
+          "utmContent": "plant-keeping-handsome"
+        }
+      ],
+      "closingNote": "Plants style a room when they are treated as furniture with needs: chosen for real light, bought at statement scale, potted in the room's own materials and given space to cast a shadow. Fewer, larger, honestly placed — that is the whole secret, and it is why the best plant corners look effortless. They are not effortless; they are edited.",
+      "relatedArticleSlugs": [
+        "elegant-courtyard-and-indoor-garden-ideas",
+        "natural-materials-and-textures-luxury-home",
+        "elegant-spring-home-decor-ideas",
+        "15-elegant-coffee-table-styling-ideas"
+      ],
+      "affiliateIds": [],
+      "designerTipsSubtitle": "Styling Secrets From the Greenhouse",
+      "designerTips": [
+        "Buy the plant one size larger than planned; small plants read as temporary for years.",
+        "Photograph leaf shadows at 4pm before choosing the corner — shadow is half the styling.",
+        "Keep a spare elegant pot ready; a new plant should be dressed the day it arrives.",
+        "Cluster pots on a stone tray to protect oak and to make three plants read as one group.",
+        "Feed in spring and summer only, at half strength; winter feeding makes weak, leggy growth."
+      ],
+      "palettePairings": [
+        {
+          "name": "Olive, ivory and plaster",
+          "palette": "Silvery olive green, ivory ceramic #F2EDE3, warm plaster, oak",
+          "materials": "Olive tree, ivory ceramic, pale oak stand",
+          "note": "Mediterranean calm for the brightest window.",
+          "swatches": [
+            "#8A9A7B",
+            "#F2EDE3",
+            "#E9E0D2",
+            "#B98A5E"
+          ]
+        },
+        {
+          "name": "Fern, stone and walnut",
+          "palette": "Deep fern green, pale stone, walnut, ivory panelling",
+          "materials": "Layered stone planter, walnut console",
+          "note": "Lushness with architecture behind it.",
+          "swatches": [
+            "#3F5A3A",
+            "#D8C9B0",
+            "#6B4A35",
+            "#F2EDE3"
+          ]
+        },
+        {
+          "name": "Terracotta, brass and travertine",
+          "palette": "Aged terracotta #B0704F, aged brass #A98A5B, travertine, green",
+          "materials": "Terracotta pots, brass planter, travertine plinth",
+          "note": "Warm metals and clay against pale stone.",
+          "swatches": [
+            "#B0704F",
+            "#A98A5B",
+            "#D8C9B0",
+            "#4A6741"
+          ]
+        },
+        {
+          "name": "Monstera, charcoal and limewash",
+          "palette": "Monstera green, charcoal stone, ivory limewash, boucle",
+          "materials": "Charcoal stone pot, limestone plinth, boucle",
+          "note": "Sculptural contrast; shadow does the decorating.",
+          "swatches": [
+            "#2F4A2E",
+            "#3A3A38",
+            "#EFE8DC",
+            "#E3D9C6"
+          ]
+        }
+      ],
+      "budgetVsLuxury": [
+        {
+          "element": "The statement plant",
+          "budget": "A large pothos or monstera from a nursery, trained up a moss pole.",
+          "luxury": "A mature olive or fiddle-leaf fig, 150cm+, chosen in person for silhouette."
+        },
+        {
+          "element": "Pots",
+          "budget": "Terracotta in graduated sizes, weathered outdoors for a month first.",
+          "luxury": "Honed stone, travertine or aged brass planters with matching saucers."
+        },
+        {
+          "element": "Plinths and stands",
+          "budget": "Oak plant stands or stacked stone-look blocks at varied heights.",
+          "luxury": "Travertine plinths cut to 40 and 60 centimetres."
+        },
+        {
+          "element": "Layered planter",
+          "budget": "Fern and ivy in a wide terracotta bowl, separate root pockets.",
+          "luxury": "Florist-planted stone bowl with fern, pothos and trailing ivy."
+        },
+        {
+          "element": "Care kit",
+          "budget": "Brass-look can, linen cloth, finger-test watering rhythm.",
+          "luxury": "Aged brass can and mister, moisture meter, seasonal feeding programme."
+        }
+      ],
+      "faq": [
+        {
+          "question": "How much light does an indoor olive tree need?",
+          "answer": "Four to six hours of direct sun through glass, within a metre of a south or west window. Without it the olive drops inner leaves within weeks. Water deeply, let the top 5 centimetres of soil dry between drinks, and prune for shape in late winter."
+        },
+        {
+          "question": "How do I style indoor plants so they look elegant, not cluttered?",
+          "answer": "Use fewer, larger plants: one statement specimen with 30 to 45 centimetres of clear space around it, grouped in odd numbers at varied heights on plinths. Pots in terracotta, stone or aged metal — never visible plastic — make plants join the room's architecture."
+        },
+        {
+          "question": "Can I plant two plants in one pot?",
+          "answer": "Yes, if their thirst matches — fern with trailing pothos or ivy works well. Use a planter at least 35 to 45 centimetres wide, keep each root ball in its own pocket of soil, water each plant at its base, and rotate weekly for even trailing growth."
+        },
+        {
+          "question": "How often should I water indoor plants?",
+          "answer": "By soil, not schedule: push a finger 3 to 5 centimetres into the mix and water only when dry, then water deeply until it drains and empty the saucer. A weekly check beats frequent small drinks, which keep roots permanently wet."
+        },
+        {
+          "question": "What size pot should an indoor plant be in?",
+          "answer": "The decorative pot should be 2 to 5 centimetres wider than the nursery pot, with the soil line hidden below the rim and a saucer or liner beneath. Either pot into a drained vessel or use it as a cachepot, lifting the nursery pot out to water."
+        }
+      ],
+      "seo": {
+        "metaTitle": "7 Indoor Plant Styling Ideas That Work | Maison Élégance",
+        "metaDescription": "7 indoor plant styling ideas that work: statement plants, the indoor olive, layered planters, choosing by light, elegant pots and grouping rules.",
+        "focusKeyword": "indoor plant styling ideas",
+        "secondaryKeywords": [
+          "indoor olive tree care",
+          "layered planter ideas",
+          "how to style indoor plants",
+          "elegant plant pots",
+          "plant grouping ideas",
+          "choosing indoor plants by light"
+        ]
+      },
+      "pinterest": {
+        "pinTitle": "7 Indoor Plant Styling Ideas That Work",
+        "pinDescription": "One statement plant, an olive by the glass, trailing layers in stone — save these 7 indoor plant styling ideas and tap through for light, pot and grouping rules.",
+        "altText": "Tall fiddle-leaf fig in an ivory stone planter beside arched windows with sheer linen curtains and leaf shadows on plaster",
+        "targetBoard": "Indoor Plant Styling Ideas",
+        "keywords": [
+          "indoor plant styling ideas",
+          "indoor olive tree",
+          "layered planter",
+          "plant grouping",
+          "elegant plant pots"
+        ],
+        "imageUrl": "https://cdn.woopsocial.com/IMAGE/210719559177469952/original",
+        "destinationPath": "/articles/indoor-plant-styling-ideas",
+        "utmCampaign": "day10-plant",
+        "utmContent": "indoor-plant-styling-ideas",
+        "status": "ready"
+      },
+      "quickAnswer": "Indoor plant styling works with fewer, larger plants chosen for the room's real light: one statement olive or fig with space around it, layered trailing planters, terracotta, stone or aged-metal pots, odd-number groupings on plinths, and watering by soil rather than schedule. Plastic pots and scattered small plants are what make it fail.",
+      "comparisonTable": {
+        "title": "Plants by light and placement",
+        "columns": [
+          "Plant",
+          "Light",
+          "Placement",
+          "Watch out"
+        ],
+        "rows": [
+          [
+            "Olive tree",
+            "4–6h direct sun",
+            "Within 1m of glass",
+            "Leaf drop if dim"
+          ],
+          [
+            "Fiddle-leaf fig",
+            "Bright indirect",
+            "1–2m from window",
+            "Hates being moved"
+          ],
+          [
+            "Monstera",
+            "Bright indirect",
+            "Corner with space",
+            "Needs support pole"
+          ],
+          [
+            "Fern + pothos layer",
+            "Medium indirect",
+            "Console or plinth",
+            "Match their thirst"
+          ],
+          [
+            "Calathea",
+            "Low–medium",
+            "Shadier shelf",
+            "Keep evenly moist"
+          ]
+        ]
+      },
+      "getTheLook": {
+        "title": "Get the look: fewer, larger, honestly placed",
+        "items": [
+          {
+            "label": "One statement plant",
+            "text": "Olive or fig at 120 to 150 centimetres, with 30 to 45 centimetres of clear space for silhouette and shadow."
+          },
+          {
+            "label": "Light before purchase",
+            "text": "Map one day of sun: direct within 1 metre of glass, bright indirect to 2 metres, shade beyond."
+          },
+          {
+            "label": "Pots in the material family",
+            "text": "Terracotta, honed stone or aged brass, 2 to 5 centimetres wider than the nursery pot, soil line hidden."
+          },
+          {
+            "label": "Odd numbers, varied heights",
+            "text": "Three plants on 40 and 60 centimetre plinths, foliage nearly touching but never merged."
+          },
+          {
+            "label": "Water by soil",
+            "text": "Finger test 3 to 5 centimetres deep, deep drink only when dry, saucer emptied, quarter-turn weekly."
           }
         ]
       }
