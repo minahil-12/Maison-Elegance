@@ -1,5 +1,7 @@
 "use client";
 
+import { hasAnalyticsConsent } from "./consent";
+
 export type AnalyticsEventName =
   | "article_view"
   | "category_visit"
@@ -21,15 +23,7 @@ declare global {
   }
 }
 
-export function hasAnalyticsConsent(): boolean {
-  if (typeof window === "undefined") return false;
-  try {
-    const consent = window.localStorage.getItem("maison_cookie_consent");
-    return consent === "accepted";
-  } catch {
-    return false;
-  }
-}
+export { hasAnalyticsConsent } from "./consent";
 
 export function trackEvent(
   eventName: AnalyticsEventName,
@@ -37,7 +31,7 @@ export function trackEvent(
 ) {
   if (typeof window === "undefined") return;
 
-  // Plausible is privacy-first without cookies; GA4 fires when consent is accepted.
+  // Both fire only after the reader opts in to analytics cookies.
   if (typeof window.plausible === "function") {
     window.plausible(eventName, { props: payload });
   }

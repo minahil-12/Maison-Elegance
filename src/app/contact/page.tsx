@@ -8,7 +8,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Contact",
   description:
-    "Contact the Maison Élégance editorial desk for press inquiries, brand partnerships, corrections and reader correspondence about our interior design stories.",
+    "Contact the Maison Élégance editorial desk for press, partnerships, corrections and reader correspondence about our interior design stories.",
   path: "/contact",
 });
 

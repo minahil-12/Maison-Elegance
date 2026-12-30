@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { BrandLogo } from "./BrandLogo";
 import { PinterestIcon } from "./PinterestIcon";
+import { CookieSettingsButton } from "./CookieSettingsButton";
 import { trackEvent } from "@/lib/analytics";
 import type { SiteSettings } from "@/lib/cms/types";
 import type { NavCategory } from "./SiteHeader";
@@ -174,6 +175,9 @@ export function SiteFooter({ settings, categories }: SiteFooterProps) {
                 </Link>
               </li>
               <li>
+                <CookieSettingsButton className="cursor-pointer hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4" />
+              </li>
+              <li>
                 <Link
                   href="/affiliate-disclosure"
                   className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
@@ -193,6 +197,11 @@ export function SiteFooter({ settings, categories }: SiteFooterProps) {
           </p>
           <p className="tracking-[0.14em] uppercase">
             {settings.tagline} · Independent Interior Design Publication
+          </p>
+          <p>
+            Images labelled &ldquo;AI-generated conceptual
+            visualisation&rdquo; are design studies, not photographs of
+            completed homes.
           </p>
         </div>
       </div>

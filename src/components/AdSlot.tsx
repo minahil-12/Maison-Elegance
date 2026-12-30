@@ -1,3 +1,7 @@
+"use client";
+
+import { useSyncExternalStore } from "react";
+import { hasAdvertisingConsent, subscribeConsent } from "@/lib/consent";
 import type { AdSlotConfig, SiteSettings } from "@/lib/cms/types";
 
 interface AdSlotProps {
@@ -8,11 +12,19 @@ interface AdSlotProps {
 
 /**
  * Configurable AdSense container.
- * Renders nothing (no empty boxes or placeholder banners) when AdSense is disabled
- * or the publisher ID is unconfigured.
+ * Renders nothing (no empty boxes or placeholder banners) when AdSense is disabled,
+ * the publisher ID is unconfigured, or the reader has not opted in to
+ * advertising cookies. Withdrawing advertising consent in Cookie
+ * Settings removes the slot.
  */
 export function AdSlot({ slot, settings, className = "" }: AdSlotProps) {
+  const advertisingConsented = useSyncExternalStore(
+    subscribeConsent,
+    () => hasAdvertisingConsent(),
+    () => false
+  );
   if (
+    !advertisingConsented ||
     !settings.adsenseEnabled ||
     !settings.adsenseClientId ||
     !settings.adSlots[slot]

@@ -156,6 +156,12 @@ export function EditorialImage({
           className="object-cover"
         />
 
+        {sourceType === "conceptual_ai" && (
+          <span className="absolute bottom-3 left-3 z-10 bg-[#242220]/85 px-2 py-1 text-[9px] font-medium tracking-[0.14em] text-[#F8F5EE] uppercase backdrop-blur-xs">
+            AI-generated conceptual visualisation
+          </span>
+        )}
+
         {/* Desktop hover Save button; mobile accessible corner Save button */}
         <div className="pointer-events-auto absolute top-3 right-3 z-10 opacity-95 transition-opacity duration-300 md:opacity-0 md:group-hover:opacity-100 md:focus-within:opacity-100">
           <PinterestSaveButton
@@ -173,7 +179,7 @@ export function EditorialImage({
           <span>{caption || alt}</span>
           {sourceType === "conceptual_ai" && (
             <span className="text-[10px] tracking-[0.12em] uppercase text-[#7A6350]/80">
-              Conceptual Visualisation
+              AI-generated conceptual visualisation
             </span>
           )}
         </figcaption>

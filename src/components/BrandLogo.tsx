@@ -23,7 +23,8 @@ export function BrandLogo({
       monogramUrl ? (
         <Image
           src={monogramUrl}
-          alt="Maison Élégance ME Monogram"
+          alt=""
+          aria-hidden="true"
           width={48}
           height={48}
           unoptimized
@@ -31,7 +32,7 @@ export function BrandLogo({
         />
       ) : (
         <span
-          aria-label="Maison Élégance Monogram"
+          aria-hidden="true"
           className="inline-flex h-10 w-10 items-center justify-center border border-[#C2A77D] bg-[#F8F5EE] font-headline text-sm tracking-[0.14em] text-[#49392E]"
         >
           ME
@@ -40,7 +41,8 @@ export function BrandLogo({
     ) : logoUrl ? (
       <Image
         src={logoUrl}
-        alt="Maison Élégance — Interiors, Style, Inspiration"
+        alt=""
+        aria-hidden="true"
         width={240}
         height={136}
         unoptimized

@@ -136,13 +136,16 @@ export default function HomePage() {
         <div className="relative min-h-[540px] w-full sm:min-h-[640px] lg:min-h-[720px]">
           <Image
             src="/images/editorial/hero-luxury-mansion-salon.jpg"
-            alt="Sunlit luxury mansion salon with limestone arches, sculptural brass chandelier, and ivory bouclé sofas"
+            alt="AI-generated conceptual visualisation of a sunlit luxury mansion salon with limestone arches, sculptural brass chandelier, and ivory bouclé sofas"
             fill
             priority
             sizes="100vw"
             className="object-cover object-center"
           />
           {/* Subtle architectural gradient concentrated at lower-left so ceiling & chandelier stay open */}
+          <span className="absolute bottom-3 left-3 z-10 bg-[#242220]/85 px-2 py-1 text-[9px] font-medium tracking-[0.14em] text-[#F8F5EE] uppercase backdrop-blur-xs sm:bottom-4 sm:left-4">
+            AI-generated conceptual visualisation
+          </span>
           <div
             aria-hidden="true"
             className="absolute inset-0 bg-gradient-to-t from-[#242220]/80 via-[#242220]/25 to-transparent lg:bg-gradient-to-r lg:from-[#242220]/75 lg:via-[#242220]/25 lg:to-transparent"
