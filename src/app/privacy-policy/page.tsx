@@ -62,12 +62,13 @@ export default function PrivacyPolicyPage() {
               </li>
               <li>
                 <strong>Analytics & Technical Logs:</strong> Standard server
-                request metadata and, only where you choose
-                &ldquo;Accept All&rdquo; in our cookie banner, Google
-                Analytics 4 measurement of pages viewed, approximate
-                location, device type and referral source. Choosing
-                &ldquo;Essential Only&rdquo; prevents analytics scripts
-                from loading.
+                request metadata (processed by our hosting provider to serve
+                and secure the site) and, only where you switch on
+                &ldquo;Analytics cookies&rdquo; in our consent banner,
+                Google Analytics 4 measurement of pages viewed, approximate
+                location, device type and referral source. Analytics and
+                advertising are separate choices; &ldquo;Essential
+                Only&rdquo; prevents both from loading.
               </li>
             </ul>
           </section>
@@ -98,9 +99,13 @@ export default function PrivacyPolicyPage() {
               how often you see the same ad. Google&rsquo;s use of
               advertising cookies enables it and its partners to serve ads
               based on your visit to this site and other sites on the
-              Internet. Advertising scripts load only where you have given
-              the consent our banner requests, and your choice is respected
-              on later visits. You may opt out of personalised advertising
+              Internet. Advertising scripts load only where you have
+              switched on &ldquo;Advertising cookies&rdquo; in our consent
+              banner; that choice is separate from analytics, is remembered
+              for six months, and can be withdrawn at any time via
+              &ldquo;Cookie Settings&rdquo; in the footer. Third-party ad
+              serving may also use web beacons and IP addresses, as described
+              in our Cookie Policy. You may opt out of personalised advertising
               at any time through Google Ads Settings
               (adssettings.google.com), through the industry opt-out pages
               at aboutads.info and youronlinechoices.eu, or by blocking or
@@ -117,9 +122,15 @@ export default function PrivacyPolicyPage() {
             </h2>
             <p className="mt-2">
               You may withdraw newsletter consent at any time using the
-              unsubscribe link in our emails, decline non-essential cookies via
-              our Cookie Policy controls, or request access or deletion of
-              personal data by emailing {siteSettings.contactEmail}.
+              unsubscribe link in our emails; change or withdraw analytics
+              or advertising cookie consent at any time via &ldquo;Cookie
+              Settings&rdquo; in the footer or on our Cookie Policy page
+              (withdrawing stops those scripts loading here, though it does
+              not delete cookies already set in your browser); or request
+              access to, correction of, or deletion of personal data we hold
+              about you by emailing {siteSettings.contactEmail}. Contact-form
+              messages are kept only as long as needed to handle your
+              inquiry and any follow-up.
             </p>
           </section>
         </div>

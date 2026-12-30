@@ -5,7 +5,7 @@ import { buildStaticPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Editorial Policy",
   description:
-    "Our Editorial Policy explains how Maison Élégance researches, writes, illustrates and reviews luxury interior design articles, and how corrections are handled.",
+    "How Maison Élégance researches, writes, illustrates and reviews luxury interior design articles, and how corrections and advertising are handled.",
   path: "/editorial-policy",
 });
 
@@ -20,7 +20,7 @@ export default function EditorialPolicyPage() {
           Editorial Policy
         </h1>
         <p className="mt-3 text-xs text-[#7A6350]">
-          Last updated 27 December 2026
+          Last updated 30 December 2026
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-[1.85] text-[#49392E] sm:text-base">
@@ -36,15 +36,17 @@ export default function EditorialPolicyPage() {
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">
-            2. Photography & Conceptual Visualisations
+            2. Photography & AI-Generated Conceptual Visualisations
           </h2>
           <p>
             We publish only original photography supplied by the publication,
-            properly licensed imagery, or clearly identified conceptual interior
-            visualisations created specifically for design inspiration. Where
-            images are conceptual visualisations rather than completed
-            real-world residences, they are labelled accurately in their
-            captions and metadata.
+            properly licensed imagery, or clearly identified AI-generated
+            conceptual interior visualisations created specifically for
+            design inspiration. AI-generated images are labelled
+            &ldquo;AI-generated conceptual visualisation&rdquo; on the image
+            itself and in its caption; they are design studies, not
+            photographs of completed real-world residences, and must not be
+            presented elsewhere as real homes.
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">
@@ -64,15 +66,33 @@ export default function EditorialPolicyPage() {
           </h2>
           <p>
             We use digital tools, including AI assistance, in research,
-            drafting and the creation of labelled conceptual interior
-            visualisations. Nothing is published on the strength of a tool
+            drafting and the creation of labelled AI-generated conceptual
+            interior visualisations. Nothing is published on the strength of a tool
             alone: every article is editorially reviewed and owner-approved
             before it appears, and the editorial team — not a tool — is
             accountable for what we publish.
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">
-            5. Corrections & Updates
+            5. Advertising, Sponsored Content & Affiliate Links
+          </h2>
+          <p>
+            Editorial decisions are made independently of advertisers.
+            Display advertising (such as Google AdSense), where shown, is
+            labelled &ldquo;Advertisement&rdquo;, kept visually separate
+            from editorial content and navigation, and does not influence
+            which rooms, products or materials our guides recommend.
+            Sponsored content, if ever published, is labelled as sponsored
+            at the top of the article before the editorial text begins,
+            and the sponsor does not approve our editorial conclusions.
+            Affiliate links are disclosed in our Affiliate Disclosure and
+            at the top of any guide that contains them; a commission never
+            buys a recommendation. No advertiser, sponsor or affiliate
+            partner reviews or approves a guide before publication.
+          </p>
+
+          <h2 className="font-headline text-2xl text-[#242220]">
+            6. Corrections & Updates
           </h2>
           <p>
             Published guides carry both initial publication dates and last

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { readCMSDatabase } from "@/lib/cms/store";
 import { buildStaticPageMetadata } from "@/lib/seo";
+import { CookieSettingsButton } from "@/components/CookieSettingsButton";
 
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Cookie Policy",
@@ -25,29 +26,40 @@ export default function CookiePolicyPage() {
         <div className="mt-8 space-y-6 text-sm leading-[1.85] text-[#49392E] sm:text-base">
           <p>
             Maison Élégance keeps tracking minimal. Essential storage runs
-            the site; analytics and advertising cookies are used only with
-            the consent described below.
+            the site. Analytics and advertising cookies are separate,
+            optional choices in our consent banner: neither type of script
+            loads unless you switch that purpose on, and you can change or
+            withdraw either choice at any time with the Cookie Settings
+            control in the footer or below. A choice is remembered for six
+            months, after which we ask again.
+          </p>
+          <p>
+            <CookieSettingsButton className="cursor-pointer border border-[#49392E] px-4 py-2 text-[11px] tracking-[0.16em] text-[#49392E] uppercase transition-colors hover:bg-[#49392E] hover:text-[#F8F5EE]" />
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">
             1. Essential Storage & Authentication
           </h2>
           <p>
-            We store your cookie preference (<code>maison_cookie_consent</code>)
-            in local browser storage so you are not prompted repeatedly.
-            Editorial administrators receive a secure HTTP-only session cookie (
-            <code>maison_cms_session</code>) strictly for CMS authentication.
+            We store your consent choice — which purposes you allowed and
+            when — in your browser&rsquo;s local storage under the key{" "}
+            <code>maison_cookie_consent</code>, so you are not prompted on
+            every visit. This is local storage, not a cookie, and it is not
+            sent to advertisers. A secure, HTTP-only session cookie is used
+            strictly to keep authorised editors signed in to our content
+            system; it plays no part in analytics or advertising.
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">
             2. Analytics Cookies (Opt-In Only)
           </h2>
           <p>
-            Google Analytics 4 scripts load only after you choose
-            &ldquo;Accept All&rdquo; in our consent banner. Selecting
-            &ldquo;Essential Only&rdquo; prevents Google Analytics and
-            advertising scripts from loading. Analytics cookies set by
-            Google (such as _ga) distinguish visitors and sessions and
+            Google Analytics 4 loads only if you switch on
+            &ldquo;Analytics cookies&rdquo; (or choose &ldquo;Accept
+            All&rdquo;) in our consent banner. &ldquo;Essential Only&rdquo;
+            and switching analytics off prevent it from loading. Analytics
+            cookies set by Google (such as <code>_ga</code> and{" "}
+            <code>_ga_*</code>) distinguish visitors and sessions and
             typically expire after up to two years.
           </p>
 
@@ -64,13 +76,52 @@ export default function CookiePolicyPage() {
             personalised advertising through Google Ads Settings
             (adssettings.google.com) or the industry opt-out pages at
             aboutads.info and youronlinechoices.eu, and you can block or
-            delete cookies in your browser settings at any time. Choosing
-            &ldquo;Essential Only&rdquo; in our banner prevents advertising
-            scripts from loading on this site.
+            delete cookies in your browser settings at any time. Advertising
+            scripts load only if you switch on &ldquo;Advertising
+            cookies&rdquo; (or choose &ldquo;Accept All&rdquo;);
+            &ldquo;Essential Only&rdquo; prevents them from loading on this
+            site. Google explains how it uses data from partner sites at
+            policies.google.com/technologies/partner-sites.
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">
-            4. Questions
+            4. Changing or Withdrawing Consent
+          </h2>
+          <p>
+            Use &ldquo;Cookie Settings&rdquo; in the footer or the button at
+            the top of this page to reopen your choices, switch analytics or
+            advertising off, or select &ldquo;Essential Only&rdquo;.
+            Withdrawing a purpose stops that type of script loading on this
+            site from then on. It does not delete cookies Google may already
+            have set in your browser; you can delete those, and opt out of
+            personalised advertising, through your browser settings and the
+            Google and industry opt-out pages named above.
+          </p>
+
+          <h2 className="font-headline text-2xl text-[#242220]">
+            5. What Is Stored
+          </h2>
+          <ul className="list-disc space-y-2 pl-5">
+            <li>
+              <code>maison_cookie_consent</code> — Maison Élégance, local
+              storage, remembers your analytics/advertising choices for six
+              months. Essential.
+            </li>
+            <li>
+              <code>_ga</code>, <code>_ga_*</code> — Google Analytics,
+              distinguishes visitors and sessions, up to two years. Only
+              with analytics consent.
+            </li>
+            <li>
+              Advertising cookies set by Google AdSense and its partners —
+              serve, personalise and measure ads and prevent fraud;
+              durations vary by cookie. Only with advertising consent, and
+              only where advertising is enabled on the site.
+            </li>
+          </ul>
+
+          <h2 className="font-headline text-2xl text-[#242220]">
+            6. Questions
           </h2>
           <p>
             Contact {siteSettings.contactEmail} with any questions regarding

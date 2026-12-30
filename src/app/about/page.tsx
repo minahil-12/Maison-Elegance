@@ -20,14 +20,17 @@ export default function AboutPage() {
   const db = readCMSDatabase();
   const { siteSettings } = db;
   const author = db.authors[0];
+  // Same Person entity as /authors and every article byline.
   const editorialTeamJsonLd = {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": "Person",
     "@id": EDITORIAL_TEAM_ID,
     name: author?.name || "Maison Élégance Editorial",
+    ...(author?.role ? { jobTitle: author.role } : {}),
     description: author?.bio,
-    url: "https://maisonelegance.art/about",
-    parentOrganization: { "@id": ORGANIZATION_ID },
+    url: "https://maisonelegance.art/authors",
+    worksFor: { "@id": ORGANIZATION_ID },
+    sameAs: [siteSettings.pinterestProfileUrl],
   };
 
   return (
@@ -142,10 +145,12 @@ export default function AboutPage() {
               publication, and corrections are dated on the page.
             </p>
             <p>
-              Our interiors photography is labelled honestly: owner-supplied
-              photographs are credited as such, and conceptual
+              Our imagery is labelled honestly: owner-supplied photographs
+              are credited as such, and AI-generated conceptual
               visualisations created for design inspiration are identified
-              in their captions. Read our{" "}
+              as &ldquo;AI-generated conceptual visualisation&rdquo; on the
+              image and in their captions. They are design studies, not
+              photographs of completed real-world residences. Read our{" "}
               <Link
                 href="/editorial-policy"
                 className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"

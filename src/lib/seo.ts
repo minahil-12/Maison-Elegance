@@ -219,13 +219,19 @@ export function buildArticleJsonLd(
       article.seo.focusKeyword,
       ...article.seo.secondaryKeywords,
     ].join(", "),
+    // The byline is a person (Nomiii, Founder & Editor), matching the
+    // Person entity defined on /authors under the same @id.
     author: {
-      "@type": "Organization",
+      "@type": "Person",
       "@id": EDITORIAL_TEAM_ID,
       name: author?.name || settings.brandName,
-      url: buildAbsoluteUrl("/about"),
+      ...(author?.role ? { jobTitle: author.role } : {}),
+      url: buildAbsoluteUrl("/authors"),
       description: author?.bio,
-      parentOrganization: { "@id": ORGANIZATION_ID },
+      worksFor: { "@id": ORGANIZATION_ID },
+      ...(settings.pinterestProfileUrl
+        ? { sameAs: [settings.pinterestProfileUrl] }
+        : {}),
     },
     publisher: { "@id": ORGANIZATION_ID },
   };

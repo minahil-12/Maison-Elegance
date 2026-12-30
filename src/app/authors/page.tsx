@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getPublishedArticles, readCMSDatabase } from "@/lib/cms/store";
-import { buildStaticPageMetadata, ORGANIZATION_ID, serializeJsonLd } from "@/lib/seo";
+import { buildStaticPageMetadata, EDITORIAL_TEAM_ID, ORGANIZATION_ID, serializeJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Authors",
@@ -18,7 +18,7 @@ export default function AuthorsPage() {
     "@type": "ProfilePage",
     mainEntity: {
       "@type": "Person",
-      "@id": "https://maisonelegance.art/authors#nomiii",
+      "@id": EDITORIAL_TEAM_ID,
       name: author?.name || "Nomiii",
       jobTitle: author?.role || "Founder & Editor",
       description: author?.bio,

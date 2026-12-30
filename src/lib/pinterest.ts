@@ -9,7 +9,9 @@ export const SITE_BASE_URL =
   "https://maisonelegance.art";
 
 export function buildAbsoluteUrl(pathOrUrl: string): string {
-  if (!pathOrUrl) return SITE_BASE_URL;
+  // Homepage is always the bare origin (no trailing slash), matching
+  // the canonical, sitemap and og:url — breadcrumbs included.
+  if (!pathOrUrl || pathOrUrl === "/") return SITE_BASE_URL;
   if (pathOrUrl.startsWith("http://") || pathOrUrl.startsWith("https://")) {
     return pathOrUrl;
   }

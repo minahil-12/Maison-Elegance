@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 
 export function ContactForm({ contactEmail }: { contactEmail: string }) {
   const [name, setName] = useState("");
@@ -76,7 +77,9 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
           </label>
           <input
             id="contact-name"
+            name="name"
             type="text"
+            autoComplete="name"
             required
             value={name}
             onChange={(e) => setName(e.target.value)}
@@ -92,7 +95,9 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
           </label>
           <input
             id="contact-email"
+            name="email"
             type="email"
+            autoComplete="email"
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
@@ -110,7 +115,9 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
         </label>
         <input
           id="contact-subject"
+          name="subject"
           type="text"
+          autoComplete="off"
           required
           value={subject}
           onChange={(e) => setSubject(e.target.value)}
@@ -128,6 +135,7 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
         </label>
         <textarea
           id="contact-message"
+          name="message"
           rows={6}
           required
           value={message}
@@ -135,6 +143,20 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
           className="mt-2 w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3 text-sm text-[#242220] focus:border-[#C2A77D] focus:outline-none"
         />
       </div>
+
+      <p className="text-xs leading-relaxed text-[#49392E]/85">
+        We use the name, email address, subject and message you send only
+        to read and reply to your inquiry, and keep them only as long as
+        needed for that correspondence. We do not add you to a mailing list
+        or share your details for marketing. See our{" "}
+        <Link
+          href="/privacy-policy"
+          className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+        >
+          Privacy Policy
+        </Link>
+        .
+      </p>
 
       <button
         type="submit"
