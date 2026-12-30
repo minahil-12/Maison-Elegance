@@ -322,6 +322,32 @@ export async function ArticleView({
               </aside>
             )}
 
+            {/* Jump links above the hero: Pinterest visitors land on
+                a numbered promise, so give them a one-tap path to
+                each idea before the tall hero and introduction.
+                Horizontally scrollable chips keep this to two lines
+                on mobile instead of a full contents block. */}
+            {article.sections.length > 2 && (
+              <nav aria-label="Jump to an idea in this guide" className="mt-7">
+                <p className="editorial-label text-[#7A6350]">
+                  In This Guide · {article.sections.length} Ideas — Jump
+                  Straight In
+                </p>
+                <ol className="mt-3 flex gap-2 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                  {article.sections.map((sec, idx) => (
+                    <li key={sec.id} className="shrink-0">
+                      <a
+                        href={`#${sec.id}`}
+                        className="block max-w-[230px] truncate border border-[#C2A77D]/70 bg-[#EDE5D8]/50 px-3.5 py-2 text-xs text-[#49392E] transition-colors hover:border-[#49392E] hover:bg-[#EDE5D8]"
+                      >
+                        {idx + 1}. {sec.heading.replace(/^\d+\.\s*/, "")}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
+
             <div className="mt-8 flex flex-col justify-between gap-4 border-y border-[#D2C0A8]/70 py-4 text-xs text-[#7A6350] sm:flex-row sm:items-center">
               <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
                 <span className="font-medium text-[#49392E]">
@@ -370,10 +396,10 @@ export async function ArticleView({
               pinterestDescription={article.pinterest.pinDescription}
               utmCampaign={article.pinterest.utmCampaign}
               utmContent={article.pinterest.utmContent}
-              aspectClass="aspect-[2/3]"
+              aspectClass="aspect-[4/5] sm:aspect-[2/3]"
               priority
               showCaption
-              sizes="(max-width: 768px) 100vw, 760px"
+              sizes="(max-width: 768px) calc(100vw - 2rem), 720px"
               plateTitle={article.title}
               plateSubtitle={article.excerpt}
             />
