@@ -219,7 +219,7 @@ export async function POST(req: NextRequest) {
         ok: false,
         configured: false,
         message:
-          "Our newsletter is opening shortly. Please check back soon — in the meantime, new stories are published here and on Pinterest every week.",
+          "Email subscriptions are not available on this site. New stories are published here and on Pinterest every week.",
       },
       { status: 503 }
     );

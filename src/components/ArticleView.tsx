@@ -353,7 +353,7 @@ export async function ArticleView({
                 <span className="font-medium text-[#49392E]">
                   By{" "}
                   <Link
-                    href="/about#editorial-team"
+                    href="/authors"
                     className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
                   >
                     {author?.name || db.siteSettings.brandName}
@@ -941,7 +941,7 @@ export async function ArticleView({
                   <p className="editorial-label text-[#7A6350]">{author.role}</p>
                   <h3 className="mt-1 font-headline text-xl text-[#242220]">
                     <Link
-                      href="/about#editorial-team"
+                      href="/authors"
                       className="hover:underline decoration-[#C2A77D] underline-offset-4"
                     >
                       {author.name}

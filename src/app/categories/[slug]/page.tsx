@@ -266,6 +266,38 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         )}
       </section>
 
+      {/* Hub depth: how this collection is edited and used */}
+      {articles.length > 0 && (
+        <section className="border-t border-[#D2C0A8]/70 bg-[#F8F5EE] py-16">
+          <div className="mx-auto max-w-3xl px-4 sm:px-6">
+            <p className="editorial-label text-[#7A6350]">About This Collection</p>
+            <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
+              How to Use Our {category.name} Guides
+            </h2>
+            <div className="mt-5 space-y-5 text-base leading-[1.85] text-[#49392E]">
+              <p>
+                Every guide in {category.name} is written to be planned
+                from, not only saved: each one names specific materials,
+                measurements, colour pairings and lighting temperatures,
+                shows the idea in a full room rather than a cropped detail,
+                and links its sources where a claim needs one. Start with
+                the guide above, note the proportions and palette that suit
+                your room, then follow the related categories below to
+                carry the same materials and light through adjoining spaces.
+              </p>
+              <p>
+                Our editorial standard is the same across the archive:
+                original writing, honest image labelling, owner approval
+                before publication, and dated corrections. If a detail in
+                this collection looks wrong, write to the desk via our{" "}
+                <Link href="/contact" className="underline decoration-[#C2A77D] underline-offset-4">contact page</Link>{" "}
+                and it will be checked against the source.
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Special Gallery for Dining Rooms */}
       {diningGallery.length > 0 && (
         <section className="border-t border-[#D2C0A8]/70 bg-[#EDE5D8]/45 py-16">

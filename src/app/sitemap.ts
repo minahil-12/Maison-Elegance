@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/articles",
     "/categories",
     "/about",
+    "/authors",
     "/contact",
     "/editorial-policy",
     "/privacy-policy",

@@ -20,7 +20,7 @@ export default function TermsOfUsePage() {
           Terms of Use
         </h1>
         <p className="mt-3 text-xs text-[#7A6350]">
-          Last updated 27 December 2026
+          Last updated 30 December 2026
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-[1.85] text-[#49392E] sm:text-base">
@@ -52,7 +52,34 @@ export default function TermsOfUsePage() {
           <p>
             Outbound links to Pinterest or third-party retailers are provided for
             convenience. We are not responsible for the content or practices of
-            external websites.
+            external websites. Some outbound links are affiliate links and
+            are labelled as such; see our Affiliate Disclosure. Advertising
+            shown on this site is served by third parties such as Google
+            AdSense and does not imply our endorsement of the advertiser.
+          </p>
+
+          <h2 className="font-headline text-2xl text-[#242220]">
+            4. Accuracy & Liability
+          </h2>
+          <p>
+            We work to keep measurements, prices and product details
+            accurate and dated, but interiors guidance is general
+            information, not professional advice for your specific project.
+            Always verify dimensions, building regulations and electrical
+            or structural requirements with a qualified professional before
+            acting. To the fullest extent permitted by law, Maison
+            Élégance is not liable for loss arising from reliance on
+            content published here.
+          </p>
+
+          <h2 className="font-headline text-2xl text-[#242220]">
+            5. Changes & Contact
+          </h2>
+          <p>
+            These terms may be updated as the publication develops; the
+            date above shows the current version, and continued use of the
+            site accepts the version in force. Questions about these terms
+            may be sent to {siteSettings.contactEmail}.
           </p>
         </div>
       </div>

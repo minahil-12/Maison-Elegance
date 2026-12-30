@@ -19,15 +19,9 @@ export default function PrivacyPolicyPage() {
           Privacy Policy
         </h1>
         <p className="mt-3 text-xs text-[#7A6350]">
-          Last updated 27 December 2026
+          Last updated 30 December 2026
         </p>
 
-        <div className="mt-8 border border-[#C2A77D]/60 bg-[#EDE5D8]/60 p-5 text-xs leading-relaxed text-[#49392E]">
-          <strong>Owner Review Notice:</strong> This policy reflects the
-          technical integrations built into Maison Élégance. Please review and
-          adapt with your legal counsel for your specific jurisdiction (GDPR,
-          UK GDPR, CCPA/CPRA) prior to public launch.
-        </div>
 
         <div className="mt-10 space-y-8 text-sm leading-[1.85] text-[#49392E] sm:text-base">
           <section>
@@ -56,8 +50,10 @@ export default function PrivacyPolicyPage() {
               <li>
                 <strong>Newsletter Subscriptions:</strong> When you subscribe
                 and provide explicit consent, we collect your email address and
-                consent timestamp to send editorial dispatches via our
-                configured email provider.
+                consent timestamp to send editorial dispatches. Email
+                subscriptions are offered only when a provider is active on
+                the site; if no signup form is shown, we collect no
+                newsletter data.
               </li>
               <li>
                 <strong>Contact Form Submissions:</strong> When you contact us
@@ -66,9 +62,12 @@ export default function PrivacyPolicyPage() {
               </li>
               <li>
                 <strong>Analytics & Technical Logs:</strong> Standard server
-                request metadata and, only where you opt in via our cookie
-                banner, privacy-conscious analytics (such as Google Analytics 4
-                with IP anonymisation or cookie-free Plausible Analytics).
+                request metadata and, only where you choose
+                &ldquo;Accept All&rdquo; in our cookie banner, Google
+                Analytics 4 measurement of pages viewed, approximate
+                location, device type and referral source. Choosing
+                &ldquo;Essential Only&rdquo; prevents analytics scripts
+                from loading.
               </li>
             </ul>
           </section>
@@ -88,13 +87,27 @@ export default function PrivacyPolicyPage() {
 
           <section>
             <h2 className="font-headline text-2xl text-[#242220]">
-              4. Future Advertising & Affiliate Links
+              4. Advertising, Google AdSense & Affiliate Links
             </h2>
             <p className="mt-2">
-              Display advertising (such as Google AdSense) is currently disabled
-              by default. Should advertising or clearly labelled affiliate links
-              be enabled in the future, this policy and our Cookie Policy will
-              be updated accordingly and consent choices respected.
+              This site may display advertising served by Google AdSense
+              and other third-party advertising partners. Third-party
+              vendors, including Google, use cookies and similar
+              technologies to serve ads based on your prior visits to this
+              and other websites, to measure ad performance, and to limit
+              how often you see the same ad. Google&rsquo;s use of
+              advertising cookies enables it and its partners to serve ads
+              based on your visit to this site and other sites on the
+              Internet. Advertising scripts load only where you have given
+              the consent our banner requests, and your choice is respected
+              on later visits. You may opt out of personalised advertising
+              at any time through Google Ads Settings
+              (adssettings.google.com), through the industry opt-out pages
+              at aboutads.info and youronlinechoices.eu, or by blocking or
+              deleting cookies in your browser; non-personalised ads may
+              still be shown. Clearly labelled affiliate links may also
+              appear in some guides, as explained in our Affiliate
+              Disclosure.
             </p>
           </section>
 
