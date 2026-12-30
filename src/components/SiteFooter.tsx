@@ -126,10 +126,10 @@ export function SiteFooter({ settings, categories }: SiteFooterProps) {
               </li>
               <li>
                 <Link
-                  href="/about#editorial-team"
+                  href="/authors"
                   className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
                 >
-                  Editorial Team
+                  Authors
                 </Link>
               </li>
               <li>

@@ -11,6 +11,9 @@ interface NewsletterSectionProps {
 }
 
 export function NewsletterSection({ settings }: NewsletterSectionProps) {
+  // No public placeholder: the section renders only once a real
+  // email provider is configured and subscriptions actually work.
+  if (!settings.newsletterProviderConfigured) return null;
   const [email, setEmail] = useState("");
   const [consent, setConsent] = useState(false);
   const [honeypot, setHoneypot] = useState("");
@@ -97,12 +100,6 @@ export function NewsletterSection({ settings }: NewsletterSectionProps) {
           {settings.newsletterDescription}
         </p>
 
-        {!settings.newsletterProviderConfigured && (
-          <p className="mx-auto mt-8 max-w-lg border border-[#C2A77D] bg-[#EDE5D8]/70 px-4 py-3 text-xs leading-relaxed text-[#49392E]">
-            Our newsletter is opening shortly. New stories are published
-            here and on Pinterest every week in the meantime.
-          </p>
-        )}
         <form
           onSubmit={handleSubmit}
           className={`mx-auto mt-8 max-w-lg text-left ${settings.newsletterProviderConfigured ? "" : "hidden"}`}
