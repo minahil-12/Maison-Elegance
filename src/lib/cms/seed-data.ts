@@ -34,7 +34,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
   authors: [
     {
       id: "editorial-team",
-      name: "Nomiii",
+      name: "Nomin",
       role: "Founder & Editor, Maison Élégance",
       bio: "The independent editorial team behind Maison Élégance, curating timeless interior design references, material studies, and attainable luxury decorating guidance.",
     },

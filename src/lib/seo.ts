@@ -219,7 +219,7 @@ export function buildArticleJsonLd(
       article.seo.focusKeyword,
       ...article.seo.secondaryKeywords,
     ].join(", "),
-    // The byline is a person (Nomiii, Founder & Editor), matching the
+    // The byline is a person (Nomin, Founder & Editor), matching the
     // Person entity defined on /authors under the same @id.
     author: {
       "@type": "Person",
