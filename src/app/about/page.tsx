@@ -158,7 +158,14 @@ export default function AboutPage() {
               >
                 Editorial Policy
               </Link>{" "}
-              for the full standard, or write to the desk via our{" "}
+              for the full standard, or write to the desk at{" "}
+              <a
+                href={`mailto:${siteSettings.contactEmail}`}
+                className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+              >
+                {siteSettings.contactEmail}
+              </a>{" "}
+              or via our{" "}
               <Link
                 href="/contact"
                 className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"

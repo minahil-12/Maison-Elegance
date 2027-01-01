@@ -42,6 +42,24 @@ export default function AffiliateDisclosurePage() {
             Sponsored content or paid placements, if ever accepted, are
             explicitly disclosed at the top of the article.
           </p>
+          <p>
+            Questions about this disclosure, or about whether a particular
+            link earns us a commission, can be sent to{" "}
+            <a
+              href={`mailto:${siteSettings.contactEmail}`}
+              className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+            >
+              {siteSettings.contactEmail}
+            </a>
+            , or through our{" "}
+            <a
+              href="/contact"
+              className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+            >
+              contact page
+            </a>
+            .
+          </p>
         </div>
       </div>
     </div>

@@ -33,20 +33,13 @@ export function LatestArticlesGrid({
   articles,
   pageSize = 6,
 }: LatestArticlesGridProps) {
-  const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [visibleCount, setVisibleCount] = useState(pageSize);
 
-  const uniqueCategories = Array.from(
-    new Map(articles.map((a) => [a.categorySlug, a.categoryName])).entries()
-  );
-
-  const filtered =
-    selectedCategory === "all"
-      ? articles
-      : articles.filter((a) => a.categorySlug === selectedCategory);
-
-  const visible = filtered.slice(0, visibleCount);
-  const hasMore = visible.length < filtered.length;
+  // No category filter pills: with one guide per hub they were a wall
+  // of near-identical buttons. The pool is the latest twelve, six
+  // shown first; the full archive is one link away.
+  const visible = articles.slice(0, visibleCount);
+  const hasMore = visible.length < articles.length;
 
   return (
     <section
@@ -66,40 +59,6 @@ export function LatestArticlesGrid({
             </h2>
           </div>
 
-          {/* Category filter pills */}
-          <div className="flex flex-wrap gap-2">
-            <button
-              type="button"
-              onClick={() => {
-                setSelectedCategory("all");
-                setVisibleCount(pageSize);
-              }}
-              className={`border px-3.5 py-1.5 text-[11px] tracking-[0.14em] uppercase transition-colors ${
-                selectedCategory === "all"
-                  ? "border-[#49392E] bg-[#49392E] text-[#F8F5EE]"
-                  : "border-[#D2C0A8] text-[#49392E] hover:border-[#C2A77D]"
-              }`}
-            >
-              All ({articles.length})
-            </button>
-            {uniqueCategories.map(([slug, name]) => (
-              <button
-                key={slug}
-                type="button"
-                onClick={() => {
-                  setSelectedCategory(slug);
-                  setVisibleCount(pageSize);
-                }}
-                className={`border px-3.5 py-1.5 text-[11px] tracking-[0.14em] uppercase transition-colors ${
-                  selectedCategory === slug
-                    ? "border-[#49392E] bg-[#49392E] text-[#F8F5EE]"
-                    : "border-[#D2C0A8] text-[#49392E] hover:border-[#C2A77D]"
-                }`}
-              >
-                {name}
-              </button>
-            ))}
-          </div>
         </div>
 
         <div className="mt-12 grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
@@ -179,8 +138,8 @@ export function LatestArticlesGrid({
           })}
         </div>
 
-        {hasMore && (
-          <div className="mt-14 text-center">
+        <div className="mt-14 flex flex-wrap items-center justify-center gap-4">
+          {hasMore && (
             <button
               type="button"
               onClick={() => setVisibleCount((prev) => prev + pageSize)}
@@ -188,8 +147,14 @@ export function LatestArticlesGrid({
             >
               Load More Articles
             </button>
-          </div>
-        )}
+          )}
+          <Link
+            href="/articles"
+            className="border border-[#49392E] bg-[#49392E] px-8 py-3.5 text-[11px] font-medium tracking-[0.18em] text-[#F8F5EE] uppercase transition-colors hover:bg-[#242220]"
+          >
+            View All Articles
+          </Link>
+        </div>
       </div>
     </section>
   );

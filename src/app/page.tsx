@@ -107,19 +107,26 @@ export default function HomePage() {
   const { siteSettings, categories, colourPalettes, galleries } = db;
   const publishedArticles = getPublishedArticles(db);
 
-  const roomCategories = categories.filter(
-    (c) =>
-      c.featuredInRoomGrid &&
-      c.indexable &&
-      publishedArticles.some((a) => a.categorySlug === c.slug)
-  );
+  // Eight room cards on the homepage; the full index lives at
+  // /categories so the homepage stays an edited front page, not a
+  // directory of every hub.
+  const roomCategories = categories
+    .filter(
+      (c) =>
+        c.featuredInRoomGrid &&
+        c.indexable &&
+        publishedArticles.some((a) => a.categorySlug === c.slug)
+    )
+    .slice(0, 8);
   const maisonEditArticles = publishedArticles
     .filter((a) => a.isMaisonEdit)
     .slice(0, 4);
   const leadEdit = maisonEditArticles[0] || publishedArticles[0];
   const supportingEdits = maisonEditArticles.slice(1, 4);
 
-  const diningTenStyles = galleries.filter((g) => g.collection === "dining_10");
+  const diningTenStyles = galleries
+    .filter((g) => g.collection === "dining_10")
+    .slice(0, 5);
   const pinterestGallery = galleries.filter(
     (g) => g.collection === "pinterest_community"
   );
@@ -253,6 +260,16 @@ export default function HomePage() {
               </div>
             </Link>
           ))}
+        </div>
+
+        <div className="mt-12 text-center">
+          <Link
+            href="/categories"
+            className="inline-flex items-center gap-2 border border-[#49392E] px-8 py-3.5 text-[11px] font-medium tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:bg-[#49392E] hover:text-[#F8F5EE]"
+          >
+            <span>View All Categories</span>
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
         </div>
       </section>
 
@@ -406,7 +423,7 @@ export default function HomePage() {
           <div className="flex flex-col justify-between gap-4 border-b border-[#D2C0A8] pb-8 md:flex-row md:items-end">
             <div>
               <p className="editorial-label text-[#7A6350]">
-                Signature Portfolio · 10 Styles
+                Signature Portfolio · Five of Ten Styles
               </p>
               <h2
                 id="dining-collection-heading"
@@ -500,7 +517,7 @@ export default function HomePage() {
             </div>
 
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-7">
-              {LUXURY_FOR_LESS_TOPICS.map((topic) => (
+              {LUXURY_FOR_LESS_TOPICS.slice(0, 4).map((topic) => (
                 <Link
                   key={topic.title}
                   href={topic.href}
@@ -531,7 +548,7 @@ export default function HomePage() {
           SECTION 9: LATEST ARTICLES
       ====================================================================== */}
       <LatestArticlesGrid
-        articles={publishedArticles.map((a) => ({
+        articles={publishedArticles.slice(0, 12).map((a) => ({
           id: a.id,
           slug: a.slug,
           title: a.title,

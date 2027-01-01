@@ -63,10 +63,11 @@ export default function TermsOfUsePage() {
           <p>
             Outbound links to Pinterest or third-party retailers are provided for
             convenience. We are not responsible for the content or practices of
-            external websites. Some outbound links are affiliate links and
-            are labelled as such; see our Affiliate Disclosure. Advertising
-            shown on this site is served by third parties such as Google
-            AdSense and does not imply our endorsement of the advertiser.
+            external websites. Some outbound links may be affiliate links;
+            where an affiliate link is shown, it is labelled as such — see
+            our Affiliate Disclosure. Where advertising is shown on this
+            site, it may be served by third parties such as Google AdSense
+            and does not imply our endorsement of the advertiser.
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">
@@ -90,7 +91,14 @@ export default function TermsOfUsePage() {
             These terms may be updated as the publication develops; the
             date above shows the current version, and continued use of the
             site accepts the version in force. Questions about these terms
-            may be sent to {siteSettings.contactEmail}.
+            may be sent to{" "}
+            <a
+              href={`mailto:${siteSettings.contactEmail}`}
+              className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+            >
+              {siteSettings.contactEmail}
+            </a>
+            .
           </p>
         </div>
       </div>

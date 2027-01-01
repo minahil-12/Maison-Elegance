@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import {
   getPublishedArticles,
   getPublishedArticlesByCategory,
   readCMSDatabase,
 } from "@/lib/cms/store";
-import { EditorialImage } from "@/components/EditorialImage";
 import { buildStaticPageMetadata } from "@/lib/seo";
 
 export const revalidate = 3600;
@@ -30,45 +30,50 @@ export default function CategoriesIndexPage() {
   return (
     <div className="bg-[#F8F5EE] py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <p className="editorial-label text-[#7A6350]">Browse by Room & Theme</p>
+        <p className="editorial-label text-[#7A6350]">Browse by Room &amp; Theme</p>
         <h1 className="mt-2 font-headline text-4xl text-[#242220] sm:text-5xl">
           Interior Design Categories
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#49392E]">
           Start with the room you are decorating, or follow a theme —
-          colour, materials, lighting — across the whole house.
+          colour, materials, lighting — across the whole house. Open a
+          collection below to read its guides in full.
         </p>
 
-        <div className="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+        {/* Text index rather than 31 image cards: every hub link and
+            guide count is preserved, without a wall of repeated
+            portrait imagery competing with the guides themselves. */}
+        <div className="mt-12 grid grid-cols-1 gap-x-10 md:grid-cols-2">
           {categories.map((category) => {
             const count = getPublishedArticlesByCategory(category.slug, db).length;
             return (
-              <article key={category.slug}>
-                <Link href={`/categories/${category.slug}`} className="block">
-                  <EditorialImage
-                    imageUrl={category.heroImage}
-                    alt={category.heroImageAlt}
-                    sourceType={category.heroImageSourceType}
-                    destinationPath={`/categories/${category.slug}`}
-                    aspectClass="aspect-[2/3]"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    quality={70}
-                  />
-                </Link>
-                <h2 className="mt-4 font-headline text-xl text-[#242220]">
-                  <Link
-                    href={`/categories/${category.slug}`}
-                    className="hover:text-[#7A6350]"
-                  >
-                    {category.name}
-                  </Link>
-                </h2>
-                <p className="mt-1 text-xs tracking-[0.14em] text-[#7A6350] uppercase">
-                  {count} {count === 1 ? "guide" : "guides"}
-                </p>
-                <p className="mt-2 text-sm leading-relaxed text-[#49392E]/85">
+              <article
+                key={category.slug}
+                className="border-b border-[#D2C0A8]/70 py-6"
+              >
+                <div className="flex items-baseline justify-between gap-4">
+                  <h2 className="font-headline text-xl text-[#242220]">
+                    <Link
+                      href={`/categories/${category.slug}`}
+                      className="hover:text-[#7A6350]"
+                    >
+                      {category.name}
+                    </Link>
+                  </h2>
+                  <p className="shrink-0 text-xs tracking-[0.14em] text-[#7A6350] uppercase">
+                    {count} {count === 1 ? "guide" : "guides"}
+                  </p>
+                </div>
+                <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[#49392E]/85">
                   {category.intro}
                 </p>
+                <Link
+                  href={`/categories/${category.slug}`}
+                  className="mt-3 inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.18em] text-[#49392E] uppercase underline decoration-[#C2A77D] underline-offset-8 hover:text-[#242220]"
+                >
+                  <span>Explore Collection</span>
+                  <ArrowRight className="h-3.5 w-3.5 text-[#C2A77D]" />
+                </Link>
               </article>
             );
           })}

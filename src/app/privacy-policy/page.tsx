@@ -4,7 +4,7 @@ import { buildStaticPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Privacy Policy",
-  description: "Privacy Policy for Maison Élégance detailing newsletter subscriptions, contact forms, analytics, cookies, and future advertising disclosures.",
+  description: "Privacy Policy for Maison Élégance detailing newsletter subscriptions, contact forms, analytics, cookies, and advertising disclosures.",
   path: "/privacy-policy",
 });
 

@@ -13,7 +13,7 @@ import { buildAbsoluteUrl, SITE_BASE_URL } from "./pinterest";
  *  nodes link into one graph instead of repeating as strangers. */
 export const ORGANIZATION_ID = `${SITE_BASE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_BASE_URL}/#website`;
-export const EDITORIAL_TEAM_ID = `${SITE_BASE_URL}/authors#nomiii`;
+export const EDITORIAL_TEAM_ID = `${SITE_BASE_URL}/authors#nomin`;
 export const SITE_NAME = "Maison Élégance";
 
 /** Googlebot directives every indexable page should carry. Child

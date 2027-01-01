@@ -5,7 +5,7 @@ import { CookieSettingsButton } from "@/components/CookieSettingsButton";
 
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Cookie Policy",
-  description: "Cookie Policy explaining essential storage, consent preferences, optional analytics, and future advertising cookies on Maison Élégance.",
+  description: "Cookie Policy explaining essential storage, consent preferences, optional analytics and advertising cookies on Maison Élégance.",
   path: "/cookie-policy",
 });
 

@@ -6,7 +6,7 @@ import { buildStaticPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Copyright & Image Ownership",
   description:
-    "Who owns the text and AI-generated conceptual interior images on Maison Élégance, how our images are hosted, and how to request permission or report a concern.",
+    "Who owns Maison Élégance text and AI-generated interior images, how images are hosted, and how to request permission or report a concern.",
   path: "/copyright",
 });
 
@@ -43,13 +43,15 @@ export default function CopyrightPage() {
             Ownership
           </h2>
           <p>
-            © {new Date().getFullYear()} {siteSettings.copyrightName}. All
-            rights reserved. The editorial text, guides, curation, colour
-            palette material, brand assets and the AI-generated conceptual
-            images created for {siteSettings.brandName} belong to{" "}
-            {siteSettings.brandName}. They may not be copied, republished
-            commercially, sold, or presented elsewhere as photographs of
-            real homes without our written permission.
+            © 2026–2027 {siteSettings.copyrightName}. The editorial text,
+            guides, curation, colour palette material and brand assets on
+            this site are original to {siteSettings.brandName}. For the
+            AI-generated conceptual images created for this publication, we
+            claim whatever rights the law recognises in their selection,
+            curation and presentation here, and no wider ownership than
+            that. Please do not copy or republish our material
+            commercially, sell it, or present the images elsewhere as
+            photographs of real homes without our written permission.
           </p>
           <p>
             Readers are welcome to save our images to personal Pinterest
@@ -68,8 +70,8 @@ export default function CopyrightPage() {
             hosting and delivery only: it does not own our images, did not
             create them, and holds no rights in them beyond storing and
             serving the files on our behalf. Other images are served
-            directly from this website. In both cases the images remain
-            ours, as described above.
+            directly from this website. In both cases the images are
+            published here under the terms described above.
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">
@@ -78,7 +80,13 @@ export default function CopyrightPage() {
           <p>
             For permission to reuse text or images, or if you believe
             anything on this site infringes your rights, please write to{" "}
-            {siteSettings.contactEmail} with the page address and details
+            <a
+              href={`mailto:${siteSettings.contactEmail}`}
+              className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+            >
+              {siteSettings.contactEmail}
+            </a>{" "}
+            with the page address and details
             of your concern, and we will review it promptly. See also our{" "}
             <Link
               href="/terms-of-use"
