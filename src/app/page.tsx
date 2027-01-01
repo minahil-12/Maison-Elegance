@@ -228,6 +228,7 @@ export default function HomePage() {
                 utmCampaign="explore_by_room"
                 utmContent={cat.slug}
                 aspectClass="aspect-[2/3]"
+                quality={70}
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                 plateTitle={cat.name}
                 plateSubtitle={cat.intro}
@@ -298,6 +299,7 @@ export default function HomePage() {
                     utmCampaign={leadEdit.pinterest.utmCampaign}
                     utmContent={leadEdit.pinterest.utmContent}
                     aspectClass="aspect-[4/5]"
+                    quality={70}
                     sizes="(max-width: 1024px) 100vw, 58vw"
                   />
                 </Link>
@@ -349,6 +351,7 @@ export default function HomePage() {
                         utmCampaign={art.pinterest.utmCampaign}
                         utmContent={art.pinterest.utmContent}
                         aspectClass="aspect-[2/3]"
+                        quality={70}
                         sizes="(max-width: 1024px) 40vw, 18vw"
                       />
                     </Link>
@@ -433,6 +436,7 @@ export default function HomePage() {
                     utmCampaign={item.utmCampaign}
                     utmContent={item.utmContent}
                     aspectClass="aspect-[2/3]"
+                    quality={70}
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw"
                     plateTitle={item.title}
                     plateSubtitle={item.description}
@@ -586,6 +590,7 @@ export default function HomePage() {
                   utmCampaign={pin.utmCampaign}
                   utmContent={pin.utmContent}
                   aspectClass="aspect-[2/3]"
+                  quality={70}
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 15vw"
                 />
                 <p className="mt-2.5 text-[11px] tracking-[0.12em] text-[#7A6350] uppercase">

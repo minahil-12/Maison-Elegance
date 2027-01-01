@@ -175,6 +175,14 @@ export function SiteFooter({ settings, categories }: SiteFooterProps) {
                 </Link>
               </li>
               <li>
+                <Link
+                  href="/copyright"
+                  className="hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4"
+                >
+                  Copyright &amp; Image Ownership
+                </Link>
+              </li>
+              <li>
                 <CookieSettingsButton className="cursor-pointer hover:text-[#242220] hover:underline decoration-[#C2A77D] underline-offset-4" />
               </li>
               <li>
@@ -199,9 +207,15 @@ export function SiteFooter({ settings, categories }: SiteFooterProps) {
             {settings.tagline} · Independent Interior Design Publication
           </p>
           <p>
-            Images labelled &ldquo;AI-generated conceptual
-            visualisation&rdquo; are design studies, not photographs of
-            completed homes.
+            Our interior images are AI-generated conceptual
+            visualisations created for Maison Élégance — design studies,
+            not photographs of completed homes.{" "}
+            <Link
+              href="/copyright"
+              className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+            >
+              Copyright &amp; image ownership
+            </Link>
           </p>
         </div>
       </div>

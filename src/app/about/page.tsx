@@ -145,12 +145,13 @@ export default function AboutPage() {
               publication, and corrections are dated on the page.
             </p>
             <p>
-              Our imagery is labelled honestly: owner-supplied photographs
-              are credited as such, and AI-generated conceptual
-              visualisations created for design inspiration are identified
-              as &ldquo;AI-generated conceptual visualisation&rdquo; on the
-              image and in their captions. They are design studies, not
-              photographs of completed real-world residences. Read our{" "}
+              Our imagery is labelled honestly: the interior images are
+              AI-generated conceptual visualisations created for this
+              publication, identified as &ldquo;AI-generated conceptual
+              visualisation&rdquo; on the image itself. They are design
+              studies, not photographs of completed real-world
+              residences, and not images taken from other publications or
+              photographers. Read our{" "}
               <Link
                 href="/editorial-policy"
                 className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"

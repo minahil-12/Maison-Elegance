@@ -328,7 +328,7 @@ export async function ArticleView({
                 Horizontally scrollable chips keep this to two lines
                 on mobile instead of a full contents block. */}
             {article.sections.length > 2 && (
-              <nav aria-label="Jump to an idea in this guide" className="mt-7">
+              <nav aria-label="Jump to an idea in this guide" className="mt-7 lg:hidden">
                 <p className="editorial-label text-[#7A6350]">
                   In This Guide · {article.sections.length} Ideas — Jump
                   Straight In
@@ -438,27 +438,6 @@ export async function ArticleView({
 
             {/* Primary Reading Column (~780px width) */}
             <div className="mx-auto w-full max-w-[780px] lg:col-span-9">
-              {/* Mobile Table of Contents */}
-              {article.sections.length > 2 && (
-                <details className="mb-10 border border-[#D2C0A8] bg-[#EDE5D8]/55 p-5 lg:hidden">
-                  <summary className="cursor-pointer editorial-label text-[#49392E]">
-                    Table of Contents ({article.sections.length} Sections)
-                  </summary>
-                  <ol className="mt-4 space-y-2 text-sm text-[#49392E]">
-                    {article.sections.map((sec) => (
-                      <li key={sec.id}>
-                        <a
-                          href={`#${sec.id}`}
-                          className="hover:underline decoration-[#C2A77D]"
-                        >
-                          {sec.heading}
-                        </a>
-                      </li>
-                    ))}
-                  </ol>
-                </details>
-              )}
-
               {/* Article Introduction */}
               <div className="space-y-5 text-base leading-[1.85] text-[#242220]/90 sm:text-[17px]">
                 {article.intro.map((para, idx) => (
@@ -587,6 +566,7 @@ export async function ArticleView({
                           utmCampaign={article.pinterest.utmCampaign}
                           utmContent={section.utmContent || section.id}
                           aspectClass="aspect-[2/3]"
+                          quality={70}
                           showCaption
                           sizes="(max-width: 768px) 100vw, 720px"
                           plateTitle={section.heading}
@@ -986,6 +966,8 @@ export async function ArticleView({
                       utmCampaign="related_articles"
                       utmContent={rel.slug}
                       aspectClass="aspect-[2/3]"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      quality={70}
                     />
                   </Link>
                   <p className="mt-4 editorial-label text-[#7A6350]">
