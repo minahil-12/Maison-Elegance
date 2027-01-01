@@ -5,7 +5,7 @@ import { buildStaticPageMetadata, EDITORIAL_TEAM_ID, ORGANIZATION_ID, serializeJ
 
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "Authors",
-  description: "Meet Nomiii, founder and editor of Maison Élégance, and read how every interior design guide is researched, reviewed and approved before publication.",
+  description: "Meet Nomin, founder and editor of Maison Élégance, and read how every interior design guide is researched, reviewed and approved before publication.",
   path: "/authors",
 });
 
@@ -19,7 +19,7 @@ export default function AuthorsPage() {
     mainEntity: {
       "@type": "Person",
       "@id": EDITORIAL_TEAM_ID,
-      name: author?.name || "Nomiii",
+      name: author?.name || "Nomin",
       jobTitle: author?.role || "Founder & Editor",
       description: author?.bio,
       url: "https://maisonelegance.art/authors",
