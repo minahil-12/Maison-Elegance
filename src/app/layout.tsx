@@ -49,6 +49,12 @@ export async function generateMetadata(): Promise<Metadata> {
   if (siteSettings.pinterestDomainVerification) {
     otherMeta["p:domain_verify"] = siteSettings.pinterestDomainVerification;
   }
+  // Site-ownership verification for AdSense, emitted only once a
+  // valid ca-pub publisher ID is configured (validated in the CMS
+  // store when env/settings are merged).
+  if (siteSettings.adsenseClientId) {
+    otherMeta["google-adsense-account"] = siteSettings.adsenseClientId;
+  }
 
   return {
     metadataBase: new URL(SITE_BASE_URL),

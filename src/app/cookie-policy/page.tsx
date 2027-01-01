@@ -20,7 +20,7 @@ export default function CookiePolicyPage() {
           Cookie Policy
         </h1>
         <p className="mt-3 text-xs text-[#7A6350]">
-          Last updated 30 December 2026
+          Last updated 1 January 2027
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-[1.85] text-[#49392E] sm:text-base">
@@ -73,15 +73,47 @@ export default function CookiePolicyPage() {
             or IP addresses to collect information as a result of ad
             serving. These cookies are used to serve and personalise ads,
             measure performance and prevent fraud. You can opt out of
-            personalised advertising through Google Ads Settings
-            (adssettings.google.com) or the industry opt-out pages at
-            aboutads.info and youronlinechoices.eu, and you can block or
-            delete cookies in your browser settings at any time. Advertising
-            scripts load only if you switch on &ldquo;Advertising
-            cookies&rdquo; (or choose &ldquo;Accept All&rdquo;);
-            &ldquo;Essential Only&rdquo; prevents them from loading on this
-            site. Google explains how it uses data from partner sites at
-            policies.google.com/technologies/partner-sites.
+            personalised advertising through{" "}
+            <a
+              href="https://adssettings.google.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+            >
+              Google Ads Settings
+            </a>{" "}
+            or the industry opt-out pages at{" "}
+            <a
+              href="https://optout.aboutads.info"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+            >
+              aboutads.info
+            </a>{" "}
+            and{" "}
+            <a
+              href="https://www.youronlinechoices.eu"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+            >
+              youronlinechoices.eu
+            </a>
+            , and you can block or delete cookies in your browser settings
+            at any time. Advertising scripts load only if you switch on
+            &ldquo;Advertising cookies&rdquo; (or choose &ldquo;Accept
+            All&rdquo;); &ldquo;Essential Only&rdquo; prevents them from
+            loading on this site. Google explains{" "}
+            <a
+              href="https://policies.google.com/technologies/partner-sites"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+            >
+              how it uses data from partner sites
+            </a>
+            .
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">
@@ -124,8 +156,11 @@ export default function CookiePolicyPage() {
             6. Questions
           </h2>
           <p>
-            Contact {siteSettings.contactEmail} with any questions regarding
-            cookies or consent settings.
+            Contact{" "}
+            <a href={`mailto:${siteSettings.contactEmail}`} className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]">
+              {siteSettings.contactEmail}
+            </a>{" "}
+            with any questions regarding cookies or consent settings.
           </p>
         </div>
       </div>

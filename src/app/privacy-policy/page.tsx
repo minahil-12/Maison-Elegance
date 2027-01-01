@@ -19,7 +19,7 @@ export default function PrivacyPolicyPage() {
           Privacy Policy
         </h1>
         <p className="mt-3 text-xs text-[#7A6350]">
-          Last updated 30 December 2026
+          Last updated 1 January 2027
         </p>
 
 
@@ -105,14 +105,46 @@ export default function PrivacyPolicyPage() {
               for six months, and can be withdrawn at any time via
               &ldquo;Cookie Settings&rdquo; in the footer. Third-party ad
               serving may also use web beacons and IP addresses, as described
-              in our Cookie Policy. You may opt out of personalised advertising
-              at any time through Google Ads Settings
-              (adssettings.google.com), through the industry opt-out pages
-              at aboutads.info and youronlinechoices.eu, or by blocking or
-              deleting cookies in your browser; non-personalised ads may
-              still be shown. Clearly labelled affiliate links may also
-              appear in some guides, as explained in our Affiliate
-              Disclosure.
+              in our{" "}
+              <a href="/cookie-policy" className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]">
+                Cookie Policy
+              </a>
+              . You may opt out of personalised advertising at any time
+              through{" "}
+              <a
+                href="https://adssettings.google.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+              >
+                Google Ads Settings
+              </a>
+              , through the industry opt-out pages at{" "}
+              <a
+                href="https://optout.aboutads.info"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+              >
+                aboutads.info
+              </a>{" "}
+              and{" "}
+              <a
+                href="https://www.youronlinechoices.eu"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+              >
+                youronlinechoices.eu
+              </a>
+              , or by blocking or deleting cookies in your browser;
+              non-personalised ads may still be shown. Clearly labelled
+              affiliate links may also appear in some guides, as explained
+              in our{" "}
+              <a href="/affiliate-disclosure" className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]">
+                Affiliate Disclosure
+              </a>
+              .
             </p>
           </section>
 
@@ -128,7 +160,11 @@ export default function PrivacyPolicyPage() {
               (withdrawing stops those scripts loading here, though it does
               not delete cookies already set in your browser); or request
               access to, correction of, or deletion of personal data we hold
-              about you by emailing {siteSettings.contactEmail}. Contact-form
+              about you by emailing{" "}
+              <a href={`mailto:${siteSettings.contactEmail}`} className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]">
+                {siteSettings.contactEmail}
+              </a>
+              . Contact-form
               messages are kept only as long as needed to handle your
               inquiry and any follow-up.
             </p>

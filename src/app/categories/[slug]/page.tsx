@@ -4,9 +4,11 @@ import { notFound } from "next/navigation";
 import { ChevronRight } from "lucide-react";
 import {
   getCategoryBySlug,
+  getPublishedArticles,
   getPublishedArticlesByCategory,
   readCMSDatabase,
 } from "@/lib/cms/store";
+import type { Article } from "@/lib/cms/types";
 import { EditorialImage } from "@/components/EditorialImage";
 import { NewsletterSection } from "@/components/NewsletterSection";
 import { InteractiveColourPalettes } from "@/components/InteractiveColourPalettes";
@@ -23,6 +25,18 @@ import {
 import { buildAbsoluteUrl } from "@/lib/pinterest";
 
 export const revalidate = 3600;
+
+// Identical closing sentence appended to most category intros in the
+// CMS. It is stripped at render time so each hub leads with its own
+// copy instead of the same boilerplate suffix on every page.
+const REPEATED_INTRO_SUFFIX =
+  " Each guide in this collection is edited to the same standard: specific materials, measurements and lighting temperatures, honest image labelling, and sources linked where a claim needs one, so you can plan a room rather than only save a picture of it.";
+
+function cleanCategoryIntro(intro: string): string {
+  return intro.endsWith(REPEATED_INTRO_SUFFIX)
+    ? intro.slice(0, -REPEATED_INTRO_SUFFIX.length).trimEnd()
+    : intro;
+}
 
 export function generateStaticParams() {
   return readCMSDatabase().categories.map((cat) => ({ slug: cat.slug }));
@@ -98,6 +112,39 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   }
 
   const articles = getPublishedArticlesByCategory(slug, db);
+  const intro = cleanCategoryIntro(category.intro);
+
+  // Related-guides grid: most hubs hold a single guide, so the hub
+  // also surfaces where to go next — first the hub guide's own
+  // related articles, then the lead guide of each related category
+  // (the adjoining rooms), deduped and capped at six.
+  const publishedBySlug = new Map<string, Article>(
+    getPublishedArticles(db).map((a) => [a.slug, a] as const)
+  );
+  const hubSlugs = new Set(articles.map((a) => a.slug));
+  const relatedGuides: Article[] = [];
+  const seenGuideSlugs = new Set<string>(hubSlugs);
+  const addGuide = (article: Article | undefined) => {
+    if (
+      article &&
+      !seenGuideSlugs.has(article.slug) &&
+      relatedGuides.length < 6
+    ) {
+      seenGuideSlugs.add(article.slug);
+      relatedGuides.push(article);
+    }
+  };
+  for (const article of articles) {
+    for (const relatedSlug of article.relatedArticleSlugs) {
+      addGuide(publishedBySlug.get(relatedSlug));
+    }
+  }
+  for (const relatedSlug of category.relatedCategorySlugs) {
+    addGuide(getPublishedArticlesByCategory(relatedSlug, db)[0]);
+  }
+
+  const keyTakeaways = (articles[0]?.keyTakeaways ?? []).slice(0, 6);
+
   const relatedCategories = db.categories.filter(
     (c) =>
       category.relatedCategorySlugs.includes(c.slug) &&
@@ -144,7 +191,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                 {category.name}
               </h1>
               <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#49392E]/90">
-                {category.intro}
+                {intro}
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
@@ -177,7 +224,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                 priority
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 plateTitle={category.name}
-                plateSubtitle={category.intro}
+                plateSubtitle={intro}
               />
             </div>
           </div>
@@ -266,33 +313,92 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         )}
       </section>
 
-      {/* Hub depth: how this collection is edited and used */}
-      {articles.length > 0 && (
+      {/* Key takeaways from the hub's lead guide */}
+      {keyTakeaways.length > 0 && (
         <section className="border-t border-[#D2C0A8]/70 bg-[#F8F5EE] py-16">
           <div className="mx-auto max-w-3xl px-4 sm:px-6">
-            <p className="editorial-label text-[#7A6350]">About This Collection</p>
+            <p className="editorial-label text-[#7A6350]">{category.name}</p>
             <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
-              How to Use Our {category.name} Guides
+              Key Takeaways
             </h2>
-            <div className="mt-5 space-y-5 text-base leading-[1.85] text-[#49392E]">
-              <p>
-                Every guide in {category.name} is written to be planned
-                from, not only saved: each one names specific materials,
-                measurements, colour pairings and lighting temperatures,
-                shows the idea in a full room rather than a cropped detail,
-                and links its sources where a claim needs one. Start with
-                the guide above, note the proportions and palette that suit
-                your room, then follow the related categories below to
-                carry the same materials and light through adjoining spaces.
-              </p>
-              <p>
-                Our editorial standard is the same across the archive:
-                original writing, honest image labelling, owner approval
-                before publication, and dated corrections. If a detail in
-                this collection looks wrong, write to the desk via our{" "}
-                <Link href="/contact" className="underline decoration-[#C2A77D] underline-offset-4">contact page</Link>{" "}
-                and it will be checked against the source.
-              </p>
+            <ul className="mt-6 space-y-3">
+              {keyTakeaways.map((takeaway) => (
+                <li
+                  key={takeaway}
+                  className="border-l-2 border-[#C2A77D] pl-4 text-base leading-relaxed text-[#49392E]"
+                >
+                  {takeaway}
+                </li>
+              ))}
+            </ul>
+            {articles[0] && (
+              <Link
+                href={`/articles/${articles[0].slug}`}
+                className="mt-6 inline-block text-[11px] font-medium tracking-[0.18em] text-[#49392E] uppercase underline decoration-[#C2A77D] underline-offset-8 hover:text-[#242220]"
+              >
+                Read the Full Guide
+              </Link>
+            )}
+          </div>
+        </section>
+      )}
+
+      {/* Related guides: adjoining rooms and companion collections */}
+      {relatedGuides.length > 0 && (
+        <section className="border-t border-[#D2C0A8]/70 bg-[#EDE5D8]/45 py-16">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <p className="editorial-label text-[#7A6350]">Adjoining Rooms</p>
+            <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
+              Related Guides for Adjoining Rooms
+            </h2>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#49392E]/85">
+              Carry the same materials, palette and light through the rooms
+              that sit beside {category.name.toLowerCase()} with these
+              companion guides from the archive.
+            </p>
+            <div className="mt-10 grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+              {relatedGuides.map((article) => (
+                <article
+                  key={article.id}
+                  className="flex flex-col border-b border-[#D2C0A8]/60 pb-8"
+                >
+                  <Link href={`/articles/${article.slug}`} className="block">
+                    <EditorialImage
+                      imageUrl={article.heroImage}
+                      alt={article.heroImageAlt}
+                      sourceType={article.heroImageSourceType}
+                      destinationPath={`/articles/${article.slug}`}
+                      pinterestDescription={article.pinterest.pinDescription}
+                      utmCampaign={article.pinterest.utmCampaign}
+                      utmContent={article.pinterest.utmContent}
+                      aspectClass="aspect-[2/3]"
+                    />
+                  </Link>
+                  <div className="mt-5 flex flex-1 flex-col">
+                    <p className="editorial-label text-[#7A6350]">
+                      {article.categoryName} · {article.readingTimeMinutes}{" "}
+                      Min Read
+                    </p>
+                    <h3 className="mt-2 font-headline text-2xl leading-snug text-[#242220]">
+                      <Link
+                        href={`/articles/${article.slug}`}
+                        className="transition-colors hover:text-[#7A6350]"
+                      >
+                        {article.title}
+                      </Link>
+                    </h3>
+                    <p className="mt-3 flex-1 text-sm leading-relaxed text-[#49392E]/85">
+                      {article.excerpt}
+                    </p>
+                    <Link
+                      href={`/articles/${article.slug}`}
+                      className="mt-5 inline-block text-[11px] font-medium tracking-[0.18em] text-[#49392E] uppercase underline decoration-[#C2A77D] underline-offset-8 hover:text-[#242220]"
+                    >
+                      Read Article
+                    </Link>
+                  </div>
+                </article>
+              ))}
             </div>
           </div>
         </section>
@@ -360,7 +466,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                     {rel.name}
                   </h3>
                   <p className="mt-2 text-xs leading-relaxed text-[#49392E]/85">
-                    {rel.intro}
+                    {cleanCategoryIntro(rel.intro)}
                   </p>
                 </Link>
               ))}
