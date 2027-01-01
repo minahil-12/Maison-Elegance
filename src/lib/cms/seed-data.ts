@@ -22,7 +22,7 @@ export const INITIAL_CMS_DATA: CMSDatabase = {
       afterArticleContent: false,
       betweenHomepageSections: false,
     },
-    contactEmail: "editorial@maisonelegance.com",
+    contactEmail: "mais0nelegance.art@gmail.com",
     logoUrl: "/images/brand/maison-elegance-masthead-transparent.png",
     monogramUrl: "/images/brand/me-monogram-transparent.png",
     newsletterHeadline: "A Little Elegance in Your Inbox",
