@@ -248,12 +248,19 @@ export interface InteriorGalleryItem {
   collection: "dining_10" | "pinterest_community" | "room_showcase";
 }
 
+/**
+ * Per-placement ad configuration. `false` disables the placement,
+ * `true` enables it without a unit ID (Auto ads), and a numeric
+ * string enables it as a manual ad unit with that data-ad-slot ID.
+ */
+export type AdSlotSetting = boolean | string;
+
 export interface AdSlotConfig {
-  betweenArticleSections: boolean;
-  belowArticleIntro: boolean;
-  desktopSidebar: boolean;
-  afterArticleContent: boolean;
-  betweenHomepageSections: boolean;
+  betweenArticleSections: AdSlotSetting;
+  belowArticleIntro: AdSlotSetting;
+  desktopSidebar: AdSlotSetting;
+  afterArticleContent: AdSlotSetting;
+  betweenHomepageSections: AdSlotSetting;
 }
 
 export interface SiteSettings {

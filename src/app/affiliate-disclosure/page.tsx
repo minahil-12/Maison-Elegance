@@ -19,7 +19,7 @@ export default function AffiliateDisclosurePage() {
           Affiliate Disclosure
         </h1>
         <p className="mt-3 text-xs text-[#7A6350]">
-          Last updated 27 December 2026
+          Last updated 1 January 2027
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-[1.85] text-[#49392E] sm:text-base">
@@ -28,7 +28,8 @@ export default function AffiliateDisclosurePage() {
             publication. To support our editorial publishing without charging
             subscription fees, some articles may include clearly labelled
             affiliate links to furniture, lighting, textiles, or home decor
-            retailers.
+            retailers. Where no affiliate link appears in a guide, nothing
+            in that guide earns us a commission.
           </p>
           <p>
             When you click a clearly marked affiliate recommendation and make a

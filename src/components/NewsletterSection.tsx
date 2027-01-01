@@ -11,9 +11,6 @@ interface NewsletterSectionProps {
 }
 
 export function NewsletterSection({ settings }: NewsletterSectionProps) {
-  // No public placeholder: the section renders only once a real
-  // email provider is configured and subscriptions actually work.
-  if (!settings.newsletterProviderConfigured) return null;
   const [email, setEmail] = useState("");
   const [consent, setConsent] = useState(false);
   const [honeypot, setHoneypot] = useState("");
@@ -21,6 +18,11 @@ export function NewsletterSection({ settings }: NewsletterSectionProps) {
     type: "idle" | "loading" | "success" | "unconfigured" | "error";
     message: string;
   }>({ type: "idle", message: "" });
+
+  // No public placeholder: the section renders only once a real
+  // email provider is configured and subscriptions actually work.
+  // Hooks above run unconditionally on every render.
+  if (!settings.newsletterProviderConfigured) return null;
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -102,8 +104,7 @@ export function NewsletterSection({ settings }: NewsletterSectionProps) {
 
         <form
           onSubmit={handleSubmit}
-          className={`mx-auto mt-8 max-w-lg text-left ${settings.newsletterProviderConfigured ? "" : "hidden"}`}
-          aria-hidden={!settings.newsletterProviderConfigured}
+          className="mx-auto mt-8 max-w-lg text-left"
         >
           {/* Honeypot field for spam protection */}
           <input

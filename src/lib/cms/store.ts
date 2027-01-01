@@ -19,6 +19,11 @@ function ensureContentDir() {
   }
 }
 
+// AdSense publisher IDs look like ca-pub-1234567890123456. Anything
+// else (a bare pub- ID, a slot ID, a placeholder) is ignored so a
+// mistyped env value can never load a broken ad script or meta tag.
+const ADSENSE_CLIENT_ID_RE = /^ca-pub-\d{10,20}$/;
+
 function mergeEnvIntoSettings(settings: SiteSettings): SiteSettings {
   const provider = process.env.NEWSLETTER_PROVIDER?.trim().toLowerCase();
   const hasProvider = Boolean(
@@ -52,13 +57,23 @@ function mergeEnvIntoSettings(settings: SiteSettings): SiteSettings {
     plausibleDomain:
       process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN?.trim() ||
       settings.plausibleDomain,
-    adsenseClientId:
+    adsenseClientId: ADSENSE_CLIENT_ID_RE.test(
       process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID?.trim() ||
-      settings.adsenseClientId,
+        settings.adsenseClientId ||
+        ""
+    )
+      ? process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID?.trim() ||
+        settings.adsenseClientId
+      : "",
+    // NEXT_PUBLIC_ADSENSE_ENABLED=false forces ads off even when the
+    // CMS settings enable them; "true" forces them on; unset defers
+    // to the CMS setting.
     adsenseEnabled:
       process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true"
         ? true
-        : settings.adsenseEnabled,
+        : process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "false"
+          ? false
+          : settings.adsenseEnabled,
     newsletterProviderConfigured: hasProvider,
   };
 }

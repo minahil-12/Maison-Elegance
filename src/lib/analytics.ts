@@ -32,11 +32,13 @@ export function trackEvent(
   if (typeof window === "undefined") return;
 
   // Both fire only after the reader opts in to analytics cookies.
+  if (!hasAnalyticsConsent()) return;
+
   if (typeof window.plausible === "function") {
     window.plausible(eventName, { props: payload });
   }
 
-  if (hasAnalyticsConsent() && typeof window.gtag === "function") {
+  if (typeof window.gtag === "function") {
     window.gtag("event", eventName, payload);
   }
 }

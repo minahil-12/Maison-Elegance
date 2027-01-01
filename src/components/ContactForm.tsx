@@ -13,7 +13,23 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
   const [status, setStatus] = useState<{
     type: "idle" | "loading" | "success" | "error";
     text: string;
+    mailtoHref?: string;
   }>({ type: "idle", text: "" });
+
+  // Prefilled direct-email fallback, offered when the form backend
+  // is unavailable (503) or unreachable, so the reader's words are
+  // never lost. Body is capped to stay within mailto URL limits.
+  function buildMailtoHref() {
+    const body = [
+      `Name: ${name}`,
+      `Email: ${email}`,
+      "",
+      message.slice(0, 1500),
+    ].join("\n");
+    return `mailto:${contactEmail}?subject=${encodeURIComponent(
+      subject || "Maison Élégance inquiry"
+    )}&body=${encodeURIComponent(body)}`;
+  }
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -43,12 +59,14 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
         setStatus({
           type: "error",
           text: data.message || "Unable to send your message.",
+          ...(res.status === 503 ? { mailtoHref: buildMailtoHref() } : {}),
         });
       }
     } catch {
       setStatus({
         type: "error",
-        text: `A network error occurred. You may also write directly to ${contactEmail}.`,
+        text: "A network error occurred. Your message has not been sent yet — you can send it directly by email instead:",
+        mailtoHref: buildMailtoHref(),
       });
     }
   }
@@ -81,6 +99,7 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
             type="text"
             autoComplete="name"
             required
+            maxLength={100}
             value={name}
             onChange={(e) => setName(e.target.value)}
             className="mt-2 w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3 text-sm text-[#242220] focus:border-[#C2A77D] focus:outline-none"
@@ -99,6 +118,7 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
             type="email"
             autoComplete="email"
             required
+            maxLength={254}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             className="mt-2 w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3 text-sm text-[#242220] focus:border-[#C2A77D] focus:outline-none"
@@ -119,6 +139,7 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
           type="text"
           autoComplete="off"
           required
+          maxLength={150}
           value={subject}
           onChange={(e) => setSubject(e.target.value)}
           placeholder="Editorial inquiry, press, or partnership"
@@ -138,6 +159,7 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
           name="message"
           rows={6}
           required
+          maxLength={5000}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           className="mt-2 w-full border border-[#D2C0A8] bg-[#FFFFFF] px-4 py-3 text-sm text-[#242220] focus:border-[#C2A77D] focus:outline-none"
@@ -166,18 +188,28 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
         {status.type === "loading" ? "Sending..." : "Send Inquiry"}
       </button>
 
-      {status.text && (
-        <p
-          role="status"
-          className={`border px-4 py-3 text-xs leading-relaxed ${
-            status.type === "success"
-              ? "border-[#C2A77D] bg-[#EDE5D8] text-[#242220]"
-              : "border-[#7A6350] bg-[#FFFFFF] text-[#49392E]"
-          }`}
-        >
-          {status.text}
-        </p>
-      )}
+      <div aria-live="polite" aria-atomic="true">
+        {status.text && (
+          <p
+            role="status"
+            className={`border px-4 py-3 text-xs leading-relaxed ${
+              status.type === "success"
+                ? "border-[#C2A77D] bg-[#EDE5D8] text-[#242220]"
+                : "border-[#7A6350] bg-[#FFFFFF] text-[#49392E]"
+            }`}
+          >
+            {status.text}{" "}
+            {status.mailtoHref && (
+              <a
+                href={status.mailtoHref}
+                className="font-medium underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+              >
+                Email {contactEmail} directly
+              </a>
+            )}
+          </p>
+        )}
+      </div>
     </form>
   );
 }

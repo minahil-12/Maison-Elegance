@@ -20,6 +20,11 @@ export function AnalyticsScripts({ settings }: { settings: SiteSettings }) {
   const ga4Id: string = /^G-[A-Z0-9]+$/i.test(settings.ga4MeasurementId || "")
     ? settings.ga4MeasurementId
     : "";
+  const adsenseClientId: string = /^ca-pub-\d{10,20}$/.test(
+    settings.adsenseClientId || ""
+  )
+    ? settings.adsenseClientId
+    : "";
   const analyticsConsented = useSyncExternalStore(
     subscribeConsent,
     () => hasAnalyticsConsent(),
@@ -54,12 +59,10 @@ export function AnalyticsScripts({ settings }: { settings: SiteSettings }) {
         </>
       )}
 
-      {advertisingConsented &&
-        settings.adsenseEnabled &&
-        settings.adsenseClientId && (
+      {advertisingConsented && settings.adsenseEnabled && adsenseClientId && (
           <Script
             async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${settings.adsenseClientId}`}
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClientId}`}
             crossOrigin="anonymous"
             strategy="afterInteractive"
           />

@@ -1864,7 +1864,10 @@ export function AdminDashboard({
                   <label key={key} className="flex items-center gap-2">
                     <input
                       type="checkbox"
-                      checked={settingsDraft.adSlots[key]}
+                      checked={
+                        settingsDraft.adSlots[key] !== false &&
+                        settingsDraft.adSlots[key] !== ""
+                      }
                       onChange={(e) =>
                         setSettingsDraft({
                           ...settingsDraft,
