@@ -51,6 +51,8 @@ export default function CategoriesIndexPage() {
                     sourceType={category.heroImageSourceType}
                     destinationPath={`/categories/${category.slug}`}
                     aspectClass="aspect-[2/3]"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    quality={70}
                   />
                 </Link>
                 <h2 className="mt-4 font-headline text-xl text-[#242220]">

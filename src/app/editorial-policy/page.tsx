@@ -20,7 +20,7 @@ export default function EditorialPolicyPage() {
           Editorial Policy
         </h1>
         <p className="mt-3 text-xs text-[#7A6350]">
-          Last updated 30 December 2026
+          Last updated 1 January 2027
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-[1.85] text-[#49392E] sm:text-base">
@@ -39,14 +39,18 @@ export default function EditorialPolicyPage() {
             2. Photography & AI-Generated Conceptual Visualisations
           </h2>
           <p>
-            We publish only original photography supplied by the publication,
-            properly licensed imagery, or clearly identified AI-generated
-            conceptual interior visualisations created specifically for
-            design inspiration. AI-generated images are labelled
-            &ldquo;AI-generated conceptual visualisation&rdquo; on the image
-            itself and in its caption; they are design studies, not
-            photographs of completed real-world residences, and must not be
-            presented elsewhere as real homes.
+            Our interior images are AI-generated conceptual visualisations
+            created for this publication to illustrate the ideas in our
+            guides. They are not photographs of completed real-world
+            residences, and they are not taken from other publications,
+            designers or photographers. Each one is labelled
+            &ldquo;AI-generated conceptual visualisation&rdquo; on the
+            image itself, and they must not be presented elsewhere as
+            real homes. Some images are delivered from a content delivery
+            network operated by WoopSocial, our Pinterest scheduling
+            service, which hosts and serves the files on our behalf only
+            and holds no rights in them. Ownership and reuse are set out
+            on our Copyright &amp; Image Ownership page at /copyright.
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">

@@ -20,7 +20,7 @@ export default function TermsOfUsePage() {
           Terms of Use
         </h1>
         <p className="mt-3 text-xs text-[#7A6350]">
-          Last updated 30 December 2026
+          Last updated 1 January 2027
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-[1.85] text-[#49392E] sm:text-base">
@@ -38,12 +38,23 @@ export default function TermsOfUsePage() {
             2. Intellectual Property
           </h2>
           <p>
-            All original editorial text, curation, colour palette guides, and
-            brand assets remain the property of {siteSettings.brandName} or
-            their respective licensors. Readers may save images to personal
-            Pinterest boards using the built-in Save controls with attribution
-            and links back to the source article. Commercial republishing or
-            bulk scraping is prohibited.
+            All original editorial text, curation, colour palette guides,
+            brand assets and images on this site belong to{" "}
+            {siteSettings.brandName}. Our interior images are AI-generated
+            conceptual visualisations created for this publication and
+            labelled as such; they are design studies, not photographs of
+            completed homes, and they are not taken from other
+            publications or photographers. Some images are delivered from
+            a content delivery network operated by WoopSocial, our
+            Pinterest scheduling service, which provides hosting and
+            delivery only and holds no ownership or other rights in the
+            images beyond storing and serving them on our behalf. Readers
+            may save images to personal Pinterest boards using the
+            built-in Save controls with attribution and links back to the
+            source article. Commercial republishing, bulk scraping, or
+            presenting our images elsewhere as real homes is prohibited.
+            See our Copyright &amp; Image Ownership page at /copyright for
+            permissions and concerns.
           </p>
 
           <h2 className="font-headline text-2xl text-[#242220]">

@@ -143,7 +143,6 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
     addGuide(getPublishedArticlesByCategory(relatedSlug, db)[0]);
   }
 
-  const keyTakeaways = (articles[0]?.keyTakeaways ?? []).slice(0, 6);
 
   const relatedCategories = db.categories.filter(
     (c) =>
@@ -221,7 +220,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                 utmCampaign="category_hero"
                 utmContent={category.slug}
                 aspectClass="aspect-[4/5]"
-                priority
+                quality={70}
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 plateTitle={category.name}
                 plateSubtitle={intro}
@@ -257,6 +256,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                     utmCampaign={article.pinterest.utmCampaign}
                     utmContent={article.pinterest.utmContent}
                     aspectClass="aspect-[2/3]"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    quality={70}
                   />
                 </Link>
                 <div className="mt-5 flex flex-1 flex-col">
@@ -271,9 +272,6 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                       {article.title}
                     </Link>
                   </h3>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-[#49392E]/85">
-                    {article.excerpt}
-                  </p>
                   <Link
                     href={`/articles/${article.slug}`}
                     className="mt-5 inline-block text-[11px] font-medium tracking-[0.18em] text-[#49392E] uppercase underline decoration-[#C2A77D] underline-offset-8 hover:text-[#242220]"
@@ -312,33 +310,33 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           </div>
         )}
       </section>
-
-      {/* Key takeaways from the hub's lead guide */}
-      {keyTakeaways.length > 0 && (
+      {/* Inside the lead guide: section-level entry points unique to
+          this hub, so a single-guide category still offers real
+          navigation depth rather than repeating the article summary. */}
+      {articles[0] && articles[0].sections.length > 2 && (
         <section className="border-t border-[#D2C0A8]/70 bg-[#F8F5EE] py-16">
           <div className="mx-auto max-w-3xl px-4 sm:px-6">
-            <p className="editorial-label text-[#7A6350]">{category.name}</p>
+            <p className="editorial-label text-[#7A6350]">Start Here</p>
             <h2 className="mt-2 font-headline text-2xl text-[#242220] sm:text-3xl">
-              Key Takeaways
+              Inside {articles[0].title}
             </h2>
-            <ul className="mt-6 space-y-3">
-              {keyTakeaways.map((takeaway) => (
-                <li
-                  key={takeaway}
-                  className="border-l-2 border-[#C2A77D] pl-4 text-base leading-relaxed text-[#49392E]"
-                >
-                  {takeaway}
+            <p className="mt-3 text-sm leading-relaxed text-[#49392E]/85">
+              Jump straight to the part of the guide you need — each
+              section stands on its own with materials, measurements and
+              styling notes.
+            </p>
+            <ol className="mt-6 space-y-2.5">
+              {articles[0].sections.map((section) => (
+                <li key={section.id}>
+                  <Link
+                    href={`/articles/${articles[0].slug}#${section.id}`}
+                    className="text-base leading-relaxed text-[#49392E] underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+                  >
+                    {section.heading}
+                  </Link>
                 </li>
               ))}
-            </ul>
-            {articles[0] && (
-              <Link
-                href={`/articles/${articles[0].slug}`}
-                className="mt-6 inline-block text-[11px] font-medium tracking-[0.18em] text-[#49392E] uppercase underline decoration-[#C2A77D] underline-offset-8 hover:text-[#242220]"
-              >
-                Read the Full Guide
-              </Link>
-            )}
+            </ol>
           </div>
         </section>
       )}
@@ -372,6 +370,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                       utmCampaign={article.pinterest.utmCampaign}
                       utmContent={article.pinterest.utmContent}
                       aspectClass="aspect-[2/3]"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      quality={70}
                     />
                   </Link>
                   <div className="mt-5 flex flex-1 flex-col">
@@ -387,9 +387,6 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                         {article.title}
                       </Link>
                     </h3>
-                    <p className="mt-3 flex-1 text-sm leading-relaxed text-[#49392E]/85">
-                      {article.excerpt}
-                    </p>
                     <Link
                       href={`/articles/${article.slug}`}
                       className="mt-5 inline-block text-[11px] font-medium tracking-[0.18em] text-[#49392E] uppercase underline decoration-[#C2A77D] underline-offset-8 hover:text-[#242220]"
@@ -428,6 +425,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                     utmCampaign={item.utmCampaign}
                     utmContent={item.utmContent}
                     aspectClass="aspect-[2/3]"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    quality={70}
                     plateTitle={item.title}
                     plateSubtitle={item.description}
                   />

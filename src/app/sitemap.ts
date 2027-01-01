@@ -16,14 +16,15 @@ export const revalidate = 3600;
  * every page changed whenever anything did.
  */
 const STATIC_LAST_MODIFIED: Record<string, string> = {
-  "/about": "2026-12-30",
+  "/about": "2027-01-01",
   "/authors": "2026-12-30",
   "/contact": "2026-12-30",
-  "/editorial-policy": "2026-12-30",
+  "/editorial-policy": "2027-01-01",
   "/privacy-policy": "2026-12-30",
   "/affiliate-disclosure": "2026-12-27",
   "/cookie-policy": "2026-12-30",
-  "/terms-of-use": "2026-12-30",
+  "/terms-of-use": "2027-01-01",
+  "/copyright": "2027-01-01",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -49,16 +50,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Home loc matches the canonical exactly: bare origin, no slash.
     url: buildAbsoluteUrl(path),
     lastModified: latestArticleAt,
-    changeFrequency: "weekly" as const,
-    priority: path === "" ? 1 : 0.7,
   }));
 
   const staticRoutes = Object.entries(STATIC_LAST_MODIFIED).map(
     ([path, lastModified]) => ({
       url: buildAbsoluteUrl(path),
       lastModified: new Date(`${lastModified}T00:00:00.000Z`),
-      changeFrequency: "monthly" as const,
-      priority: 0.5,
     })
   );
 
@@ -78,16 +75,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
           )
         )
       ),
-      changeFrequency: "weekly" as const,
-      priority: 0.8,
       ...(cat.heroImage ? { images: [buildAbsoluteUrl(cat.heroImage)] } : {}),
     }));
 
   const articleRoutes = publishedArticles.map((art) => ({
     url: buildAbsoluteUrl(`/articles/${art.slug}`),
     lastModified: new Date(art.updatedAt || art.publishedAt),
-    changeFrequency: "weekly" as const,
-    priority: 0.9,
     ...(art.heroImage ? { images: [buildAbsoluteUrl(art.heroImage)] } : {}),
   }));
 
