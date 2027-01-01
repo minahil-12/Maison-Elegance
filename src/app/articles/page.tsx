@@ -6,6 +6,9 @@ import { buildStaticPageMetadata } from "@/lib/seo";
 
 export const revalidate = 3600;
 
+// Canonical stays /articles for every page of the archive; the
+// ?page= variants are crawlable navigation, not separate documents
+// competing with the archive itself.
 export const metadata: Metadata = buildStaticPageMetadata({
   title: "All Articles",
   description:
@@ -13,9 +16,27 @@ export const metadata: Metadata = buildStaticPageMetadata({
   path: "/articles",
 });
 
-export default function ArticlesIndexPage() {
+const PAGE_SIZE = 12;
+
+interface ArticlesIndexPageProps {
+  searchParams: Promise<{ page?: string }>;
+}
+
+export default async function ArticlesIndexPage({
+  searchParams,
+}: ArticlesIndexPageProps) {
   const db = readCMSDatabase();
   const articles = getPublishedArticles(db);
+  const totalPages = Math.max(1, Math.ceil(articles.length / PAGE_SIZE));
+  const requested = Number.parseInt((await searchParams).page || "1", 10);
+  const page = Number.isFinite(requested)
+    ? Math.min(Math.max(requested, 1), totalPages)
+    : 1;
+  const pageArticles = articles.slice(
+    (page - 1) * PAGE_SIZE,
+    page * PAGE_SIZE
+  );
+  const pageHref = (n: number) => (n <= 1 ? "/articles" : `/articles?page=${n}`);
 
   return (
     <div className="bg-[#F8F5EE] py-16 sm:py-20">
@@ -29,9 +50,12 @@ export default function ArticlesIndexPage() {
           luxury living rooms and spa bathrooms to colour palettes, lighting
           and seasonal styling.
         </p>
+        <p className="mt-3 text-xs tracking-[0.14em] text-[#7A6350] uppercase">
+          Page {page} of {totalPages} · {articles.length} guides
+        </p>
 
         <div className="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
-          {articles.map((article) => (
+          {pageArticles.map((article) => (
             <article key={article.id}>
               <Link href={`/articles/${article.slug}`} className="block">
                 <EditorialImage
@@ -69,6 +93,46 @@ export default function ArticlesIndexPage() {
             </article>
           ))}
         </div>
+
+        {totalPages > 1 && (
+          <nav
+            aria-label="Article archive pages"
+            className="mt-16 flex flex-wrap items-center justify-center gap-3"
+          >
+            {page > 1 && (
+              <Link
+                href={pageHref(page - 1)}
+                rel="prev"
+                className="border border-[#49392E] px-6 py-3 text-[11px] font-medium tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:bg-[#49392E] hover:text-[#F8F5EE]"
+              >
+                Previous
+              </Link>
+            )}
+            {Array.from({ length: totalPages }, (_, i) => i + 1).map((n) => (
+              <Link
+                key={n}
+                href={pageHref(n)}
+                aria-current={n === page ? "page" : undefined}
+                className={`border px-4 py-3 text-[11px] font-medium tracking-[0.18em] uppercase transition-colors ${
+                  n === page
+                    ? "border-[#49392E] bg-[#49392E] text-[#F8F5EE]"
+                    : "border-[#D2C0A8] text-[#49392E] hover:border-[#49392E]"
+                }`}
+              >
+                {n}
+              </Link>
+            ))}
+            {page < totalPages && (
+              <Link
+                href={pageHref(page + 1)}
+                rel="next"
+                className="border border-[#49392E] px-6 py-3 text-[11px] font-medium tracking-[0.18em] text-[#49392E] uppercase transition-colors hover:bg-[#49392E] hover:text-[#F8F5EE]"
+              >
+                Next
+              </Link>
+            )}
+          </nav>
+        )}
       </div>
     </div>
   );

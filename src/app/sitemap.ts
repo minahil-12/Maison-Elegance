@@ -17,15 +17,28 @@ export const revalidate = 3600;
  */
 const STATIC_LAST_MODIFIED: Record<string, string> = {
   "/about": "2027-01-01",
-  "/authors": "2026-12-30",
+  "/authors": "2027-01-01",
   "/contact": "2026-12-30",
   "/editorial-policy": "2027-01-01",
-  "/privacy-policy": "2026-12-30",
-  "/affiliate-disclosure": "2026-12-27",
-  "/cookie-policy": "2026-12-30",
+  "/privacy-policy": "2027-01-01",
+  "/affiliate-disclosure": "2027-01-01",
+  "/cookie-policy": "2027-01-01",
   "/terms-of-use": "2027-01-01",
   "/copyright": "2027-01-01",
 };
+
+/**
+ * Date-only UTC lastmod, clamped to today. CMS timestamps have
+ * carried local (PKT) wall-clock times labelled as UTC, which put
+ * lastmod hours into the future; a date-only value clamped at the
+ * current UTC date can never claim a page changed later than now.
+ */
+function lastModifiedDate(value: string | number | Date): string {
+  const date = new Date(value);
+  const now = new Date();
+  const clamped = date.getTime() > now.getTime() ? now : date;
+  return clamped.toISOString().slice(0, 10);
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const db = readCMSDatabase();
@@ -37,14 +50,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // updatedAt/publishedAt from the CMS, never a bulk timestamp.
   const latestArticleAt =
     publishedArticles.length > 0
-      ? new Date(
+      ? lastModifiedDate(
           Math.max(
             ...publishedArticles.map((art) =>
               new Date(art.updatedAt || art.publishedAt).getTime()
             )
           )
         )
-      : new Date("2026-12-10T10:00:00.000Z");
+      : "2026-12-10";
 
   const indexRoutes = ["", "/articles", "/categories"].map((path) => ({
     // Home loc matches the canonical exactly: bare origin, no slash.
@@ -55,7 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = Object.entries(STATIC_LAST_MODIFIED).map(
     ([path, lastModified]) => ({
       url: buildAbsoluteUrl(path),
-      lastModified: new Date(`${lastModified}T00:00:00.000Z`),
+      lastModified: lastModifiedDate(lastModified),
     })
   );
 
@@ -68,7 +81,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .map((cat) => ({
       url: buildAbsoluteUrl(`/categories/${cat.slug}`),
       // Category pages change when an article in them is published/updated.
-      lastModified: new Date(
+      lastModified: lastModifiedDate(
         Math.max(
           ...getPublishedArticlesByCategory(cat.slug, db).map((art) =>
             new Date(art.updatedAt || art.publishedAt).getTime()
@@ -80,7 +93,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const articleRoutes = publishedArticles.map((art) => ({
     url: buildAbsoluteUrl(`/articles/${art.slug}`),
-    lastModified: new Date(art.updatedAt || art.publishedAt),
+    lastModified: lastModifiedDate(art.updatedAt || art.publishedAt),
     ...(art.heroImage ? { images: [buildAbsoluteUrl(art.heroImage)] } : {}),
   }));
 

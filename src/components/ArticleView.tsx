@@ -551,7 +551,7 @@ export async function ArticleView({
                       </h3>
                     )}
 
-                    {(section.imageUrl || section.imageSourceType === "owner_supplied") && (
+                    {section.imageUrl && (
                       <div className="my-8">
                         <EditorialImage
                           imageUrl={section.imageUrl}

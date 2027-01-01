@@ -117,7 +117,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   // Related-guides grid: most hubs hold a single guide, so the hub
   // also surfaces where to go next — first the hub guide's own
   // related articles, then the lead guide of each related category
-  // (the adjoining rooms), deduped and capped at six.
+  // (the adjoining rooms), deduped and capped at three.
   const publishedBySlug = new Map<string, Article>(
     getPublishedArticles(db).map((a) => [a.slug, a] as const)
   );
@@ -128,7 +128,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
     if (
       article &&
       !seenGuideSlugs.has(article.slug) &&
-      relatedGuides.length < 6
+      relatedGuides.length < 3
     ) {
       seenGuideSlugs.add(article.slug);
       relatedGuides.push(article);
@@ -290,8 +290,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#49392E]/85">
               Our editorial desk is finalising original photography and
               architectural notes for {category.name}. In the meantime, explore
-              our published dining room, living room, and bedroom features or
-              subscribe below to be notified when new guides go live.
+              our published dining room, living room, and bedroom features
+              while this collection is prepared.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link
@@ -464,7 +464,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                   <h3 className="mt-2 font-headline text-xl text-[#242220] group-hover:text-[#7A6350]">
                     {rel.name}
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#49392E]/85">
+                  <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-[#49392E]/85">
                     {cleanCategoryIntro(rel.intro)}
                   </p>
                 </Link>

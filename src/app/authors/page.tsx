@@ -32,7 +32,7 @@ export default function AuthorsPage() {
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
         <p className="editorial-label text-[#7A6350]">The Editorial Desk</p>
         <h1 className="mt-2 font-headline text-4xl text-[#242220]">Authors</h1>
-        <section id="nomiii" className="mt-10 border-t border-[#D2C0A8] pt-10">
+        <section id="nomin" className="mt-10 border-t border-[#D2C0A8] pt-10">
           <p className="editorial-label text-[#7A6350]">{author?.role}</p>
           <h2 className="mt-2 font-headline text-3xl text-[#242220]">{author?.name}</h2>
           <div className="mt-5 space-y-5 text-base leading-[1.85] text-[#49392E]">
@@ -47,7 +47,9 @@ export default function AuthorsPage() {
               are labelled honestly, and corrections are dated on the page.
               Read the full standard in our{" "}
               <Link href="/editorial-policy" className="underline decoration-[#C2A77D] underline-offset-4">Editorial Policy</Link>,
-              or write to the desk via our{" "}
+              or write to the desk at{" "}
+              <a href={`mailto:${db.siteSettings.contactEmail}`} className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]">{db.siteSettings.contactEmail}</a>{" "}
+              or via our{" "}
               <Link href="/contact" className="underline decoration-[#C2A77D] underline-offset-4">contact page</Link>.
             </p>
           </div>

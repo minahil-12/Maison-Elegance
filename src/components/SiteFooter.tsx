@@ -201,7 +201,14 @@ export function SiteFooter({ settings, categories }: SiteFooterProps) {
 
         <div className="flex flex-col items-start justify-between gap-4 text-xs text-[#7A6350] sm:flex-row sm:items-center">
           <p>
-            © {year} {settings.copyrightName}. All rights reserved.
+            © 2026–{year} {settings.copyrightName}. All rights reserved.
+            {" · "}
+            <a
+              href={`mailto:${settings.contactEmail}`}
+              className="underline decoration-[#C2A77D] underline-offset-4 hover:text-[#242220]"
+            >
+              {settings.contactEmail}
+            </a>
           </p>
           <p className="tracking-[0.14em] uppercase">
             {settings.tagline} · Independent Interior Design Publication
